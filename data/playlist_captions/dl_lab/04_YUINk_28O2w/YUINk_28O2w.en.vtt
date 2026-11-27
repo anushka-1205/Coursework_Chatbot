@@ -1,0 +1,2832 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:08.390 align:start position:0%
+ 
+[Music]
+
+00:00:08.390 --> 00:00:08.400 align:start position:0%
+ 
+ 
+
+00:00:08.400 --> 00:00:09.270 align:start position:0%
+ 
+hello
+
+00:00:09.270 --> 00:00:09.280 align:start position:0%
+hello
+ 
+
+00:00:09.280 --> 00:00:11.190 align:start position:0%
+hello
+in<00:00:09.440><c> this</c><00:00:09.679><c> video</c><00:00:10.000><c> we</c><00:00:10.160><c> are</c><00:00:10.320><c> going</c><00:00:10.559><c> to</c><00:00:10.719><c> do</c>
+
+00:00:11.190 --> 00:00:11.200 align:start position:0%
+in this video we are going to do
+ 
+
+00:00:11.200 --> 00:00:13.589 align:start position:0%
+in this video we are going to do
+logistic<00:00:11.679><c> regression</c><00:00:12.160><c> for</c><00:00:12.400><c> classification</c>
+
+00:00:13.589 --> 00:00:13.599 align:start position:0%
+logistic regression for classification
+ 
+
+00:00:13.599 --> 00:00:16.470 align:start position:0%
+logistic regression for classification
+using<00:00:13.920><c> the</c><00:00:14.080><c> apple</c><00:00:14.400><c> and</c><00:00:14.559><c> banana</c><00:00:15.040><c> images</c><00:00:16.160><c> so</c><00:00:16.320><c> the</c>
+
+00:00:16.470 --> 00:00:16.480 align:start position:0%
+using the apple and banana images so the
+ 
+
+00:00:16.480 --> 00:00:18.230 align:start position:0%
+using the apple and banana images so the
+data<00:00:16.800><c> set</c><00:00:17.039><c> has</c><00:00:17.119><c> been</c><00:00:17.279><c> taken</c><00:00:17.600><c> from</c><00:00:17.840><c> this</c>
+
+00:00:18.230 --> 00:00:18.240 align:start position:0%
+data set has been taken from this
+ 
+
+00:00:18.240 --> 00:00:22.150 align:start position:0%
+data set has been taken from this
+link<00:00:19.119><c> and</c><00:00:20.160><c> its</c><00:00:20.400><c> name</c><00:00:20.640><c> is</c><00:00:20.800><c> fruit360</c>
+
+00:00:22.150 --> 00:00:22.160 align:start position:0%
+link and its name is fruit360
+ 
+
+00:00:22.160 --> 00:00:24.390 align:start position:0%
+link and its name is fruit360
+but<00:00:22.560><c> i</c><00:00:22.720><c> have</c><00:00:23.279><c> done</c><00:00:23.519><c> it</c><00:00:23.760><c> for</c><00:00:23.920><c> the</c><00:00:24.080><c> binary</c>
+
+00:00:24.390 --> 00:00:24.400 align:start position:0%
+but i have done it for the binary
+ 
+
+00:00:24.400 --> 00:00:25.509 align:start position:0%
+but i have done it for the binary
+classification
+
+00:00:25.509 --> 00:00:25.519 align:start position:0%
+classification
+ 
+
+00:00:25.519 --> 00:00:27.910 align:start position:0%
+classification
+so<00:00:25.760><c> for</c><00:00:26.000><c> that</c><00:00:26.240><c> purpose</c><00:00:26.640><c> i</c><00:00:26.800><c> have</c><00:00:27.119><c> only</c><00:00:27.439><c> copied</c>
+
+00:00:27.910 --> 00:00:27.920 align:start position:0%
+so for that purpose i have only copied
+ 
+
+00:00:27.920 --> 00:00:28.950 align:start position:0%
+so for that purpose i have only copied
+the<00:00:28.480><c> uh</c>
+
+00:00:28.950 --> 00:00:28.960 align:start position:0%
+the uh
+ 
+
+00:00:28.960 --> 00:00:32.229 align:start position:0%
+the uh
+apple<00:00:30.240><c> images</c><00:00:30.880><c> from</c><00:00:31.119><c> this</c><00:00:31.359><c> folder</c>
+
+00:00:32.229 --> 00:00:32.239 align:start position:0%
+apple images from this folder
+ 
+
+00:00:32.239 --> 00:00:35.910 align:start position:0%
+apple images from this folder
+and<00:00:32.880><c> these</c><00:00:33.120><c> are</c><00:00:33.200><c> 492</c><00:00:33.840><c> images</c>
+
+00:00:35.910 --> 00:00:35.920 align:start position:0%
+and these are 492 images
+ 
+
+00:00:35.920 --> 00:00:39.990 align:start position:0%
+and these are 492 images
+and<00:00:36.320><c> for</c><00:00:36.559><c> the</c><00:00:37.760><c> banana</c><00:00:38.879><c> images</c><00:00:39.360><c> i</c><00:00:39.440><c> have</c><00:00:39.680><c> taken</c>
+
+00:00:39.990 --> 00:00:40.000 align:start position:0%
+and for the banana images i have taken
+ 
+
+00:00:40.000 --> 00:00:41.590 align:start position:0%
+and for the banana images i have taken
+these<00:00:40.239><c> images</c>
+
+00:00:41.590 --> 00:00:41.600 align:start position:0%
+these images
+ 
+
+00:00:41.600 --> 00:00:44.389 align:start position:0%
+these images
+so<00:00:42.079><c> these</c><00:00:42.320><c> are</c><00:00:42.480><c> 490</c><00:00:42.960><c> images</c><00:00:43.840><c> so</c><00:00:44.079><c> i</c><00:00:44.160><c> have</c>
+
+00:00:44.389 --> 00:00:44.399 align:start position:0%
+so these are 490 images so i have
+ 
+
+00:00:44.399 --> 00:00:46.630 align:start position:0%
+so these are 490 images so i have
+downloaded<00:00:44.960><c> the</c><00:00:45.280><c> full</c><00:00:45.520><c> data</c><00:00:45.840><c> set</c><00:00:46.079><c> and</c><00:00:46.239><c> then</c>
+
+00:00:46.630 --> 00:00:46.640 align:start position:0%
+downloaded the full data set and then
+ 
+
+00:00:46.640 --> 00:00:49.110 align:start position:0%
+downloaded the full data set and then
+taken<00:00:46.960><c> the</c><00:00:47.120><c> two</c><00:00:47.360><c> folders</c><00:00:48.079><c> and</c><00:00:48.320><c> put</c><00:00:48.559><c> it</c><00:00:48.719><c> here</c><00:00:48.960><c> in</c>
+
+00:00:49.110 --> 00:00:49.120 align:start position:0%
+taken the two folders and put it here in
+ 
+
+00:00:49.120 --> 00:00:50.310 align:start position:0%
+taken the two folders and put it here in
+my<00:00:49.280><c> google</c><00:00:49.600><c> drive</c>
+
+00:00:50.310 --> 00:00:50.320 align:start position:0%
+my google drive
+ 
+
+00:00:50.320 --> 00:00:53.350 align:start position:0%
+my google drive
+in<00:00:50.480><c> the</c><00:00:50.879><c> folder</c><00:00:51.280><c> fruits.zip</c><00:00:52.559><c> so</c><00:00:52.800><c> how</c>
+
+00:00:53.350 --> 00:00:53.360 align:start position:0%
+in the folder fruits.zip so how
+ 
+
+00:00:53.360 --> 00:00:56.549 align:start position:0%
+in the folder fruits.zip so how
+to<00:00:53.520><c> do</c><00:00:54.000><c> logistic</c><00:00:54.480><c> regression</c><00:00:55.440><c> is</c><00:00:55.600><c> like</c><00:00:55.840><c> this</c>
+
+00:00:56.549 --> 00:00:56.559 align:start position:0%
+to do logistic regression is like this
+ 
+
+00:00:56.559 --> 00:00:58.150 align:start position:0%
+to do logistic regression is like this
+right<00:00:56.800><c> now</c><00:00:56.960><c> this</c><00:00:57.120><c> section</c><00:00:57.520><c> does</c><00:00:57.680><c> not</c><00:00:57.920><c> need</c><00:00:58.079><c> to</c>
+
+00:00:58.150 --> 00:00:58.160 align:start position:0%
+right now this section does not need to
+ 
+
+00:00:58.160 --> 00:01:00.869 align:start position:0%
+right now this section does not need to
+be<00:00:58.320><c> run</c><00:00:58.559><c> because</c><00:00:59.440><c> uh</c><00:00:59.600><c> the</c><00:00:59.840><c> fruits</c><00:01:00.320><c> folder</c>
+
+00:01:00.869 --> 00:01:00.879 align:start position:0%
+be run because uh the fruits folder
+ 
+
+00:01:00.879 --> 00:01:03.990 align:start position:0%
+be run because uh the fruits folder
+train<00:01:01.280><c> and</c><00:01:01.440><c> test</c><00:01:01.760><c> folder</c><00:01:02.239><c> or</c><00:01:02.480><c> the</c><00:01:02.719><c> zip</c><00:01:03.039><c> folder</c>
+
+00:01:03.990 --> 00:01:04.000 align:start position:0%
+train and test folder or the zip folder
+ 
+
+00:01:04.000 --> 00:01:07.109 align:start position:0%
+train and test folder or the zip folder
+is<00:01:04.080><c> not</c><00:01:04.320><c> available</c><00:01:04.879><c> in</c><00:01:05.040><c> the</c><00:01:05.840><c> file</c><00:01:06.159><c> section</c>
+
+00:01:07.109 --> 00:01:07.119 align:start position:0%
+is not available in the file section
+ 
+
+00:01:07.119 --> 00:01:09.350 align:start position:0%
+is not available in the file section
+on<00:01:07.200><c> the</c><00:01:07.280><c> left</c><00:01:07.520><c> hand</c><00:01:07.760><c> side</c><00:01:08.320><c> all</c><00:01:08.479><c> right</c><00:01:09.040><c> so</c><00:01:09.200><c> we</c>
+
+00:01:09.350 --> 00:01:09.360 align:start position:0%
+on the left hand side all right so we
+ 
+
+00:01:09.360 --> 00:01:11.510 align:start position:0%
+on the left hand side all right so we
+will<00:01:09.600><c> start</c><00:01:09.840><c> the</c><00:01:09.920><c> coding</c><00:01:10.320><c> now</c>
+
+00:01:11.510 --> 00:01:11.520 align:start position:0%
+will start the coding now
+ 
+
+00:01:11.520 --> 00:01:13.590 align:start position:0%
+will start the coding now
+so<00:01:11.680><c> we</c><00:01:11.840><c> are</c><00:01:11.920><c> going</c><00:01:12.080><c> to</c><00:01:12.159><c> use</c><00:01:12.400><c> tensorflow</c><00:01:13.040><c> 2.x</c>
+
+00:01:13.590 --> 00:01:13.600 align:start position:0%
+so we are going to use tensorflow 2.x
+ 
+
+00:01:13.600 --> 00:01:15.270 align:start position:0%
+so we are going to use tensorflow 2.x
+version<00:01:14.240><c> so</c><00:01:14.400><c> this</c><00:01:14.560><c> is</c><00:01:14.720><c> how</c>
+
+00:01:15.270 --> 00:01:15.280 align:start position:0%
+version so this is how
+ 
+
+00:01:15.280 --> 00:01:17.030 align:start position:0%
+version so this is how
+we<00:01:15.439><c> define</c><00:01:15.840><c> that</c><00:01:16.000><c> we</c><00:01:16.159><c> are</c><00:01:16.240><c> going</c><00:01:16.479><c> to</c><00:01:16.640><c> use</c><00:01:16.880><c> the</c>
+
+00:01:17.030 --> 00:01:17.040 align:start position:0%
+we define that we are going to use the
+ 
+
+00:01:17.040 --> 00:01:19.590 align:start position:0%
+we define that we are going to use the
+tensorflow<00:01:17.759><c> 2.x</c><00:01:18.240><c> version</c><00:01:18.560><c> and</c><00:01:18.720><c> not</c><00:01:18.880><c> the</c><00:01:18.960><c> 1.x</c>
+
+00:01:19.590 --> 00:01:19.600 align:start position:0%
+tensorflow 2.x version and not the 1.x
+ 
+
+00:01:19.600 --> 00:01:21.030 align:start position:0%
+tensorflow 2.x version and not the 1.x
+version
+
+00:01:21.030 --> 00:01:21.040 align:start position:0%
+version
+ 
+
+00:01:21.040 --> 00:01:24.830 align:start position:0%
+version
+and<00:01:21.759><c> this</c><00:01:22.000><c> section</c><00:01:22.640><c> is</c><00:01:22.880><c> importing</c><00:01:23.600><c> all</c><00:01:23.759><c> the</c>
+
+00:01:24.830 --> 00:01:24.840 align:start position:0%
+and this section is importing all the
+ 
+
+00:01:24.840 --> 00:01:28.390 align:start position:0%
+and this section is importing all the
+important<00:01:26.240><c> packages</c>
+
+00:01:28.390 --> 00:01:28.400 align:start position:0%
+important packages
+ 
+
+00:01:28.400 --> 00:01:30.870 align:start position:0%
+important packages
+so<00:01:28.560><c> we</c><00:01:28.720><c> are</c><00:01:28.799><c> going</c><00:01:28.960><c> to</c><00:01:29.119><c> use</c><00:01:29.280><c> tensorflow</c><00:01:29.920><c> sdf</c>
+
+00:01:30.870 --> 00:01:30.880 align:start position:0%
+so we are going to use tensorflow sdf
+ 
+
+00:01:30.880 --> 00:01:33.749 align:start position:0%
+so we are going to use tensorflow sdf
+and<00:01:31.280><c> i</c><00:01:31.360><c> am</c><00:01:31.439><c> going</c><00:01:31.680><c> to</c><00:01:31.759><c> print</c><00:01:32.079><c> the</c><00:01:32.320><c> version</c><00:01:32.720><c> also</c>
+
+00:01:33.749 --> 00:01:33.759 align:start position:0%
+and i am going to print the version also
+ 
+
+00:01:33.759 --> 00:01:36.789 align:start position:0%
+and i am going to print the version also
+we<00:01:33.920><c> are</c><00:01:34.000><c> going</c><00:01:34.240><c> to</c><00:01:34.479><c> use</c><00:01:34.799><c> keras</c><00:01:35.680><c> and</c><00:01:36.079><c> also</c><00:01:36.560><c> the</c>
+
+00:01:36.789 --> 00:01:36.799 align:start position:0%
+we are going to use keras and also the
+ 
+
+00:01:36.799 --> 00:01:38.149 align:start position:0%
+we are going to use keras and also the
+image<00:01:37.119><c> data</c><00:01:37.439><c> generator</c>
+
+00:01:38.149 --> 00:01:38.159 align:start position:0%
+image data generator
+ 
+
+00:01:38.159 --> 00:01:40.950 align:start position:0%
+image data generator
+package<00:01:39.200><c> we</c><00:01:39.360><c> will</c><00:01:39.520><c> be</c><00:01:39.680><c> using</c><00:01:40.000><c> the</c><00:01:40.159><c> os</c><00:01:40.479><c> command</c>
+
+00:01:40.950 --> 00:01:40.960 align:start position:0%
+package we will be using the os command
+ 
+
+00:01:40.960 --> 00:01:41.670 align:start position:0%
+package we will be using the os command
+to
+
+00:01:41.670 --> 00:01:41.680 align:start position:0%
+to
+ 
+
+00:01:41.680 --> 00:01:43.510 align:start position:0%
+to
+manipulate<00:01:42.320><c> the</c><00:01:42.640><c> training</c><00:01:43.040><c> and</c><00:01:43.119><c> testing</c>
+
+00:01:43.510 --> 00:01:43.520 align:start position:0%
+manipulate the training and testing
+ 
+
+00:01:43.520 --> 00:01:46.710 align:start position:0%
+manipulate the training and testing
+folders<00:01:44.479><c> so</c><00:01:44.720><c> after</c><00:01:45.040><c> importing</c><00:01:45.439><c> them</c>
+
+00:01:46.710 --> 00:01:46.720 align:start position:0%
+folders so after importing them
+ 
+
+00:01:46.720 --> 00:01:48.310 align:start position:0%
+folders so after importing them
+we<00:01:46.880><c> need</c><00:01:47.040><c> to</c><00:01:47.200><c> check</c><00:01:47.360><c> the</c><00:01:47.520><c> present</c><00:01:48.000><c> working</c>
+
+00:01:48.310 --> 00:01:48.320 align:start position:0%
+we need to check the present working
+ 
+
+00:01:48.320 --> 00:01:50.149 align:start position:0%
+we need to check the present working
+directory<00:01:49.119><c> so</c><00:01:49.360><c> my</c><00:01:49.520><c> present</c><00:01:49.840><c> working</c>
+
+00:01:50.149 --> 00:01:50.159 align:start position:0%
+directory so my present working
+ 
+
+00:01:50.159 --> 00:01:52.149 align:start position:0%
+directory so my present working
+directory<00:01:50.799><c> is</c>
+
+00:01:52.149 --> 00:01:52.159 align:start position:0%
+directory is
+ 
+
+00:01:52.159 --> 00:01:54.710 align:start position:0%
+directory is
+content<00:01:53.040><c> okay</c><00:01:53.280><c> so</c><00:01:53.520><c> right</c><00:01:53.759><c> now</c><00:01:54.000><c> we</c><00:01:54.159><c> are</c><00:01:54.320><c> in</c><00:01:54.399><c> this</c>
+
+00:01:54.710 --> 00:01:54.720 align:start position:0%
+content okay so right now we are in this
+ 
+
+00:01:54.720 --> 00:01:55.590 align:start position:0%
+content okay so right now we are in this
+directory
+
+00:01:55.590 --> 00:01:55.600 align:start position:0%
+directory
+ 
+
+00:01:55.600 --> 00:01:58.630 align:start position:0%
+directory
+so<00:01:55.840><c> now</c><00:01:56.000><c> i</c><00:01:56.240><c> want</c><00:01:56.479><c> to</c><00:01:57.040><c> mount</c><00:01:57.360><c> my</c><00:01:57.600><c> google</c><00:01:57.840><c> drive</c>
+
+00:01:58.630 --> 00:01:58.640 align:start position:0%
+so now i want to mount my google drive
+ 
+
+00:01:58.640 --> 00:02:01.510 align:start position:0%
+so now i want to mount my google drive
+uh<00:01:59.439><c> and</c><00:01:59.759><c> uh</c><00:02:00.240><c> i</c><00:02:00.399><c> want</c><00:02:00.560><c> to</c><00:02:00.719><c> use</c><00:02:00.960><c> the</c><00:02:01.040><c> data</c><00:02:01.360><c> set</c>
+
+00:02:01.510 --> 00:02:01.520 align:start position:0%
+uh and uh i want to use the data set
+ 
+
+00:02:01.520 --> 00:02:03.030 align:start position:0%
+uh and uh i want to use the data set
+which<00:02:01.680><c> is</c><00:02:01.840><c> in</c><00:02:01.920><c> my</c><00:02:02.079><c> google</c><00:02:02.320><c> drive</c>
+
+00:02:03.030 --> 00:02:03.040 align:start position:0%
+which is in my google drive
+ 
+
+00:02:03.040 --> 00:02:04.630 align:start position:0%
+which is in my google drive
+so<00:02:03.200><c> i</c><00:02:03.280><c> have</c><00:02:03.520><c> already</c><00:02:03.920><c> mounted</c><00:02:04.240><c> my</c><00:02:04.399><c> google</c>
+
+00:02:04.630 --> 00:02:04.640 align:start position:0%
+so i have already mounted my google
+ 
+
+00:02:04.640 --> 00:02:07.749 align:start position:0%
+so i have already mounted my google
+drive<00:02:04.880><c> here</c><00:02:05.680><c> so</c><00:02:05.840><c> my</c><00:02:06.000><c> data</c><00:02:06.240><c> set</c><00:02:06.479><c> is</c><00:02:06.560><c> available</c>
+
+00:02:07.749 --> 00:02:07.759 align:start position:0%
+drive here so my data set is available
+ 
+
+00:02:07.759 --> 00:02:10.710 align:start position:0%
+drive here so my data set is available
+in<00:02:07.920><c> my</c><00:02:08.080><c> google</c><00:02:08.399><c> drive</c><00:02:09.360><c> in</c><00:02:09.520><c> this</c><00:02:09.759><c> path</c><00:02:10.080><c> drive</c><00:02:10.399><c> my</c>
+
+00:02:10.710 --> 00:02:10.720 align:start position:0%
+in my google drive in this path drive my
+ 
+
+00:02:10.720 --> 00:02:12.949 align:start position:0%
+in my google drive in this path drive my
+drive<00:02:10.959><c> data</c><00:02:11.280><c> sets</c><00:02:11.599><c> and</c><00:02:11.680><c> fruit</c><00:02:12.000><c> start</c><00:02:12.239><c> zip</c>
+
+00:02:12.949 --> 00:02:12.959 align:start position:0%
+drive data sets and fruit start zip
+ 
+
+00:02:12.959 --> 00:02:15.110 align:start position:0%
+drive data sets and fruit start zip
+so<00:02:13.200><c> you</c><00:02:13.360><c> can</c><00:02:13.520><c> use</c><00:02:13.760><c> this</c><00:02:13.920><c> command</c><00:02:14.480><c> and</c><00:02:14.800><c> mount</c>
+
+00:02:15.110 --> 00:02:15.120 align:start position:0%
+so you can use this command and mount
+ 
+
+00:02:15.120 --> 00:02:15.990 align:start position:0%
+so you can use this command and mount
+the<00:02:15.200><c> google</c><00:02:15.520><c> drive</c>
+
+00:02:15.990 --> 00:02:16.000 align:start position:0%
+the google drive
+ 
+
+00:02:16.000 --> 00:02:19.350 align:start position:0%
+the google drive
+if<00:02:16.160><c> i</c><00:02:16.239><c> run</c><00:02:16.480><c> this</c><00:02:18.560><c> it</c><00:02:18.800><c> is</c><00:02:18.879><c> saying</c>
+
+00:02:19.350 --> 00:02:19.360 align:start position:0%
+if i run this it is saying
+ 
+
+00:02:19.360 --> 00:02:21.430 align:start position:0%
+if i run this it is saying
+already<00:02:19.760><c> mounted</c><00:02:20.319><c> so</c><00:02:20.560><c> in</c><00:02:20.720><c> your</c><00:02:20.879><c> case</c><00:02:21.120><c> you</c><00:02:21.280><c> will</c>
+
+00:02:21.430 --> 00:02:21.440 align:start position:0%
+already mounted so in your case you will
+ 
+
+00:02:21.440 --> 00:02:22.869 align:start position:0%
+already mounted so in your case you will
+have<00:02:21.599><c> to</c><00:02:22.319><c> do</c><00:02:22.480><c> it</c>
+
+00:02:22.869 --> 00:02:22.879 align:start position:0%
+have to do it
+ 
+
+00:02:22.879 --> 00:02:24.710 align:start position:0%
+have to do it
+uh<00:02:23.120><c> there</c><00:02:23.280><c> will</c><00:02:23.440><c> be</c><00:02:23.599><c> a</c><00:02:23.680><c> link</c><00:02:24.000><c> you</c><00:02:24.319><c> you</c><00:02:24.480><c> have</c><00:02:24.640><c> to</c>
+
+00:02:24.710 --> 00:02:24.720 align:start position:0%
+uh there will be a link you you have to
+ 
+
+00:02:24.720 --> 00:02:26.309 align:start position:0%
+uh there will be a link you you have to
+click<00:02:24.959><c> on</c><00:02:25.040><c> the</c><00:02:25.200><c> link</c><00:02:25.440><c> you</c><00:02:25.599><c> have</c><00:02:25.680><c> to</c><00:02:25.840><c> go</c><00:02:26.000><c> to</c>
+
+00:02:26.309 --> 00:02:26.319 align:start position:0%
+click on the link you have to go to
+ 
+
+00:02:26.319 --> 00:02:28.790 align:start position:0%
+click on the link you have to go to
+your<00:02:26.480><c> google</c><00:02:26.720><c> drive</c><00:02:27.360><c> and</c><00:02:27.599><c> copy</c><00:02:28.000><c> that</c>
+
+00:02:28.790 --> 00:02:28.800 align:start position:0%
+your google drive and copy that
+ 
+
+00:02:28.800 --> 00:02:31.030 align:start position:0%
+your google drive and copy that
+authentication<00:02:29.520><c> code</c><00:02:29.840><c> and</c><00:02:30.080><c> put</c><00:02:30.319><c> it</c>
+
+00:02:31.030 --> 00:02:31.040 align:start position:0%
+authentication code and put it
+ 
+
+00:02:31.040 --> 00:02:33.589 align:start position:0%
+authentication code and put it
+here<00:02:31.280><c> only</c><00:02:31.840><c> there</c><00:02:32.000><c> will</c><00:02:32.160><c> be</c><00:02:32.319><c> option</c><00:02:33.280><c> in</c><00:02:33.440><c> this</c>
+
+00:02:33.589 --> 00:02:33.599 align:start position:0%
+here only there will be option in this
+ 
+
+00:02:33.599 --> 00:02:34.150 align:start position:0%
+here only there will be option in this
+section
+
+00:02:34.150 --> 00:02:34.160 align:start position:0%
+section
+ 
+
+00:02:34.160 --> 00:02:37.110 align:start position:0%
+section
+so<00:02:34.400><c> after</c><00:02:34.879><c> putting</c><00:02:35.280><c> the</c><00:02:35.840><c> authentication</c><00:02:36.480><c> code</c>
+
+00:02:37.110 --> 00:02:37.120 align:start position:0%
+so after putting the authentication code
+ 
+
+00:02:37.120 --> 00:02:37.509 align:start position:0%
+so after putting the authentication code
+uh
+
+00:02:37.509 --> 00:02:37.519 align:start position:0%
+uh
+ 
+
+00:02:37.519 --> 00:02:39.750 align:start position:0%
+uh
+your<00:02:37.920><c> google</c><00:02:38.160><c> drive</c><00:02:38.400><c> will</c><00:02:38.560><c> come</c><00:02:39.200><c> in</c><00:02:39.280><c> the</c><00:02:39.440><c> file</c>
+
+00:02:39.750 --> 00:02:39.760 align:start position:0%
+your google drive will come in the file
+ 
+
+00:02:39.760 --> 00:02:40.869 align:start position:0%
+your google drive will come in the file
+section<00:02:40.080><c> here</c>
+
+00:02:40.869 --> 00:02:40.879 align:start position:0%
+section here
+ 
+
+00:02:40.879 --> 00:02:43.750 align:start position:0%
+section here
+so<00:02:41.120><c> after</c><00:02:41.440><c> that</c><00:02:41.840><c> now</c><00:02:42.080><c> i</c><00:02:42.239><c> want</c><00:02:42.400><c> to</c><00:02:42.560><c> use</c><00:02:42.800><c> this</c>
+
+00:02:43.750 --> 00:02:43.760 align:start position:0%
+so after that now i want to use this
+ 
+
+00:02:43.760 --> 00:02:46.630 align:start position:0%
+so after that now i want to use this
+fruits.zip<00:02:44.720><c> file</c><00:02:45.040><c> and</c><00:02:45.280><c> also</c><00:02:45.599><c> i</c><00:02:45.760><c> want</c><00:02:46.000><c> to</c><00:02:46.239><c> unzip</c>
+
+00:02:46.630 --> 00:02:46.640 align:start position:0%
+fruits.zip file and also i want to unzip
+ 
+
+00:02:46.640 --> 00:02:47.509 align:start position:0%
+fruits.zip file and also i want to unzip
+the<00:02:46.800><c> file</c>
+
+00:02:47.509 --> 00:02:47.519 align:start position:0%
+the file
+ 
+
+00:02:47.519 --> 00:02:50.550 align:start position:0%
+the file
+uh<00:02:47.920><c> to</c><00:02:48.160><c> generate</c><00:02:48.720><c> the</c><00:02:48.879><c> folder</c><00:02:49.280><c> fruits</c><00:02:50.239><c> so</c><00:02:50.480><c> i'm</c>
+
+00:02:50.550 --> 00:02:50.560 align:start position:0%
+uh to generate the folder fruits so i'm
+ 
+
+00:02:50.560 --> 00:02:53.030 align:start position:0%
+uh to generate the folder fruits so i'm
+going<00:02:50.800><c> to</c><00:02:50.879><c> run</c><00:02:51.120><c> it</c>
+
+00:02:53.030 --> 00:02:53.040 align:start position:0%
+going to run it
+ 
+
+00:02:53.040 --> 00:02:55.910 align:start position:0%
+going to run it
+now<00:02:53.280><c> it's</c><00:02:53.760><c> it's</c><00:02:54.000><c> done</c><00:02:54.640><c> i</c><00:02:54.879><c> can</c><00:02:55.200><c> verify</c><00:02:55.680><c> it</c><00:02:55.760><c> by</c>
+
+00:02:55.910 --> 00:02:55.920 align:start position:0%
+now it's it's done i can verify it by
+ 
+
+00:02:55.920 --> 00:02:57.110 align:start position:0%
+now it's it's done i can verify it by
+clicking<00:02:56.239><c> refresh</c><00:02:56.640><c> button</c>
+
+00:02:57.110 --> 00:02:57.120 align:start position:0%
+clicking refresh button
+ 
+
+00:02:57.120 --> 00:02:59.990 align:start position:0%
+clicking refresh button
+and<00:02:57.440><c> here</c><00:02:57.680><c> is</c><00:02:57.840><c> my</c><00:02:58.080><c> fruits</c><00:02:58.400><c> folder</c><00:02:59.200><c> in</c><00:02:59.440><c> it</c><00:02:59.680><c> apple</c>
+
+00:02:59.990 --> 00:03:00.000 align:start position:0%
+and here is my fruits folder in it apple
+ 
+
+00:03:00.000 --> 00:03:01.670 align:start position:0%
+and here is my fruits folder in it apple
+and<00:03:00.080><c> banana</c><00:03:00.480><c> are</c><00:03:00.640><c> available</c>
+
+00:03:01.670 --> 00:03:01.680 align:start position:0%
+and banana are available
+ 
+
+00:03:01.680 --> 00:03:03.509 align:start position:0%
+and banana are available
+and<00:03:01.840><c> all</c><00:03:02.000><c> the</c><00:03:02.159><c> images</c><00:03:02.720><c> of</c><00:03:02.959><c> apples</c><00:03:03.440><c> are</c>
+
+00:03:03.509 --> 00:03:03.519 align:start position:0%
+and all the images of apples are
+ 
+
+00:03:03.519 --> 00:03:05.270 align:start position:0%
+and all the images of apples are
+available<00:03:04.000><c> here</c><00:03:04.159><c> we</c><00:03:04.319><c> can</c><00:03:04.640><c> also</c>
+
+00:03:05.270 --> 00:03:05.280 align:start position:0%
+available here we can also
+ 
+
+00:03:05.280 --> 00:03:07.270 align:start position:0%
+available here we can also
+see<00:03:05.599><c> by</c><00:03:05.760><c> double</c><00:03:06.000><c> clicking</c><00:03:06.400><c> it</c><00:03:06.800><c> on</c><00:03:06.879><c> the</c><00:03:07.040><c> right</c>
+
+00:03:07.270 --> 00:03:07.280 align:start position:0%
+see by double clicking it on the right
+ 
+
+00:03:07.280 --> 00:03:08.710 align:start position:0%
+see by double clicking it on the right
+side<00:03:08.000><c> okay</c>
+
+00:03:08.710 --> 00:03:08.720 align:start position:0%
+side okay
+ 
+
+00:03:08.720 --> 00:03:11.830 align:start position:0%
+side okay
+so<00:03:09.200><c> this</c><00:03:09.440><c> is</c><00:03:09.599><c> how</c><00:03:10.239><c> the</c><00:03:10.640><c> fruits</c><00:03:11.200><c> folder</c><00:03:11.599><c> has</c>
+
+00:03:11.830 --> 00:03:11.840 align:start position:0%
+so this is how the fruits folder has
+ 
+
+00:03:11.840 --> 00:03:12.869 align:start position:0%
+so this is how the fruits folder has
+been<00:03:12.000><c> extracted</c><00:03:12.480><c> now</c>
+
+00:03:12.869 --> 00:03:12.879 align:start position:0%
+been extracted now
+ 
+
+00:03:12.879 --> 00:03:15.110 align:start position:0%
+been extracted now
+now<00:03:13.120><c> i</c><00:03:13.200><c> want</c><00:03:13.440><c> to</c><00:03:13.519><c> define</c><00:03:14.000><c> the</c><00:03:14.159><c> path</c><00:03:14.560><c> of</c><00:03:14.800><c> apple</c>
+
+00:03:15.110 --> 00:03:15.120 align:start position:0%
+now i want to define the path of apple
+ 
+
+00:03:15.120 --> 00:03:16.390 align:start position:0%
+now i want to define the path of apple
+and<00:03:15.200><c> banana</c><00:03:15.680><c> folder</c>
+
+00:03:16.390 --> 00:03:16.400 align:start position:0%
+and banana folder
+ 
+
+00:03:16.400 --> 00:03:19.430 align:start position:0%
+and banana folder
+so<00:03:16.959><c> we</c><00:03:17.200><c> can</c><00:03:18.319><c> do</c><00:03:18.480><c> it</c><00:03:18.640><c> by</c><00:03:18.800><c> this</c>
+
+00:03:19.430 --> 00:03:19.440 align:start position:0%
+so we can do it by this
+ 
+
+00:03:19.440 --> 00:03:22.949 align:start position:0%
+so we can do it by this
+command<00:03:19.920><c> os</c><00:03:20.239><c> dot</c><00:03:20.959><c> path</c><00:03:21.760><c> dot</c><00:03:22.080><c> join</c>
+
+00:03:22.949 --> 00:03:22.959 align:start position:0%
+command os dot path dot join
+ 
+
+00:03:22.959 --> 00:03:26.229 align:start position:0%
+command os dot path dot join
+so<00:03:23.120><c> apple</c><00:03:23.440><c> and</c><00:03:23.519><c> banana</c><00:03:24.080><c> are</c><00:03:24.239><c> the</c><00:03:24.640><c> names</c><00:03:25.040><c> of</c><00:03:25.280><c> the</c>
+
+00:03:26.229 --> 00:03:26.239 align:start position:0%
+so apple and banana are the names of the
+ 
+
+00:03:26.239 --> 00:03:30.229 align:start position:0%
+so apple and banana are the names of the
+path<00:03:27.360><c> for</c><00:03:27.680><c> apple</c><00:03:27.920><c> and</c><00:03:28.000><c> banana</c><00:03:28.480><c> fruits</c>
+
+00:03:30.229 --> 00:03:30.239 align:start position:0%
+path for apple and banana fruits
+ 
+
+00:03:30.239 --> 00:03:32.390 align:start position:0%
+path for apple and banana fruits
+now<00:03:30.640><c> i</c><00:03:30.799><c> want</c><00:03:30.959><c> to</c><00:03:31.040><c> get</c><00:03:31.280><c> total</c><00:03:31.599><c> number</c><00:03:31.840><c> of</c><00:03:31.920><c> images</c>
+
+00:03:32.390 --> 00:03:32.400 align:start position:0%
+now i want to get total number of images
+ 
+
+00:03:32.400 --> 00:03:34.789 align:start position:0%
+now i want to get total number of images
+available<00:03:32.879><c> in</c><00:03:32.959><c> both</c><00:03:33.200><c> the</c><00:03:33.360><c> folders</c>
+
+00:03:34.789 --> 00:03:34.799 align:start position:0%
+available in both the folders
+ 
+
+00:03:34.799 --> 00:03:37.910 align:start position:0%
+available in both the folders
+so<00:03:35.200><c> both</c><00:03:35.440><c> the</c><00:03:35.519><c> images</c><00:03:35.920><c> are</c><00:03:36.080><c> 492</c><00:03:36.640><c> and</c><00:03:36.720><c> 490</c><00:03:37.599><c> as</c>
+
+00:03:37.910 --> 00:03:37.920 align:start position:0%
+so both the images are 492 and 490 as
+ 
+
+00:03:37.920 --> 00:03:38.390 align:start position:0%
+so both the images are 492 and 490 as
+shown
+
+00:03:38.390 --> 00:03:38.400 align:start position:0%
+shown
+ 
+
+00:03:38.400 --> 00:03:41.430 align:start position:0%
+shown
+earlier<00:03:40.080><c> in</c><00:03:40.159><c> this</c><00:03:40.400><c> section</c>
+
+00:03:41.430 --> 00:03:41.440 align:start position:0%
+earlier in this section
+ 
+
+00:03:41.440 --> 00:03:43.270 align:start position:0%
+earlier in this section
+we<00:03:41.680><c> are</c><00:03:41.760><c> going</c><00:03:42.000><c> to</c><00:03:42.080><c> make</c><00:03:42.319><c> empty</c><00:03:42.720><c> folders</c><00:03:43.120><c> of</c>
+
+00:03:43.270 --> 00:03:43.280 align:start position:0%
+we are going to make empty folders of
+ 
+
+00:03:43.280 --> 00:03:47.110 align:start position:0%
+we are going to make empty folders of
+train<00:03:43.599><c> and</c><00:03:44.840><c> test</c>
+
+00:03:47.110 --> 00:03:47.120 align:start position:0%
+train and test
+ 
+
+00:03:47.120 --> 00:03:50.070 align:start position:0%
+train and test
+so<00:03:47.360><c> if</c><00:03:47.519><c> i</c><00:03:47.599><c> refresh</c><00:03:48.080><c> it</c><00:03:48.640><c> so</c><00:03:48.879><c> these</c><00:03:49.120><c> two</c><00:03:49.599><c> folders</c>
+
+00:03:50.070 --> 00:03:50.080 align:start position:0%
+so if i refresh it so these two folders
+ 
+
+00:03:50.080 --> 00:03:51.509 align:start position:0%
+so if i refresh it so these two folders
+have<00:03:50.319><c> been</c><00:03:50.560><c> made</c><00:03:50.879><c> now</c>
+
+00:03:51.509 --> 00:03:51.519 align:start position:0%
+have been made now
+ 
+
+00:03:51.519 --> 00:03:53.670 align:start position:0%
+have been made now
+these<00:03:51.760><c> are</c><00:03:51.920><c> empty</c><00:03:52.159><c> right</c><00:03:52.400><c> now</c><00:03:52.959><c> this</c><00:03:53.200><c> test</c><00:03:53.519><c> and</c>
+
+00:03:53.670 --> 00:03:53.680 align:start position:0%
+these are empty right now this test and
+ 
+
+00:03:53.680 --> 00:03:55.670 align:start position:0%
+these are empty right now this test and
+train<00:03:53.920><c> folder</c><00:03:54.239><c> does</c><00:03:54.400><c> not</c><00:03:54.560><c> have</c><00:03:54.799><c> anything</c>
+
+00:03:55.670 --> 00:03:55.680 align:start position:0%
+train folder does not have anything
+ 
+
+00:03:55.680 --> 00:03:59.190 align:start position:0%
+train folder does not have anything
+and<00:03:56.400><c> by</c><00:03:56.640><c> this</c><00:03:57.040><c> code</c><00:03:58.000><c> here</c>
+
+00:03:59.190 --> 00:03:59.200 align:start position:0%
+and by this code here
+ 
+
+00:03:59.200 --> 00:04:03.350 align:start position:0%
+and by this code here
+uh<00:03:59.519><c> what</c><00:03:59.760><c> i'm</c><00:04:00.000><c> going</c><00:04:00.159><c> to</c><00:04:00.239><c> do</c><00:04:00.480><c> is</c><00:04:01.519><c> i'm</c>
+
+00:04:03.350 --> 00:04:03.360 align:start position:0%
+uh what i'm going to do is i'm
+ 
+
+00:04:03.360 --> 00:04:06.390 align:start position:0%
+uh what i'm going to do is i'm
+playing<00:04:03.680><c> with</c><00:04:03.920><c> the</c><00:04:04.640><c> path</c><00:04:05.439><c> and</c><00:04:05.920><c> also</c>
+
+00:04:06.390 --> 00:04:06.400 align:start position:0%
+playing with the path and also
+ 
+
+00:04:06.400 --> 00:04:10.470 align:start position:0%
+playing with the path and also
+extracting<00:04:07.120><c> all</c><00:04:07.360><c> the</c><00:04:07.519><c> images</c><00:04:08.640><c> randomly</c>
+
+00:04:10.470 --> 00:04:10.480 align:start position:0%
+extracting all the images randomly
+ 
+
+00:04:10.480 --> 00:04:13.910 align:start position:0%
+extracting all the images randomly
+so<00:04:10.799><c> by</c><00:04:11.120><c> this</c><00:04:11.680><c> pointed</c>
+
+00:04:13.910 --> 00:04:13.920 align:start position:0%
+so by this pointed
+ 
+
+00:04:13.920 --> 00:04:15.990 align:start position:0%
+so by this pointed
+it<00:04:14.080><c> means</c><00:04:14.480><c> 80</c><00:04:14.799><c> percent</c><00:04:15.200><c> of</c><00:04:15.280><c> the</c><00:04:15.439><c> images</c><00:04:15.840><c> will</c>
+
+00:04:15.990 --> 00:04:16.000 align:start position:0%
+it means 80 percent of the images will
+ 
+
+00:04:16.000 --> 00:04:17.830 align:start position:0%
+it means 80 percent of the images will
+be<00:04:16.239><c> put</c><00:04:16.560><c> into</c><00:04:16.880><c> the</c><00:04:17.040><c> train</c>
+
+00:04:17.830 --> 00:04:17.840 align:start position:0%
+be put into the train
+ 
+
+00:04:17.840 --> 00:04:20.629 align:start position:0%
+be put into the train
+folder<00:04:18.560><c> and</c><00:04:18.799><c> the</c><00:04:19.120><c> 20</c><00:04:19.680><c> random</c><00:04:20.000><c> images</c><00:04:20.400><c> will</c><00:04:20.560><c> be</c>
+
+00:04:20.629 --> 00:04:20.639 align:start position:0%
+folder and the 20 random images will be
+ 
+
+00:04:20.639 --> 00:04:22.150 align:start position:0%
+folder and the 20 random images will be
+put<00:04:20.799><c> into</c><00:04:21.040><c> the</c><00:04:21.199><c> test</c><00:04:21.440><c> folder</c>
+
+00:04:22.150 --> 00:04:22.160 align:start position:0%
+put into the test folder
+ 
+
+00:04:22.160 --> 00:04:26.230 align:start position:0%
+put into the test folder
+after<00:04:22.400><c> running</c><00:04:22.720><c> this</c><00:04:22.960><c> code</c><00:04:24.960><c> i'm</c><00:04:25.199><c> going</c><00:04:25.440><c> to</c>
+
+00:04:26.230 --> 00:04:26.240 align:start position:0%
+after running this code i'm going to
+ 
+
+00:04:26.240 --> 00:04:28.390 align:start position:0%
+after running this code i'm going to
+show<00:04:26.400><c> you</c><00:04:27.040><c> how</c><00:04:27.280><c> the</c><00:04:27.520><c> training</c><00:04:27.919><c> and</c><00:04:28.000><c> testing</c>
+
+00:04:28.390 --> 00:04:28.400 align:start position:0%
+show you how the training and testing
+ 
+
+00:04:28.400 --> 00:04:29.670 align:start position:0%
+show you how the training and testing
+images<00:04:28.800><c> have</c><00:04:28.960><c> been</c><00:04:29.199><c> put</c>
+
+00:04:29.670 --> 00:04:29.680 align:start position:0%
+images have been put
+ 
+
+00:04:29.680 --> 00:04:32.150 align:start position:0%
+images have been put
+so<00:04:29.919><c> 492</c><00:04:30.560><c> images</c><00:04:31.040><c> were</c><00:04:31.280><c> in</c><00:04:31.360><c> the</c><00:04:31.520><c> first</c><00:04:31.759><c> folder</c>
+
+00:04:32.150 --> 00:04:32.160 align:start position:0%
+so 492 images were in the first folder
+ 
+
+00:04:32.160 --> 00:04:32.790 align:start position:0%
+so 492 images were in the first folder
+and
+
+00:04:32.790 --> 00:04:32.800 align:start position:0%
+and
+ 
+
+00:04:32.800 --> 00:04:35.110 align:start position:0%
+and
+490<00:04:33.280><c> were</c><00:04:33.520><c> in</c><00:04:33.680><c> the</c><00:04:33.759><c> second</c><00:04:34.080><c> folder</c><00:04:34.639><c> of</c><00:04:34.880><c> apple</c>
+
+00:04:35.110 --> 00:04:35.120 align:start position:0%
+490 were in the second folder of apple
+ 
+
+00:04:35.120 --> 00:04:36.950 align:start position:0%
+490 were in the second folder of apple
+and<00:04:35.199><c> banana</c><00:04:35.680><c> so</c><00:04:35.919><c> all</c><00:04:36.080><c> these</c><00:04:36.320><c> images</c><00:04:36.720><c> have</c><00:04:36.880><c> been</c>
+
+00:04:36.950 --> 00:04:36.960 align:start position:0%
+and banana so all these images have been
+ 
+
+00:04:36.960 --> 00:04:39.270 align:start position:0%
+and banana so all these images have been
+put<00:04:37.199><c> randomly</c><00:04:37.680><c> into</c><00:04:37.919><c> the</c><00:04:38.000><c> test</c><00:04:38.320><c> and</c>
+
+00:04:39.270 --> 00:04:39.280 align:start position:0%
+put randomly into the test and
+ 
+
+00:04:39.280 --> 00:04:41.909 align:start position:0%
+put randomly into the test and
+training<00:04:39.680><c> folder</c><00:04:40.400><c> now</c><00:04:40.720><c> you</c><00:04:40.800><c> can</c><00:04:41.040><c> verify</c><00:04:41.680><c> so</c>
+
+00:04:41.909 --> 00:04:41.919 align:start position:0%
+training folder now you can verify so
+ 
+
+00:04:41.919 --> 00:04:43.909 align:start position:0%
+training folder now you can verify so
+some<00:04:42.160><c> of</c><00:04:42.240><c> the</c><00:04:42.400><c> images</c><00:04:42.880><c> are</c><00:04:43.040><c> in</c><00:04:43.280><c> this</c>
+
+00:04:43.909 --> 00:04:43.919 align:start position:0%
+some of the images are in this
+ 
+
+00:04:43.919 --> 00:04:46.629 align:start position:0%
+some of the images are in this
+and<00:04:44.400><c> for</c><00:04:44.639><c> that</c><00:04:45.199><c> training</c><00:04:45.680><c> section</c><00:04:46.320><c> some</c><00:04:46.560><c> of</c>
+
+00:04:46.629 --> 00:04:46.639 align:start position:0%
+and for that training section some of
+ 
+
+00:04:46.639 --> 00:04:47.990 align:start position:0%
+and for that training section some of
+the<00:04:46.720><c> images</c><00:04:47.199><c> are</c>
+
+00:04:47.990 --> 00:04:48.000 align:start position:0%
+the images are
+ 
+
+00:04:48.000 --> 00:04:51.749 align:start position:0%
+the images are
+in<00:04:48.160><c> this</c>
+
+00:04:51.749 --> 00:04:51.759 align:start position:0%
+ 
+ 
+
+00:04:51.759 --> 00:04:55.189 align:start position:0%
+ 
+now<00:04:52.000><c> next</c><00:04:52.320><c> i</c><00:04:52.479><c> want</c><00:04:52.720><c> to</c><00:04:53.759><c> plot</c><00:04:54.320><c> the</c><00:04:54.479><c> images</c>
+
+00:04:55.189 --> 00:04:55.199 align:start position:0%
+now next i want to plot the images
+ 
+
+00:04:55.199 --> 00:04:58.230 align:start position:0%
+now next i want to plot the images
+available<00:04:55.759><c> to</c><00:04:56.240><c> me</c><00:04:56.960><c> so</c><00:04:57.360><c> this</c><00:04:57.600><c> is</c><00:04:57.759><c> how</c><00:04:58.000><c> i</c><00:04:58.080><c> am</c>
+
+00:04:58.230 --> 00:04:58.240 align:start position:0%
+available to me so this is how i am
+ 
+
+00:04:58.240 --> 00:04:59.430 align:start position:0%
+available to me so this is how i am
+going<00:04:58.560><c> to</c>
+
+00:04:59.430 --> 00:04:59.440 align:start position:0%
+going to
+ 
+
+00:04:59.440 --> 00:05:02.950 align:start position:0%
+going to
+give<00:04:59.680><c> the</c><00:05:00.320><c> parameter</c><00:05:01.280><c> to</c><00:05:01.440><c> the</c><00:05:01.680><c> graph</c><00:05:02.400><c> so</c><00:05:02.639><c> that</c>
+
+00:05:02.950 --> 00:05:02.960 align:start position:0%
+give the parameter to the graph so that
+ 
+
+00:05:02.960 --> 00:05:04.629 align:start position:0%
+give the parameter to the graph so that
+i<00:05:03.199><c> can</c><00:05:03.440><c> generate</c><00:05:03.840><c> a</c><00:05:04.000><c> four</c><00:05:04.240><c> by</c><00:05:04.400><c> four</c>
+
+00:05:04.629 --> 00:05:04.639 align:start position:0%
+i can generate a four by four
+ 
+
+00:05:04.639 --> 00:05:05.670 align:start position:0%
+i can generate a four by four
+configuration
+
+00:05:05.670 --> 00:05:05.680 align:start position:0%
+configuration
+ 
+
+00:05:05.680 --> 00:05:10.150 align:start position:0%
+configuration
+uh<00:05:07.759><c> images</c><00:05:08.639><c> of</c><00:05:08.960><c> the</c>
+
+00:05:10.150 --> 00:05:10.160 align:start position:0%
+uh images of the
+ 
+
+00:05:10.160 --> 00:05:14.230 align:start position:0%
+uh images of the
+dataset<00:05:11.360><c> so</c><00:05:12.400><c> this</c><00:05:12.639><c> is</c><00:05:12.880><c> how</c><00:05:13.199><c> i</c><00:05:13.280><c> have</c><00:05:13.520><c> defined</c><00:05:14.000><c> it</c>
+
+00:05:14.230 --> 00:05:14.240 align:start position:0%
+dataset so this is how i have defined it
+ 
+
+00:05:14.240 --> 00:05:15.510 align:start position:0%
+dataset so this is how i have defined it
+and<00:05:14.479><c> now</c><00:05:14.720><c> i</c><00:05:14.880><c> want</c><00:05:15.120><c> to</c>
+
+00:05:15.510 --> 00:05:15.520 align:start position:0%
+and now i want to
+ 
+
+00:05:15.520 --> 00:05:18.310 align:start position:0%
+and now i want to
+use<00:05:15.759><c> this</c><00:05:16.479><c> directory</c><00:05:16.960><c> with</c><00:05:17.199><c> our</c><00:05:17.919><c> training</c>
+
+00:05:18.310 --> 00:05:18.320 align:start position:0%
+use this directory with our training
+ 
+
+00:05:18.320 --> 00:05:19.270 align:start position:0%
+use this directory with our training
+apple<00:05:18.639><c> pictures</c>
+
+00:05:19.270 --> 00:05:19.280 align:start position:0%
+apple pictures
+ 
+
+00:05:19.280 --> 00:05:22.390 align:start position:0%
+apple pictures
+and<00:05:19.440><c> the</c><00:05:19.520><c> banana</c><00:05:19.919><c> pictures</c><00:05:21.280><c> so</c><00:05:21.520><c> this</c><00:05:21.759><c> is</c><00:05:21.919><c> the</c>
+
+00:05:22.390 --> 00:05:22.400 align:start position:0%
+and the banana pictures so this is the
+ 
+
+00:05:22.400 --> 00:05:25.110 align:start position:0%
+and the banana pictures so this is the
+directory<00:05:23.520><c> path</c><00:05:24.000><c> and</c><00:05:24.320><c> i'm</c><00:05:24.479><c> going</c><00:05:24.639><c> to</c><00:05:24.720><c> define</c>
+
+00:05:25.110 --> 00:05:25.120 align:start position:0%
+directory path and i'm going to define
+ 
+
+00:05:25.120 --> 00:05:25.749 align:start position:0%
+directory path and i'm going to define
+it<00:05:25.280><c> in</c><00:05:25.440><c> the</c>
+
+00:05:25.749 --> 00:05:25.759 align:start position:0%
+it in the
+ 
+
+00:05:25.759 --> 00:05:28.550 align:start position:0%
+it in the
+variable<00:05:26.240><c> strain</c><00:05:26.800><c> apple</c><00:05:27.680><c> directory</c><00:05:28.240><c> and</c><00:05:28.400><c> the</c>
+
+00:05:28.550 --> 00:05:28.560 align:start position:0%
+variable strain apple directory and the
+ 
+
+00:05:28.560 --> 00:05:29.110 align:start position:0%
+variable strain apple directory and the
+train
+
+00:05:29.110 --> 00:05:29.120 align:start position:0%
+train
+ 
+
+00:05:29.120 --> 00:05:32.629 align:start position:0%
+train
+banana<00:05:29.520><c> directory</c><00:05:31.600><c> after</c><00:05:31.919><c> that</c><00:05:32.160><c> i</c><00:05:32.320><c> am</c><00:05:32.400><c> going</c>
+
+00:05:32.629 --> 00:05:32.639 align:start position:0%
+banana directory after that i am going
+ 
+
+00:05:32.639 --> 00:05:33.110 align:start position:0%
+banana directory after that i am going
+to
+
+00:05:33.110 --> 00:05:33.120 align:start position:0%
+to
+ 
+
+00:05:33.120 --> 00:05:35.590 align:start position:0%
+to
+list<00:05:33.520><c> all</c><00:05:33.680><c> the</c><00:05:33.919><c> images</c><00:05:34.800><c> available</c><00:05:35.360><c> in</c><00:05:35.440><c> the</c>
+
+00:05:35.590 --> 00:05:35.600 align:start position:0%
+list all the images available in the
+ 
+
+00:05:35.600 --> 00:05:36.950 align:start position:0%
+list all the images available in the
+apple<00:05:35.919><c> folder</c>
+
+00:05:36.950 --> 00:05:36.960 align:start position:0%
+apple folder
+ 
+
+00:05:36.960 --> 00:05:40.230 align:start position:0%
+apple folder
+so<00:05:38.000><c> os</c><00:05:38.320><c> dot</c><00:05:38.560><c> list</c><00:05:38.800><c> dir</c>
+
+00:05:40.230 --> 00:05:40.240 align:start position:0%
+so os dot list dir
+ 
+
+00:05:40.240 --> 00:05:41.990 align:start position:0%
+so os dot list dir
+all<00:05:40.479><c> the</c><00:05:40.639><c> names</c><00:05:40.960><c> of</c><00:05:41.039><c> the</c><00:05:41.199><c> images</c><00:05:41.520><c> will</c><00:05:41.680><c> be</c><00:05:41.759><c> put</c>
+
+00:05:41.990 --> 00:05:42.000 align:start position:0%
+all the names of the images will be put
+ 
+
+00:05:42.000 --> 00:05:44.790 align:start position:0%
+all the names of the images will be put
+into<00:05:42.320><c> the</c><00:05:43.199><c> variable</c><00:05:43.680><c> apple</c><00:05:44.080><c> files</c>
+
+00:05:44.790 --> 00:05:44.800 align:start position:0%
+into the variable apple files
+ 
+
+00:05:44.800 --> 00:05:46.950 align:start position:0%
+into the variable apple files
+and<00:05:45.039><c> i</c><00:05:45.199><c> am</c><00:05:45.280><c> going</c><00:05:45.440><c> to</c><00:05:45.600><c> print</c><00:05:45.919><c> the</c><00:05:46.160><c> first</c><00:05:46.400><c> 10</c>
+
+00:05:46.950 --> 00:05:46.960 align:start position:0%
+and i am going to print the first 10
+ 
+
+00:05:46.960 --> 00:05:49.350 align:start position:0%
+and i am going to print the first 10
+names<00:05:47.680><c> similarly</c><00:05:48.240><c> for</c><00:05:48.400><c> banana</c>
+
+00:05:49.350 --> 00:05:49.360 align:start position:0%
+names similarly for banana
+ 
+
+00:05:49.360 --> 00:05:51.909 align:start position:0%
+names similarly for banana
+when<00:05:49.520><c> we</c><00:05:49.680><c> print</c><00:05:50.000><c> it</c><00:05:51.039><c> the</c><00:05:51.199><c> names</c><00:05:51.440><c> are</c><00:05:51.520><c> printed</c>
+
+00:05:51.909 --> 00:05:51.919 align:start position:0%
+when we print it the names are printed
+ 
+
+00:05:51.919 --> 00:05:53.430 align:start position:0%
+when we print it the names are printed
+as<00:05:52.240><c> this</c><00:05:52.560><c> for</c><00:05:52.800><c> apple</c>
+
+00:05:53.430 --> 00:05:53.440 align:start position:0%
+as this for apple
+ 
+
+00:05:53.440 --> 00:05:56.390 align:start position:0%
+as this for apple
+and<00:05:53.680><c> the</c><00:05:53.840><c> second</c><00:05:54.240><c> row</c><00:05:54.560><c> for</c><00:05:54.800><c> the</c><00:05:54.880><c> bananas</c><00:05:56.240><c> all</c>
+
+00:05:56.390 --> 00:05:56.400 align:start position:0%
+and the second row for the bananas all
+ 
+
+00:05:56.400 --> 00:05:57.110 align:start position:0%
+and the second row for the bananas all
+right
+
+00:05:57.110 --> 00:05:57.120 align:start position:0%
+right
+ 
+
+00:05:57.120 --> 00:05:58.710 align:start position:0%
+right
+now<00:05:57.280><c> we</c><00:05:57.440><c> are</c><00:05:57.520><c> going</c><00:05:57.759><c> to</c><00:05:57.919><c> fetch</c><00:05:58.160><c> the</c><00:05:58.240><c> images</c><00:05:58.639><c> and</c>
+
+00:05:58.710 --> 00:05:58.720 align:start position:0%
+now we are going to fetch the images and
+ 
+
+00:05:58.720 --> 00:06:00.950 align:start position:0%
+now we are going to fetch the images and
+plot<00:05:59.039><c> them</c><00:05:59.520><c> so</c><00:05:59.759><c> i</c><00:05:59.919><c> have</c><00:06:00.160><c> used</c><00:06:00.400><c> this</c>
+
+00:06:00.950 --> 00:06:00.960 align:start position:0%
+plot them so i have used this
+ 
+
+00:06:00.960 --> 00:06:04.469 align:start position:0%
+plot them so i have used this
+apple<00:06:01.360><c> files</c><00:06:01.919><c> uh</c><00:06:02.400><c> which</c><00:06:02.639><c> we</c><00:06:03.440><c> had</c><00:06:03.680><c> put</c><00:06:04.000><c> here</c>
+
+00:06:04.469 --> 00:06:04.479 align:start position:0%
+apple files uh which we had put here
+ 
+
+00:06:04.479 --> 00:06:06.870 align:start position:0%
+apple files uh which we had put here
+so<00:06:04.720><c> apple</c><00:06:05.039><c> files</c><00:06:05.520><c> means</c><00:06:05.919><c> the</c><00:06:06.080><c> list</c><00:06:06.400><c> of</c><00:06:06.560><c> all</c><00:06:06.639><c> the</c>
+
+00:06:06.870 --> 00:06:06.880 align:start position:0%
+so apple files means the list of all the
+ 
+
+00:06:06.880 --> 00:06:07.749 align:start position:0%
+so apple files means the list of all the
+apples
+
+00:06:07.749 --> 00:06:07.759 align:start position:0%
+apples
+ 
+
+00:06:07.759 --> 00:06:11.270 align:start position:0%
+apples
+and<00:06:08.639><c> this</c><00:06:08.960><c> train</c><00:06:09.600><c> uh</c><00:06:10.080><c> apple</c><00:06:10.400><c> directory</c><00:06:10.880><c> means</c>
+
+00:06:11.270 --> 00:06:11.280 align:start position:0%
+and this train uh apple directory means
+ 
+
+00:06:11.280 --> 00:06:13.990 align:start position:0%
+and this train uh apple directory means
+within<00:06:11.680><c> that</c><00:06:12.319><c> apple</c><00:06:12.639><c> directory</c><00:06:13.520><c> all</c><00:06:13.759><c> the</c>
+
+00:06:13.990 --> 00:06:14.000 align:start position:0%
+within that apple directory all the
+ 
+
+00:06:14.000 --> 00:06:14.550 align:start position:0%
+within that apple directory all the
+images
+
+00:06:14.550 --> 00:06:14.560 align:start position:0%
+images
+ 
+
+00:06:14.560 --> 00:06:18.469 align:start position:0%
+images
+needs<00:06:14.880><c> to</c><00:06:14.960><c> be</c><00:06:15.440><c> checked</c><00:06:16.000><c> and</c><00:06:16.240><c> randomly</c><00:06:17.039><c> uh</c>
+
+00:06:18.469 --> 00:06:18.479 align:start position:0%
+needs to be checked and randomly uh
+ 
+
+00:06:18.479 --> 00:06:20.550 align:start position:0%
+needs to be checked and randomly uh
+different<00:06:18.800><c> images</c><00:06:19.199><c> will</c><00:06:19.360><c> be</c><00:06:19.520><c> picked</c><00:06:20.080><c> so</c><00:06:20.319><c> this</c>
+
+00:06:20.550 --> 00:06:20.560 align:start position:0%
+different images will be picked so this
+ 
+
+00:06:20.560 --> 00:06:22.629 align:start position:0%
+different images will be picked so this
+is<00:06:20.720><c> how</c><00:06:21.280><c> we</c><00:06:21.600><c> plot</c><00:06:22.000><c> it</c>
+
+00:06:22.629 --> 00:06:22.639 align:start position:0%
+is how we plot it
+ 
+
+00:06:22.639 --> 00:06:26.070 align:start position:0%
+is how we plot it
+now<00:06:23.120><c> after</c><00:06:23.600><c> running</c><00:06:23.919><c> this</c><00:06:24.080><c> section</c><00:06:25.600><c> uh</c><00:06:25.840><c> the</c>
+
+00:06:26.070 --> 00:06:26.080 align:start position:0%
+now after running this section uh the
+ 
+
+00:06:26.080 --> 00:06:29.909 align:start position:0%
+now after running this section uh the
+images<00:06:26.400><c> will</c><00:06:26.560><c> be</c><00:06:26.720><c> plotted</c>
+
+00:06:29.909 --> 00:06:29.919 align:start position:0%
+ 
+ 
+
+00:06:29.919 --> 00:06:32.629 align:start position:0%
+ 
+so<00:06:30.080><c> this</c><00:06:30.400><c> is</c><00:06:30.880><c> how</c><00:06:31.360><c> it</c><00:06:31.520><c> has</c><00:06:31.600><c> been</c><00:06:31.759><c> plotted</c><00:06:32.400><c> eight</c>
+
+00:06:32.629 --> 00:06:32.639 align:start position:0%
+so this is how it has been plotted eight
+ 
+
+00:06:32.639 --> 00:06:35.029 align:start position:0%
+so this is how it has been plotted eight
+images<00:06:33.039><c> for</c><00:06:33.280><c> apple</c><00:06:33.680><c> and</c><00:06:33.840><c> eight</c><00:06:34.080><c> images</c>
+
+00:06:35.029 --> 00:06:35.039 align:start position:0%
+images for apple and eight images
+ 
+
+00:06:35.039 --> 00:06:36.469 align:start position:0%
+images for apple and eight images
+for<00:06:35.280><c> banana</c><00:06:35.680><c> all</c><00:06:35.759><c> the</c><00:06:35.919><c> images</c><00:06:36.319><c> have</c><00:06:36.400><c> been</c>
+
+00:06:36.469 --> 00:06:36.479 align:start position:0%
+for banana all the images have been
+ 
+
+00:06:36.479 --> 00:06:38.390 align:start position:0%
+for banana all the images have been
+plotted<00:06:36.880><c> randomly</c><00:06:38.000><c> now</c>
+
+00:06:38.390 --> 00:06:38.400 align:start position:0%
+plotted randomly now
+ 
+
+00:06:38.400 --> 00:06:40.150 align:start position:0%
+plotted randomly now
+what<00:06:38.560><c> i</c><00:06:38.720><c> want</c><00:06:38.880><c> to</c><00:06:38.960><c> do</c><00:06:39.199><c> is</c><00:06:39.360><c> i</c><00:06:39.440><c> want</c><00:06:39.680><c> to</c><00:06:39.840><c> check</c>
+
+00:06:40.150 --> 00:06:40.160 align:start position:0%
+what i want to do is i want to check
+ 
+
+00:06:40.160 --> 00:06:42.070 align:start position:0%
+what i want to do is i want to check
+number<00:06:40.400><c> of</c><00:06:40.479><c> images</c><00:06:40.960><c> in</c><00:06:41.039><c> the</c><00:06:41.199><c> train</c><00:06:41.440><c> folder</c><00:06:41.919><c> of</c>
+
+00:06:42.070 --> 00:06:42.080 align:start position:0%
+number of images in the train folder of
+ 
+
+00:06:42.080 --> 00:06:44.790 align:start position:0%
+number of images in the train folder of
+apple<00:06:42.560><c> and</c><00:06:42.800><c> banana</c><00:06:43.360><c> similarly</c><00:06:43.840><c> for</c><00:06:44.080><c> test</c>
+
+00:06:44.790 --> 00:06:44.800 align:start position:0%
+apple and banana similarly for test
+ 
+
+00:06:44.800 --> 00:06:47.909 align:start position:0%
+apple and banana similarly for test
+folder<00:06:45.440><c> for</c><00:06:45.600><c> apple</c><00:06:45.919><c> and</c><00:06:46.000><c> banana</c><00:06:46.800><c> so</c><00:06:47.039><c> there</c><00:06:47.280><c> are</c>
+
+00:06:47.909 --> 00:06:47.919 align:start position:0%
+folder for apple and banana so there are
+ 
+
+00:06:47.919 --> 00:06:49.510 align:start position:0%
+folder for apple and banana so there are
+394<00:06:48.639><c> images</c>
+
+00:06:49.510 --> 00:06:49.520 align:start position:0%
+394 images
+ 
+
+00:06:49.520 --> 00:06:51.350 align:start position:0%
+394 images
+available<00:06:50.080><c> to</c><00:06:50.240><c> us</c><00:06:50.479><c> in</c><00:06:50.560><c> the</c><00:06:50.720><c> train</c><00:06:51.120><c> apple</c>
+
+00:06:51.350 --> 00:06:51.360 align:start position:0%
+available to us in the train apple
+ 
+
+00:06:51.360 --> 00:06:53.430 align:start position:0%
+available to us in the train apple
+folder<00:06:52.000><c> 393</c><00:06:52.639><c> images</c>
+
+00:06:53.430 --> 00:06:53.440 align:start position:0%
+folder 393 images
+ 
+
+00:06:53.440 --> 00:06:55.350 align:start position:0%
+folder 393 images
+available<00:06:54.000><c> to</c><00:06:54.160><c> us</c><00:06:54.319><c> for</c><00:06:54.479><c> the</c><00:06:54.639><c> banana</c><00:06:55.120><c> train</c>
+
+00:06:55.350 --> 00:06:55.360 align:start position:0%
+available to us for the banana train
+ 
+
+00:06:55.360 --> 00:06:57.510 align:start position:0%
+available to us for the banana train
+folder<00:06:56.000><c> similarly</c><00:06:56.560><c> for</c><00:06:56.800><c> apple</c><00:06:57.120><c> test</c>
+
+00:06:57.510 --> 00:06:57.520 align:start position:0%
+folder similarly for apple test
+ 
+
+00:06:57.520 --> 00:07:01.270 align:start position:0%
+folder similarly for apple test
+98<00:06:58.160><c> and</c><00:06:58.319><c> banana</c><00:06:58.800><c> test</c><00:06:59.199><c> 97</c><00:07:00.400><c> here</c><00:07:00.639><c> i</c><00:07:00.720><c> am</c>
+
+00:07:01.270 --> 00:07:01.280 align:start position:0%
+98 and banana test 97 here i am
+ 
+
+00:07:01.280 --> 00:07:03.830 align:start position:0%
+98 and banana test 97 here i am
+writing<00:07:01.919><c> a</c><00:07:02.080><c> simple</c><00:07:02.560><c> code</c><00:07:02.880><c> for</c><00:07:03.280><c> defining</c><00:07:03.759><c> a</c>
+
+00:07:03.830 --> 00:07:03.840 align:start position:0%
+writing a simple code for defining a
+ 
+
+00:07:03.840 --> 00:07:05.749 align:start position:0%
+writing a simple code for defining a
+model<00:07:04.160><c> which</c><00:07:04.319><c> is</c><00:07:04.400><c> sequential</c><00:07:04.880><c> in</c><00:07:04.960><c> nature</c>
+
+00:07:05.749 --> 00:07:05.759 align:start position:0%
+model which is sequential in nature
+ 
+
+00:07:05.759 --> 00:07:08.790 align:start position:0%
+model which is sequential in nature
+we<00:07:06.000><c> are</c><00:07:06.880><c> doing</c><00:07:07.120><c> the</c><00:07:07.280><c> flattening</c><00:07:07.840><c> to</c><00:07:08.319><c> make</c>
+
+00:07:08.790 --> 00:07:08.800 align:start position:0%
+we are doing the flattening to make
+ 
+
+00:07:08.800 --> 00:07:12.469 align:start position:0%
+we are doing the flattening to make
+sure<00:07:09.120><c> that</c><00:07:09.520><c> my</c><00:07:09.759><c> image</c><00:07:10.240><c> pixels</c><00:07:10.880><c> are</c>
+
+00:07:12.469 --> 00:07:12.479 align:start position:0%
+sure that my image pixels are
+ 
+
+00:07:12.479 --> 00:07:16.309 align:start position:0%
+sure that my image pixels are
+in<00:07:12.720><c> a</c><00:07:12.880><c> 1d</c><00:07:13.360><c> array</c><00:07:14.000><c> and</c><00:07:14.400><c> then</c><00:07:14.639><c> i</c><00:07:14.800><c> am</c><00:07:15.120><c> generating</c><00:07:15.759><c> a</c>
+
+00:07:16.309 --> 00:07:16.319 align:start position:0%
+in a 1d array and then i am generating a
+ 
+
+00:07:16.319 --> 00:07:19.749 align:start position:0%
+in a 1d array and then i am generating a
+dense<00:07:16.639><c> layer</c><00:07:17.039><c> with</c><00:07:17.280><c> 512</c><00:07:18.240><c> units</c><00:07:18.960><c> into</c><00:07:19.199><c> it</c><00:07:19.440><c> and</c>
+
+00:07:19.749 --> 00:07:19.759 align:start position:0%
+dense layer with 512 units into it and
+ 
+
+00:07:19.759 --> 00:07:22.309 align:start position:0%
+dense layer with 512 units into it and
+using<00:07:20.000><c> the</c><00:07:20.240><c> relu</c><00:07:21.039><c> activation</c><00:07:21.599><c> function</c>
+
+00:07:22.309 --> 00:07:22.319 align:start position:0%
+using the relu activation function
+ 
+
+00:07:22.319 --> 00:07:24.710 align:start position:0%
+using the relu activation function
+similarly<00:07:23.039><c> for</c><00:07:23.280><c> the</c><00:07:23.520><c> dense</c>
+
+00:07:24.710 --> 00:07:24.720 align:start position:0%
+similarly for the dense
+ 
+
+00:07:24.720 --> 00:07:28.070 align:start position:0%
+similarly for the dense
+layer<00:07:25.199><c> with</c><00:07:25.440><c> one</c><00:07:25.680><c> unit</c><00:07:26.000><c> i</c><00:07:26.080><c> am</c><00:07:26.240><c> using</c><00:07:27.039><c> sigmoid</c>
+
+00:07:28.070 --> 00:07:28.080 align:start position:0%
+layer with one unit i am using sigmoid
+ 
+
+00:07:28.080 --> 00:07:31.589 align:start position:0%
+layer with one unit i am using sigmoid
+activation<00:07:28.800><c> by</c><00:07:29.039><c> sigmoid</c><00:07:29.599><c> because</c><00:07:31.039><c> my</c><00:07:31.280><c> binary</c>
+
+00:07:31.589 --> 00:07:31.599 align:start position:0%
+activation by sigmoid because my binary
+ 
+
+00:07:31.599 --> 00:07:33.029 align:start position:0%
+activation by sigmoid because my binary
+classification
+
+00:07:33.029 --> 00:07:33.039 align:start position:0%
+classification
+ 
+
+00:07:33.039 --> 00:07:36.070 align:start position:0%
+classification
+for<00:07:33.440><c> linear</c><00:07:33.759><c> regression</c><00:07:34.639><c> is</c><00:07:34.800><c> done</c><00:07:35.120><c> by</c><00:07:35.520><c> sigmoid</c>
+
+00:07:36.070 --> 00:07:36.080 align:start position:0%
+for linear regression is done by sigmoid
+ 
+
+00:07:36.080 --> 00:07:37.029 align:start position:0%
+for linear regression is done by sigmoid
+function<00:07:36.479><c> only</c>
+
+00:07:37.029 --> 00:07:37.039 align:start position:0%
+function only
+ 
+
+00:07:37.039 --> 00:07:38.790 align:start position:0%
+function only
+whenever<00:07:37.520><c> you</c><00:07:37.680><c> need</c><00:07:37.919><c> a</c><00:07:38.479><c> binary</c>
+
+00:07:38.790 --> 00:07:38.800 align:start position:0%
+whenever you need a binary
+ 
+
+00:07:38.800 --> 00:07:40.550 align:start position:0%
+whenever you need a binary
+classification<00:07:39.759><c> you</c><00:07:40.000><c> have</c><00:07:40.240><c> to</c><00:07:40.319><c> use</c>
+
+00:07:40.550 --> 00:07:40.560 align:start position:0%
+classification you have to use
+ 
+
+00:07:40.560 --> 00:07:41.430 align:start position:0%
+classification you have to use
+activation
+
+00:07:41.430 --> 00:07:41.440 align:start position:0%
+activation
+ 
+
+00:07:41.440 --> 00:07:43.350 align:start position:0%
+activation
+function<00:07:41.840><c> as</c><00:07:41.919><c> sigmoid</c><00:07:42.479><c> only</c><00:07:42.880><c> so</c><00:07:43.120><c> after</c>
+
+00:07:43.350 --> 00:07:43.360 align:start position:0%
+function as sigmoid only so after
+ 
+
+00:07:43.360 --> 00:07:45.350 align:start position:0%
+function as sigmoid only so after
+defining<00:07:43.759><c> the</c><00:07:43.919><c> structure</c><00:07:44.400><c> of</c><00:07:44.479><c> the</c><00:07:44.639><c> model</c>
+
+00:07:45.350 --> 00:07:45.360 align:start position:0%
+defining the structure of the model
+ 
+
+00:07:45.360 --> 00:07:48.150 align:start position:0%
+defining the structure of the model
+uh<00:07:45.680><c> i</c><00:07:45.919><c> am</c><00:07:46.319><c> going</c><00:07:46.560><c> to</c><00:07:46.960><c> compile</c><00:07:47.440><c> it</c><00:07:47.680><c> using</c><00:07:48.000><c> the</c>
+
+00:07:48.150 --> 00:07:48.160 align:start position:0%
+uh i am going to compile it using the
+ 
+
+00:07:48.160 --> 00:07:49.990 align:start position:0%
+uh i am going to compile it using the
+optimizer<00:07:48.879><c> sgd</c><00:07:49.440><c> as</c>
+
+00:07:49.990 --> 00:07:50.000 align:start position:0%
+optimizer sgd as
+ 
+
+00:07:50.000 --> 00:07:52.230 align:start position:0%
+optimizer sgd as
+stochastic<00:07:50.479><c> gradient</c><00:07:50.879><c> descent</c><00:07:51.599><c> and</c><00:07:51.840><c> the</c><00:07:52.000><c> loss</c>
+
+00:07:52.230 --> 00:07:52.240 align:start position:0%
+stochastic gradient descent and the loss
+ 
+
+00:07:52.240 --> 00:07:54.469 align:start position:0%
+stochastic gradient descent and the loss
+function<00:07:52.560><c> will</c><00:07:52.720><c> be</c><00:07:52.879><c> binary</c><00:07:53.280><c> cross</c><00:07:53.599><c> entropy</c>
+
+00:07:54.469 --> 00:07:54.479 align:start position:0%
+function will be binary cross entropy
+ 
+
+00:07:54.479 --> 00:07:57.189 align:start position:0%
+function will be binary cross entropy
+because<00:07:54.960><c> my</c><00:07:55.599><c> outputs</c><00:07:56.080><c> need</c><00:07:56.319><c> to</c><00:07:56.400><c> be</c><00:07:56.560><c> binary</c><00:07:56.960><c> so</c>
+
+00:07:57.189 --> 00:07:57.199 align:start position:0%
+because my outputs need to be binary so
+ 
+
+00:07:57.199 --> 00:07:57.990 align:start position:0%
+because my outputs need to be binary so
+loss<00:07:57.440><c> function</c><00:07:57.759><c> will</c>
+
+00:07:57.990 --> 00:07:58.000 align:start position:0%
+loss function will
+ 
+
+00:07:58.000 --> 00:08:00.150 align:start position:0%
+loss function will
+also<00:07:58.319><c> be</c><00:07:58.560><c> according</c><00:07:58.960><c> to</c><00:07:59.120><c> that</c><00:07:59.599><c> and</c><00:07:59.759><c> i</c><00:07:59.840><c> want</c><00:08:00.000><c> to</c>
+
+00:08:00.150 --> 00:08:00.160 align:start position:0%
+also be according to that and i want to
+ 
+
+00:08:00.160 --> 00:08:01.430 align:start position:0%
+also be according to that and i want to
+check<00:08:00.319><c> the</c><00:08:00.479><c> metrics</c>
+
+00:08:01.430 --> 00:08:01.440 align:start position:0%
+check the metrics
+ 
+
+00:08:01.440 --> 00:08:04.309 align:start position:0%
+check the metrics
+as<00:08:01.759><c> accuracy</c><00:08:02.639><c> so</c><00:08:02.800><c> after</c><00:08:03.120><c> running</c><00:08:03.440><c> this</c><00:08:04.080><c> my</c>
+
+00:08:04.309 --> 00:08:04.319 align:start position:0%
+as accuracy so after running this my
+ 
+
+00:08:04.319 --> 00:08:06.790 align:start position:0%
+as accuracy so after running this my
+model<00:08:04.639><c> is</c><00:08:04.720><c> defined</c><00:08:05.199><c> and</c><00:08:05.360><c> the</c><00:08:05.520><c> compiler</c>
+
+00:08:06.790 --> 00:08:06.800 align:start position:0%
+model is defined and the compiler
+ 
+
+00:08:06.800 --> 00:08:08.790 align:start position:0%
+model is defined and the compiler
+function<00:08:07.199><c> is</c><00:08:07.360><c> also</c><00:08:07.680><c> defined</c><00:08:08.319><c> now</c><00:08:08.560><c> in</c><00:08:08.639><c> this</c>
+
+00:08:08.790 --> 00:08:08.800 align:start position:0%
+function is also defined now in this
+ 
+
+00:08:08.800 --> 00:08:09.990 align:start position:0%
+function is also defined now in this
+section
+
+00:08:09.990 --> 00:08:10.000 align:start position:0%
+section
+ 
+
+00:08:10.000 --> 00:08:13.350 align:start position:0%
+section
+the<00:08:10.240><c> training</c><00:08:10.639><c> directory</c><00:08:11.360><c> is</c><00:08:11.759><c> uh</c><00:08:12.080><c> the</c><00:08:12.879><c> address</c>
+
+00:08:13.350 --> 00:08:13.360 align:start position:0%
+the training directory is uh the address
+ 
+
+00:08:13.360 --> 00:08:14.629 align:start position:0%
+the training directory is uh the address
+of<00:08:13.440><c> the</c><00:08:13.599><c> train</c><00:08:13.919><c> folder</c>
+
+00:08:14.629 --> 00:08:14.639 align:start position:0%
+of the train folder
+ 
+
+00:08:14.639 --> 00:08:16.629 align:start position:0%
+of the train folder
+and<00:08:15.039><c> this</c><00:08:15.280><c> image</c><00:08:15.520><c> data</c><00:08:15.840><c> generator</c><00:08:16.240><c> will</c><00:08:16.400><c> help</c>
+
+00:08:16.629 --> 00:08:16.639 align:start position:0%
+and this image data generator will help
+ 
+
+00:08:16.639 --> 00:08:18.390 align:start position:0%
+and this image data generator will help
+us<00:08:16.800><c> in</c><00:08:16.960><c> doing</c><00:08:17.280><c> the</c><00:08:17.520><c> rescaling</c>
+
+00:08:18.390 --> 00:08:18.400 align:start position:0%
+us in doing the rescaling
+ 
+
+00:08:18.400 --> 00:08:19.830 align:start position:0%
+us in doing the rescaling
+normalization<00:08:19.120><c> as</c><00:08:19.280><c> well</c><00:08:19.599><c> as</c><00:08:19.680><c> the</c>
+
+00:08:19.830 --> 00:08:19.840 align:start position:0%
+normalization as well as the
+ 
+
+00:08:19.840 --> 00:08:21.670 align:start position:0%
+normalization as well as the
+augmentation<00:08:20.479><c> of</c><00:08:20.560><c> the</c><00:08:20.800><c> data</c><00:08:21.120><c> set</c>
+
+00:08:21.670 --> 00:08:21.680 align:start position:0%
+augmentation of the data set
+ 
+
+00:08:21.680 --> 00:08:25.110 align:start position:0%
+augmentation of the data set
+and<00:08:22.000><c> after</c><00:08:22.400><c> this</c><00:08:22.639><c> trained</c><00:08:23.120><c> uh</c><00:08:24.080><c> train</c><00:08:24.319><c> datagen</c>
+
+00:08:25.110 --> 00:08:25.120 align:start position:0%
+and after this trained uh train datagen
+ 
+
+00:08:25.120 --> 00:08:27.990 align:start position:0%
+and after this trained uh train datagen
+is<00:08:25.280><c> ready</c><00:08:25.840><c> uh</c><00:08:26.000><c> we</c><00:08:26.160><c> will</c><00:08:26.400><c> pass</c><00:08:26.720><c> this</c><00:08:26.960><c> value</c><00:08:27.680><c> uh</c>
+
+00:08:27.990 --> 00:08:28.000 align:start position:0%
+is ready uh we will pass this value uh
+ 
+
+00:08:28.000 --> 00:08:30.070 align:start position:0%
+is ready uh we will pass this value uh
+into<00:08:28.240><c> the</c><00:08:28.400><c> flow</c><00:08:28.639><c> from</c><00:08:28.800><c> directory</c><00:08:29.280><c> function</c>
+
+00:08:30.070 --> 00:08:30.080 align:start position:0%
+into the flow from directory function
+ 
+
+00:08:30.080 --> 00:08:32.389 align:start position:0%
+into the flow from directory function
+using<00:08:30.400><c> these</c><00:08:30.720><c> values</c><00:08:31.280><c> so</c><00:08:31.440><c> training</c><00:08:31.759><c> directory</c>
+
+00:08:32.389 --> 00:08:32.399 align:start position:0%
+using these values so training directory
+ 
+
+00:08:32.399 --> 00:08:33.269 align:start position:0%
+using these values so training directory
+is<00:08:32.719><c> this</c>
+
+00:08:33.269 --> 00:08:33.279 align:start position:0%
+is this
+ 
+
+00:08:33.279 --> 00:08:36.230 align:start position:0%
+is this
+content<00:08:33.680><c> train</c><00:08:34.320><c> and</c><00:08:34.640><c> 10</c><00:08:35.279><c> is</c><00:08:35.440><c> the</c><00:08:35.599><c> batch</c><00:08:35.919><c> size</c>
+
+00:08:36.230 --> 00:08:36.240 align:start position:0%
+content train and 10 is the batch size
+ 
+
+00:08:36.240 --> 00:08:38.469 align:start position:0%
+content train and 10 is the batch size
+so<00:08:36.479><c> number</c><00:08:36.719><c> of</c><00:08:36.880><c> images</c><00:08:37.360><c> sent</c><00:08:37.680><c> at</c><00:08:37.919><c> one</c><00:08:38.159><c> go</c><00:08:38.320><c> will</c>
+
+00:08:38.469 --> 00:08:38.479 align:start position:0%
+so number of images sent at one go will
+ 
+
+00:08:38.479 --> 00:08:39.110 align:start position:0%
+so number of images sent at one go will
+be<00:08:38.640><c> 10</c>
+
+00:08:39.110 --> 00:08:39.120 align:start position:0%
+be 10
+ 
+
+00:08:39.120 --> 00:08:40.949 align:start position:0%
+be 10
+binary<00:08:39.440><c> classification</c><00:08:40.000><c> needs</c><00:08:40.240><c> to</c><00:08:40.320><c> be</c><00:08:40.399><c> done</c>
+
+00:08:40.949 --> 00:08:40.959 align:start position:0%
+binary classification needs to be done
+ 
+
+00:08:40.959 --> 00:08:43.190 align:start position:0%
+binary classification needs to be done
+and<00:08:41.039><c> the</c><00:08:41.120><c> target</c><00:08:41.519><c> size</c><00:08:41.760><c> is</c><00:08:41.839><c> 50</c><00:08:42.159><c> 50.</c>
+
+00:08:43.190 --> 00:08:43.200 align:start position:0%
+and the target size is 50 50.
+ 
+
+00:08:43.200 --> 00:08:45.430 align:start position:0%
+and the target size is 50 50.
+so<00:08:43.440><c> all</c><00:08:43.680><c> of</c><00:08:43.839><c> this</c><00:08:44.080><c> is</c><00:08:44.240><c> being</c><00:08:44.560><c> handled</c><00:08:45.040><c> by</c><00:08:45.200><c> this</c>
+
+00:08:45.430 --> 00:08:45.440 align:start position:0%
+so all of this is being handled by this
+ 
+
+00:08:45.440 --> 00:08:47.829 align:start position:0%
+so all of this is being handled by this
+function<00:08:46.160><c> uh</c><00:08:46.480><c> train</c>
+
+00:08:47.829 --> 00:08:47.839 align:start position:0%
+function uh train
+ 
+
+00:08:47.839 --> 00:08:51.030 align:start position:0%
+function uh train
+data<00:08:48.240><c> gen</c><00:08:48.880><c> which</c><00:08:49.120><c> is</c><00:08:49.279><c> this</c><00:08:49.519><c> value</c><00:08:50.320><c> and</c><00:08:50.720><c> dot</c>
+
+00:08:51.030 --> 00:08:51.040 align:start position:0%
+data gen which is this value and dot
+ 
+
+00:08:51.040 --> 00:08:52.389 align:start position:0%
+data gen which is this value and dot
+flow<00:08:51.279><c> from</c><00:08:51.440><c> directory</c><00:08:51.920><c> so</c><00:08:52.080><c> this</c><00:08:52.240><c> is</c><00:08:52.320><c> a</c>
+
+00:08:52.389 --> 00:08:52.399 align:start position:0%
+flow from directory so this is a
+ 
+
+00:08:52.399 --> 00:08:53.670 align:start position:0%
+flow from directory so this is a
+function<00:08:52.880><c> to</c>
+
+00:08:53.670 --> 00:08:53.680 align:start position:0%
+function to
+ 
+
+00:08:53.680 --> 00:08:56.310 align:start position:0%
+function to
+define<00:08:54.320><c> all</c><00:08:54.560><c> these</c><00:08:54.800><c> values</c><00:08:55.440><c> all</c><00:08:55.600><c> right</c><00:08:56.080><c> and</c>
+
+00:08:56.310 --> 00:08:56.320 align:start position:0%
+define all these values all right and
+ 
+
+00:08:56.320 --> 00:08:58.230 align:start position:0%
+define all these values all right and
+for<00:08:56.560><c> the</c><00:08:56.800><c> validation</c><00:08:57.360><c> directory</c>
+
+00:08:58.230 --> 00:08:58.240 align:start position:0%
+for the validation directory
+ 
+
+00:08:58.240 --> 00:09:00.310 align:start position:0%
+for the validation directory
+we<00:08:58.399><c> are</c><00:08:58.560><c> going</c><00:08:58.800><c> to</c><00:08:58.880><c> use</c><00:08:59.120><c> the</c><00:08:59.200><c> test</c><00:08:59.519><c> folder</c><00:09:00.160><c> in</c>
+
+00:09:00.310 --> 00:09:00.320 align:start position:0%
+we are going to use the test folder in
+ 
+
+00:09:00.320 --> 00:09:01.910 align:start position:0%
+we are going to use the test folder in
+my<00:09:00.480><c> data</c><00:09:00.800><c> generator</c><00:09:01.360><c> and</c>
+
+00:09:01.910 --> 00:09:01.920 align:start position:0%
+my data generator and
+ 
+
+00:09:01.920 --> 00:09:03.430 align:start position:0%
+my data generator and
+so<00:09:02.160><c> this</c><00:09:02.399><c> means</c><00:09:02.640><c> that</c><00:09:02.880><c> we</c><00:09:03.040><c> are</c><00:09:03.120><c> going</c><00:09:03.360><c> to</c>
+
+00:09:03.430 --> 00:09:03.440 align:start position:0%
+so this means that we are going to
+ 
+
+00:09:03.440 --> 00:09:05.030 align:start position:0%
+so this means that we are going to
+normalize<00:09:03.920><c> the</c><00:09:04.080><c> image</c><00:09:04.640><c> but</c>
+
+00:09:05.030 --> 00:09:05.040 align:start position:0%
+normalize the image but
+ 
+
+00:09:05.040 --> 00:09:06.949 align:start position:0%
+normalize the image but
+we<00:09:05.200><c> do</c><00:09:05.279><c> not</c><00:09:05.440><c> want</c><00:09:05.680><c> to</c><00:09:05.839><c> augment</c><00:09:06.320><c> it</c><00:09:06.560><c> at</c><00:09:06.720><c> this</c>
+
+00:09:06.949 --> 00:09:06.959 align:start position:0%
+we do not want to augment it at this
+ 
+
+00:09:06.959 --> 00:09:08.949 align:start position:0%
+we do not want to augment it at this
+stage
+
+00:09:08.949 --> 00:09:08.959 align:start position:0%
+stage
+ 
+
+00:09:08.959 --> 00:09:10.949 align:start position:0%
+stage
+similarly<00:09:09.920><c> we</c><00:09:10.160><c> will</c><00:09:10.320><c> be</c><00:09:10.480><c> using</c><00:09:10.800><c> this</c>
+
+00:09:10.949 --> 00:09:10.959 align:start position:0%
+similarly we will be using this
+ 
+
+00:09:10.959 --> 00:09:13.030 align:start position:0%
+similarly we will be using this
+validation<00:09:11.760><c> data</c><00:09:12.080><c> gen</c>
+
+00:09:13.030 --> 00:09:13.040 align:start position:0%
+validation data gen
+ 
+
+00:09:13.040 --> 00:09:15.829 align:start position:0%
+validation data gen
+flow<00:09:13.279><c> from</c><00:09:13.519><c> directory</c><00:09:14.399><c> and</c><00:09:14.720><c> all</c><00:09:14.880><c> these</c><00:09:15.120><c> values</c>
+
+00:09:15.829 --> 00:09:15.839 align:start position:0%
+flow from directory and all these values
+ 
+
+00:09:15.839 --> 00:09:16.150 align:start position:0%
+flow from directory and all these values
+are
+
+00:09:16.150 --> 00:09:16.160 align:start position:0%
+are
+ 
+
+00:09:16.160 --> 00:09:20.630 align:start position:0%
+are
+being<00:09:16.399><c> defined</c><00:09:16.880><c> for</c><00:09:17.120><c> this</c><00:09:18.560><c> validation</c><00:09:19.200><c> part</c>
+
+00:09:20.630 --> 00:09:20.640 align:start position:0%
+being defined for this validation part
+ 
+
+00:09:20.640 --> 00:09:23.190 align:start position:0%
+being defined for this validation part
+so<00:09:20.880><c> once</c><00:09:21.200><c> this</c><00:09:21.440><c> is</c><00:09:21.519><c> ready</c><00:09:22.240><c> now</c><00:09:22.560><c> i</c><00:09:22.720><c> want</c><00:09:22.880><c> to</c><00:09:23.040><c> make</c>
+
+00:09:23.190 --> 00:09:23.200 align:start position:0%
+so once this is ready now i want to make
+ 
+
+00:09:23.200 --> 00:09:24.070 align:start position:0%
+so once this is ready now i want to make
+sure<00:09:23.440><c> that</c>
+
+00:09:24.070 --> 00:09:24.080 align:start position:0%
+sure that
+ 
+
+00:09:24.080 --> 00:09:27.110 align:start position:0%
+sure that
+i<00:09:24.320><c> want</c><00:09:24.720><c> to</c><00:09:25.040><c> stop</c><00:09:25.440><c> my</c><00:09:26.399><c> training</c>
+
+00:09:27.110 --> 00:09:27.120 align:start position:0%
+i want to stop my training
+ 
+
+00:09:27.120 --> 00:09:29.990 align:start position:0%
+i want to stop my training
+once<00:09:27.360><c> it</c><00:09:27.519><c> reaches</c><00:09:27.920><c> 99</c><00:09:28.320><c> percent</c><00:09:29.120><c> so</c><00:09:29.680><c> just</c>
+
+00:09:29.990 --> 00:09:30.000 align:start position:0%
+once it reaches 99 percent so just
+ 
+
+00:09:30.000 --> 00:09:31.670 align:start position:0%
+once it reaches 99 percent so just
+imagine<00:09:30.320><c> that</c><00:09:30.560><c> you</c><00:09:30.720><c> are</c><00:09:30.800><c> training</c><00:09:31.120><c> your</c><00:09:31.279><c> model</c>
+
+00:09:31.670 --> 00:09:31.680 align:start position:0%
+imagine that you are training your model
+ 
+
+00:09:31.680 --> 00:09:32.310 align:start position:0%
+imagine that you are training your model
+and
+
+00:09:32.310 --> 00:09:32.320 align:start position:0%
+and
+ 
+
+00:09:32.320 --> 00:09:35.030 align:start position:0%
+and
+different<00:09:32.720><c> epochs</c><00:09:33.120><c> are</c><00:09:33.279><c> being</c><00:09:33.600><c> there</c><00:09:34.560><c> so</c><00:09:34.880><c> if</c>
+
+00:09:35.030 --> 00:09:35.040 align:start position:0%
+different epochs are being there so if
+ 
+
+00:09:35.040 --> 00:09:35.350 align:start position:0%
+different epochs are being there so if
+you
+
+00:09:35.350 --> 00:09:35.360 align:start position:0%
+you
+ 
+
+00:09:35.360 --> 00:09:37.350 align:start position:0%
+you
+reach<00:09:35.600><c> 99</c><00:09:36.080><c> percent</c><00:09:36.399><c> accuracy</c><00:09:36.880><c> on</c><00:09:36.959><c> the</c><00:09:37.120><c> third</c>
+
+00:09:37.350 --> 00:09:37.360 align:start position:0%
+reach 99 percent accuracy on the third
+ 
+
+00:09:37.360 --> 00:09:39.269 align:start position:0%
+reach 99 percent accuracy on the third
+epoch<00:09:37.760><c> or</c><00:09:37.839><c> the</c><00:09:38.000><c> fourth</c><00:09:38.240><c> epoch</c><00:09:38.560><c> then</c><00:09:38.800><c> why</c><00:09:39.040><c> would</c>
+
+00:09:39.269 --> 00:09:39.279 align:start position:0%
+epoch or the fourth epoch then why would
+ 
+
+00:09:39.279 --> 00:09:40.310 align:start position:0%
+epoch or the fourth epoch then why would
+you<00:09:39.360><c> want</c><00:09:39.600><c> to</c><00:09:39.839><c> do</c>
+
+00:09:40.310 --> 00:09:40.320 align:start position:0%
+you want to do
+ 
+
+00:09:40.320 --> 00:09:43.990 align:start position:0%
+you want to do
+10<00:09:40.560><c> epochs</c><00:09:41.040><c> and</c><00:09:42.080><c> you</c><00:09:42.240><c> will</c><00:09:42.560><c> want</c><00:09:42.800><c> to</c><00:09:43.040><c> stop</c>
+
+00:09:43.990 --> 00:09:44.000 align:start position:0%
+10 epochs and you will want to stop
+ 
+
+00:09:44.000 --> 00:09:47.269 align:start position:0%
+10 epochs and you will want to stop
+your<00:09:44.399><c> training</c><00:09:45.120><c> at</c><00:09:45.360><c> that</c><00:09:45.600><c> 99</c><00:09:46.399><c> accuracy</c><00:09:47.040><c> once</c>
+
+00:09:47.269 --> 00:09:47.279 align:start position:0%
+your training at that 99 accuracy once
+ 
+
+00:09:47.279 --> 00:09:47.750 align:start position:0%
+your training at that 99 accuracy once
+it<00:09:47.440><c> is</c>
+
+00:09:47.750 --> 00:09:47.760 align:start position:0%
+it is
+ 
+
+00:09:47.760 --> 00:09:50.070 align:start position:0%
+it is
+achieved<00:09:48.480><c> and</c><00:09:48.880><c> you</c><00:09:49.040><c> do</c><00:09:49.200><c> not</c><00:09:49.360><c> want</c><00:09:49.519><c> to</c><00:09:49.680><c> go</c><00:09:49.839><c> with</c>
+
+00:09:50.070 --> 00:09:50.080 align:start position:0%
+achieved and you do not want to go with
+ 
+
+00:09:50.080 --> 00:09:51.910 align:start position:0%
+achieved and you do not want to go with
+the<00:09:50.240><c> next</c><00:09:50.480><c> 6</c><00:09:50.959><c> box</c><00:09:51.360><c> for</c><00:09:51.519><c> this</c>
+
+00:09:51.910 --> 00:09:51.920 align:start position:0%
+the next 6 box for this
+ 
+
+00:09:51.920 --> 00:09:54.949 align:start position:0%
+the next 6 box for this
+saving<00:09:52.320><c> of</c><00:09:52.480><c> time</c><00:09:53.040><c> so</c><00:09:53.360><c> it</c><00:09:53.519><c> can</c><00:09:53.680><c> be</c><00:09:53.839><c> done</c><00:09:54.320><c> by</c><00:09:54.640><c> this</c>
+
+00:09:54.949 --> 00:09:54.959 align:start position:0%
+saving of time so it can be done by this
+ 
+
+00:09:54.959 --> 00:09:56.070 align:start position:0%
+saving of time so it can be done by this
+my<00:09:55.200><c> callback</c>
+
+00:09:56.070 --> 00:09:56.080 align:start position:0%
+my callback
+ 
+
+00:09:56.080 --> 00:09:59.350 align:start position:0%
+my callback
+class<00:09:56.800><c> and</c><00:09:57.120><c> using</c><00:09:57.519><c> this</c><00:09:58.000><c> on</c><00:09:58.480><c> epoch</c><00:09:59.040><c> and</c>
+
+00:09:59.350 --> 00:09:59.360 align:start position:0%
+class and using this on epoch and
+ 
+
+00:09:59.360 --> 00:10:02.389 align:start position:0%
+class and using this on epoch and
+function<00:10:00.000><c> so</c><00:10:00.399><c> it</c><00:10:00.560><c> means</c><00:10:00.800><c> that</c><00:10:01.200><c> at</c><00:10:01.519><c> every</c><00:10:02.160><c> end</c>
+
+00:10:02.389 --> 00:10:02.399 align:start position:0%
+function so it means that at every end
+ 
+
+00:10:02.399 --> 00:10:03.509 align:start position:0%
+function so it means that at every end
+of<00:10:02.560><c> the</c><00:10:02.720><c> epoch</c>
+
+00:10:03.509 --> 00:10:03.519 align:start position:0%
+of the epoch
+ 
+
+00:10:03.519 --> 00:10:05.750 align:start position:0%
+of the epoch
+so<00:10:03.760><c> it</c><00:10:03.920><c> will</c><00:10:04.079><c> be</c><00:10:04.240><c> checked</c><00:10:04.560><c> that</c><00:10:04.800><c> if</c><00:10:04.959><c> accuracy</c>
+
+00:10:05.750 --> 00:10:05.760 align:start position:0%
+so it will be checked that if accuracy
+ 
+
+00:10:05.760 --> 00:10:07.430 align:start position:0%
+so it will be checked that if accuracy
+uh<00:10:06.480><c> metric</c>
+
+00:10:07.430 --> 00:10:07.440 align:start position:0%
+uh metric
+ 
+
+00:10:07.440 --> 00:10:10.870 align:start position:0%
+uh metric
+is<00:10:07.920><c> crossing</c><00:10:08.399><c> 99</c><00:10:09.440><c> so</c><00:10:09.680><c> if</c><00:10:09.920><c> it</c><00:10:10.079><c> is</c><00:10:10.240><c> crossing</c><00:10:10.720><c> then</c>
+
+00:10:10.870 --> 00:10:10.880 align:start position:0%
+is crossing 99 so if it is crossing then
+ 
+
+00:10:10.880 --> 00:10:12.230 align:start position:0%
+is crossing 99 so if it is crossing then
+it<00:10:10.959><c> will</c><00:10:11.279><c> uh</c><00:10:11.519><c> stop</c>
+
+00:10:12.230 --> 00:10:12.240 align:start position:0%
+it will uh stop
+ 
+
+00:10:12.240 --> 00:10:14.870 align:start position:0%
+it will uh stop
+so<00:10:12.480><c> stop</c><00:10:12.800><c> we</c><00:10:13.279><c> we</c><00:10:13.440><c> need</c><00:10:13.600><c> to</c><00:10:13.760><c> do</c><00:10:13.920><c> this</c><00:10:14.320><c> self</c><00:10:14.640><c> dot</c>
+
+00:10:14.870 --> 00:10:14.880 align:start position:0%
+so stop we we need to do this self dot
+ 
+
+00:10:14.880 --> 00:10:15.590 align:start position:0%
+so stop we we need to do this self dot
+model<00:10:15.200><c> dot</c>
+
+00:10:15.590 --> 00:10:15.600 align:start position:0%
+model dot
+ 
+
+00:10:15.600 --> 00:10:18.230 align:start position:0%
+model dot
+stop<00:10:15.920><c> training</c><00:10:16.399><c> equally</c><00:10:16.800><c> true</c><00:10:16.959><c> so</c><00:10:17.360><c> my</c><00:10:17.519><c> model</c>
+
+00:10:18.230 --> 00:10:18.240 align:start position:0%
+stop training equally true so my model
+ 
+
+00:10:18.240 --> 00:10:18.630 align:start position:0%
+stop training equally true so my model
+will
+
+00:10:18.630 --> 00:10:18.640 align:start position:0%
+will
+ 
+
+00:10:18.640 --> 00:10:20.550 align:start position:0%
+will
+stop<00:10:18.959><c> training</c><00:10:19.680><c> and</c><00:10:19.920><c> it</c><00:10:20.000><c> will</c><00:10:20.160><c> be</c><00:10:20.240><c> printed</c>
+
+00:10:20.550 --> 00:10:20.560 align:start position:0%
+stop training and it will be printed
+ 
+
+00:10:20.560 --> 00:10:23.430 align:start position:0%
+stop training and it will be printed
+that<00:10:20.720><c> 99</c><00:10:21.440><c> accuracy</c><00:10:22.000><c> have</c><00:10:22.240><c> has</c><00:10:22.399><c> been</c><00:10:22.640><c> achieved</c>
+
+00:10:23.430 --> 00:10:23.440 align:start position:0%
+that 99 accuracy have has been achieved
+ 
+
+00:10:23.440 --> 00:10:27.110 align:start position:0%
+that 99 accuracy have has been achieved
+so<00:10:25.200><c> after</c><00:10:25.600><c> defining</c><00:10:26.079><c> this</c><00:10:26.320><c> class</c>
+
+00:10:27.110 --> 00:10:27.120 align:start position:0%
+so after defining this class
+ 
+
+00:10:27.120 --> 00:10:30.230 align:start position:0%
+so after defining this class
+i<00:10:27.440><c> i</c><00:10:27.680><c> want</c><00:10:27.839><c> to</c><00:10:28.240><c> use</c><00:10:28.480><c> this</c><00:10:29.040><c> as</c><00:10:29.440><c> callback</c><00:10:29.920><c> equal</c>
+
+00:10:30.230 --> 00:10:30.240 align:start position:0%
+i i want to use this as callback equal
+ 
+
+00:10:30.240 --> 00:10:30.710 align:start position:0%
+i i want to use this as callback equal
+to
+
+00:10:30.710 --> 00:10:30.720 align:start position:0%
+to
+ 
+
+00:10:30.720 --> 00:10:32.870 align:start position:0%
+to
+my<00:10:30.959><c> callback</c><00:10:31.920><c> so</c><00:10:32.079><c> this</c><00:10:32.320><c> is</c><00:10:32.399><c> the</c><00:10:32.480><c> function</c>
+
+00:10:32.870 --> 00:10:32.880 align:start position:0%
+my callback so this is the function
+ 
+
+00:10:32.880 --> 00:10:33.990 align:start position:0%
+my callback so this is the function
+being<00:10:33.120><c> called</c><00:10:33.519><c> and</c>
+
+00:10:33.990 --> 00:10:34.000 align:start position:0%
+being called and
+ 
+
+00:10:34.000 --> 00:10:36.150 align:start position:0%
+being called and
+this<00:10:34.240><c> is</c><00:10:34.320><c> the</c><00:10:34.480><c> model</c><00:10:34.959><c> for</c><00:10:35.279><c> fitting</c><00:10:36.000><c> the</c>
+
+00:10:36.150 --> 00:10:36.160 align:start position:0%
+this is the model for fitting the
+ 
+
+00:10:36.160 --> 00:10:37.430 align:start position:0%
+this is the model for fitting the
+generator<00:10:36.880><c> so</c>
+
+00:10:37.430 --> 00:10:37.440 align:start position:0%
+generator so
+ 
+
+00:10:37.440 --> 00:10:40.470 align:start position:0%
+generator so
+uh<00:10:37.920><c> this</c><00:10:38.160><c> model.fit</c><00:10:38.800><c> generator</c><00:10:39.279><c> function</c><00:10:40.320><c> is</c>
+
+00:10:40.470 --> 00:10:40.480 align:start position:0%
+uh this model.fit generator function is
+ 
+
+00:10:40.480 --> 00:10:41.430 align:start position:0%
+uh this model.fit generator function is
+responsible<00:10:41.120><c> for</c>
+
+00:10:41.430 --> 00:10:41.440 align:start position:0%
+responsible for
+ 
+
+00:10:41.440 --> 00:10:43.190 align:start position:0%
+responsible for
+training<00:10:41.760><c> your</c><00:10:42.000><c> model</c><00:10:42.640><c> so</c><00:10:42.800><c> we</c><00:10:42.959><c> will</c><00:10:43.120><c> be</c>
+
+00:10:43.190 --> 00:10:43.200 align:start position:0%
+training your model so we will be
+ 
+
+00:10:43.200 --> 00:10:44.710 align:start position:0%
+training your model so we will be
+passing<00:10:43.519><c> the</c><00:10:43.680><c> strain</c><00:10:44.000><c> generator</c>
+
+00:10:44.710 --> 00:10:44.720 align:start position:0%
+passing the strain generator
+ 
+
+00:10:44.720 --> 00:10:47.829 align:start position:0%
+passing the strain generator
+and<00:10:44.880><c> the</c><00:10:45.040><c> epochs</c><00:10:45.440><c> will</c><00:10:45.600><c> be</c><00:10:45.760><c> 10</c><00:10:46.560><c> and</c><00:10:47.279><c> verbose</c>
+
+00:10:47.829 --> 00:10:47.839 align:start position:0%
+and the epochs will be 10 and verbose
+ 
+
+00:10:47.839 --> 00:10:49.750 align:start position:0%
+and the epochs will be 10 and verbose
+equal<00:10:48.079><c> to</c><00:10:48.240><c> 1</c><00:10:48.560><c> and</c><00:10:48.800><c> validation</c><00:10:49.279><c> that</c><00:10:49.519><c> i</c><00:10:49.600><c> could</c>
+
+00:10:49.750 --> 00:10:49.760 align:start position:0%
+equal to 1 and validation that i could
+ 
+
+00:10:49.760 --> 00:10:50.550 align:start position:0%
+equal to 1 and validation that i could
+validation
+
+00:10:50.550 --> 00:10:50.560 align:start position:0%
+validation
+ 
+
+00:10:50.560 --> 00:10:52.790 align:start position:0%
+validation
+generator<00:10:51.360><c> so</c><00:10:51.519><c> we</c><00:10:51.680><c> are</c><00:10:51.760><c> using</c><00:10:52.160><c> all</c><00:10:52.240><c> the</c><00:10:52.399><c> values</c>
+
+00:10:52.790 --> 00:10:52.800 align:start position:0%
+generator so we are using all the values
+ 
+
+00:10:52.800 --> 00:10:53.750 align:start position:0%
+generator so we are using all the values
+defined<00:10:53.200><c> earlier</c>
+
+00:10:53.750 --> 00:10:53.760 align:start position:0%
+defined earlier
+ 
+
+00:10:53.760 --> 00:10:55.670 align:start position:0%
+defined earlier
+and<00:10:54.000><c> we</c><00:10:54.160><c> want</c><00:10:54.399><c> to</c><00:10:54.480><c> use</c><00:10:54.720><c> the</c><00:10:54.880><c> callback</c><00:10:55.279><c> function</c>
+
+00:10:55.670 --> 00:10:55.680 align:start position:0%
+and we want to use the callback function
+ 
+
+00:10:55.680 --> 00:10:56.949 align:start position:0%
+and we want to use the callback function
+also<00:10:56.079><c> to</c><00:10:56.240><c> stop</c><00:10:56.560><c> our</c>
+
+00:10:56.949 --> 00:10:56.959 align:start position:0%
+also to stop our
+ 
+
+00:10:56.959 --> 00:10:59.910 align:start position:0%
+also to stop our
+training<00:10:57.360><c> at</c><00:10:57.519><c> 99</c><00:10:58.560><c> when</c><00:10:58.800><c> i</c><00:10:58.880><c> run</c><00:10:59.120><c> this</c><00:10:59.519><c> so</c><00:10:59.680><c> my</c>
+
+00:10:59.910 --> 00:10:59.920 align:start position:0%
+training at 99 when i run this so my
+ 
+
+00:10:59.920 --> 00:11:01.269 align:start position:0%
+training at 99 when i run this so my
+training<00:11:00.240><c> will</c><00:11:00.480><c> start</c><00:11:00.720><c> now</c>
+
+00:11:01.269 --> 00:11:01.279 align:start position:0%
+training will start now
+ 
+
+00:11:01.279 --> 00:11:04.630 align:start position:0%
+training will start now
+uh<00:11:01.600><c> you</c><00:11:01.760><c> can</c><00:11:01.920><c> see</c><00:11:02.160><c> that</c><00:11:02.560><c> uh</c><00:11:03.440><c> after</c><00:11:03.760><c> epoch</c><00:11:04.240><c> 1</c>
+
+00:11:04.630 --> 00:11:04.640 align:start position:0%
+uh you can see that uh after epoch 1
+ 
+
+00:11:04.640 --> 00:11:07.110 align:start position:0%
+uh you can see that uh after epoch 1
+the<00:11:04.800><c> accuracy</c><00:11:05.279><c> is</c><00:11:05.360><c> 91</c><00:11:05.920><c> percent</c><00:11:06.640><c> and</c><00:11:06.880><c> after</c>
+
+00:11:07.110 --> 00:11:07.120 align:start position:0%
+the accuracy is 91 percent and after
+ 
+
+00:11:07.120 --> 00:11:07.910 align:start position:0%
+the accuracy is 91 percent and after
+epoch<00:11:07.440><c> 2</c><00:11:07.600><c> that</c>
+
+00:11:07.910 --> 00:11:07.920 align:start position:0%
+epoch 2 that
+ 
+
+00:11:07.920 --> 00:11:11.829 align:start position:0%
+epoch 2 that
+this<00:11:08.079><c> is</c><00:11:08.240><c> 98</c><00:11:10.160><c> after</c><00:11:10.480><c> epoch</c><00:11:10.880><c> 3</c><00:11:11.200><c> accuracy</c><00:11:11.680><c> is</c>
+
+00:11:11.829 --> 00:11:11.839 align:start position:0%
+this is 98 after epoch 3 accuracy is
+ 
+
+00:11:11.839 --> 00:11:13.590 align:start position:0%
+this is 98 after epoch 3 accuracy is
+99.48
+
+00:11:13.590 --> 00:11:13.600 align:start position:0%
+99.48
+ 
+
+00:11:13.600 --> 00:11:16.150 align:start position:0%
+99.48
+so<00:11:14.079><c> my</c><00:11:14.320><c> callback</c><00:11:14.800><c> function</c><00:11:15.519><c> came</c><00:11:15.839><c> into</c><00:11:16.079><c> the</c>
+
+00:11:16.150 --> 00:11:16.160 align:start position:0%
+so my callback function came into the
+ 
+
+00:11:16.160 --> 00:11:17.670 align:start position:0%
+so my callback function came into the
+picture<00:11:16.480><c> and</c><00:11:16.640><c> stopped</c><00:11:16.880><c> the</c><00:11:17.040><c> training</c>
+
+00:11:17.670 --> 00:11:17.680 align:start position:0%
+picture and stopped the training
+ 
+
+00:11:17.680 --> 00:11:20.310 align:start position:0%
+picture and stopped the training
+uh<00:11:18.079><c> so</c><00:11:18.480><c> we</c><00:11:18.720><c> have</c><00:11:18.959><c> stopped</c><00:11:19.279><c> that</c><00:11:19.519><c> raining</c><00:11:19.920><c> after</c>
+
+00:11:20.310 --> 00:11:20.320 align:start position:0%
+uh so we have stopped that raining after
+ 
+
+00:11:20.320 --> 00:11:21.509 align:start position:0%
+uh so we have stopped that raining after
+30<00:11:20.640><c> pack</c><00:11:20.959><c> only</c>
+
+00:11:21.509 --> 00:11:21.519 align:start position:0%
+30 pack only
+ 
+
+00:11:21.519 --> 00:11:24.389 align:start position:0%
+30 pack only
+we<00:11:21.680><c> didn't</c><00:11:22.079><c> need</c><00:11:22.399><c> to</c><00:11:22.640><c> go</c><00:11:22.880><c> to</c><00:11:23.040><c> the</c><00:11:23.440><c> uh</c><00:11:23.760><c> till</c><00:11:24.079><c> 10</c>
+
+00:11:24.389 --> 00:11:24.399 align:start position:0%
+we didn't need to go to the uh till 10
+ 
+
+00:11:24.399 --> 00:11:25.110 align:start position:0%
+we didn't need to go to the uh till 10
+epochs
+
+00:11:25.110 --> 00:11:25.120 align:start position:0%
+epochs
+ 
+
+00:11:25.120 --> 00:11:29.190 align:start position:0%
+epochs
+okay<00:11:25.839><c> so</c><00:11:26.240><c> this</c><00:11:26.480><c> is</c><00:11:26.720><c> how</c><00:11:27.360><c> the</c><00:11:27.519><c> training</c><00:11:27.920><c> is</c><00:11:28.079><c> done</c>
+
+00:11:29.190 --> 00:11:29.200 align:start position:0%
+okay so this is how the training is done
+ 
+
+00:11:29.200 --> 00:11:31.430 align:start position:0%
+okay so this is how the training is done
+all<00:11:29.360><c> right</c><00:11:29.519><c> it</c><00:11:29.680><c> is</c><00:11:29.839><c> necessary</c><00:11:30.399><c> to</c><00:11:30.560><c> write</c><00:11:30.880><c> this</c>
+
+00:11:31.430 --> 00:11:31.440 align:start position:0%
+all right it is necessary to write this
+ 
+
+00:11:31.440 --> 00:11:33.110 align:start position:0%
+all right it is necessary to write this
+uh<00:11:31.760><c> as</c><00:11:31.920><c> a</c><00:11:32.079><c> parameter</c><00:11:32.640><c> here</c>
+
+00:11:33.110 --> 00:11:33.120 align:start position:0%
+uh as a parameter here
+ 
+
+00:11:33.120 --> 00:11:34.470 align:start position:0%
+uh as a parameter here
+because<00:11:33.440><c> if</c><00:11:33.519><c> you</c><00:11:33.680><c> do</c><00:11:33.839><c> not</c><00:11:34.000><c> write</c><00:11:34.240><c> this</c>
+
+00:11:34.470 --> 00:11:34.480 align:start position:0%
+because if you do not write this
+ 
+
+00:11:34.480 --> 00:11:36.630 align:start position:0%
+because if you do not write this
+callbacks<00:11:35.760><c> here</c>
+
+00:11:36.630 --> 00:11:36.640 align:start position:0%
+callbacks here
+ 
+
+00:11:36.640 --> 00:11:38.790 align:start position:0%
+callbacks here
+you<00:11:36.880><c> will</c><00:11:37.120><c> be</c><00:11:37.360><c> unable</c><00:11:37.839><c> to</c><00:11:38.000><c> stop</c><00:11:38.320><c> your</c><00:11:38.480><c> training</c>
+
+00:11:38.790 --> 00:11:38.800 align:start position:0%
+you will be unable to stop your training
+ 
+
+00:11:38.800 --> 00:11:40.069 align:start position:0%
+you will be unable to stop your training
+and<00:11:38.959><c> your</c><00:11:39.200><c> model</c><00:11:39.519><c> will</c><00:11:39.760><c> go</c>
+
+00:11:40.069 --> 00:11:40.079 align:start position:0%
+and your model will go
+ 
+
+00:11:40.079 --> 00:11:42.630 align:start position:0%
+and your model will go
+for<00:11:40.240><c> the</c><00:11:40.399><c> ten</c><00:11:40.640><c> epochs</c><00:11:41.440><c> all</c><00:11:41.600><c> right</c><00:11:42.160><c> now</c><00:11:42.399><c> i</c><00:11:42.480><c> want</c>
+
+00:11:42.630 --> 00:11:42.640 align:start position:0%
+for the ten epochs all right now i want
+ 
+
+00:11:42.640 --> 00:11:43.590 align:start position:0%
+for the ten epochs all right now i want
+to<00:11:42.800><c> plot</c><00:11:43.120><c> this</c>
+
+00:11:43.590 --> 00:11:43.600 align:start position:0%
+to plot this
+ 
+
+00:11:43.600 --> 00:11:46.150 align:start position:0%
+to plot this
+accuracy<00:11:44.240><c> and</c><00:11:44.399><c> validation</c><00:11:44.880><c> accuracy</c><00:11:45.519><c> uh</c>
+
+00:11:46.150 --> 00:11:46.160 align:start position:0%
+accuracy and validation accuracy uh
+ 
+
+00:11:46.160 --> 00:11:46.710 align:start position:0%
+accuracy and validation accuracy uh
+graph
+
+00:11:46.710 --> 00:11:46.720 align:start position:0%
+graph
+ 
+
+00:11:46.720 --> 00:11:48.710 align:start position:0%
+graph
+along<00:11:46.959><c> with</c><00:11:47.120><c> the</c><00:11:47.279><c> loss</c><00:11:47.519><c> and</c><00:11:47.680><c> validation</c><00:11:48.240><c> loss</c>
+
+00:11:48.710 --> 00:11:48.720 align:start position:0%
+along with the loss and validation loss
+ 
+
+00:11:48.720 --> 00:11:49.990 align:start position:0%
+along with the loss and validation loss
+so<00:11:48.959><c> all</c><00:11:49.120><c> these</c><00:11:49.360><c> values</c>
+
+00:11:49.990 --> 00:11:50.000 align:start position:0%
+so all these values
+ 
+
+00:11:50.000 --> 00:11:52.470 align:start position:0%
+so all these values
+this<00:11:50.320><c> loss</c><00:11:50.720><c> accuracy</c><00:11:51.279><c> validation</c><00:11:51.839><c> loss</c><00:11:52.320><c> and</c>
+
+00:11:52.470 --> 00:11:52.480 align:start position:0%
+this loss accuracy validation loss and
+ 
+
+00:11:52.480 --> 00:11:54.230 align:start position:0%
+this loss accuracy validation loss and
+the
+
+00:11:54.230 --> 00:11:54.240 align:start position:0%
+the
+ 
+
+00:11:54.240 --> 00:11:57.110 align:start position:0%
+the
+validation<00:11:54.720><c> accuracy</c><00:11:55.360><c> so</c><00:11:55.600><c> all</c><00:11:55.839><c> of</c><00:11:56.000><c> these</c>
+
+00:11:57.110 --> 00:11:57.120 align:start position:0%
+validation accuracy so all of these
+ 
+
+00:11:57.120 --> 00:11:58.550 align:start position:0%
+validation accuracy so all of these
+metrics
+
+00:11:58.550 --> 00:11:58.560 align:start position:0%
+metrics
+ 
+
+00:11:58.560 --> 00:12:02.069 align:start position:0%
+metrics
+need<00:11:58.800><c> to</c><00:11:58.880><c> be</c><00:11:59.040><c> plotted</c><00:11:59.760><c> so</c><00:12:00.079><c> after</c><00:12:01.120><c> i</c><00:12:01.360><c> run</c><00:12:01.680><c> this</c>
+
+00:12:02.069 --> 00:12:02.079 align:start position:0%
+need to be plotted so after i run this
+ 
+
+00:12:02.079 --> 00:12:05.430 align:start position:0%
+need to be plotted so after i run this
+program<00:12:02.720><c> for</c><00:12:03.200><c> plotting</c><00:12:04.399><c> so</c><00:12:04.639><c> the</c><00:12:04.800><c> plot</c><00:12:05.200><c> is</c>
+
+00:12:05.430 --> 00:12:05.440 align:start position:0%
+program for plotting so the plot is
+ 
+
+00:12:05.440 --> 00:12:07.590 align:start position:0%
+program for plotting so the plot is
+something<00:12:05.839><c> like</c><00:12:06.000><c> this</c><00:12:06.639><c> so</c><00:12:06.959><c> you</c><00:12:07.120><c> can</c><00:12:07.360><c> see</c>
+
+00:12:07.590 --> 00:12:07.600 align:start position:0%
+something like this so you can see
+ 
+
+00:12:07.600 --> 00:12:10.310 align:start position:0%
+something like this so you can see
+clearly<00:12:08.839><c> that</c>
+
+00:12:10.310 --> 00:12:10.320 align:start position:0%
+clearly that
+ 
+
+00:12:10.320 --> 00:12:12.389 align:start position:0%
+clearly that
+this<00:12:10.560><c> blue</c><00:12:10.880><c> line</c><00:12:11.680><c> is</c><00:12:11.760><c> the</c><00:12:11.920><c> validation</c>
+
+00:12:12.389 --> 00:12:12.399 align:start position:0%
+this blue line is the validation
+ 
+
+00:12:12.399 --> 00:12:14.069 align:start position:0%
+this blue line is the validation
+accuracy<00:12:13.040><c> and</c><00:12:13.120><c> the</c><00:12:13.279><c> red</c><00:12:13.519><c> line</c><00:12:13.760><c> is</c><00:12:13.920><c> the</c>
+
+00:12:14.069 --> 00:12:14.079 align:start position:0%
+accuracy and the red line is the
+ 
+
+00:12:14.079 --> 00:12:15.829 align:start position:0%
+accuracy and the red line is the
+training<00:12:14.399><c> accuracy</c><00:12:14.880><c> so</c><00:12:15.120><c> these</c><00:12:15.360><c> are</c><00:12:15.600><c> both</c>
+
+00:12:15.829 --> 00:12:15.839 align:start position:0%
+training accuracy so these are both
+ 
+
+00:12:15.839 --> 00:12:16.870 align:start position:0%
+training accuracy so these are both
+converging
+
+00:12:16.870 --> 00:12:16.880 align:start position:0%
+converging
+ 
+
+00:12:16.880 --> 00:12:19.990 align:start position:0%
+converging
+uh<00:12:17.200><c> in</c><00:12:17.360><c> terms</c><00:12:17.600><c> of</c><00:12:17.760><c> accuracy</c><00:12:18.480><c> and</c><00:12:18.800><c> also</c><00:12:19.440><c> in</c><00:12:19.680><c> case</c>
+
+00:12:19.990 --> 00:12:20.000 align:start position:0%
+uh in terms of accuracy and also in case
+ 
+
+00:12:20.000 --> 00:12:20.230 align:start position:0%
+uh in terms of accuracy and also in case
+of
+
+00:12:20.230 --> 00:12:20.240 align:start position:0%
+of
+ 
+
+00:12:20.240 --> 00:12:24.069 align:start position:0%
+of
+loss<00:12:20.959><c> this</c><00:12:21.200><c> red</c><00:12:21.519><c> line</c><00:12:22.079><c> is</c><00:12:22.399><c> my</c><00:12:22.880><c> validation</c><00:12:23.440><c> loss</c>
+
+00:12:24.069 --> 00:12:24.079 align:start position:0%
+loss this red line is my validation loss
+ 
+
+00:12:24.079 --> 00:12:27.350 align:start position:0%
+loss this red line is my validation loss
+and<00:12:24.240><c> the</c><00:12:24.560><c> blue</c><00:12:24.880><c> line</c><00:12:25.120><c> is</c><00:12:25.360><c> my</c><00:12:25.920><c> training</c><00:12:26.320><c> loss</c><00:12:26.959><c> so</c>
+
+00:12:27.350 --> 00:12:27.360 align:start position:0%
+and the blue line is my training loss so
+ 
+
+00:12:27.360 --> 00:12:31.829 align:start position:0%
+and the blue line is my training loss so
+these<00:12:27.680><c> lines</c><00:12:28.880><c> are</c><00:12:29.120><c> also</c><00:12:29.440><c> converging</c><00:12:30.000><c> here</c>
+
+00:12:31.829 --> 00:12:31.839 align:start position:0%
+these lines are also converging here
+ 
+
+00:12:31.839 --> 00:12:36.069 align:start position:0%
+these lines are also converging here
+we<00:12:32.000><c> can</c><00:12:32.160><c> verify</c><00:12:32.720><c> also</c><00:12:33.519><c> so</c><00:12:34.639><c> using</c><00:12:34.959><c> these</c><00:12:35.200><c> values</c>
+
+00:12:36.069 --> 00:12:36.079 align:start position:0%
+we can verify also so using these values
+ 
+
+00:12:36.079 --> 00:12:39.269 align:start position:0%
+we can verify also so using these values
+you<00:12:36.240><c> can</c><00:12:36.480><c> see</c><00:12:36.639><c> that</c><00:12:37.360><c> during</c><00:12:37.760><c> training</c><00:12:38.560><c> 91</c>
+
+00:12:39.269 --> 00:12:39.279 align:start position:0%
+you can see that during training 91
+ 
+
+00:12:39.279 --> 00:12:43.190 align:start position:0%
+you can see that during training 91
+98<00:12:40.079><c> and</c><00:12:40.399><c> 99</c><00:12:40.959><c> so</c><00:12:41.600><c> this</c><00:12:41.839><c> one</c><00:12:42.240><c> went</c><00:12:42.639><c> up</c>
+
+00:12:43.190 --> 00:12:43.200 align:start position:0%
+98 and 99 so this one went up
+ 
+
+00:12:43.200 --> 00:12:45.509 align:start position:0%
+98 and 99 so this one went up
+this<00:12:43.600><c> this</c><00:12:43.839><c> is</c><00:12:43.920><c> my</c><00:12:44.160><c> accuracy</c><00:12:44.800><c> and</c><00:12:44.880><c> my</c><00:12:45.279><c> and</c><00:12:45.440><c> the</c>
+
+00:12:45.509 --> 00:12:45.519 align:start position:0%
+this this is my accuracy and my and the
+ 
+
+00:12:45.519 --> 00:12:47.590 align:start position:0%
+this this is my accuracy and my and the
+validation<00:12:46.000><c> accuracy</c><00:12:46.480><c> was</c>
+
+00:12:47.590 --> 00:12:47.600 align:start position:0%
+validation accuracy was
+ 
+
+00:12:47.600 --> 00:12:50.790 align:start position:0%
+validation accuracy was
+97<00:12:48.560><c> and</c><00:12:48.800><c> one</c><00:12:49.440><c> so</c><00:12:50.000><c> the</c><00:12:50.079><c> validation</c>
+
+00:12:50.790 --> 00:12:50.800 align:start position:0%
+97 and one so the validation
+ 
+
+00:12:50.800 --> 00:12:54.629 align:start position:0%
+97 and one so the validation
+went<00:12:51.120><c> to</c><00:12:51.279><c> one</c><00:12:51.600><c> quickly</c><00:12:52.399><c> but</c><00:12:52.639><c> this</c><00:12:53.200><c> uh</c><00:12:53.760><c> accuracy</c>
+
+00:12:54.629 --> 00:12:54.639 align:start position:0%
+went to one quickly but this uh accuracy
+ 
+
+00:12:54.639 --> 00:12:56.949 align:start position:0%
+went to one quickly but this uh accuracy
+took<00:12:54.880><c> some</c><00:12:55.120><c> time</c><00:12:55.440><c> it</c><00:12:55.920><c> took</c><00:12:56.160><c> three</c><00:12:56.480><c> blocks</c><00:12:56.800><c> to</c>
+
+00:12:56.949 --> 00:12:56.959 align:start position:0%
+took some time it took three blocks to
+ 
+
+00:12:56.959 --> 00:12:57.910 align:start position:0%
+took some time it took three blocks to
+reach<00:12:57.200><c> 99</c>
+
+00:12:57.910 --> 00:12:57.920 align:start position:0%
+reach 99
+ 
+
+00:12:57.920 --> 00:13:00.069 align:start position:0%
+reach 99
+validation<00:12:58.480><c> took</c><00:12:58.800><c> only</c><00:12:59.120><c> two</c><00:12:59.279><c> epochs</c><00:12:59.680><c> to</c><00:12:59.839><c> reach</c>
+
+00:13:00.069 --> 00:13:00.079 align:start position:0%
+validation took only two epochs to reach
+ 
+
+00:13:00.079 --> 00:13:02.470 align:start position:0%
+validation took only two epochs to reach
+one<00:13:00.639><c> so</c><00:13:00.880><c> it</c><00:13:01.040><c> can</c><00:13:01.360><c> be</c><00:13:01.519><c> seen</c><00:13:01.839><c> here</c>
+
+00:13:02.470 --> 00:13:02.480 align:start position:0%
+one so it can be seen here
+ 
+
+00:13:02.480 --> 00:13:04.949 align:start position:0%
+one so it can be seen here
+uh<00:13:02.720><c> so</c><00:13:02.880><c> validation</c><00:13:03.600><c> reached</c><00:13:04.000><c> early</c><00:13:04.639><c> and</c><00:13:04.800><c> the</c>
+
+00:13:04.949 --> 00:13:04.959 align:start position:0%
+uh so validation reached early and the
+ 
+
+00:13:04.959 --> 00:13:06.629 align:start position:0%
+uh so validation reached early and the
+accuracy<00:13:05.519><c> took</c><00:13:05.680><c> three</c><00:13:05.920><c> epochs</c><00:13:06.240><c> so</c>
+
+00:13:06.629 --> 00:13:06.639 align:start position:0%
+accuracy took three epochs so
+ 
+
+00:13:06.639 --> 00:13:10.790 align:start position:0%
+accuracy took three epochs so
+the<00:13:06.800><c> red</c><00:13:07.040><c> line</c><00:13:07.360><c> is</c><00:13:07.920><c> the</c><00:13:08.560><c> accuracy</c><00:13:09.200><c> part</c>
+
+00:13:10.790 --> 00:13:10.800 align:start position:0%
+the red line is the accuracy part
+ 
+
+00:13:10.800 --> 00:13:12.389 align:start position:0%
+the red line is the accuracy part
+similarly<00:13:11.279><c> you</c><00:13:11.360><c> can</c><00:13:11.519><c> do</c><00:13:11.760><c> the</c><00:13:11.839><c> verification</c>
+
+00:13:12.389 --> 00:13:12.399 align:start position:0%
+similarly you can do the verification
+ 
+
+00:13:12.399 --> 00:13:13.990 align:start position:0%
+similarly you can do the verification
+for<00:13:12.560><c> the</c><00:13:12.800><c> loss</c>
+
+00:13:13.990 --> 00:13:14.000 align:start position:0%
+for the loss
+ 
+
+00:13:14.000 --> 00:13:22.600 align:start position:0%
+for the loss
+and<00:13:14.639><c> that's</c><00:13:14.880><c> the</c><00:13:14.959><c> end</c><00:13:15.200><c> of</c><00:13:15.279><c> the</c><00:13:15.440><c> code</c><00:13:16.079><c> thank</c><00:13:18.839><c> you</c>
+
+00:13:22.600 --> 00:13:22.610 align:start position:0%
+ 
+ 
+
+00:13:22.610 --> 00:13:24.629 align:start position:0%
+ 
+[Music]
+
+00:13:24.629 --> 00:13:24.639 align:start position:0%
+[Music]
+ 
+
+00:13:24.639 --> 00:13:26.720 align:start position:0%
+[Music]
+you
+

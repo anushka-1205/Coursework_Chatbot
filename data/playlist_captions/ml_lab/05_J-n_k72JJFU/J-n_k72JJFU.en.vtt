@@ -1,0 +1,2792 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.240 --> 00:00:02.710 align:start position:0%
+ 
+so<00:00:00.399><c> what</c><00:00:00.640><c> are</c><00:00:00.719><c> regular</c><00:00:01.120><c> expressions</c>
+
+00:00:02.710 --> 00:00:02.720 align:start position:0%
+so what are regular expressions
+ 
+
+00:00:02.720 --> 00:00:04.470 align:start position:0%
+so what are regular expressions
+regular<00:00:03.120><c> expressions</c><00:00:03.600><c> are</c><00:00:03.760><c> also</c><00:00:04.000><c> referred</c><00:00:04.319><c> to</c>
+
+00:00:04.470 --> 00:00:04.480 align:start position:0%
+regular expressions are also referred to
+ 
+
+00:00:04.480 --> 00:00:06.630 align:start position:0%
+regular expressions are also referred to
+as<00:00:04.640><c> drag</c><00:00:04.880><c> x</c><00:00:05.120><c> or</c><00:00:05.440><c> reg</c><00:00:05.680><c> xp</c>
+
+00:00:06.630 --> 00:00:06.640 align:start position:0%
+as drag x or reg xp
+ 
+
+00:00:06.640 --> 00:00:08.549 align:start position:0%
+as drag x or reg xp
+so<00:00:06.799><c> it</c><00:00:06.960><c> provides</c><00:00:07.440><c> a</c><00:00:07.520><c> concise</c><00:00:08.000><c> way</c><00:00:08.160><c> of</c><00:00:08.240><c> matching</c>
+
+00:00:08.549 --> 00:00:08.559 align:start position:0%
+so it provides a concise way of matching
+ 
+
+00:00:08.559 --> 00:00:11.509 align:start position:0%
+so it provides a concise way of matching
+the<00:00:08.720><c> strings</c><00:00:09.599><c> that</c><00:00:09.840><c> is</c><00:00:10.080><c> it</c><00:00:10.240><c> can</c><00:00:10.480><c> be</c>
+
+00:00:11.509 --> 00:00:11.519 align:start position:0%
+the strings that is it can be
+ 
+
+00:00:11.519 --> 00:00:12.709 align:start position:0%
+the strings that is it can be
+used<00:00:12.000><c> to</c>
+
+00:00:12.709 --> 00:00:12.719 align:start position:0%
+used to
+ 
+
+00:00:12.719 --> 00:00:14.310 align:start position:0%
+used to
+match<00:00:13.040><c> the</c><00:00:13.280><c> words</c><00:00:13.599><c> characters</c><00:00:14.160><c> or</c><00:00:14.240><c> the</c>
+
+00:00:14.310 --> 00:00:14.320 align:start position:0%
+match the words characters or the
+ 
+
+00:00:14.320 --> 00:00:16.870 align:start position:0%
+match the words characters or the
+pattern<00:00:14.639><c> of</c><00:00:14.719><c> characters</c><00:00:16.080><c> and</c><00:00:16.240><c> it</c><00:00:16.480><c> is</c><00:00:16.560><c> written</c>
+
+00:00:16.870 --> 00:00:16.880 align:start position:0%
+pattern of characters and it is written
+ 
+
+00:00:16.880 --> 00:00:18.230 align:start position:0%
+pattern of characters and it is written
+in<00:00:17.039><c> a</c><00:00:17.119><c> formal</c><00:00:17.440><c> language</c><00:00:17.760><c> that</c><00:00:17.920><c> can</c><00:00:18.080><c> be</c>
+
+00:00:18.230 --> 00:00:18.240 align:start position:0%
+in a formal language that can be
+ 
+
+00:00:18.240 --> 00:00:20.870 align:start position:0%
+in a formal language that can be
+interpreted<00:00:18.800><c> by</c><00:00:18.960><c> the</c><00:00:19.199><c> regex</c><00:00:19.600><c> processor</c>
+
+00:00:20.870 --> 00:00:20.880 align:start position:0%
+interpreted by the regex processor
+ 
+
+00:00:20.880 --> 00:00:23.590 align:start position:0%
+interpreted by the regex processor
+so<00:00:21.039><c> the</c><00:00:21.199><c> broad</c><00:00:21.600><c> use</c><00:00:21.840><c> cases</c><00:00:22.160><c> of</c><00:00:22.240><c> regex</c><00:00:22.720><c> are</c><00:00:23.279><c> data</c>
+
+00:00:23.590 --> 00:00:23.600 align:start position:0%
+so the broad use cases of regex are data
+ 
+
+00:00:23.600 --> 00:00:25.830 align:start position:0%
+so the broad use cases of regex are data
+mining<00:00:23.920><c> and</c><00:00:24.000><c> data</c><00:00:24.240><c> validation</c>
+
+00:00:25.830 --> 00:00:25.840 align:start position:0%
+mining and data validation
+ 
+
+00:00:25.840 --> 00:00:27.750 align:start position:0%
+mining and data validation
+so<00:00:26.240><c> regular</c><00:00:26.560><c> expressions</c><00:00:27.119><c> is</c><00:00:27.199><c> the</c><00:00:27.279><c> best</c><00:00:27.519><c> tool</c>
+
+00:00:27.750 --> 00:00:27.760 align:start position:0%
+so regular expressions is the best tool
+ 
+
+00:00:27.760 --> 00:00:29.669 align:start position:0%
+so regular expressions is the best tool
+for<00:00:27.920><c> data</c><00:00:28.160><c> mining</c><00:00:28.480><c> and</c><00:00:28.640><c> it</c><00:00:28.800><c> efficiently</c>
+
+00:00:29.669 --> 00:00:29.679 align:start position:0%
+for data mining and it efficiently
+ 
+
+00:00:29.679 --> 00:00:32.950 align:start position:0%
+for data mining and it efficiently
+identifies<00:00:30.800><c> a</c><00:00:30.960><c> text</c><00:00:31.199><c> in</c><00:00:31.359><c> a</c><00:00:31.439><c> heap</c><00:00:32.000><c> of</c><00:00:32.239><c> text</c><00:00:32.719><c> by</c>
+
+00:00:32.950 --> 00:00:32.960 align:start position:0%
+identifies a text in a heap of text by
+ 
+
+00:00:32.960 --> 00:00:35.670 align:start position:0%
+identifies a text in a heap of text by
+checking<00:00:33.360><c> with</c><00:00:33.600><c> a</c><00:00:33.840><c> predefined</c><00:00:34.559><c> pattern</c>
+
+00:00:35.670 --> 00:00:35.680 align:start position:0%
+checking with a predefined pattern
+ 
+
+00:00:35.680 --> 00:00:37.430 align:start position:0%
+checking with a predefined pattern
+some<00:00:35.920><c> common</c><00:00:36.239><c> scenarios</c>
+
+00:00:37.430 --> 00:00:37.440 align:start position:0%
+some common scenarios
+ 
+
+00:00:37.440 --> 00:00:41.190 align:start position:0%
+some common scenarios
+are<00:00:37.600><c> identifying</c><00:00:38.399><c> an</c><00:00:38.559><c> email</c><00:00:39.360><c> url</c><00:00:40.079><c> or</c><00:00:40.320><c> even</c><00:00:40.640><c> a</c>
+
+00:00:41.190 --> 00:00:41.200 align:start position:0%
+are identifying an email url or even a
+ 
+
+00:00:41.200 --> 00:00:44.389 align:start position:0%
+are identifying an email url or even a
+phone<00:00:41.440><c> number</c><00:00:42.000><c> from</c><00:00:42.239><c> a</c><00:00:42.320><c> pile</c><00:00:42.559><c> of</c><00:00:42.840><c> text</c><00:00:43.920><c> and</c><00:00:44.239><c> in</c>
+
+00:00:44.389 --> 00:00:44.399 align:start position:0%
+phone number from a pile of text and in
+ 
+
+00:00:44.399 --> 00:00:46.229 align:start position:0%
+phone number from a pile of text and in
+the<00:00:44.559><c> terms</c><00:00:44.800><c> of</c><00:00:44.960><c> data</c><00:00:45.280><c> validation</c><00:00:45.840><c> regular</c>
+
+00:00:46.229 --> 00:00:46.239 align:start position:0%
+the terms of data validation regular
+ 
+
+00:00:46.239 --> 00:00:47.670 align:start position:0%
+the terms of data validation regular
+expressions<00:00:46.640><c> can</c><00:00:46.800><c> perfectly</c><00:00:47.120><c> validate</c><00:00:47.600><c> the</c>
+
+00:00:47.670 --> 00:00:47.680 align:start position:0%
+expressions can perfectly validate the
+ 
+
+00:00:47.680 --> 00:00:49.430 align:start position:0%
+expressions can perfectly validate the
+data<00:00:48.000><c> it</c><00:00:48.160><c> can</c><00:00:48.399><c> include</c><00:00:48.800><c> a</c><00:00:48.879><c> wide</c><00:00:49.120><c> area</c><00:00:49.360><c> of</c>
+
+00:00:49.430 --> 00:00:49.440 align:start position:0%
+data it can include a wide area of
+ 
+
+00:00:49.440 --> 00:00:51.750 align:start position:0%
+data it can include a wide area of
+validation<00:00:50.399><c> processes</c><00:00:51.120><c> by</c><00:00:51.280><c> defining</c>
+
+00:00:51.750 --> 00:00:51.760 align:start position:0%
+validation processes by defining
+ 
+
+00:00:51.760 --> 00:00:54.709 align:start position:0%
+validation processes by defining
+different<00:00:52.000><c> sets</c><00:00:52.320><c> of</c><00:00:52.399><c> patterns</c>
+
+00:00:54.709 --> 00:00:54.719 align:start position:0%
+different sets of patterns
+ 
+
+00:00:54.719 --> 00:00:56.549 align:start position:0%
+different sets of patterns
+a<00:00:54.879><c> few</c><00:00:55.120><c> examples</c><00:00:55.600><c> are</c><00:00:55.760><c> validating</c><00:00:56.239><c> the</c><00:00:56.320><c> phone</c>
+
+00:00:56.549 --> 00:00:56.559 align:start position:0%
+a few examples are validating the phone
+ 
+
+00:00:56.559 --> 00:01:00.470 align:start position:0%
+a few examples are validating the phone
+numbers<00:00:57.039><c> emails</c><00:00:57.760><c> and</c><00:00:57.920><c> many</c><00:00:58.160><c> more</c><00:00:58.399><c> things</c>
+
+00:01:00.470 --> 00:01:00.480 align:start position:0%
+numbers emails and many more things
+ 
+
+00:01:00.480 --> 00:01:02.069 align:start position:0%
+numbers emails and many more things
+so<00:01:00.640><c> these</c><00:01:00.960><c> are</c><00:01:01.120><c> the</c><00:01:01.280><c> regular</c><00:01:01.600><c> expressions</c>
+
+00:01:02.069 --> 00:01:02.079 align:start position:0%
+so these are the regular expressions
+ 
+
+00:01:02.079 --> 00:01:04.710 align:start position:0%
+so these are the regular expressions
+quick<00:01:02.320><c> guide</c><00:01:02.960><c> symbols</c>
+
+00:01:04.710 --> 00:01:04.720 align:start position:0%
+quick guide symbols
+ 
+
+00:01:04.720 --> 00:01:06.390 align:start position:0%
+quick guide symbols
+so<00:01:04.879><c> this</c><00:01:05.040><c> symbol</c><00:01:05.439><c> is</c><00:01:05.519><c> used</c><00:01:05.760><c> for</c><00:01:06.000><c> matching</c><00:01:06.320><c> the</c>
+
+00:01:06.390 --> 00:01:06.400 align:start position:0%
+so this symbol is used for matching the
+ 
+
+00:01:06.400 --> 00:01:08.070 align:start position:0%
+so this symbol is used for matching the
+beginning<00:01:06.799><c> of</c><00:01:06.960><c> a</c><00:01:07.040><c> line</c>
+
+00:01:08.070 --> 00:01:08.080 align:start position:0%
+beginning of a line
+ 
+
+00:01:08.080 --> 00:01:10.070 align:start position:0%
+beginning of a line
+dollar<00:01:08.479><c> is</c><00:01:08.560><c> used</c><00:01:08.799><c> to</c><00:01:09.119><c> match</c><00:01:09.360><c> the</c><00:01:09.600><c> end</c><00:01:09.840><c> of</c><00:01:09.920><c> the</c>
+
+00:01:10.070 --> 00:01:10.080 align:start position:0%
+dollar is used to match the end of the
+ 
+
+00:01:10.080 --> 00:01:10.870 align:start position:0%
+dollar is used to match the end of the
+line
+
+00:01:10.870 --> 00:01:10.880 align:start position:0%
+line
+ 
+
+00:01:10.880 --> 00:01:13.429 align:start position:0%
+line
+point<00:01:11.280><c> means</c><00:01:12.240><c> the</c><00:01:12.400><c> dot</c><00:01:12.640><c> character</c><00:01:13.040><c> means</c>
+
+00:01:13.429 --> 00:01:13.439 align:start position:0%
+point means the dot character means
+ 
+
+00:01:13.439 --> 00:01:15.429 align:start position:0%
+point means the dot character means
+match<00:01:13.840><c> any</c><00:01:14.080><c> character</c>
+
+00:01:15.429 --> 00:01:15.439 align:start position:0%
+match any character
+ 
+
+00:01:15.439 --> 00:01:17.749 align:start position:0%
+match any character
+backslash<00:01:16.159><c> smallest</c><00:01:17.040><c> matches</c><00:01:17.439><c> the</c><00:01:17.520><c> white</c>
+
+00:01:17.749 --> 00:01:17.759 align:start position:0%
+backslash smallest matches the white
+ 
+
+00:01:17.759 --> 00:01:19.350 align:start position:0%
+backslash smallest matches the white
+space
+
+00:01:19.350 --> 00:01:19.360 align:start position:0%
+space
+ 
+
+00:01:19.360 --> 00:01:21.190 align:start position:0%
+space
+backslash<00:01:20.000><c> capital</c><00:01:20.479><c> s</c><00:01:20.640><c> matches</c><00:01:21.040><c> any</c>
+
+00:01:21.190 --> 00:01:21.200 align:start position:0%
+backslash capital s matches any
+ 
+
+00:01:21.200 --> 00:01:23.190 align:start position:0%
+backslash capital s matches any
+non-white<00:01:21.840><c> space</c><00:01:22.159><c> character</c>
+
+00:01:23.190 --> 00:01:23.200 align:start position:0%
+non-white space character
+ 
+
+00:01:23.200 --> 00:01:25.350 align:start position:0%
+non-white space character
+so<00:01:23.360><c> star</c><00:01:23.680><c> means</c><00:01:24.000><c> repeats</c><00:01:24.560><c> a</c><00:01:24.640><c> character</c><00:01:25.119><c> zero</c>
+
+00:01:25.350 --> 00:01:25.360 align:start position:0%
+so star means repeats a character zero
+ 
+
+00:01:25.360 --> 00:01:26.550 align:start position:0%
+so star means repeats a character zero
+or<00:01:25.439><c> more</c><00:01:25.680><c> times</c>
+
+00:01:26.550 --> 00:01:26.560 align:start position:0%
+or more times
+ 
+
+00:01:26.560 --> 00:01:28.149 align:start position:0%
+or more times
+and<00:01:26.960><c> star</c>
+
+00:01:28.149 --> 00:01:28.159 align:start position:0%
+and star
+ 
+
+00:01:28.159 --> 00:01:30.069 align:start position:0%
+and star
+question<00:01:28.479><c> mark</c><00:01:28.720><c> means</c><00:01:29.040><c> that</c><00:01:29.360><c> in</c>
+
+00:01:30.069 --> 00:01:30.079 align:start position:0%
+question mark means that in
+ 
+
+00:01:30.079 --> 00:01:32.149 align:start position:0%
+question mark means that in
+in<00:01:30.240><c> a</c><00:01:30.320><c> non</c><00:01:30.560><c> greedy</c><00:01:30.880><c> way</c><00:01:31.360><c> the</c><00:01:31.520><c> matching</c><00:01:31.840><c> will</c><00:01:32.000><c> be</c>
+
+00:01:32.149 --> 00:01:32.159 align:start position:0%
+in a non greedy way the matching will be
+ 
+
+00:01:32.159 --> 00:01:34.630 align:start position:0%
+in a non greedy way the matching will be
+done<00:01:32.479><c> zero</c><00:01:32.799><c> or</c><00:01:32.880><c> more</c><00:01:33.119><c> times</c><00:01:33.840><c> similarly</c><00:01:34.400><c> for</c>
+
+00:01:34.630 --> 00:01:34.640 align:start position:0%
+done zero or more times similarly for
+ 
+
+00:01:34.640 --> 00:01:36.630 align:start position:0%
+done zero or more times similarly for
+plus<00:01:34.960><c> sign</c><00:01:35.360><c> repeats</c><00:01:35.759><c> the</c><00:01:35.840><c> character</c><00:01:36.159><c> one</c><00:01:36.479><c> more</c>
+
+00:01:36.630 --> 00:01:36.640 align:start position:0%
+plus sign repeats the character one more
+ 
+
+00:01:36.640 --> 00:01:38.950 align:start position:0%
+plus sign repeats the character one more
+time<00:01:36.880><c> at</c><00:01:37.040><c> least</c><00:01:37.600><c> the</c><00:01:37.759><c> character</c><00:01:38.159><c> should</c><00:01:38.400><c> be</c>
+
+00:01:38.950 --> 00:01:38.960 align:start position:0%
+time at least the character should be
+ 
+
+00:01:38.960 --> 00:01:41.510 align:start position:0%
+time at least the character should be
+occurring<00:01:39.360><c> once</c><00:01:40.159><c> and</c><00:01:40.400><c> star</c>
+
+00:01:41.510 --> 00:01:41.520 align:start position:0%
+occurring once and star
+ 
+
+00:01:41.520 --> 00:01:43.830 align:start position:0%
+occurring once and star
+and<00:01:41.680><c> plus</c><00:01:41.920><c> question</c><00:01:42.240><c> mark</c><00:01:42.479><c> means</c><00:01:43.280><c> that</c><00:01:43.680><c> it</c>
+
+00:01:43.830 --> 00:01:43.840 align:start position:0%
+and plus question mark means that it
+ 
+
+00:01:43.840 --> 00:01:45.510 align:start position:0%
+and plus question mark means that it
+should<00:01:44.000><c> be</c><00:01:44.240><c> done</c><00:01:44.479><c> in</c><00:01:44.560><c> the</c><00:01:44.640><c> non</c><00:01:44.880><c> greedy</c><00:01:45.200><c> way</c><00:01:45.360><c> and</c>
+
+00:01:45.510 --> 00:01:45.520 align:start position:0%
+should be done in the non greedy way and
+ 
+
+00:01:45.520 --> 00:01:47.109 align:start position:0%
+should be done in the non greedy way and
+we<00:01:45.600><c> will</c><00:01:45.840><c> see</c><00:01:46.000><c> the</c><00:01:46.079><c> examples</c><00:01:46.640><c> of</c><00:01:46.799><c> each</c><00:01:47.040><c> of</c>
+
+00:01:47.109 --> 00:01:47.119 align:start position:0%
+we will see the examples of each of
+ 
+
+00:01:47.119 --> 00:01:48.149 align:start position:0%
+we will see the examples of each of
+these
+
+00:01:48.149 --> 00:01:48.159 align:start position:0%
+these
+ 
+
+00:01:48.159 --> 00:01:50.389 align:start position:0%
+these
+so<00:01:48.399><c> a</c><00:01:48.560><c> e</c><00:01:48.720><c> i</c><00:01:48.880><c> o</c><00:01:48.960><c> u</c><00:01:49.200><c> in</c><00:01:49.280><c> the</c><00:01:49.520><c> list</c><00:01:49.759><c> means</c><00:01:50.000><c> that</c><00:01:50.240><c> it</c>
+
+00:01:50.389 --> 00:01:50.399 align:start position:0%
+so a e i o u in the list means that it
+ 
+
+00:01:50.399 --> 00:01:51.749 align:start position:0%
+so a e i o u in the list means that it
+has<00:01:50.479><c> to</c><00:01:50.640><c> match</c><00:01:50.880><c> a</c><00:01:50.960><c> single</c><00:01:51.200><c> character</c><00:01:51.600><c> in</c><00:01:51.680><c> the</c>
+
+00:01:51.749 --> 00:01:51.759 align:start position:0%
+has to match a single character in the
+ 
+
+00:01:51.759 --> 00:01:55.590 align:start position:0%
+has to match a single character in the
+listed<00:01:52.159><c> set</c><00:01:52.880><c> similarly</c><00:01:53.520><c> using</c><00:01:53.840><c> this</c><00:01:54.079><c> sign</c>
+
+00:01:55.590 --> 00:01:55.600 align:start position:0%
+listed set similarly using this sign
+ 
+
+00:01:55.600 --> 00:01:58.069 align:start position:0%
+listed set similarly using this sign
+with<00:01:55.759><c> the</c><00:01:55.920><c> x</c><00:01:56.079><c> y</c><00:01:56.320><c> z</c><00:01:56.880><c> means</c><00:01:57.200><c> that</c><00:01:57.680><c> it</c><00:01:57.840><c> has</c><00:01:58.000><c> to</c>
+
+00:01:58.069 --> 00:01:58.079 align:start position:0%
+with the x y z means that it has to
+ 
+
+00:01:58.079 --> 00:01:59.990 align:start position:0%
+with the x y z means that it has to
+match<00:01:58.320><c> a</c><00:01:58.399><c> single</c><00:01:58.719><c> character</c><00:01:59.119><c> not</c><00:01:59.360><c> in</c><00:01:59.439><c> the</c><00:01:59.680><c> list</c>
+
+00:01:59.990 --> 00:02:00.000 align:start position:0%
+match a single character not in the list
+ 
+
+00:02:00.000 --> 00:02:02.630 align:start position:0%
+match a single character not in the list
+so<00:02:00.240><c> it</c><00:02:00.399><c> is</c><00:02:00.560><c> an</c><00:02:00.719><c> odd</c><00:02:00.799><c> character</c>
+
+00:02:02.630 --> 00:02:02.640 align:start position:0%
+so it is an odd character
+ 
+
+00:02:02.640 --> 00:02:05.350 align:start position:0%
+so it is an odd character
+so<00:02:02.799><c> we</c><00:02:02.960><c> can</c><00:02:03.200><c> also</c><00:02:03.439><c> use</c><00:02:03.759><c> a</c><00:02:03.920><c> to</c><00:02:04.079><c> z</c><00:02:04.320><c> 0</c><00:02:04.560><c> to</c><00:02:04.719><c> 9</c><00:02:05.040><c> this</c>
+
+00:02:05.350 --> 00:02:05.360 align:start position:0%
+so we can also use a to z 0 to 9 this
+ 
+
+00:02:05.360 --> 00:02:07.910 align:start position:0%
+so we can also use a to z 0 to 9 this
+the<00:02:05.520><c> series</c><00:02:06.000><c> the</c><00:02:06.159><c> range</c><00:02:06.560><c> of</c><00:02:06.880><c> characters</c><00:02:07.759><c> so</c>
+
+00:02:07.910 --> 00:02:07.920 align:start position:0%
+the series the range of characters so
+ 
+
+00:02:07.920 --> 00:02:09.430 align:start position:0%
+the series the range of characters so
+the<00:02:08.080><c> set</c><00:02:08.319><c> of</c><00:02:08.399><c> characters</c><00:02:08.800><c> can</c><00:02:08.959><c> include</c><00:02:09.360><c> a</c>
+
+00:02:09.430 --> 00:02:09.440 align:start position:0%
+the set of characters can include a
+ 
+
+00:02:09.440 --> 00:02:10.790 align:start position:0%
+the set of characters can include a
+range
+
+00:02:10.790 --> 00:02:10.800 align:start position:0%
+range
+ 
+
+00:02:10.800 --> 00:02:13.190 align:start position:0%
+range
+this<00:02:11.039><c> round</c><00:02:11.280><c> bracket</c><00:02:11.680><c> starting</c><00:02:12.160><c> means</c><00:02:12.480><c> that</c>
+
+00:02:13.190 --> 00:02:13.200 align:start position:0%
+this round bracket starting means that
+ 
+
+00:02:13.200 --> 00:02:15.670 align:start position:0%
+this round bracket starting means that
+indicates<00:02:13.840><c> that</c><00:02:14.080><c> the</c><00:02:14.400><c> string</c><00:02:14.720><c> extraction</c><00:02:15.520><c> to</c>
+
+00:02:15.670 --> 00:02:15.680 align:start position:0%
+indicates that the string extraction to
+ 
+
+00:02:15.680 --> 00:02:18.390 align:start position:0%
+indicates that the string extraction to
+be<00:02:15.840><c> start</c><00:02:16.239><c> from</c><00:02:16.480><c> there</c><00:02:16.800><c> and</c><00:02:17.040><c> it</c><00:02:17.200><c> has</c><00:02:17.360><c> to</c><00:02:17.599><c> end</c>
+
+00:02:18.390 --> 00:02:18.400 align:start position:0%
+be start from there and it has to end
+ 
+
+00:02:18.400 --> 00:02:19.589 align:start position:0%
+be start from there and it has to end
+using<00:02:18.800><c> the</c>
+
+00:02:19.589 --> 00:02:19.599 align:start position:0%
+using the
+ 
+
+00:02:19.599 --> 00:02:21.670 align:start position:0%
+using the
+close<00:02:20.160><c> round</c><00:02:20.400><c> bracket</c>
+
+00:02:21.670 --> 00:02:21.680 align:start position:0%
+close round bracket
+ 
+
+00:02:21.680 --> 00:02:23.670 align:start position:0%
+close round bracket
+so<00:02:21.840><c> to</c><00:02:22.000><c> use</c><00:02:22.400><c> regular</c><00:02:22.800><c> expression</c><00:02:23.120><c> in</c><00:02:23.200><c> python</c>
+
+00:02:23.670 --> 00:02:23.680 align:start position:0%
+so to use regular expression in python
+ 
+
+00:02:23.680 --> 00:02:26.790 align:start position:0%
+so to use regular expression in python
+you<00:02:23.840><c> have</c><00:02:24.080><c> to</c><00:02:24.239><c> use</c><00:02:24.640><c> this</c><00:02:25.360><c> import</c><00:02:25.920><c> re</c>
+
+00:02:26.790 --> 00:02:26.800 align:start position:0%
+you have to use this import re
+ 
+
+00:02:26.800 --> 00:02:28.390 align:start position:0%
+you have to use this import re
+preprocessing<00:02:27.520><c> line</c>
+
+00:02:28.390 --> 00:02:28.400 align:start position:0%
+preprocessing line
+ 
+
+00:02:28.400 --> 00:02:30.390 align:start position:0%
+preprocessing line
+so<00:02:28.560><c> you</c><00:02:28.720><c> have</c><00:02:28.959><c> to</c>
+
+00:02:30.390 --> 00:02:30.400 align:start position:0%
+so you have to
+ 
+
+00:02:30.400 --> 00:02:31.910 align:start position:0%
+so you have to
+so<00:02:30.560><c> you</c><00:02:30.720><c> have</c><00:02:30.959><c> to</c><00:02:31.120><c> import</c><00:02:31.440><c> the</c><00:02:31.599><c> regular</c>
+
+00:02:31.910 --> 00:02:31.920 align:start position:0%
+so you have to import the regular
+ 
+
+00:02:31.920 --> 00:02:33.670 align:start position:0%
+so you have to import the regular
+expressions<00:02:32.480><c> library</c>
+
+00:02:33.670 --> 00:02:33.680 align:start position:0%
+expressions library
+ 
+
+00:02:33.680 --> 00:02:36.470 align:start position:0%
+expressions library
+and<00:02:34.080><c> this</c><00:02:34.560><c> re.search</c><00:02:35.440><c> can</c><00:02:35.599><c> be</c><00:02:35.760><c> used</c><00:02:36.000><c> to</c><00:02:36.080><c> see</c><00:02:36.319><c> if</c>
+
+00:02:36.470 --> 00:02:36.480 align:start position:0%
+and this re.search can be used to see if
+ 
+
+00:02:36.480 --> 00:02:38.630 align:start position:0%
+and this re.search can be used to see if
+the<00:02:36.560><c> string</c><00:02:36.800><c> matches</c><00:02:37.200><c> a</c><00:02:37.440><c> regular</c><00:02:37.840><c> expression</c>
+
+00:02:38.630 --> 00:02:38.640 align:start position:0%
+the string matches a regular expression
+ 
+
+00:02:38.640 --> 00:02:40.390 align:start position:0%
+the string matches a regular expression
+let's<00:02:38.879><c> see</c><00:02:39.040><c> some</c><00:02:39.280><c> examples</c>
+
+00:02:40.390 --> 00:02:40.400 align:start position:0%
+let's see some examples
+ 
+
+00:02:40.400 --> 00:02:41.910 align:start position:0%
+let's see some examples
+so<00:02:40.560><c> i</c><00:02:40.640><c> have</c><00:02:40.720><c> written</c><00:02:41.040><c> a</c><00:02:41.120><c> few</c><00:02:41.360><c> lines</c><00:02:41.599><c> in</c><00:02:41.760><c> this</c>
+
+00:02:41.910 --> 00:02:41.920 align:start position:0%
+so i have written a few lines in this
+ 
+
+00:02:41.920 --> 00:02:44.229 align:start position:0%
+so i have written a few lines in this
+sample.txt<00:02:42.800><c> file</c><00:02:43.280><c> and</c><00:02:43.440><c> i</c><00:02:43.599><c> have</c><00:02:43.760><c> already</c>
+
+00:02:44.229 --> 00:02:44.239 align:start position:0%
+sample.txt file and i have already
+ 
+
+00:02:44.239 --> 00:02:47.509 align:start position:0%
+sample.txt file and i have already
+imported<00:02:44.720><c> it</c><00:02:44.879><c> into</c><00:02:45.200><c> this</c><00:02:45.760><c> file</c><00:02:46.160><c> section</c>
+
+00:02:47.509 --> 00:02:47.519 align:start position:0%
+imported it into this file section
+ 
+
+00:02:47.519 --> 00:02:49.589 align:start position:0%
+imported it into this file section
+it<00:02:47.680><c> will</c><00:02:47.840><c> be</c><00:02:47.920><c> provided</c>
+
+00:02:49.589 --> 00:02:49.599 align:start position:0%
+it will be provided
+ 
+
+00:02:49.599 --> 00:02:52.229 align:start position:0%
+it will be provided
+so<00:02:49.840><c> it</c><00:02:50.000><c> is</c><00:02:50.080><c> provided</c><00:02:50.640><c> in</c><00:02:50.720><c> the</c>
+
+00:02:52.229 --> 00:02:52.239 align:start position:0%
+so it is provided in the
+ 
+
+00:02:52.239 --> 00:02:53.589 align:start position:0%
+so it is provided in the
+github<00:02:52.640><c> page</c>
+
+00:02:53.589 --> 00:02:53.599 align:start position:0%
+github page
+ 
+
+00:02:53.599 --> 00:02:55.990 align:start position:0%
+github page
+where<00:02:53.760><c> this</c><00:02:54.000><c> code</c><00:02:54.319><c> is</c>
+
+00:02:55.990 --> 00:02:56.000 align:start position:0%
+where this code is
+ 
+
+00:02:56.000 --> 00:02:58.630 align:start position:0%
+where this code is
+even<00:02:56.319><c> you</c><00:02:56.480><c> can</c><00:02:56.720><c> write</c><00:02:56.959><c> your</c><00:02:57.120><c> own</c><00:02:57.280><c> text</c><00:02:57.599><c> file</c>
+
+00:02:58.630 --> 00:02:58.640 align:start position:0%
+even you can write your own text file
+ 
+
+00:02:58.640 --> 00:02:59.910 align:start position:0%
+even you can write your own text file
+so
+
+00:02:59.910 --> 00:02:59.920 align:start position:0%
+so
+ 
+
+00:02:59.920 --> 00:03:03.190 align:start position:0%
+so
+let's<00:03:00.159><c> say</c><00:03:00.400><c> that</c><00:03:01.040><c> with</c><00:03:01.200><c> this</c><00:03:01.519><c> open</c><00:03:01.840><c> file</c><00:03:02.319><c> as</c><00:03:02.560><c> f</c>
+
+00:03:03.190 --> 00:03:03.200 align:start position:0%
+let's say that with this open file as f
+ 
+
+00:03:03.200 --> 00:03:06.149 align:start position:0%
+let's say that with this open file as f
+as<00:03:03.440><c> the</c><00:03:03.599><c> file</c>
+
+00:03:06.149 --> 00:03:06.159 align:start position:0%
+ 
+ 
+
+00:03:06.159 --> 00:03:07.910 align:start position:0%
+ 
+i<00:03:06.239><c> have</c><00:03:06.400><c> to</c><00:03:06.560><c> read</c><00:03:06.879><c> all</c><00:03:07.040><c> the</c><00:03:07.120><c> lines</c><00:03:07.519><c> and</c><00:03:07.680><c> i</c><00:03:07.760><c> have</c>
+
+00:03:07.910 --> 00:03:07.920 align:start position:0%
+i have to read all the lines and i have
+ 
+
+00:03:07.920 --> 00:03:09.190 align:start position:0%
+i have to read all the lines and i have
+to<00:03:08.080><c> print</c><00:03:08.400><c> them</c>
+
+00:03:09.190 --> 00:03:09.200 align:start position:0%
+to print them
+ 
+
+00:03:09.200 --> 00:03:12.229 align:start position:0%
+to print them
+so<00:03:09.360><c> these</c><00:03:09.599><c> are</c><00:03:09.760><c> the</c><00:03:09.920><c> lines</c><00:03:10.400><c> which</c><00:03:10.640><c> are</c><00:03:10.800><c> printed</c>
+
+00:03:12.229 --> 00:03:12.239 align:start position:0%
+so these are the lines which are printed
+ 
+
+00:03:12.239 --> 00:03:13.509 align:start position:0%
+so these are the lines which are printed
+these<00:03:12.560><c> are</c><00:03:12.640><c> different</c><00:03:12.959><c> lines</c><00:03:13.200><c> which</c><00:03:13.360><c> are</c>
+
+00:03:13.509 --> 00:03:13.519 align:start position:0%
+these are different lines which are
+ 
+
+00:03:13.519 --> 00:03:15.430 align:start position:0%
+these are different lines which are
+printed<00:03:14.400><c> in</c><00:03:14.480><c> which</c><00:03:14.720><c> there</c><00:03:14.959><c> are</c><00:03:15.040><c> total</c><00:03:15.360><c> of</c>
+
+00:03:15.430 --> 00:03:15.440 align:start position:0%
+printed in which there are total of
+ 
+
+00:03:15.440 --> 00:03:17.190 align:start position:0%
+printed in which there are total of
+seven<00:03:15.760><c> lines</c><00:03:16.159><c> and</c>
+
+00:03:17.190 --> 00:03:17.200 align:start position:0%
+seven lines and
+ 
+
+00:03:17.200 --> 00:03:18.790 align:start position:0%
+seven lines and
+so<00:03:17.360><c> we</c><00:03:17.519><c> will</c><00:03:17.680><c> now</c><00:03:18.000><c> do</c><00:03:18.159><c> some</c><00:03:18.319><c> searching</c><00:03:18.720><c> on</c>
+
+00:03:18.790 --> 00:03:18.800 align:start position:0%
+so we will now do some searching on
+ 
+
+00:03:18.800 --> 00:03:20.149 align:start position:0%
+so we will now do some searching on
+these<00:03:19.040><c> lines</c>
+
+00:03:20.149 --> 00:03:20.159 align:start position:0%
+these lines
+ 
+
+00:03:20.159 --> 00:03:22.550 align:start position:0%
+these lines
+so<00:03:20.400><c> if</c><00:03:20.480><c> you</c><00:03:20.640><c> use</c><00:03:20.879><c> this</c><00:03:21.200><c> for</c><00:03:21.440><c> loop</c>
+
+00:03:22.550 --> 00:03:22.560 align:start position:0%
+so if you use this for loop
+ 
+
+00:03:22.560 --> 00:03:25.589 align:start position:0%
+so if you use this for loop
+for<00:03:22.879><c> line</c><00:03:23.200><c> in</c><00:03:23.280><c> this</c><00:03:23.760><c> hand</c><00:03:24.239><c> hand</c><00:03:24.560><c> is</c><00:03:24.959><c> having</c><00:03:25.360><c> all</c>
+
+00:03:25.589 --> 00:03:25.599 align:start position:0%
+for line in this hand hand is having all
+ 
+
+00:03:25.599 --> 00:03:26.949 align:start position:0%
+for line in this hand hand is having all
+the
+
+00:03:26.949 --> 00:03:26.959 align:start position:0%
+the
+ 
+
+00:03:26.959 --> 00:03:28.710 align:start position:0%
+the
+statements<00:03:27.519><c> here</c>
+
+00:03:28.710 --> 00:03:28.720 align:start position:0%
+statements here
+ 
+
+00:03:28.720 --> 00:03:30.630 align:start position:0%
+statements here
+you<00:03:28.959><c> have</c><00:03:29.200><c> to</c><00:03:29.519><c> do</c><00:03:29.680><c> the</c><00:03:29.840><c> right</c><00:03:30.080><c> strip</c><00:03:30.480><c> right</c>
+
+00:03:30.630 --> 00:03:30.640 align:start position:0%
+you have to do the right strip right
+ 
+
+00:03:30.640 --> 00:03:33.430 align:start position:0%
+you have to do the right strip right
+strip<00:03:30.959><c> means</c><00:03:31.280><c> you</c><00:03:31.440><c> have</c><00:03:31.599><c> to</c><00:03:31.760><c> remove</c><00:03:32.239><c> all</c><00:03:32.480><c> the</c>
+
+00:03:33.430 --> 00:03:33.440 align:start position:0%
+strip means you have to remove all the
+ 
+
+00:03:33.440 --> 00:03:35.270 align:start position:0%
+strip means you have to remove all the
+spaces<00:03:33.920><c> on</c><00:03:34.080><c> the</c><00:03:34.239><c> right</c>
+
+00:03:35.270 --> 00:03:35.280 align:start position:0%
+spaces on the right
+ 
+
+00:03:35.280 --> 00:03:37.750 align:start position:0%
+spaces on the right
+and<00:03:35.440><c> let's</c><00:03:35.840><c> find</c><00:03:36.400><c> all</c><00:03:36.640><c> the</c><00:03:36.799><c> lines</c><00:03:37.280><c> starting</c>
+
+00:03:37.750 --> 00:03:37.760 align:start position:0%
+and let's find all the lines starting
+ 
+
+00:03:37.760 --> 00:03:38.869 align:start position:0%
+and let's find all the lines starting
+from
+
+00:03:38.869 --> 00:03:38.879 align:start position:0%
+from
+ 
+
+00:03:38.879 --> 00:03:40.550 align:start position:0%
+from
+the<00:03:39.040><c> word</c><00:03:39.360><c> from</c>
+
+00:03:40.550 --> 00:03:40.560 align:start position:0%
+the word from
+ 
+
+00:03:40.560 --> 00:03:43.430 align:start position:0%
+the word from
+so<00:03:40.799><c> if</c><00:03:40.879><c> the</c><00:03:41.040><c> line</c><00:03:41.280><c> dot</c><00:03:41.599><c> starts</c><00:03:42.000><c> with</c><00:03:42.560><c> from</c>
+
+00:03:43.430 --> 00:03:43.440 align:start position:0%
+so if the line dot starts with from
+ 
+
+00:03:43.440 --> 00:03:45.430 align:start position:0%
+so if the line dot starts with from
+is<00:03:43.760><c> used</c><00:03:44.159><c> it</c><00:03:44.239><c> means</c><00:03:44.560><c> that</c><00:03:44.720><c> you</c><00:03:44.879><c> have</c><00:03:45.040><c> to</c><00:03:45.200><c> print</c>
+
+00:03:45.430 --> 00:03:45.440 align:start position:0%
+is used it means that you have to print
+ 
+
+00:03:45.440 --> 00:03:46.789 align:start position:0%
+is used it means that you have to print
+all<00:03:45.599><c> the</c><00:03:45.680><c> lines</c><00:03:45.920><c> which</c><00:03:46.159><c> are</c><00:03:46.239><c> starting</c><00:03:46.560><c> from</c>
+
+00:03:46.789 --> 00:03:46.799 align:start position:0%
+all the lines which are starting from
+ 
+
+00:03:46.799 --> 00:03:48.309 align:start position:0%
+all the lines which are starting from
+from
+
+00:03:48.309 --> 00:03:48.319 align:start position:0%
+from
+ 
+
+00:03:48.319 --> 00:03:49.830 align:start position:0%
+from
+so<00:03:48.560><c> these</c><00:03:48.799><c> are</c><00:03:48.879><c> the</c><00:03:48.959><c> two</c><00:03:49.200><c> statements</c><00:03:49.599><c> which</c>
+
+00:03:49.830 --> 00:03:49.840 align:start position:0%
+so these are the two statements which
+ 
+
+00:03:49.840 --> 00:03:51.990 align:start position:0%
+so these are the two statements which
+are<00:03:49.920><c> starting</c><00:03:50.239><c> from</c><00:03:50.480><c> from</c><00:03:50.879><c> and</c>
+
+00:03:51.990 --> 00:03:52.000 align:start position:0%
+are starting from from and
+ 
+
+00:03:52.000 --> 00:03:54.470 align:start position:0%
+are starting from from and
+when<00:03:52.400><c> i</c><00:03:52.640><c> print</c><00:03:52.879><c> this</c><00:03:53.120><c> line</c><00:03:53.439><c> i</c><00:03:53.519><c> will</c><00:03:53.680><c> get</c><00:03:54.000><c> two</c>
+
+00:03:54.470 --> 00:03:54.480 align:start position:0%
+when i print this line i will get two
+ 
+
+00:03:54.480 --> 00:03:56.710 align:start position:0%
+when i print this line i will get two
+statements<00:03:55.120><c> as</c><00:03:55.280><c> the</c><00:03:55.439><c> output</c>
+
+00:03:56.710 --> 00:03:56.720 align:start position:0%
+statements as the output
+ 
+
+00:03:56.720 --> 00:03:58.630 align:start position:0%
+statements as the output
+same<00:03:56.959><c> thing</c><00:03:57.200><c> can</c><00:03:57.439><c> be</c><00:03:57.599><c> done</c><00:03:57.840><c> using</c><00:03:58.159><c> a</c><00:03:58.239><c> regular</c>
+
+00:03:58.630 --> 00:03:58.640 align:start position:0%
+same thing can be done using a regular
+ 
+
+00:03:58.640 --> 00:03:59.670 align:start position:0%
+same thing can be done using a regular
+expression
+
+00:03:59.670 --> 00:03:59.680 align:start position:0%
+expression
+ 
+
+00:03:59.680 --> 00:04:01.670 align:start position:0%
+expression
+so<00:04:00.000><c> if</c><00:04:00.239><c> i</c><00:04:00.400><c> use</c><00:04:00.640><c> this</c>
+
+00:04:01.670 --> 00:04:01.680 align:start position:0%
+so if i use this
+ 
+
+00:04:01.680 --> 00:04:04.630 align:start position:0%
+so if i use this
+re.search
+
+00:04:04.630 --> 00:04:04.640 align:start position:0%
+re.search
+ 
+
+00:04:04.640 --> 00:04:06.229 align:start position:0%
+re.search
+comma<00:04:04.959><c> line</c>
+
+00:04:06.229 --> 00:04:06.239 align:start position:0%
+comma line
+ 
+
+00:04:06.239 --> 00:04:08.070 align:start position:0%
+comma line
+and<00:04:06.400><c> within</c><00:04:06.799><c> the</c>
+
+00:04:08.070 --> 00:04:08.080 align:start position:0%
+and within the
+ 
+
+00:04:08.080 --> 00:04:09.830 align:start position:0%
+and within the
+course<00:04:08.480><c> i</c><00:04:08.560><c> am</c><00:04:08.720><c> writing</c>
+
+00:04:09.830 --> 00:04:09.840 align:start position:0%
+course i am writing
+ 
+
+00:04:09.840 --> 00:04:13.110 align:start position:0%
+course i am writing
+this<00:04:10.560><c> character</c><00:04:11.200><c> and</c><00:04:11.519><c> from</c><00:04:12.159><c> it</c><00:04:12.400><c> means</c><00:04:12.799><c> i</c><00:04:12.959><c> have</c>
+
+00:04:13.110 --> 00:04:13.120 align:start position:0%
+this character and from it means i have
+ 
+
+00:04:13.120 --> 00:04:15.110 align:start position:0%
+this character and from it means i have
+to<00:04:13.439><c> find</c><00:04:13.840><c> all</c><00:04:14.000><c> the</c><00:04:14.159><c> sentences</c><00:04:14.720><c> which</c><00:04:14.959><c> are</c>
+
+00:04:15.110 --> 00:04:15.120 align:start position:0%
+to find all the sentences which are
+ 
+
+00:04:15.120 --> 00:04:16.710 align:start position:0%
+to find all the sentences which are
+starting<00:04:15.519><c> from</c><00:04:15.760><c> from</c>
+
+00:04:16.710 --> 00:04:16.720 align:start position:0%
+starting from from
+ 
+
+00:04:16.720 --> 00:04:18.870 align:start position:0%
+starting from from
+and<00:04:16.959><c> i</c><00:04:17.040><c> am</c><00:04:17.199><c> printing</c><00:04:17.600><c> them</c>
+
+00:04:18.870 --> 00:04:18.880 align:start position:0%
+and i am printing them
+ 
+
+00:04:18.880 --> 00:04:21.430 align:start position:0%
+and i am printing them
+so<00:04:19.120><c> instead</c><00:04:19.519><c> of</c><00:04:19.680><c> using</c><00:04:20.000><c> starts</c><00:04:20.479><c> with</c><00:04:21.199><c> i</c><00:04:21.280><c> am</c>
+
+00:04:21.430 --> 00:04:21.440 align:start position:0%
+so instead of using starts with i am
+ 
+
+00:04:21.440 --> 00:04:22.469 align:start position:0%
+so instead of using starts with i am
+using
+
+00:04:22.469 --> 00:04:22.479 align:start position:0%
+using
+ 
+
+00:04:22.479 --> 00:04:25.270 align:start position:0%
+using
+this<00:04:23.040><c> regular</c><00:04:23.440><c> expression</c><00:04:24.400><c> technique</c><00:04:25.040><c> this</c>
+
+00:04:25.270 --> 00:04:25.280 align:start position:0%
+this regular expression technique this
+ 
+
+00:04:25.280 --> 00:04:26.310 align:start position:0%
+this regular expression technique this
+time
+
+00:04:26.310 --> 00:04:26.320 align:start position:0%
+time
+ 
+
+00:04:26.320 --> 00:04:28.469 align:start position:0%
+time
+let's<00:04:26.560><c> move</c><00:04:26.800><c> ahead</c><00:04:27.040><c> now</c>
+
+00:04:28.469 --> 00:04:28.479 align:start position:0%
+let's move ahead now
+ 
+
+00:04:28.479 --> 00:04:30.230 align:start position:0%
+let's move ahead now
+so<00:04:28.720><c> there</c><00:04:28.880><c> are</c><00:04:29.040><c> wildcard</c><00:04:29.520><c> characters</c><00:04:30.000><c> also</c>
+
+00:04:30.230 --> 00:04:30.240 align:start position:0%
+so there are wildcard characters also
+ 
+
+00:04:30.240 --> 00:04:31.909 align:start position:0%
+so there are wildcard characters also
+the<00:04:30.400><c> dot</c><00:04:30.639><c> character</c><00:04:30.960><c> matches</c><00:04:31.280><c> any</c><00:04:31.520><c> character</c>
+
+00:04:31.909 --> 00:04:31.919 align:start position:0%
+the dot character matches any character
+ 
+
+00:04:31.919 --> 00:04:34.390 align:start position:0%
+the dot character matches any character
+it<00:04:32.080><c> means</c><00:04:32.320><c> that</c><00:04:32.960><c> whenever</c><00:04:33.440><c> dot</c><00:04:33.680><c> is</c><00:04:33.840><c> there</c><00:04:34.080><c> it</c>
+
+00:04:34.390 --> 00:04:34.400 align:start position:0%
+it means that whenever dot is there it
+ 
+
+00:04:34.400 --> 00:04:36.870 align:start position:0%
+it means that whenever dot is there it
+it<00:04:34.639><c> can</c><00:04:34.880><c> pick</c><00:04:35.120><c> any</c><00:04:35.360><c> character</c><00:04:36.240><c> if</c><00:04:36.400><c> you</c><00:04:36.560><c> add</c><00:04:36.720><c> the</c>
+
+00:04:36.870 --> 00:04:36.880 align:start position:0%
+it can pick any character if you add the
+ 
+
+00:04:36.880 --> 00:04:39.030 align:start position:0%
+it can pick any character if you add the
+asterisk<00:04:37.280><c> vector</c><00:04:37.600><c> with</c><00:04:37.840><c> it</c><00:04:38.400><c> it</c><00:04:38.560><c> means</c><00:04:38.880><c> any</c>
+
+00:04:39.030 --> 00:04:39.040 align:start position:0%
+asterisk vector with it it means any
+ 
+
+00:04:39.040 --> 00:04:41.510 align:start position:0%
+asterisk vector with it it means any
+number<00:04:39.280><c> of</c><00:04:39.440><c> times</c><00:04:40.080><c> so</c><00:04:40.240><c> let's</c><00:04:40.479><c> say</c>
+
+00:04:41.510 --> 00:04:41.520 align:start position:0%
+number of times so let's say
+ 
+
+00:04:41.520 --> 00:04:43.749 align:start position:0%
+number of times so let's say
+that<00:04:41.840><c> i</c><00:04:42.000><c> am</c><00:04:42.160><c> writing</c><00:04:42.479><c> this</c><00:04:42.800><c> for</c><00:04:43.040><c> line</c><00:04:43.360><c> in</c><00:04:43.440><c> hand</c>
+
+00:04:43.749 --> 00:04:43.759 align:start position:0%
+that i am writing this for line in hand
+ 
+
+00:04:43.759 --> 00:04:45.189 align:start position:0%
+that i am writing this for line in hand
+within<00:04:44.080><c> the</c><00:04:44.240><c> text</c>
+
+00:04:45.189 --> 00:04:45.199 align:start position:0%
+within the text
+ 
+
+00:04:45.199 --> 00:04:47.830 align:start position:0%
+within the text
+so<00:04:45.440><c> if</c><00:04:45.600><c> i</c><00:04:45.680><c> use</c><00:04:45.919><c> this</c><00:04:46.240><c> re.search</c><00:04:47.120><c> now</c><00:04:47.440><c> on</c><00:04:47.600><c> the</c>
+
+00:04:47.830 --> 00:04:47.840 align:start position:0%
+so if i use this re.search now on the
+ 
+
+00:04:47.840 --> 00:04:50.150 align:start position:0%
+so if i use this re.search now on the
+lines<00:04:48.720><c> within</c><00:04:49.040><c> the</c><00:04:49.199><c> hand</c>
+
+00:04:50.150 --> 00:04:50.160 align:start position:0%
+lines within the hand
+ 
+
+00:04:50.160 --> 00:04:53.189 align:start position:0%
+lines within the hand
+all<00:04:50.400><c> the</c><00:04:50.560><c> statements</c><00:04:51.440><c> having</c><00:04:52.000><c> a</c><00:04:52.240><c> dot</c><00:04:52.800><c> and</c><00:04:53.040><c> a</c>
+
+00:04:53.189 --> 00:04:53.199 align:start position:0%
+all the statements having a dot and a
+ 
+
+00:04:53.199 --> 00:04:55.510 align:start position:0%
+all the statements having a dot and a
+column<00:04:53.759><c> will</c><00:04:53.919><c> be</c><00:04:54.080><c> picked</c><00:04:54.720><c> and</c><00:04:54.880><c> if</c><00:04:55.040><c> i</c><00:04:55.199><c> print</c>
+
+00:04:55.510 --> 00:04:55.520 align:start position:0%
+column will be picked and if i print
+ 
+
+00:04:55.520 --> 00:04:57.590 align:start position:0%
+column will be picked and if i print
+this<00:04:56.080><c> out</c><00:04:56.320><c> of</c><00:04:56.400><c> those</c><00:04:56.560><c> seven</c><00:04:56.880><c> lines</c><00:04:57.199><c> three</c><00:04:57.520><c> are</c>
+
+00:04:57.590 --> 00:04:57.600 align:start position:0%
+this out of those seven lines three are
+ 
+
+00:04:57.600 --> 00:04:59.590 align:start position:0%
+this out of those seven lines three are
+being<00:04:57.840><c> printed</c><00:04:58.240><c> here</c>
+
+00:04:59.590 --> 00:04:59.600 align:start position:0%
+being printed here
+ 
+
+00:04:59.600 --> 00:05:00.790 align:start position:0%
+being printed here
+right
+
+00:05:00.790 --> 00:05:00.800 align:start position:0%
+right
+ 
+
+00:05:00.800 --> 00:05:03.909 align:start position:0%
+right
+now<00:05:00.960><c> let's</c><00:05:01.280><c> move</c><00:05:01.520><c> to</c><00:05:01.759><c> match</c><00:05:02.080><c> and</c><00:05:02.240><c> extract</c><00:05:02.639><c> data</c>
+
+00:05:03.909 --> 00:05:03.919 align:start position:0%
+now let's move to match and extract data
+ 
+
+00:05:03.919 --> 00:05:06.550 align:start position:0%
+now let's move to match and extract data
+re.search<00:05:04.800><c> function</c><00:05:05.440><c> returns</c><00:05:05.919><c> a</c><00:05:06.080><c> true</c><00:05:06.320><c> false</c>
+
+00:05:06.550 --> 00:05:06.560 align:start position:0%
+re.search function returns a true false
+ 
+
+00:05:06.560 --> 00:05:07.909 align:start position:0%
+re.search function returns a true false
+depending<00:05:06.960><c> on</c><00:05:07.039><c> whether</c><00:05:07.280><c> the</c><00:05:07.440><c> string</c><00:05:07.600><c> matches</c>
+
+00:05:07.909 --> 00:05:07.919 align:start position:0%
+depending on whether the string matches
+ 
+
+00:05:07.919 --> 00:05:09.110 align:start position:0%
+depending on whether the string matches
+the<00:05:08.000><c> regular</c><00:05:08.240><c> expression</c><00:05:08.720><c> and</c><00:05:08.800><c> if</c><00:05:08.960><c> we</c>
+
+00:05:09.110 --> 00:05:09.120 align:start position:0%
+the regular expression and if we
+ 
+
+00:05:09.120 --> 00:05:10.469 align:start position:0%
+the regular expression and if we
+actually<00:05:09.360><c> want</c><00:05:09.600><c> the</c><00:05:09.680><c> matching</c><00:05:10.000><c> strings</c><00:05:10.320><c> to</c><00:05:10.400><c> be</c>
+
+00:05:10.469 --> 00:05:10.479 align:start position:0%
+actually want the matching strings to be
+ 
+
+00:05:10.479 --> 00:05:12.710 align:start position:0%
+actually want the matching strings to be
+extracted<00:05:10.880><c> we</c><00:05:11.039><c> will</c><00:05:11.199><c> use</c><00:05:11.440><c> this</c><00:05:12.000><c> i</c><00:05:12.240><c> dot</c><00:05:12.479><c> find</c>
+
+00:05:12.710 --> 00:05:12.720 align:start position:0%
+extracted we will use this i dot find
+ 
+
+00:05:12.720 --> 00:05:14.790 align:start position:0%
+extracted we will use this i dot find
+all<00:05:12.880><c> function</c><00:05:13.680><c> so</c><00:05:13.919><c> let's</c><00:05:14.080><c> say</c><00:05:14.320><c> that</c><00:05:14.560><c> i</c><00:05:14.639><c> have</c>
+
+00:05:14.790 --> 00:05:14.800 align:start position:0%
+all function so let's say that i have
+ 
+
+00:05:14.800 --> 00:05:16.790 align:start position:0%
+all function so let's say that i have
+the<00:05:15.039><c> sentence</c><00:05:15.440><c> one</c><00:05:15.600><c> january</c><00:05:15.919><c> 2021</c><00:05:16.560><c> was</c><00:05:16.720><c> the</c>
+
+00:05:16.790 --> 00:05:16.800 align:start position:0%
+the sentence one january 2021 was the
+ 
+
+00:05:16.800 --> 00:05:18.390 align:start position:0%
+the sentence one january 2021 was the
+start<00:05:17.039><c> of</c><00:05:17.120><c> 2021</c>
+
+00:05:18.390 --> 00:05:18.400 align:start position:0%
+start of 2021
+ 
+
+00:05:18.400 --> 00:05:20.710 align:start position:0%
+start of 2021
+if<00:05:18.560><c> i</c><00:05:18.720><c> use</c><00:05:18.880><c> this</c><00:05:19.120><c> re.find</c><00:05:19.840><c> all</c><00:05:20.000><c> now</c><00:05:20.400><c> i</c><00:05:20.560><c> will</c>
+
+00:05:20.710 --> 00:05:20.720 align:start position:0%
+if i use this re.find all now i will
+ 
+
+00:05:20.720 --> 00:05:23.110 align:start position:0%
+if i use this re.find all now i will
+pick<00:05:21.120><c> all</c><00:05:21.360><c> the</c><00:05:21.520><c> numbers</c>
+
+00:05:23.110 --> 00:05:23.120 align:start position:0%
+pick all the numbers
+ 
+
+00:05:23.120 --> 00:05:25.350 align:start position:0%
+pick all the numbers
+and<00:05:23.280><c> this</c><00:05:23.600><c> plus</c><00:05:23.840><c> means</c><00:05:24.080><c> that</c><00:05:24.320><c> i</c><00:05:24.479><c> have</c><00:05:24.639><c> to</c><00:05:24.960><c> pick</c>
+
+00:05:25.350 --> 00:05:25.360 align:start position:0%
+and this plus means that i have to pick
+ 
+
+00:05:25.360 --> 00:05:29.029 align:start position:0%
+and this plus means that i have to pick
+all<00:05:25.600><c> the</c><00:05:26.160><c> numbers</c><00:05:26.960><c> having</c><00:05:27.759><c> at</c><00:05:28.000><c> least</c>
+
+00:05:29.029 --> 00:05:29.039 align:start position:0%
+all the numbers having at least
+ 
+
+00:05:29.039 --> 00:05:31.830 align:start position:0%
+all the numbers having at least
+one<00:05:29.280><c> number</c><00:05:29.840><c> in</c><00:05:30.000><c> that</c><00:05:30.560><c> right</c><00:05:30.880><c> so</c>
+
+00:05:31.830 --> 00:05:31.840 align:start position:0%
+one number in that right so
+ 
+
+00:05:31.840 --> 00:05:33.510 align:start position:0%
+one number in that right so
+at<00:05:32.000><c> least</c><00:05:32.320><c> one</c><00:05:32.479><c> day</c><00:05:32.720><c> it</c><00:05:32.800><c> should</c><00:05:32.960><c> be</c><00:05:33.120><c> there</c><00:05:33.360><c> and</c>
+
+00:05:33.510 --> 00:05:33.520 align:start position:0%
+at least one day it should be there and
+ 
+
+00:05:33.520 --> 00:05:35.749 align:start position:0%
+at least one day it should be there and
+it<00:05:33.600><c> will</c><00:05:33.759><c> be</c><00:05:33.919><c> picked</c><00:05:34.639><c> so</c><00:05:34.880><c> it</c><00:05:34.960><c> will</c><00:05:35.440><c> be</c>
+
+00:05:35.749 --> 00:05:35.759 align:start position:0%
+it will be picked so it will be
+ 
+
+00:05:35.759 --> 00:05:37.830 align:start position:0%
+it will be picked so it will be
+outputting<00:05:36.479><c> the</c><00:05:36.639><c> list</c><00:05:36.960><c> of</c><00:05:37.039><c> strings</c><00:05:37.440><c> of</c><00:05:37.680><c> all</c>
+
+00:05:37.830 --> 00:05:37.840 align:start position:0%
+outputting the list of strings of all
+ 
+
+00:05:37.840 --> 00:05:40.070 align:start position:0%
+outputting the list of strings of all
+the<00:05:37.919><c> possible</c><00:05:38.400><c> matches</c><00:05:39.120><c> so</c><00:05:39.360><c> all</c><00:05:39.600><c> the</c><00:05:39.759><c> numbers</c>
+
+00:05:40.070 --> 00:05:40.080 align:start position:0%
+the possible matches so all the numbers
+ 
+
+00:05:40.080 --> 00:05:41.670 align:start position:0%
+the possible matches so all the numbers
+will<00:05:40.240><c> be</c><00:05:40.400><c> picked</c><00:05:40.639><c> and</c><00:05:40.800><c> it</c><00:05:40.880><c> will</c><00:05:41.039><c> be</c><00:05:41.199><c> printed</c><00:05:41.520><c> as</c>
+
+00:05:41.670 --> 00:05:41.680 align:start position:0%
+will be picked and it will be printed as
+ 
+
+00:05:41.680 --> 00:05:42.710 align:start position:0%
+will be picked and it will be printed as
+a<00:05:41.759><c> string</c>
+
+00:05:42.710 --> 00:05:42.720 align:start position:0%
+a string
+ 
+
+00:05:42.720 --> 00:05:46.710 align:start position:0%
+a string
+right<00:05:43.360><c> so</c><00:05:43.759><c> 0</c><00:05:44.080><c> 1</c><00:05:44.320><c> 2</c><00:05:44.479><c> 0</c><00:05:44.720><c> 2</c><00:05:44.800><c> 1</c><00:05:44.960><c> 2</c><00:05:45.120><c> 0</c><00:05:45.360><c> 2</c><00:05:45.520><c> 1</c><00:05:46.160><c> and</c><00:05:46.400><c> all</c><00:05:46.639><c> of</c>
+
+00:05:46.710 --> 00:05:46.720 align:start position:0%
+right so 0 1 2 0 2 1 2 0 2 1 and all of
+ 
+
+00:05:46.720 --> 00:05:49.590 align:start position:0%
+right so 0 1 2 0 2 1 2 0 2 1 and all of
+these<00:05:47.039><c> have</c><00:05:47.280><c> been</c><00:05:47.440><c> picked</c><00:05:47.840><c> and</c><00:05:48.160><c> printed</c>
+
+00:05:49.590 --> 00:05:49.600 align:start position:0%
+these have been picked and printed
+ 
+
+00:05:49.600 --> 00:05:50.710 align:start position:0%
+these have been picked and printed
+now<00:05:49.840><c> if</c><00:05:50.000><c> i</c>
+
+00:05:50.710 --> 00:05:50.720 align:start position:0%
+now if i
+ 
+
+00:05:50.720 --> 00:05:54.870 align:start position:0%
+now if i
+use<00:05:51.039><c> this</c><00:05:51.600><c> a</c><00:05:52.240><c> a</c><00:05:52.400><c> e</c><00:05:52.560><c> i</c><00:05:52.720><c> o</c><00:05:52.880><c> u</c><00:05:53.520><c> plus</c><00:05:54.240><c> it</c><00:05:54.400><c> means</c><00:05:54.639><c> that</c>
+
+00:05:54.870 --> 00:05:54.880 align:start position:0%
+use this a a e i o u plus it means that
+ 
+
+00:05:54.880 --> 00:05:56.629 align:start position:0%
+use this a a e i o u plus it means that
+the<00:05:55.039><c> vowels</c><00:05:55.440><c> are</c><00:05:55.600><c> being</c><00:05:55.759><c> searched</c><00:05:56.080><c> for</c><00:05:56.319><c> and</c>
+
+00:05:56.629 --> 00:05:56.639 align:start position:0%
+the vowels are being searched for and
+ 
+
+00:05:56.639 --> 00:06:00.230 align:start position:0%
+the vowels are being searched for and
+they<00:05:56.800><c> are</c><00:05:57.280><c> none</c><00:05:58.000><c> so</c><00:05:58.240><c> it</c><00:05:58.400><c> will</c><00:05:58.560><c> be</c><00:05:58.720><c> empty</c><00:05:59.039><c> list</c>
+
+00:06:00.230 --> 00:06:00.240 align:start position:0%
+they are none so it will be empty list
+ 
+
+00:06:00.240 --> 00:06:01.270 align:start position:0%
+they are none so it will be empty list
+now<00:06:00.479><c> if</c><00:06:00.639><c> i</c>
+
+00:06:01.270 --> 00:06:01.280 align:start position:0%
+now if i
+ 
+
+00:06:01.280 --> 00:06:03.590 align:start position:0%
+now if i
+want<00:06:01.600><c> to</c><00:06:02.240><c> see</c><00:06:02.479><c> that</c><00:06:02.720><c> how</c><00:06:02.960><c> does</c><00:06:03.120><c> this</c><00:06:03.280><c> greedy</c>
+
+00:06:03.590 --> 00:06:03.600 align:start position:0%
+want to see that how does this greedy
+ 
+
+00:06:03.600 --> 00:06:05.029 align:start position:0%
+want to see that how does this greedy
+matching<00:06:03.919><c> and</c><00:06:04.000><c> non-grading</c><00:06:04.400><c> matching</c><00:06:04.720><c> works</c>
+
+00:06:05.029 --> 00:06:05.039 align:start position:0%
+matching and non-grading matching works
+ 
+
+00:06:05.039 --> 00:06:07.590 align:start position:0%
+matching and non-grading matching works
+it<00:06:05.199><c> means</c><00:06:05.520><c> that</c><00:06:06.160><c> so</c><00:06:06.319><c> this</c><00:06:06.479><c> plus</c><00:06:06.800><c> and</c><00:06:06.880><c> star</c><00:06:07.280><c> push</c>
+
+00:06:07.590 --> 00:06:07.600 align:start position:0%
+it means that so this plus and star push
+ 
+
+00:06:07.600 --> 00:06:09.270 align:start position:0%
+it means that so this plus and star push
+outwards<00:06:08.000><c> in</c><00:06:08.160><c> both</c><00:06:08.319><c> directions</c><00:06:08.800><c> to</c><00:06:08.960><c> match</c><00:06:09.199><c> the</c>
+
+00:06:09.270 --> 00:06:09.280 align:start position:0%
+outwards in both directions to match the
+ 
+
+00:06:09.280 --> 00:06:11.270 align:start position:0%
+outwards in both directions to match the
+largest<00:06:09.600><c> possible</c><00:06:09.919><c> string</c><00:06:10.639><c> it</c><00:06:10.800><c> means</c><00:06:11.039><c> that</c>
+
+00:06:11.270 --> 00:06:11.280 align:start position:0%
+largest possible string it means that
+ 
+
+00:06:11.280 --> 00:06:13.749 align:start position:0%
+largest possible string it means that
+let's<00:06:11.520><c> say</c><00:06:11.680><c> i</c><00:06:11.759><c> have</c><00:06:11.919><c> a</c><00:06:12.080><c> string</c><00:06:12.880><c> from</c><00:06:13.280><c> column</c>
+
+00:06:13.749 --> 00:06:13.759 align:start position:0%
+let's say i have a string from column
+ 
+
+00:06:13.759 --> 00:06:17.830 align:start position:0%
+let's say i have a string from column
+using<00:06:14.080><c> column</c><00:06:14.560><c> a</c><00:06:14.960><c> a</c><00:06:15.120><c> a</c><00:06:15.600><c> e</c><00:06:16.000><c> e</c><00:06:16.400><c> collectors</c><00:06:17.440><c> so</c><00:06:17.759><c> i</c>
+
+00:06:17.830 --> 00:06:17.840 align:start position:0%
+using column a a a e e collectors so i
+ 
+
+00:06:17.840 --> 00:06:19.590 align:start position:0%
+using column a a a e e collectors so i
+have<00:06:18.000><c> to</c><00:06:18.160><c> find</c><00:06:18.479><c> all</c><00:06:18.720><c> the</c>
+
+00:06:19.590 --> 00:06:19.600 align:start position:0%
+have to find all the
+ 
+
+00:06:19.600 --> 00:06:20.950 align:start position:0%
+have to find all the
+characters
+
+00:06:20.950 --> 00:06:20.960 align:start position:0%
+characters
+ 
+
+00:06:20.960 --> 00:06:23.350 align:start position:0%
+characters
+having<00:06:21.199><c> the</c><00:06:21.360><c> first</c><00:06:21.600><c> character</c><00:06:22.000><c> is</c><00:06:22.240><c> f</c>
+
+00:06:23.350 --> 00:06:23.360 align:start position:0%
+having the first character is f
+ 
+
+00:06:23.360 --> 00:06:25.510 align:start position:0%
+having the first character is f
+and<00:06:24.160><c> dot</c><00:06:24.479><c> means</c>
+
+00:06:25.510 --> 00:06:25.520 align:start position:0%
+and dot means
+ 
+
+00:06:25.520 --> 00:06:27.430 align:start position:0%
+and dot means
+every<00:06:25.840><c> character</c><00:06:26.160><c> will</c><00:06:26.319><c> be</c><00:06:26.479><c> picked</c>
+
+00:06:27.430 --> 00:06:27.440 align:start position:0%
+every character will be picked
+ 
+
+00:06:27.440 --> 00:06:30.309 align:start position:0%
+every character will be picked
+so<00:06:27.840><c> when</c><00:06:28.080><c> i</c><00:06:28.240><c> print</c><00:06:28.479><c> this</c>
+
+00:06:30.309 --> 00:06:30.319 align:start position:0%
+so when i print this
+ 
+
+00:06:30.319 --> 00:06:33.350 align:start position:0%
+so when i print this
+i<00:06:30.479><c> will</c><00:06:30.720><c> see</c><00:06:30.960><c> that</c><00:06:31.680><c> from</c><00:06:32.400><c> using</c><00:06:32.880><c> both</c><00:06:33.199><c> are</c>
+
+00:06:33.350 --> 00:06:33.360 align:start position:0%
+i will see that from using both are
+ 
+
+00:06:33.360 --> 00:06:34.469 align:start position:0%
+i will see that from using both are
+printed
+
+00:06:34.469 --> 00:06:34.479 align:start position:0%
+printed
+ 
+
+00:06:34.479 --> 00:06:35.270 align:start position:0%
+printed
+so
+
+00:06:35.270 --> 00:06:35.280 align:start position:0%
+so
+ 
+
+00:06:35.280 --> 00:06:37.909 align:start position:0%
+so
+it<00:06:35.440><c> had</c><00:06:35.759><c> to</c><00:06:36.000><c> it</c><00:06:36.160><c> had</c><00:06:36.319><c> to</c><00:06:36.479><c> start</c><00:06:36.720><c> with</c><00:06:36.960><c> f</c><00:06:37.520><c> it</c><00:06:37.759><c> had</c>
+
+00:06:37.909 --> 00:06:37.919 align:start position:0%
+it had to it had to start with f it had
+ 
+
+00:06:37.919 --> 00:06:39.830 align:start position:0%
+it had to it had to start with f it had
+to<00:06:38.080><c> end</c><00:06:38.240><c> with</c><00:06:38.400><c> the</c><00:06:38.479><c> column</c><00:06:39.120><c> but</c><00:06:39.360><c> it</c><00:06:39.440><c> did</c><00:06:39.600><c> not</c>
+
+00:06:39.830 --> 00:06:39.840 align:start position:0%
+to end with the column but it did not
+ 
+
+00:06:39.840 --> 00:06:41.590 align:start position:0%
+to end with the column but it did not
+stop<00:06:40.160><c> at</c><00:06:40.240><c> first</c><00:06:40.479><c> column</c><00:06:40.880><c> it</c><00:06:40.960><c> took</c><00:06:41.199><c> the</c><00:06:41.280><c> second</c>
+
+00:06:41.590 --> 00:06:41.600 align:start position:0%
+stop at first column it took the second
+ 
+
+00:06:41.600 --> 00:06:43.110 align:start position:0%
+stop at first column it took the second
+column<00:06:42.080><c> to</c><00:06:42.240><c> stop</c>
+
+00:06:43.110 --> 00:06:43.120 align:start position:0%
+column to stop
+ 
+
+00:06:43.120 --> 00:06:45.749 align:start position:0%
+column to stop
+so<00:06:43.280><c> it</c><00:06:43.440><c> means</c><00:06:43.680><c> that</c><00:06:43.919><c> it</c><00:06:44.080><c> was</c><00:06:44.319><c> moving</c><00:06:44.960><c> greedily</c>
+
+00:06:45.749 --> 00:06:45.759 align:start position:0%
+so it means that it was moving greedily
+ 
+
+00:06:45.759 --> 00:06:48.309 align:start position:0%
+so it means that it was moving greedily
+and<00:06:46.000><c> it</c><00:06:46.160><c> did</c><00:06:46.319><c> not</c><00:06:46.479><c> stop</c><00:06:46.800><c> at</c><00:06:46.960><c> the</c><00:06:47.039><c> first</c><00:06:47.440><c> column</c>
+
+00:06:48.309 --> 00:06:48.319 align:start position:0%
+and it did not stop at the first column
+ 
+
+00:06:48.319 --> 00:06:50.550 align:start position:0%
+and it did not stop at the first column
+if<00:06:48.479><c> i</c><00:06:48.639><c> want</c><00:06:48.880><c> to</c><00:06:49.120><c> stop</c><00:06:49.440><c> at</c><00:06:49.520><c> first</c><00:06:49.840><c> column</c><00:06:50.240><c> i</c><00:06:50.400><c> have</c>
+
+00:06:50.550 --> 00:06:50.560 align:start position:0%
+if i want to stop at first column i have
+ 
+
+00:06:50.560 --> 00:06:52.950 align:start position:0%
+if i want to stop at first column i have
+to<00:06:50.639><c> use</c><00:06:50.880><c> this</c><00:06:51.199><c> question</c><00:06:51.599><c> mark</c><00:06:51.840><c> in</c><00:06:52.000><c> it</c><00:06:52.400><c> and</c><00:06:52.639><c> if</c><00:06:52.800><c> i</c>
+
+00:06:52.950 --> 00:06:52.960 align:start position:0%
+to use this question mark in it and if i
+ 
+
+00:06:52.960 --> 00:06:54.390 align:start position:0%
+to use this question mark in it and if i
+print<00:06:53.199><c> it</c><00:06:53.280><c> now</c><00:06:53.440><c> it</c><00:06:53.520><c> will</c><00:06:53.759><c> stop</c><00:06:54.000><c> at</c><00:06:54.160><c> first</c>
+
+00:06:54.390 --> 00:06:54.400 align:start position:0%
+print it now it will stop at first
+ 
+
+00:06:54.400 --> 00:06:56.550 align:start position:0%
+print it now it will stop at first
+column<00:06:54.800><c> itself</c><00:06:55.280><c> from</c><00:06:55.599><c> column</c>
+
+00:06:56.550 --> 00:06:56.560 align:start position:0%
+column itself from column
+ 
+
+00:06:56.560 --> 00:06:58.950 align:start position:0%
+column itself from column
+okay<00:06:56.800><c> so</c><00:06:56.960><c> that's</c><00:06:57.280><c> the</c><00:06:57.360><c> difference</c><00:06:57.840><c> it</c><00:06:58.000><c> will</c>
+
+00:06:58.950 --> 00:06:58.960 align:start position:0%
+okay so that's the difference it will
+ 
+
+00:06:58.960 --> 00:07:01.189 align:start position:0%
+okay so that's the difference it will
+stop<00:06:59.440><c> at</c><00:06:59.680><c> the</c><00:06:59.759><c> first</c><00:07:00.000><c> column</c><00:07:00.319><c> itself</c><00:07:00.720><c> if</c><00:07:00.880><c> i</c><00:07:00.960><c> use</c>
+
+00:07:01.189 --> 00:07:01.199 align:start position:0%
+stop at the first column itself if i use
+ 
+
+00:07:01.199 --> 00:07:02.710 align:start position:0%
+stop at the first column itself if i use
+question<00:07:01.520><c> mark</c><00:07:01.759><c> and</c><00:07:01.840><c> if</c><00:07:02.000><c> i</c><00:07:02.080><c> am</c><00:07:02.160><c> not</c><00:07:02.319><c> using</c>
+
+00:07:02.710 --> 00:07:02.720 align:start position:0%
+question mark and if i am not using
+ 
+
+00:07:02.720 --> 00:07:04.870 align:start position:0%
+question mark and if i am not using
+question<00:07:03.039><c> mark</c><00:07:03.360><c> it</c><00:07:03.440><c> means</c><00:07:03.759><c> that</c><00:07:03.919><c> it</c><00:07:04.080><c> will</c>
+
+00:07:04.870 --> 00:07:04.880 align:start position:0%
+question mark it means that it will
+ 
+
+00:07:04.880 --> 00:07:07.270 align:start position:0%
+question mark it means that it will
+try<00:07:05.280><c> to</c><00:07:05.759><c> get</c><00:07:06.080><c> as</c><00:07:06.240><c> much</c><00:07:06.479><c> as</c><00:07:06.639><c> possible</c><00:07:07.120><c> the</c>
+
+00:07:07.270 --> 00:07:07.280 align:start position:0%
+try to get as much as possible the
+ 
+
+00:07:07.280 --> 00:07:10.309 align:start position:0%
+try to get as much as possible the
+greediness<00:07:08.080><c> will</c><00:07:08.240><c> be</c><00:07:08.400><c> there</c>
+
+00:07:10.309 --> 00:07:10.319 align:start position:0%
+greediness will be there
+ 
+
+00:07:10.319 --> 00:07:12.070 align:start position:0%
+greediness will be there
+now<00:07:10.560><c> if</c><00:07:10.639><c> i</c><00:07:10.800><c> want</c><00:07:10.960><c> to</c><00:07:11.039><c> do</c><00:07:11.199><c> some</c><00:07:11.440><c> fine</c><00:07:11.680><c> tuning</c><00:07:12.000><c> of</c>
+
+00:07:12.070 --> 00:07:12.080 align:start position:0%
+now if i want to do some fine tuning of
+ 
+
+00:07:12.080 --> 00:07:13.749 align:start position:0%
+now if i want to do some fine tuning of
+the<00:07:12.240><c> string</c><00:07:12.479><c> extraction</c><00:07:13.039><c> what</c><00:07:13.280><c> i</c><00:07:13.360><c> have</c><00:07:13.440><c> to</c><00:07:13.599><c> do</c>
+
+00:07:13.749 --> 00:07:13.759 align:start position:0%
+the string extraction what i have to do
+ 
+
+00:07:13.759 --> 00:07:16.870 align:start position:0%
+the string extraction what i have to do
+is<00:07:14.319><c> let's</c><00:07:14.560><c> say</c><00:07:15.199><c> i</c><00:07:15.360><c> have</c><00:07:15.599><c> is</c><00:07:16.080><c> this</c>
+
+00:07:16.870 --> 00:07:16.880 align:start position:0%
+is let's say i have is this
+ 
+
+00:07:16.880 --> 00:07:18.150 align:start position:0%
+is let's say i have is this
+i<00:07:16.960><c> have</c><00:07:17.120><c> the</c><00:07:17.280><c> string</c>
+
+00:07:18.150 --> 00:07:18.160 align:start position:0%
+i have the string
+ 
+
+00:07:18.160 --> 00:07:20.390 align:start position:0%
+i have the string
+in<00:07:18.240><c> which</c><00:07:18.479><c> i</c><00:07:18.560><c> am</c><00:07:18.639><c> writing</c><00:07:19.199><c> my</c><00:07:19.440><c> email</c><00:07:19.840><c> id</c><00:07:20.160><c> as</c>
+
+00:07:20.390 --> 00:07:20.400 align:start position:0%
+in which i am writing my email id as
+ 
+
+00:07:20.400 --> 00:07:21.749 align:start position:0%
+in which i am writing my email id as
+kuwaiti
+
+00:07:21.749 --> 00:07:21.759 align:start position:0%
+kuwaiti
+ 
+
+00:07:21.759 --> 00:07:24.309 align:start position:0%
+kuwaiti
+gmail.com<00:07:22.720><c> with</c><00:07:22.880><c> the</c><00:07:23.039><c> space</c><00:07:23.440><c> in</c><00:07:23.599><c> end</c>
+
+00:07:24.309 --> 00:07:24.319 align:start position:0%
+gmail.com with the space in end
+ 
+
+00:07:24.319 --> 00:07:26.309 align:start position:0%
+gmail.com with the space in end
+so<00:07:24.560><c> this</c><00:07:24.720><c> space</c><00:07:25.039><c> has</c><00:07:25.199><c> a</c><00:07:25.360><c> specific</c><00:07:25.919><c> function</c>
+
+00:07:26.309 --> 00:07:26.319 align:start position:0%
+so this space has a specific function
+ 
+
+00:07:26.319 --> 00:07:29.270 align:start position:0%
+so this space has a specific function
+you<00:07:26.479><c> will</c><00:07:26.880><c> see</c><00:07:27.360><c> what</c><00:07:27.599><c> i</c><00:07:27.759><c> mean</c><00:07:28.000><c> with</c><00:07:28.160><c> that</c>
+
+00:07:29.270 --> 00:07:29.280 align:start position:0%
+you will see what i mean with that
+ 
+
+00:07:29.280 --> 00:07:31.990 align:start position:0%
+you will see what i mean with that
+let's<00:07:29.520><c> see</c><00:07:29.680><c> now</c><00:07:30.080><c> what's</c><00:07:30.400><c> being</c><00:07:30.720><c> done</c><00:07:31.360><c> so</c><00:07:31.599><c> if</c><00:07:31.759><c> i</c>
+
+00:07:31.990 --> 00:07:32.000 align:start position:0%
+let's see now what's being done so if i
+ 
+
+00:07:32.000 --> 00:07:34.390 align:start position:0%
+let's see now what's being done so if i
+use<00:07:32.240><c> this</c><00:07:32.800><c> re</c><00:07:33.120><c> dot</c><00:07:33.280><c> find</c><00:07:33.680><c> all</c>
+
+00:07:34.390 --> 00:07:34.400 align:start position:0%
+use this re dot find all
+ 
+
+00:07:34.400 --> 00:07:35.670 align:start position:0%
+use this re dot find all
+with<00:07:34.560><c> this</c>
+
+00:07:35.670 --> 00:07:35.680 align:start position:0%
+with this
+ 
+
+00:07:35.680 --> 00:07:37.830 align:start position:0%
+with this
+it<00:07:35.840><c> means</c><00:07:36.160><c> that</c>
+
+00:07:37.830 --> 00:07:37.840 align:start position:0%
+it means that
+ 
+
+00:07:37.840 --> 00:07:39.990 align:start position:0%
+it means that
+so<00:07:38.000><c> this</c><00:07:38.240><c> backslash</c><00:07:38.880><c> s</c><00:07:39.039><c> plus</c><00:07:39.280><c> means</c><00:07:39.520><c> that</c><00:07:39.759><c> we</c>
+
+00:07:39.990 --> 00:07:40.000 align:start position:0%
+so this backslash s plus means that we
+ 
+
+00:07:40.000 --> 00:07:41.830 align:start position:0%
+so this backslash s plus means that we
+have<00:07:40.160><c> to</c><00:07:40.319><c> find</c><00:07:40.560><c> at</c><00:07:40.720><c> least</c><00:07:41.039><c> one</c><00:07:41.280><c> non-space</c>
+
+00:07:41.830 --> 00:07:41.840 align:start position:0%
+have to find at least one non-space
+ 
+
+00:07:41.840 --> 00:07:43.430 align:start position:0%
+have to find at least one non-space
+white<00:07:42.080><c> character</c>
+
+00:07:43.430 --> 00:07:43.440 align:start position:0%
+white character
+ 
+
+00:07:43.440 --> 00:07:47.670 align:start position:0%
+white character
+with<00:07:43.680><c> this</c><00:07:43.919><c> add</c><00:07:44.160><c> sign</c><00:07:44.560><c> in</c><00:07:44.639><c> between</c>
+
+00:07:47.670 --> 00:07:47.680 align:start position:0%
+ 
+ 
+
+00:07:47.680 --> 00:07:50.070 align:start position:0%
+ 
+so<00:07:47.919><c> if</c><00:07:48.080><c> i</c><00:07:48.160><c> print</c><00:07:48.560><c> it</c>
+
+00:07:50.070 --> 00:07:50.080 align:start position:0%
+so if i print it
+ 
+
+00:07:50.080 --> 00:07:51.990 align:start position:0%
+so if i print it
+so<00:07:50.240><c> this</c><00:07:50.479><c> email</c><00:07:50.800><c> id</c><00:07:50.960><c> is</c><00:07:51.039><c> being</c><00:07:51.199><c> printed</c><00:07:51.680><c> out</c><00:07:51.919><c> of</c>
+
+00:07:51.990 --> 00:07:52.000 align:start position:0%
+so this email id is being printed out of
+ 
+
+00:07:52.000 --> 00:07:53.430 align:start position:0%
+so this email id is being printed out of
+this<00:07:52.560><c> text</c>
+
+00:07:53.430 --> 00:07:53.440 align:start position:0%
+this text
+ 
+
+00:07:53.440 --> 00:07:55.589 align:start position:0%
+this text
+so<00:07:53.680><c> if</c><00:07:53.840><c> i</c><00:07:54.000><c> do</c><00:07:54.160><c> this</c><00:07:54.479><c> i</c><00:07:54.560><c> will</c><00:07:54.720><c> get</c><00:07:54.960><c> this</c><00:07:55.199><c> output</c>
+
+00:07:55.589 --> 00:07:55.599 align:start position:0%
+so if i do this i will get this output
+ 
+
+00:07:55.599 --> 00:07:57.430 align:start position:0%
+so if i do this i will get this output
+where
+
+00:07:57.430 --> 00:07:57.440 align:start position:0%
+where
+ 
+
+00:07:57.440 --> 00:07:59.270 align:start position:0%
+where
+backslash<00:07:58.000><c> s</c><00:07:58.160><c> plus</c><00:07:58.400><c> means</c><00:07:58.639><c> at</c><00:07:58.800><c> least</c><00:07:59.039><c> one</c>
+
+00:07:59.270 --> 00:07:59.280 align:start position:0%
+backslash s plus means at least one
+ 
+
+00:07:59.280 --> 00:08:01.430 align:start position:0%
+backslash s plus means at least one
+non-specified<00:07:59.919><c> character</c><00:08:00.560><c> and</c><00:08:00.720><c> it</c><00:08:00.879><c> stops</c><00:08:01.280><c> at</c>
+
+00:08:01.430 --> 00:08:01.440 align:start position:0%
+non-specified character and it stops at
+ 
+
+00:08:01.440 --> 00:08:02.710 align:start position:0%
+non-specified character and it stops at
+the<00:08:01.599><c> spaces</c>
+
+00:08:02.710 --> 00:08:02.720 align:start position:0%
+the spaces
+ 
+
+00:08:02.720 --> 00:08:05.589 align:start position:0%
+the spaces
+on<00:08:02.800><c> the</c><00:08:02.960><c> right</c><00:08:03.120><c> hand</c><00:08:03.360><c> left</c><00:08:03.520><c> hand</c><00:08:03.759><c> side</c>
+
+00:08:05.589 --> 00:08:05.599 align:start position:0%
+on the right hand left hand side
+ 
+
+00:08:05.599 --> 00:08:09.270 align:start position:0%
+on the right hand left hand side
+if<00:08:05.840><c> i</c><00:08:05.919><c> use</c><00:08:06.160><c> this</c><00:08:06.560><c> re.find</c><00:08:07.440><c> all</c><00:08:07.919><c> is</c><00:08:08.160><c> this</c>
+
+00:08:09.270 --> 00:08:09.280 align:start position:0%
+if i use this re.find all is this
+ 
+
+00:08:09.280 --> 00:08:10.550 align:start position:0%
+if i use this re.find all is this
+so<00:08:09.599><c> in</c><00:08:09.759><c> this</c>
+
+00:08:10.550 --> 00:08:10.560 align:start position:0%
+so in this
+ 
+
+00:08:10.560 --> 00:08:13.189 align:start position:0%
+so in this
+we<00:08:10.720><c> are</c><00:08:10.879><c> stopped</c><00:08:11.599><c> at</c><00:08:11.840><c> the</c><00:08:12.000><c> brackets</c><00:08:12.639><c> so</c><00:08:12.879><c> if</c><00:08:13.039><c> i</c>
+
+00:08:13.189 --> 00:08:13.199 align:start position:0%
+we are stopped at the brackets so if i
+ 
+
+00:08:13.199 --> 00:08:15.189 align:start position:0%
+we are stopped at the brackets so if i
+print<00:08:13.440><c> this</c><00:08:13.759><c> now</c><00:08:14.319><c> again</c><00:08:14.560><c> the</c><00:08:14.720><c> output</c><00:08:14.960><c> will</c><00:08:15.120><c> be</c>
+
+00:08:15.189 --> 00:08:15.199 align:start position:0%
+print this now again the output will be
+ 
+
+00:08:15.199 --> 00:08:17.430 align:start position:0%
+print this now again the output will be
+qrt<00:08:15.759><c> at</c><00:08:15.919><c> gmail.com</c>
+
+00:08:17.430 --> 00:08:17.440 align:start position:0%
+qrt at gmail.com
+ 
+
+00:08:17.440 --> 00:08:19.749 align:start position:0%
+qrt at gmail.com
+so<00:08:17.680><c> even</c><00:08:17.919><c> if</c><00:08:18.080><c> we</c><00:08:18.240><c> have</c><00:08:18.400><c> written</c><00:08:18.800><c> is</c><00:08:19.039><c> here</c><00:08:19.520><c> but</c>
+
+00:08:19.749 --> 00:08:19.759 align:start position:0%
+so even if we have written is here but
+ 
+
+00:08:19.759 --> 00:08:21.909 align:start position:0%
+so even if we have written is here but
+still<00:08:20.240><c> these</c><00:08:20.479><c> brackets</c><00:08:20.879><c> will</c><00:08:21.120><c> come</c><00:08:21.360><c> into</c><00:08:21.680><c> act</c>
+
+00:08:21.909 --> 00:08:21.919 align:start position:0%
+still these brackets will come into act
+ 
+
+00:08:21.919 --> 00:08:24.710 align:start position:0%
+still these brackets will come into act
+and<00:08:22.080><c> it</c><00:08:22.240><c> will</c><00:08:22.400><c> stop</c><00:08:23.120><c> between</c><00:08:23.520><c> this</c>
+
+00:08:24.710 --> 00:08:24.720 align:start position:0%
+and it will stop between this
+ 
+
+00:08:24.720 --> 00:08:27.270 align:start position:0%
+and it will stop between this
+now<00:08:24.960><c> if</c><00:08:25.199><c> i</c><00:08:25.280><c> want</c><00:08:25.520><c> to</c><00:08:26.080><c> use</c><00:08:26.319><c> this</c><00:08:26.560><c> technique</c><00:08:27.039><c> to</c>
+
+00:08:27.270 --> 00:08:27.280 align:start position:0%
+now if i want to use this technique to
+ 
+
+00:08:27.280 --> 00:08:28.469 align:start position:0%
+now if i want to use this technique to
+extract
+
+00:08:28.469 --> 00:08:28.479 align:start position:0%
+extract
+ 
+
+00:08:28.479 --> 00:08:30.230 align:start position:0%
+extract
+the
+
+00:08:30.230 --> 00:08:30.240 align:start position:0%
+the
+ 
+
+00:08:30.240 --> 00:08:32.149 align:start position:0%
+the
+host<00:08:30.560><c> name</c><00:08:30.800><c> that</c><00:08:31.039><c> is</c><00:08:31.199><c> we</c><00:08:31.360><c> want</c><00:08:31.520><c> to</c><00:08:31.680><c> get</c><00:08:31.840><c> only</c>
+
+00:08:32.149 --> 00:08:32.159 align:start position:0%
+host name that is we want to get only
+ 
+
+00:08:32.159 --> 00:08:34.949 align:start position:0%
+host name that is we want to get only
+gmail.com<00:08:33.039><c> out</c><00:08:33.200><c> of</c><00:08:33.360><c> it</c><00:08:34.000><c> so</c><00:08:34.159><c> what</c><00:08:34.399><c> we</c><00:08:34.640><c> will</c><00:08:34.800><c> do</c>
+
+00:08:34.949 --> 00:08:34.959 align:start position:0%
+gmail.com out of it so what we will do
+ 
+
+00:08:34.959 --> 00:08:36.630 align:start position:0%
+gmail.com out of it so what we will do
+is<00:08:35.120><c> this</c><00:08:35.279><c> is</c><00:08:35.360><c> the</c><00:08:35.519><c> old</c><00:08:35.760><c> method</c><00:08:36.080><c> we</c><00:08:36.240><c> will</c><00:08:36.399><c> do</c>
+
+00:08:36.630 --> 00:08:36.640 align:start position:0%
+is this is the old method we will do
+ 
+
+00:08:36.640 --> 00:08:38.070 align:start position:0%
+is this is the old method we will do
+some<00:08:36.880><c> slicing</c>
+
+00:08:38.070 --> 00:08:38.080 align:start position:0%
+some slicing
+ 
+
+00:08:38.080 --> 00:08:41.029 align:start position:0%
+some slicing
+string<00:08:38.399><c> slicing</c><00:08:39.279><c> so</c><00:08:39.519><c> at</c><00:08:39.760><c> position</c><00:08:40.719><c> what</c><00:08:40.959><c> is</c>
+
+00:08:41.029 --> 00:08:41.039 align:start position:0%
+string slicing so at position what is
+ 
+
+00:08:41.039 --> 00:08:42.550 align:start position:0%
+string slicing so at position what is
+the<00:08:41.200><c> position</c><00:08:41.599><c> of</c><00:08:41.760><c> at</c>
+
+00:08:42.550 --> 00:08:42.560 align:start position:0%
+the position of at
+ 
+
+00:08:42.560 --> 00:08:45.990 align:start position:0%
+the position of at
+so<00:08:42.719><c> within</c><00:08:43.039><c> the</c><00:08:43.279><c> text</c><00:08:43.760><c> add</c><00:08:44.080><c> is</c><00:08:44.240><c> at</c><00:08:44.560><c> 21st</c><00:08:45.200><c> place</c>
+
+00:08:45.990 --> 00:08:46.000 align:start position:0%
+so within the text add is at 21st place
+ 
+
+00:08:46.000 --> 00:08:48.550 align:start position:0%
+so within the text add is at 21st place
+and<00:08:46.399><c> the</c><00:08:46.640><c> space</c><00:08:47.200><c> which</c><00:08:47.440><c> is</c><00:08:47.600><c> at</c><00:08:47.760><c> the</c><00:08:47.920><c> end</c><00:08:48.320><c> the</c>
+
+00:08:48.550 --> 00:08:48.560 align:start position:0%
+and the space which is at the end the
+ 
+
+00:08:48.560 --> 00:08:51.750 align:start position:0%
+and the space which is at the end the
+space<00:08:48.880><c> position</c><00:08:49.360><c> is</c><00:08:49.600><c> at</c><00:08:49.839><c> the</c>
+
+00:08:51.750 --> 00:08:51.760 align:start position:0%
+space position is at the
+ 
+
+00:08:51.760 --> 00:08:54.870 align:start position:0%
+space position is at the
+31st<00:08:52.399><c> place</c><00:08:53.120><c> so</c><00:08:53.279><c> within</c><00:08:53.600><c> this</c><00:08:53.839><c> text</c><00:08:54.560><c> within</c>
+
+00:08:54.870 --> 00:08:54.880 align:start position:0%
+31st place so within this text within
+ 
+
+00:08:54.880 --> 00:08:58.150 align:start position:0%
+31st place so within this text within
+this<00:08:55.120><c> text</c><00:08:55.760><c> add</c><00:08:56.000><c> is</c><00:08:56.160><c> at</c><00:08:56.240><c> 21</c><00:08:56.720><c> place</c><00:08:57.279><c> and</c><00:08:57.519><c> this</c>
+
+00:08:58.150 --> 00:08:58.160 align:start position:0%
+this text add is at 21 place and this
+ 
+
+00:08:58.160 --> 00:09:00.790 align:start position:0%
+this text add is at 21 place and this
+empty<00:08:58.480><c> space</c><00:08:58.800><c> is</c><00:08:58.959><c> at</c><00:08:59.120><c> the</c><00:08:59.200><c> 31</c><00:08:59.680><c> place</c><00:09:00.320><c> now</c><00:09:00.560><c> i</c>
+
+00:09:00.790 --> 00:09:00.800 align:start position:0%
+empty space is at the 31 place now i
+ 
+
+00:09:00.800 --> 00:09:02.790 align:start position:0%
+empty space is at the 31 place now i
+want<00:09:01.040><c> to</c><00:09:01.200><c> get</c><00:09:01.519><c> everything</c><00:09:02.080><c> out</c><00:09:02.240><c> of</c><00:09:02.399><c> it</c><00:09:02.640><c> from</c>
+
+00:09:02.790 --> 00:09:02.800 align:start position:0%
+want to get everything out of it from
+ 
+
+00:09:02.800 --> 00:09:04.310 align:start position:0%
+want to get everything out of it from
+the<00:09:02.959><c> start</c><00:09:03.200><c> position</c>
+
+00:09:04.310 --> 00:09:04.320 align:start position:0%
+the start position
+ 
+
+00:09:04.320 --> 00:09:06.070 align:start position:0%
+the start position
+at<00:09:04.560><c> position</c><00:09:04.959><c> plus</c><00:09:05.279><c> 1</c>
+
+00:09:06.070 --> 00:09:06.080 align:start position:0%
+at position plus 1
+ 
+
+00:09:06.080 --> 00:09:08.790 align:start position:0%
+at position plus 1
+till<00:09:06.480><c> space</c><00:09:06.880><c> position</c><00:09:07.600><c> so</c><00:09:07.760><c> if</c><00:09:07.920><c> i</c><00:09:08.000><c> print</c><00:09:08.399><c> it</c><00:09:08.720><c> i</c>
+
+00:09:08.790 --> 00:09:08.800 align:start position:0%
+till space position so if i print it i
+ 
+
+00:09:08.800 --> 00:09:12.070 align:start position:0%
+till space position so if i print it i
+will<00:09:08.959><c> get</c><00:09:09.360><c> gmail.com</c>
+
+00:09:12.070 --> 00:09:12.080 align:start position:0%
+will get gmail.com
+ 
+
+00:09:12.080 --> 00:09:13.910 align:start position:0%
+will get gmail.com
+so<00:09:12.320><c> if</c><00:09:12.480><c> i</c><00:09:12.640><c> you</c><00:09:12.800><c> want</c><00:09:13.040><c> to</c><00:09:13.120><c> use</c><00:09:13.440><c> the</c><00:09:13.600><c> split</c>
+
+00:09:13.910 --> 00:09:13.920 align:start position:0%
+so if i you want to use the split
+ 
+
+00:09:13.920 --> 00:09:15.990 align:start position:0%
+so if i you want to use the split
+pattern<00:09:14.560><c> so</c><00:09:14.800><c> this</c><00:09:15.040><c> was</c><00:09:15.200><c> the</c><00:09:15.360><c> first</c><00:09:15.600><c> thing</c>
+
+00:09:15.990 --> 00:09:16.000 align:start position:0%
+pattern so this was the first thing
+ 
+
+00:09:16.000 --> 00:09:18.389 align:start position:0%
+pattern so this was the first thing
+which<00:09:16.320><c> which</c><00:09:16.560><c> we</c><00:09:16.720><c> were</c><00:09:16.880><c> doing</c>
+
+00:09:18.389 --> 00:09:18.399 align:start position:0%
+which which we were doing
+ 
+
+00:09:18.399 --> 00:09:19.990 align:start position:0%
+which which we were doing
+so<00:09:18.560><c> this</c><00:09:18.720><c> was</c><00:09:18.880><c> the</c><00:09:18.959><c> first</c><00:09:19.200><c> technique</c><00:09:19.519><c> to</c><00:09:19.760><c> get</c>
+
+00:09:19.990 --> 00:09:20.000 align:start position:0%
+so this was the first technique to get
+ 
+
+00:09:20.000 --> 00:09:23.110 align:start position:0%
+so this was the first technique to get
+at<00:09:20.320><c> gmail.com</c><00:09:21.600><c> by</c><00:09:21.760><c> using</c><00:09:22.080><c> string</c><00:09:22.399><c> slicing</c><00:09:22.880><c> now</c>
+
+00:09:23.110 --> 00:09:23.120 align:start position:0%
+at gmail.com by using string slicing now
+ 
+
+00:09:23.120 --> 00:09:25.110 align:start position:0%
+at gmail.com by using string slicing now
+we<00:09:23.279><c> will</c><00:09:23.440><c> be</c><00:09:23.600><c> doing</c><00:09:23.920><c> it</c><00:09:24.160><c> by</c><00:09:24.399><c> using</c><00:09:24.640><c> the</c><00:09:24.800><c> split</c>
+
+00:09:25.110 --> 00:09:25.120 align:start position:0%
+we will be doing it by using the split
+ 
+
+00:09:25.120 --> 00:09:26.230 align:start position:0%
+we will be doing it by using the split
+method
+
+00:09:26.230 --> 00:09:26.240 align:start position:0%
+method
+ 
+
+00:09:26.240 --> 00:09:27.670 align:start position:0%
+method
+so<00:09:26.640><c> if</c><00:09:26.880><c> i</c>
+
+00:09:27.670 --> 00:09:27.680 align:start position:0%
+so if i
+ 
+
+00:09:27.680 --> 00:09:29.990 align:start position:0%
+so if i
+again<00:09:28.160><c> give</c><00:09:28.399><c> this</c><00:09:28.640><c> input</c><00:09:29.040><c> and</c><00:09:29.200><c> i</c><00:09:29.360><c> use</c><00:09:29.600><c> this</c><00:09:29.760><c> a</c>
+
+00:09:29.990 --> 00:09:30.000 align:start position:0%
+again give this input and i use this a
+ 
+
+00:09:30.000 --> 00:09:31.430 align:start position:0%
+again give this input and i use this a
+dot<00:09:30.160><c> split</c>
+
+00:09:31.430 --> 00:09:31.440 align:start position:0%
+dot split
+ 
+
+00:09:31.440 --> 00:09:33.910 align:start position:0%
+dot split
+it<00:09:31.600><c> will</c><00:09:31.760><c> split</c><00:09:32.160><c> all</c><00:09:32.240><c> the</c><00:09:32.399><c> words</c><00:09:33.040><c> right</c>
+
+00:09:33.910 --> 00:09:33.920 align:start position:0%
+it will split all the words right
+ 
+
+00:09:33.920 --> 00:09:36.550 align:start position:0%
+it will split all the words right
+and<00:09:34.560><c> i</c><00:09:34.720><c> am</c><00:09:34.959><c> interested</c><00:09:35.360><c> in</c><00:09:35.519><c> the</c><00:09:35.760><c> fourth</c><00:09:36.240><c> word</c>
+
+00:09:36.550 --> 00:09:36.560 align:start position:0%
+and i am interested in the fourth word
+ 
+
+00:09:36.560 --> 00:09:39.509 align:start position:0%
+and i am interested in the fourth word
+why<00:09:36.880><c> because</c><00:09:37.440><c> my</c><00:09:37.760><c> is</c><00:09:37.839><c> zero</c><00:09:38.399><c> email</c><00:09:38.720><c> is</c><00:09:38.959><c> one</c>
+
+00:09:39.509 --> 00:09:39.519 align:start position:0%
+why because my is zero email is one
+ 
+
+00:09:39.519 --> 00:09:41.509 align:start position:0%
+why because my is zero email is one
+actually<00:09:40.000><c> equality</c><00:09:40.399><c> at</c><00:09:40.480><c> gmail.com</c><00:09:41.120><c> is</c><00:09:41.279><c> number</c>
+
+00:09:41.509 --> 00:09:41.519 align:start position:0%
+actually equality at gmail.com is number
+ 
+
+00:09:41.519 --> 00:09:42.389 align:start position:0%
+actually equality at gmail.com is number
+four
+
+00:09:42.389 --> 00:09:42.399 align:start position:0%
+four
+ 
+
+00:09:42.399 --> 00:09:43.670 align:start position:0%
+four
+so<00:09:42.640><c> pieces</c>
+
+00:09:43.670 --> 00:09:43.680 align:start position:0%
+so pieces
+ 
+
+00:09:43.680 --> 00:09:46.310 align:start position:0%
+so pieces
+of<00:09:44.000><c> email</c><00:09:44.399><c> should</c><00:09:44.640><c> be</c><00:09:45.200><c> split</c><00:09:45.680><c> with</c><00:09:45.920><c> an</c>
+
+00:09:46.310 --> 00:09:46.320 align:start position:0%
+of email should be split with an
+ 
+
+00:09:46.320 --> 00:09:48.150 align:start position:0%
+of email should be split with an
+ampersand
+
+00:09:48.150 --> 00:09:48.160 align:start position:0%
+ampersand
+ 
+
+00:09:48.160 --> 00:09:50.870 align:start position:0%
+ampersand
+so<00:09:48.480><c> pieces</c><00:09:48.880><c> of</c><00:09:49.120><c> email</c><00:09:49.440><c> should</c><00:09:49.600><c> be</c><00:09:49.920><c> done</c>
+
+00:09:50.870 --> 00:09:50.880 align:start position:0%
+so pieces of email should be done
+ 
+
+00:09:50.880 --> 00:09:53.509 align:start position:0%
+so pieces of email should be done
+by<00:09:51.120><c> split</c><00:09:51.440><c> at</c><00:09:51.519><c> the</c><00:09:51.600><c> character</c><00:09:52.080><c> ad</c>
+
+00:09:53.509 --> 00:09:53.519 align:start position:0%
+by split at the character ad
+ 
+
+00:09:53.519 --> 00:09:55.990 align:start position:0%
+by split at the character ad
+now<00:09:53.680><c> if</c><00:09:53.839><c> i</c><00:09:54.000><c> print</c><00:09:54.320><c> all</c><00:09:54.480><c> of</c><00:09:54.640><c> them</c><00:09:55.279><c> you</c><00:09:55.440><c> will</c><00:09:55.680><c> see</c>
+
+00:09:55.990 --> 00:09:56.000 align:start position:0%
+now if i print all of them you will see
+ 
+
+00:09:56.000 --> 00:09:58.790 align:start position:0%
+now if i print all of them you will see
+that<00:09:56.320><c> step</c><00:09:56.720><c> wise</c><00:09:56.959><c> we</c><00:09:57.120><c> have</c><00:09:57.200><c> done</c><00:09:57.440><c> everything</c>
+
+00:09:58.790 --> 00:09:58.800 align:start position:0%
+that step wise we have done everything
+ 
+
+00:09:58.800 --> 00:10:01.269 align:start position:0%
+that step wise we have done everything
+so<00:09:59.279><c> all</c><00:09:59.440><c> the</c><00:09:59.600><c> words</c><00:10:00.000><c> are</c><00:10:00.160><c> being</c>
+
+00:10:01.269 --> 00:10:01.279 align:start position:0%
+so all the words are being
+ 
+
+00:10:01.279 --> 00:10:02.470 align:start position:0%
+so all the words are being
+split
+
+00:10:02.470 --> 00:10:02.480 align:start position:0%
+split
+ 
+
+00:10:02.480 --> 00:10:05.030 align:start position:0%
+split
+then<00:10:03.040><c> we</c><00:10:03.279><c> are</c><00:10:03.839><c> interested</c><00:10:04.320><c> in</c><00:10:04.480><c> this</c><00:10:04.720><c> part</c>
+
+00:10:05.030 --> 00:10:05.040 align:start position:0%
+then we are interested in this part
+ 
+
+00:10:05.040 --> 00:10:07.190 align:start position:0%
+then we are interested in this part
+giveaway<00:10:05.600><c> gmail.com</c><00:10:06.320><c> we</c><00:10:06.480><c> are</c><00:10:06.560><c> breaking</c><00:10:06.959><c> that</c>
+
+00:10:07.190 --> 00:10:07.200 align:start position:0%
+giveaway gmail.com we are breaking that
+ 
+
+00:10:07.200 --> 00:10:09.670 align:start position:0%
+giveaway gmail.com we are breaking that
+and<00:10:07.360><c> then</c><00:10:07.519><c> we</c><00:10:07.680><c> are</c><00:10:07.760><c> tweaking</c><00:10:08.399><c> this</c><00:10:08.640><c> part</c>
+
+00:10:09.670 --> 00:10:09.680 align:start position:0%
+and then we are tweaking this part
+ 
+
+00:10:09.680 --> 00:10:12.389 align:start position:0%
+and then we are tweaking this part
+so<00:10:09.839><c> if</c><00:10:10.079><c> i</c><00:10:10.240><c> use</c><00:10:10.959><c> these</c><00:10:11.360><c> kind</c><00:10:11.680><c> of</c>
+
+00:10:12.389 --> 00:10:12.399 align:start position:0%
+so if i use these kind of
+ 
+
+00:10:12.399 --> 00:10:14.389 align:start position:0%
+so if i use these kind of
+so<00:10:12.640><c> if</c><00:10:12.800><c> i</c><00:10:12.880><c> want</c><00:10:13.120><c> to</c><00:10:13.440><c> do</c>
+
+00:10:14.389 --> 00:10:14.399 align:start position:0%
+so if i want to do
+ 
+
+00:10:14.399 --> 00:10:16.389 align:start position:0%
+so if i want to do
+this<00:10:14.640><c> thing</c><00:10:15.279><c> using</c><00:10:15.519><c> the</c><00:10:15.680><c> regular</c><00:10:16.079><c> expression</c>
+
+00:10:16.389 --> 00:10:16.399 align:start position:0%
+this thing using the regular expression
+ 
+
+00:10:16.399 --> 00:10:18.470 align:start position:0%
+this thing using the regular expression
+it<00:10:16.480><c> will</c><00:10:16.720><c> it</c><00:10:16.800><c> can</c><00:10:16.959><c> be</c><00:10:17.120><c> done</c><00:10:17.279><c> in</c><00:10:17.440><c> two</c><00:10:17.600><c> lines</c>
+
+00:10:18.470 --> 00:10:18.480 align:start position:0%
+it will it can be done in two lines
+ 
+
+00:10:18.480 --> 00:10:20.150 align:start position:0%
+it will it can be done in two lines
+after<00:10:18.800><c> giving</c><00:10:19.120><c> this</c>
+
+00:10:20.150 --> 00:10:20.160 align:start position:0%
+after giving this
+ 
+
+00:10:20.160 --> 00:10:21.269 align:start position:0%
+after giving this
+sentence
+
+00:10:21.269 --> 00:10:21.279 align:start position:0%
+sentence
+ 
+
+00:10:21.279 --> 00:10:23.910 align:start position:0%
+sentence
+in<00:10:21.519><c> a</c><00:10:21.839><c> i</c><00:10:22.079><c> can</c><00:10:22.240><c> use</c><00:10:22.480><c> this</c><00:10:22.720><c> command</c>
+
+00:10:23.910 --> 00:10:23.920 align:start position:0%
+in a i can use this command
+ 
+
+00:10:23.920 --> 00:10:25.190 align:start position:0%
+in a i can use this command
+where
+
+00:10:25.190 --> 00:10:25.200 align:start position:0%
+where
+ 
+
+00:10:25.200 --> 00:10:27.750 align:start position:0%
+where
+at<00:10:25.600><c> means</c><00:10:26.320><c> look</c><00:10:26.640><c> through</c><00:10:26.959><c> the</c><00:10:27.120><c> string</c><00:10:27.600><c> till</c>
+
+00:10:27.750 --> 00:10:27.760 align:start position:0%
+at means look through the string till
+ 
+
+00:10:27.760 --> 00:10:28.790 align:start position:0%
+at means look through the string till
+you<00:10:28.000><c> find</c>
+
+00:10:28.790 --> 00:10:28.800 align:start position:0%
+you find
+ 
+
+00:10:28.800 --> 00:10:30.470 align:start position:0%
+you find
+add<00:10:29.120><c> sign</c>
+
+00:10:30.470 --> 00:10:30.480 align:start position:0%
+add sign
+ 
+
+00:10:30.480 --> 00:10:32.710 align:start position:0%
+add sign
+this<00:10:30.720><c> bracket</c><00:10:31.200><c> with</c><00:10:31.360><c> the</c><00:10:31.519><c> symbol</c><00:10:32.000><c> means</c><00:10:32.399><c> match</c>
+
+00:10:32.710 --> 00:10:32.720 align:start position:0%
+this bracket with the symbol means match
+ 
+
+00:10:32.720 --> 00:10:35.430 align:start position:0%
+this bracket with the symbol means match
+non-blank<00:10:33.279><c> character</c><00:10:34.240><c> and</c><00:10:34.399><c> star</c><00:10:34.800><c> means</c><00:10:35.120><c> match</c>
+
+00:10:35.430 --> 00:10:35.440 align:start position:0%
+non-blank character and star means match
+ 
+
+00:10:35.440 --> 00:10:37.829 align:start position:0%
+non-blank character and star means match
+many<00:10:35.760><c> of</c><00:10:35.839><c> them</c><00:10:36.560><c> so</c><00:10:36.720><c> it</c><00:10:36.880><c> will</c><00:10:37.040><c> pick</c><00:10:37.279><c> everything</c>
+
+00:10:37.829 --> 00:10:37.839 align:start position:0%
+many of them so it will pick everything
+ 
+
+00:10:37.839 --> 00:10:38.949 align:start position:0%
+many of them so it will pick everything
+out<00:10:38.000><c> of</c><00:10:38.160><c> it</c>
+
+00:10:38.949 --> 00:10:38.959 align:start position:0%
+out of it
+ 
+
+00:10:38.959 --> 00:10:41.269 align:start position:0%
+out of it
+so<00:10:39.200><c> if</c><00:10:39.360><c> i</c><00:10:39.519><c> print</c><00:10:39.920><c> them</c>
+
+00:10:41.269 --> 00:10:41.279 align:start position:0%
+so if i print them
+ 
+
+00:10:41.279 --> 00:10:44.150 align:start position:0%
+so if i print them
+i<00:10:41.440><c> will</c><00:10:41.680><c> get</c><00:10:42.000><c> gmail.com</c>
+
+00:10:44.150 --> 00:10:44.160 align:start position:0%
+i will get gmail.com
+ 
+
+00:10:44.160 --> 00:10:45.670 align:start position:0%
+i will get gmail.com
+similarly
+
+00:10:45.670 --> 00:10:45.680 align:start position:0%
+similarly
+ 
+
+00:10:45.680 --> 00:10:47.190 align:start position:0%
+similarly
+now<00:10:45.920><c> if</c><00:10:46.079><c> i</c><00:10:46.160><c> want</c><00:10:46.399><c> to</c><00:10:46.480><c> use</c><00:10:46.640><c> the</c><00:10:46.800><c> escape</c>
+
+00:10:47.190 --> 00:10:47.200 align:start position:0%
+now if i want to use the escape
+ 
+
+00:10:47.200 --> 00:10:48.470 align:start position:0%
+now if i want to use the escape
+character
+
+00:10:48.470 --> 00:10:48.480 align:start position:0%
+character
+ 
+
+00:10:48.480 --> 00:10:51.190 align:start position:0%
+character
+so<00:10:48.640><c> what</c><00:10:48.880><c> will</c><00:10:49.040><c> be</c><00:10:49.120><c> the</c><00:10:49.279><c> output</c><00:10:49.680><c> of</c><00:10:49.920><c> this</c>
+
+00:10:51.190 --> 00:10:51.200 align:start position:0%
+so what will be the output of this
+ 
+
+00:10:51.200 --> 00:10:53.829 align:start position:0%
+so what will be the output of this
+sentence<00:10:52.000><c> with</c><00:10:52.160><c> this</c><00:10:52.399><c> find</c><00:10:52.800><c> on</c>
+
+00:10:53.829 --> 00:10:53.839 align:start position:0%
+sentence with this find on
+ 
+
+00:10:53.839 --> 00:10:55.750 align:start position:0%
+sentence with this find on
+backslash<00:10:54.480><c> dollar</c>
+
+00:10:55.750 --> 00:10:55.760 align:start position:0%
+backslash dollar
+ 
+
+00:10:55.760 --> 00:10:58.150 align:start position:0%
+backslash dollar
+zero<00:10:56.000><c> to</c><00:10:56.160><c> nine</c><00:10:56.560><c> with</c><00:10:56.880><c> dot</c><00:10:57.279><c> so</c><00:10:57.440><c> all</c><00:10:57.680><c> the</c><00:10:57.760><c> numbers</c>
+
+00:10:58.150 --> 00:10:58.160 align:start position:0%
+zero to nine with dot so all the numbers
+ 
+
+00:10:58.160 --> 00:10:59.990 align:start position:0%
+zero to nine with dot so all the numbers
+are<00:10:58.320><c> being</c><00:10:58.560><c> picked</c><00:10:58.959><c> along</c><00:10:59.279><c> with</c><00:10:59.440><c> the</c><00:10:59.600><c> special</c>
+
+00:10:59.990 --> 00:11:00.000 align:start position:0%
+are being picked along with the special
+ 
+
+00:11:00.000 --> 00:11:01.670 align:start position:0%
+are being picked along with the special
+collector<00:11:00.880><c> and</c>
+
+00:11:01.670 --> 00:11:01.680 align:start position:0%
+collector and
+ 
+
+00:11:01.680 --> 00:11:03.110 align:start position:0%
+collector and
+plus<00:11:02.079><c> means</c><00:11:02.320><c> that</c>
+
+00:11:03.110 --> 00:11:03.120 align:start position:0%
+plus means that
+ 
+
+00:11:03.120 --> 00:11:06.069 align:start position:0%
+plus means that
+at<00:11:03.279><c> least</c><00:11:03.600><c> one</c><00:11:03.839><c> or</c><00:11:03.920><c> more</c><00:11:04.640><c> so</c><00:11:04.880><c> now</c><00:11:05.600><c> this</c><00:11:05.760><c> will</c><00:11:05.920><c> be</c>
+
+00:11:06.069 --> 00:11:06.079 align:start position:0%
+at least one or more so now this will be
+ 
+
+00:11:06.079 --> 00:11:08.790 align:start position:0%
+at least one or more so now this will be
+the<00:11:06.240><c> output</c><00:11:06.560><c> this</c><00:11:06.800><c> exact</c><00:11:07.279><c> dollars</c>
+
+00:11:08.790 --> 00:11:08.800 align:start position:0%
+the output this exact dollars
+ 
+
+00:11:08.800 --> 00:11:13.590 align:start position:0%
+the output this exact dollars
+12<00:11:09.240><c> 000.00</c><00:11:10.560><c> will</c><00:11:10.800><c> be</c><00:11:10.959><c> printed</c>
+
+00:11:13.590 --> 00:11:13.600 align:start position:0%
+ 
+ 
+
+00:11:13.600 --> 00:11:14.630 align:start position:0%
+ 
+right
+
+00:11:14.630 --> 00:11:14.640 align:start position:0%
+right
+ 
+
+00:11:14.640 --> 00:11:17.269 align:start position:0%
+right
+so<00:11:15.120><c> real</c><00:11:15.360><c> dollar</c><00:11:15.760><c> sign</c><00:11:16.079><c> is</c><00:11:16.240><c> being</c><00:11:16.480><c> picked</c><00:11:17.040><c> this</c>
+
+00:11:17.269 --> 00:11:17.279 align:start position:0%
+so real dollar sign is being picked this
+ 
+
+00:11:17.279 --> 00:11:18.870 align:start position:0%
+so real dollar sign is being picked this
+is<00:11:17.360><c> the</c><00:11:17.519><c> escape</c><00:11:17.839><c> character</c><00:11:18.240><c> we</c><00:11:18.399><c> have</c><00:11:18.560><c> to</c><00:11:18.640><c> use</c>
+
+00:11:18.870 --> 00:11:18.880 align:start position:0%
+is the escape character we have to use
+ 
+
+00:11:18.880 --> 00:11:22.150 align:start position:0%
+is the escape character we have to use
+the<00:11:18.959><c> backslash</c><00:11:19.920><c> and</c><00:11:20.079><c> the</c><00:11:20.240><c> work</c><00:11:20.399><c> will</c><00:11:20.640><c> be</c><00:11:20.800><c> done</c>
+
+00:11:22.150 --> 00:11:22.160 align:start position:0%
+the backslash and the work will be done
+ 
+
+00:11:22.160 --> 00:11:25.190 align:start position:0%
+the backslash and the work will be done
+now<00:11:22.399><c> if</c><00:11:22.560><c> i</c><00:11:22.640><c> want</c><00:11:22.800><c> to</c><00:11:22.880><c> refine</c><00:11:23.360><c> it</c><00:11:24.000><c> so</c><00:11:24.160><c> i</c><00:11:24.320><c> can</c><00:11:24.560><c> also</c>
+
+00:11:25.190 --> 00:11:25.200 align:start position:0%
+now if i want to refine it so i can also
+ 
+
+00:11:25.200 --> 00:11:26.829 align:start position:0%
+now if i want to refine it so i can also
+use<00:11:25.519><c> that</c>
+
+00:11:26.829 --> 00:11:26.839 align:start position:0%
+use that
+ 
+
+00:11:26.839 --> 00:11:29.829 align:start position:0%
+use that
+from<00:11:28.160><c> right</c><00:11:28.480><c> so</c><00:11:28.720><c> let's</c><00:11:28.880><c> say</c><00:11:29.040><c> that</c><00:11:29.279><c> i</c><00:11:29.360><c> have</c><00:11:29.519><c> many</c>
+
+00:11:29.829 --> 00:11:29.839 align:start position:0%
+from right so let's say that i have many
+ 
+
+00:11:29.839 --> 00:11:31.829 align:start position:0%
+from right so let's say that i have many
+sentences<00:11:30.399><c> and</c><00:11:30.560><c> i</c><00:11:30.640><c> want</c><00:11:30.800><c> to</c><00:11:30.959><c> focus</c><00:11:31.440><c> only</c><00:11:31.680><c> on</c>
+
+00:11:31.829 --> 00:11:31.839 align:start position:0%
+sentences and i want to focus only on
+ 
+
+00:11:31.839 --> 00:11:34.310 align:start position:0%
+sentences and i want to focus only on
+the<00:11:32.000><c> email</c><00:11:32.320><c> address</c><00:11:33.040><c> in</c><00:11:33.200><c> which</c><00:11:33.920><c> uh</c><00:11:34.160><c> the</c>
+
+00:11:34.310 --> 00:11:34.320 align:start position:0%
+the email address in which uh the
+ 
+
+00:11:34.320 --> 00:11:36.790 align:start position:0%
+the email address in which uh the
+sentence<00:11:34.800><c> is</c><00:11:34.880><c> starting</c><00:11:35.279><c> from</c><00:11:35.440><c> from</c><00:11:35.760><c> word</c>
+
+00:11:36.790 --> 00:11:36.800 align:start position:0%
+sentence is starting from from word
+ 
+
+00:11:36.800 --> 00:11:39.350 align:start position:0%
+sentence is starting from from word
+so<00:11:37.040><c> i</c><00:11:37.200><c> can</c><00:11:37.440><c> use</c><00:11:37.680><c> this</c><00:11:37.839><c> thing</c><00:11:38.160><c> start</c><00:11:38.480><c> from</c>
+
+00:11:39.350 --> 00:11:39.360 align:start position:0%
+so i can use this thing start from
+ 
+
+00:11:39.360 --> 00:11:40.870 align:start position:0%
+so i can use this thing start from
+with<00:11:39.519><c> the</c><00:11:39.680><c> space</c>
+
+00:11:40.870 --> 00:11:40.880 align:start position:0%
+with the space
+ 
+
+00:11:40.880 --> 00:11:43.110 align:start position:0%
+with the space
+dot<00:11:41.200><c> star</c><00:11:41.519><c> at</c><00:11:41.760><c> the</c><00:11:41.839><c> rate</c><00:11:42.160><c> and</c><00:11:42.399><c> this</c><00:11:42.560><c> thing</c><00:11:42.880><c> so</c>
+
+00:11:43.110 --> 00:11:43.120 align:start position:0%
+dot star at the rate and this thing so
+ 
+
+00:11:43.120 --> 00:11:44.470 align:start position:0%
+dot star at the rate and this thing so
+it<00:11:43.279><c> will</c><00:11:43.440><c> get</c><00:11:43.760><c> me</c>
+
+00:11:44.470 --> 00:11:44.480 align:start position:0%
+it will get me
+ 
+
+00:11:44.480 --> 00:11:47.190 align:start position:0%
+it will get me
+the<00:11:44.720><c> email</c><00:11:45.040><c> id</c><00:11:45.519><c> only</c><00:11:46.160><c> when</c><00:11:46.399><c> there</c><00:11:46.640><c> is</c><00:11:46.800><c> a</c><00:11:46.880><c> from</c>
+
+00:11:47.190 --> 00:11:47.200 align:start position:0%
+the email id only when there is a from
+ 
+
+00:11:47.200 --> 00:11:48.949 align:start position:0%
+the email id only when there is a from
+at<00:11:47.279><c> the</c><00:11:47.440><c> starting</c><00:11:47.839><c> point</c>
+
+00:11:48.949 --> 00:11:48.959 align:start position:0%
+at the starting point
+ 
+
+00:11:48.959 --> 00:11:49.829 align:start position:0%
+at the starting point
+okay
+
+00:11:49.829 --> 00:11:49.839 align:start position:0%
+okay
+ 
+
+00:11:49.839 --> 00:11:50.870 align:start position:0%
+okay
+so
+
+00:11:50.870 --> 00:11:50.880 align:start position:0%
+so
+ 
+
+00:11:50.880 --> 00:11:53.110 align:start position:0%
+so
+if<00:11:51.120><c> there</c><00:11:51.360><c> is</c><00:11:51.600><c> no</c><00:11:51.839><c> from</c><00:11:52.240><c> word</c><00:11:52.560><c> in</c><00:11:52.639><c> the</c><00:11:52.800><c> starting</c>
+
+00:11:53.110 --> 00:11:53.120 align:start position:0%
+if there is no from word in the starting
+ 
+
+00:11:53.120 --> 00:11:54.829 align:start position:0%
+if there is no from word in the starting
+of<00:11:53.279><c> the</c><00:11:53.440><c> sentence</c>
+
+00:11:54.829 --> 00:11:54.839 align:start position:0%
+of the sentence
+ 
+
+00:11:54.839 --> 00:11:56.389 align:start position:0%
+of the sentence
+that
+
+00:11:56.389 --> 00:11:56.399 align:start position:0%
+that
+ 
+
+00:11:56.399 --> 00:11:58.470 align:start position:0%
+that
+host<00:11:56.639><c> name</c><00:11:56.880><c> will</c><00:11:57.040><c> not</c><00:11:57.200><c> be</c><00:11:57.279><c> printed</c>
+
+00:11:58.470 --> 00:11:58.480 align:start position:0%
+host name will not be printed
+ 
+
+00:11:58.480 --> 00:12:01.030 align:start position:0%
+host name will not be printed
+so<00:11:58.720><c> if</c><00:11:58.800><c> there</c><00:11:58.959><c> is</c><00:11:59.120><c> no</c><00:11:59.360><c> from</c><00:11:59.600><c> in</c><00:11:59.760><c> the</c><00:11:59.920><c> starting</c>
+
+00:12:01.030 --> 00:12:01.040 align:start position:0%
+so if there is no from in the starting
+ 
+
+00:12:01.040 --> 00:12:02.389 align:start position:0%
+so if there is no from in the starting
+of<00:12:01.200><c> the</c><00:12:01.360><c> sentence</c>
+
+00:12:02.389 --> 00:12:02.399 align:start position:0%
+of the sentence
+ 
+
+00:12:02.399 --> 00:12:04.870 align:start position:0%
+of the sentence
+that<00:12:02.639><c> host</c><00:12:02.959><c> name</c><00:12:03.120><c> will</c><00:12:03.279><c> not</c><00:12:03.440><c> be</c><00:12:03.600><c> printed</c>
+
+00:12:04.870 --> 00:12:04.880 align:start position:0%
+that host name will not be printed
+ 
+
+00:12:04.880 --> 00:12:06.389 align:start position:0%
+that host name will not be printed
+so<00:12:05.040><c> the</c><00:12:05.200><c> summary</c><00:12:05.600><c> is</c><00:12:05.760><c> that</c><00:12:05.920><c> the</c><00:12:06.079><c> regular</c>
+
+00:12:06.389 --> 00:12:06.399 align:start position:0%
+so the summary is that the regular
+ 
+
+00:12:06.399 --> 00:12:07.750 align:start position:0%
+so the summary is that the regular
+expressions<00:12:06.800><c> are</c><00:12:06.959><c> a</c><00:12:07.040><c> powerful</c><00:12:07.440><c> language</c>
+
+00:12:07.750 --> 00:12:07.760 align:start position:0%
+expressions are a powerful language
+ 
+
+00:12:07.760 --> 00:12:09.670 align:start position:0%
+expressions are a powerful language
+which<00:12:07.920><c> uses</c><00:12:08.160><c> some</c><00:12:08.399><c> special</c><00:12:08.800><c> characters</c><00:12:09.519><c> or</c>
+
+00:12:09.670 --> 00:12:09.680 align:start position:0%
+which uses some special characters or
+ 
+
+00:12:09.680 --> 00:12:11.670 align:start position:0%
+which uses some special characters or
+matching<00:12:10.000><c> the</c><00:12:10.160><c> strings</c><00:12:10.800><c> and</c><00:12:10.880><c> then</c><00:12:11.120><c> extracting</c>
+
+00:12:11.670 --> 00:12:11.680 align:start position:0%
+matching the strings and then extracting
+ 
+
+00:12:11.680 --> 00:12:14.870 align:start position:0%
+matching the strings and then extracting
+the<00:12:11.839><c> elements</c><00:12:12.800><c> out</c><00:12:12.959><c> of</c><00:12:13.120><c> those</c><00:12:13.279><c> strings</c>
+
+00:12:14.870 --> 00:12:14.880 align:start position:0%
+the elements out of those strings
+ 
+
+00:12:14.880 --> 00:12:17.430 align:start position:0%
+the elements out of those strings
+that's<00:12:15.200><c> it</c><00:12:15.760><c> thank</c><00:12:16.000><c> you</c><00:12:16.639><c> we</c><00:12:16.800><c> will</c><00:12:16.959><c> meet</c><00:12:17.200><c> in</c><00:12:17.279><c> the</c>
+
+00:12:17.430 --> 00:12:17.440 align:start position:0%
+that's it thank you we will meet in the
+ 
+
+00:12:17.440 --> 00:12:19.829 align:start position:0%
+that's it thank you we will meet in the
+next<00:12:17.680><c> video</c><00:12:18.480><c> in</c><00:12:18.639><c> which</c><00:12:19.040><c> i</c><00:12:19.120><c> will</c><00:12:19.360><c> be</c><00:12:19.519><c> teaching</c>
+
+00:12:19.829 --> 00:12:19.839 align:start position:0%
+next video in which i will be teaching
+ 
+
+00:12:19.839 --> 00:12:22.949 align:start position:0%
+next video in which i will be teaching
+you<00:12:20.399><c> how</c><00:12:20.639><c> the</c><00:12:20.800><c> numpy</c><00:12:21.279><c> works</c><00:12:22.000><c> questions</c><00:12:22.800><c> you</c>
+
+00:12:22.949 --> 00:12:22.959 align:start position:0%
+you how the numpy works questions you
+ 
+
+00:12:22.959 --> 00:12:24.629 align:start position:0%
+you how the numpy works questions you
+can<00:12:23.120><c> subscribe</c><00:12:23.519><c> to</c><00:12:23.680><c> the</c><00:12:23.839><c> channel</c><00:12:24.160><c> and</c><00:12:24.320><c> watch</c>
+
+00:12:24.629 --> 00:12:24.639 align:start position:0%
+can subscribe to the channel and watch
+ 
+
+00:12:24.639 --> 00:12:26.069 align:start position:0%
+can subscribe to the channel and watch
+more<00:12:24.880><c> videos</c>
+
+00:12:26.069 --> 00:12:26.079 align:start position:0%
+more videos
+ 
+
+00:12:26.079 --> 00:12:29.320 align:start position:0%
+more videos
+thank<00:12:26.320><c> you</c>
+

@@ -1,0 +1,2296 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.080 --> 00:00:01.670 align:start position:0%
+ 
+in<00:00:00.160><c> this</c><00:00:00.320><c> video</c><00:00:00.640><c> i</c><00:00:00.719><c> will</c><00:00:00.880><c> be</c><00:00:01.199><c> teaching</c><00:00:01.520><c> you</c>
+
+00:00:01.670 --> 00:00:01.680 align:start position:0%
+in this video i will be teaching you
+ 
+
+00:00:01.680 --> 00:00:03.110 align:start position:0%
+in this video i will be teaching you
+that<00:00:01.920><c> how</c><00:00:02.080><c> to</c><00:00:02.240><c> deal</c><00:00:02.399><c> with</c><00:00:02.560><c> different</c><00:00:02.879><c> text</c>
+
+00:00:03.110 --> 00:00:03.120 align:start position:0%
+that how to deal with different text
+ 
+
+00:00:03.120 --> 00:00:05.269 align:start position:0%
+that how to deal with different text
+methods<00:00:03.600><c> in</c><00:00:03.679><c> pandas</c>
+
+00:00:05.269 --> 00:00:05.279 align:start position:0%
+methods in pandas
+ 
+
+00:00:05.279 --> 00:00:07.110 align:start position:0%
+methods in pandas
+broadly<00:00:05.759><c> we</c><00:00:05.920><c> will</c><00:00:06.080><c> be</c><00:00:06.319><c> learning</c><00:00:06.640><c> about</c><00:00:06.960><c> the</c>
+
+00:00:07.110 --> 00:00:07.120 align:start position:0%
+broadly we will be learning about the
+ 
+
+00:00:07.120 --> 00:00:08.950 align:start position:0%
+broadly we will be learning about the
+string<00:00:07.359><c> functions</c><00:00:07.759><c> with</c><00:00:07.919><c> pandas</c><00:00:08.480><c> and</c><00:00:08.639><c> also</c>
+
+00:00:08.950 --> 00:00:08.960 align:start position:0%
+string functions with pandas and also
+ 
+
+00:00:08.960 --> 00:00:11.749 align:start position:0%
+string functions with pandas and also
+how<00:00:09.200><c> to</c><00:00:09.440><c> apply</c><00:00:10.240><c> this</c><00:00:10.480><c> custom</c><00:00:10.880><c> apply</c><00:00:11.200><c> function</c>
+
+00:00:11.749 --> 00:00:11.759 align:start position:0%
+how to apply this custom apply function
+ 
+
+00:00:11.759 --> 00:00:13.749 align:start position:0%
+how to apply this custom apply function
+over<00:00:12.080><c> the</c><00:00:12.240><c> data</c><00:00:12.559><c> frame</c>
+
+00:00:13.749 --> 00:00:13.759 align:start position:0%
+over the data frame
+ 
+
+00:00:13.759 --> 00:00:15.110 align:start position:0%
+over the data frame
+so<00:00:13.920><c> let's</c><00:00:14.160><c> begin</c>
+
+00:00:15.110 --> 00:00:15.120 align:start position:0%
+so let's begin
+ 
+
+00:00:15.120 --> 00:00:17.830 align:start position:0%
+so let's begin
+using<00:00:15.679><c> string</c><00:00:15.920><c> function</c><00:00:16.480><c> with</c><00:00:16.720><c> pandas</c><00:00:17.520><c> means</c>
+
+00:00:17.830 --> 00:00:17.840 align:start position:0%
+using string function with pandas means
+ 
+
+00:00:17.840 --> 00:00:18.710 align:start position:0%
+using string function with pandas means
+that
+
+00:00:18.710 --> 00:00:18.720 align:start position:0%
+that
+ 
+
+00:00:18.720 --> 00:00:20.390 align:start position:0%
+that
+whenever<00:00:19.199><c> text</c><00:00:19.439><c> needs</c><00:00:19.760><c> to</c><00:00:19.840><c> be</c><00:00:20.000><c> cleaned</c><00:00:20.320><c> and</c>
+
+00:00:20.390 --> 00:00:20.400 align:start position:0%
+whenever text needs to be cleaned and
+ 
+
+00:00:20.400 --> 00:00:22.310 align:start position:0%
+whenever text needs to be cleaned and
+manipulated<00:00:21.039><c> we</c><00:00:21.199><c> can</c>
+
+00:00:22.310 --> 00:00:22.320 align:start position:0%
+manipulated we can
+ 
+
+00:00:22.320 --> 00:00:24.470 align:start position:0%
+manipulated we can
+we<00:00:22.560><c> have</c><00:00:22.720><c> to</c><00:00:22.880><c> use</c><00:00:23.039><c> different</c><00:00:23.439><c> functions</c><00:00:24.160><c> of</c>
+
+00:00:24.470 --> 00:00:24.480 align:start position:0%
+we have to use different functions of
+ 
+
+00:00:24.480 --> 00:00:27.189 align:start position:0%
+we have to use different functions of
+string<00:00:25.199><c> to</c><00:00:25.519><c> get</c><00:00:25.760><c> the</c><00:00:25.840><c> work</c><00:00:26.160><c> done</c><00:00:26.720><c> so</c><00:00:26.880><c> you</c><00:00:27.039><c> can</c>
+
+00:00:27.189 --> 00:00:27.199 align:start position:0%
+string to get the work done so you can
+ 
+
+00:00:27.199 --> 00:00:28.790 align:start position:0%
+string to get the work done so you can
+apply<00:00:27.439><c> the</c><00:00:27.519><c> custom</c><00:00:27.840><c> apply</c><00:00:28.160><c> function</c><00:00:28.560><c> but</c>
+
+00:00:28.790 --> 00:00:28.800 align:start position:0%
+apply the custom apply function but
+ 
+
+00:00:28.800 --> 00:00:30.790 align:start position:0%
+apply the custom apply function but
+there<00:00:29.039><c> are</c><00:00:29.199><c> also</c><00:00:29.599><c> in</c><00:00:29.760><c> built</c><00:00:30.000><c> string</c><00:00:30.320><c> method</c>
+
+00:00:30.790 --> 00:00:30.800 align:start position:0%
+there are also in built string method
+ 
+
+00:00:30.800 --> 00:00:33.590 align:start position:0%
+there are also in built string method
+calls<00:00:31.519><c> which</c><00:00:31.760><c> can</c><00:00:31.920><c> help</c><00:00:32.160><c> us</c><00:00:32.320><c> a</c><00:00:32.399><c> lot</c><00:00:33.120><c> now</c><00:00:33.280><c> if</c><00:00:33.440><c> you</c>
+
+00:00:33.590 --> 00:00:33.600 align:start position:0%
+calls which can help us a lot now if you
+ 
+
+00:00:33.600 --> 00:00:36.389 align:start position:0%
+calls which can help us a lot now if you
+go<00:00:33.760><c> to</c><00:00:33.920><c> this</c><00:00:34.160><c> link</c><00:00:34.719><c> you</c><00:00:34.880><c> will</c><00:00:35.120><c> see</c><00:00:35.840><c> that</c><00:00:36.160><c> there</c>
+
+00:00:36.389 --> 00:00:36.399 align:start position:0%
+go to this link you will see that there
+ 
+
+00:00:36.399 --> 00:00:37.430 align:start position:0%
+go to this link you will see that there
+are<00:00:36.559><c> many</c>
+
+00:00:37.430 --> 00:00:37.440 align:start position:0%
+are many
+ 
+
+00:00:37.440 --> 00:00:41.270 align:start position:0%
+are many
+functions<00:00:37.920><c> here</c><00:00:38.719><c> so</c><00:00:39.360><c> initially</c><00:00:40.320><c> object</c><00:00:41.040><c> was</c>
+
+00:00:41.270 --> 00:00:41.280 align:start position:0%
+functions here so initially object was
+ 
+
+00:00:41.280 --> 00:00:43.670 align:start position:0%
+functions here so initially object was
+being<00:00:41.520><c> used</c><00:00:41.840><c> object</c><00:00:42.160><c> d</c><00:00:42.320><c> type</c><00:00:42.879><c> but</c><00:00:43.120><c> it</c><00:00:43.280><c> had</c><00:00:43.520><c> some</c>
+
+00:00:43.670 --> 00:00:43.680 align:start position:0%
+being used object d type but it had some
+ 
+
+00:00:43.680 --> 00:00:45.750 align:start position:0%
+being used object d type but it had some
+drawbacks<00:00:44.239><c> they</c><00:00:44.399><c> have</c><00:00:44.559><c> written</c><00:00:44.879><c> here</c>
+
+00:00:45.750 --> 00:00:45.760 align:start position:0%
+drawbacks they have written here
+ 
+
+00:00:45.760 --> 00:00:48.549 align:start position:0%
+drawbacks they have written here
+mainly<00:00:46.079><c> it</c><00:00:46.239><c> is</c><00:00:46.399><c> about</c><00:00:47.200><c> that</c><00:00:47.440><c> you</c><00:00:47.600><c> can</c>
+
+00:00:48.549 --> 00:00:48.559 align:start position:0%
+mainly it is about that you can
+ 
+
+00:00:48.559 --> 00:00:51.110 align:start position:0%
+mainly it is about that you can
+accidentally<00:00:49.280><c> mix</c><00:00:49.600><c> up</c><00:00:49.840><c> different</c><00:00:50.640><c> string</c><00:00:51.039><c> and</c>
+
+00:00:51.110 --> 00:00:51.120 align:start position:0%
+accidentally mix up different string and
+ 
+
+00:00:51.120 --> 00:00:53.590 align:start position:0%
+accidentally mix up different string and
+non-string<00:00:51.600><c> values</c><00:00:52.079><c> within</c><00:00:52.399><c> the</c><00:00:52.480><c> same</c><00:00:52.719><c> object</c>
+
+00:00:53.590 --> 00:00:53.600 align:start position:0%
+non-string values within the same object
+ 
+
+00:00:53.600 --> 00:00:57.270 align:start position:0%
+non-string values within the same object
+right<00:00:54.239><c> but</c><00:00:54.559><c> now</c><00:00:55.120><c> the</c><00:00:55.840><c> string</c><00:00:56.160><c> d</c><00:00:56.399><c> type</c><00:00:57.039><c> is</c>
+
+00:00:57.270 --> 00:00:57.280 align:start position:0%
+right but now the string d type is
+ 
+
+00:00:57.280 --> 00:00:59.830 align:start position:0%
+right but now the string d type is
+mainly<00:00:58.160><c> handling</c><00:00:58.960><c> string</c><00:00:59.280><c> only</c><00:00:59.600><c> it</c><00:00:59.760><c> is</c>
+
+00:00:59.830 --> 00:00:59.840 align:start position:0%
+mainly handling string only it is
+ 
+
+00:00:59.840 --> 00:01:02.470 align:start position:0%
+mainly handling string only it is
+dedicated<00:01:00.719><c> for</c><00:01:00.960><c> strings</c><00:01:01.440><c> only</c><00:01:02.000><c> so</c><00:01:02.160><c> there</c><00:01:02.399><c> are</c>
+
+00:01:02.470 --> 00:01:02.480 align:start position:0%
+dedicated for strings only so there are
+ 
+
+00:01:02.480 --> 00:01:04.149 align:start position:0%
+dedicated for strings only so there are
+multiple<00:01:02.879><c> methods</c><00:01:03.280><c> within</c><00:01:03.600><c> string</c><00:01:03.920><c> you</c><00:01:04.000><c> can</c>
+
+00:01:04.149 --> 00:01:04.159 align:start position:0%
+multiple methods within string you can
+ 
+
+00:01:04.159 --> 00:01:07.109 align:start position:0%
+multiple methods within string you can
+read<00:01:04.400><c> about</c><00:01:04.720><c> these</c><00:01:05.439><c> in</c><00:01:05.600><c> detail</c><00:01:06.080><c> here</c><00:01:06.720><c> let's</c><00:01:06.960><c> go</c>
+
+00:01:07.109 --> 00:01:07.119 align:start position:0%
+read about these in detail here let's go
+ 
+
+00:01:07.119 --> 00:01:09.750 align:start position:0%
+read about these in detail here let's go
+back<00:01:07.360><c> to</c><00:01:07.520><c> our</c><00:01:07.680><c> code</c><00:01:08.240><c> let's</c><00:01:08.560><c> begin</c><00:01:08.960><c> now</c>
+
+00:01:09.750 --> 00:01:09.760 align:start position:0%
+back to our code let's begin now
+ 
+
+00:01:09.760 --> 00:01:12.230 align:start position:0%
+back to our code let's begin now
+initially<00:01:10.400><c> we</c><00:01:10.640><c> have</c><00:01:10.880><c> to</c><00:01:11.439><c> first</c><00:01:11.760><c> connect</c><00:01:12.080><c> the</c>
+
+00:01:12.230 --> 00:01:12.240 align:start position:0%
+initially we have to first connect the
+ 
+
+00:01:12.240 --> 00:01:13.590 align:start position:0%
+initially we have to first connect the
+machine<00:01:12.720><c> because</c><00:01:13.040><c> we</c><00:01:13.119><c> are</c><00:01:13.200><c> working</c><00:01:13.439><c> on</c>
+
+00:01:13.590 --> 00:01:13.600 align:start position:0%
+machine because we are working on
+ 
+
+00:01:13.600 --> 00:01:15.030 align:start position:0%
+machine because we are working on
+collaboratory
+
+00:01:15.030 --> 00:01:15.040 align:start position:0%
+collaboratory
+ 
+
+00:01:15.040 --> 00:01:18.469 align:start position:0%
+collaboratory
+once<00:01:15.280><c> it</c><00:01:15.439><c> is</c><00:01:15.600><c> connected</c><00:01:16.560><c> now</c><00:01:16.799><c> you</c><00:01:16.960><c> can</c><00:01:17.680><c> import</c>
+
+00:01:18.469 --> 00:01:18.479 align:start position:0%
+once it is connected now you can import
+ 
+
+00:01:18.479 --> 00:01:21.109 align:start position:0%
+once it is connected now you can import
+pandas<00:01:18.880><c> as</c><00:01:19.040><c> pd</c><00:01:19.439><c> and</c><00:01:19.520><c> numpy</c><00:01:19.920><c> as</c><00:01:20.080><c> np</c><00:01:20.640><c> so</c><00:01:20.880><c> let's</c>
+
+00:01:21.109 --> 00:01:21.119 align:start position:0%
+pandas as pd and numpy as np so let's
+ 
+
+00:01:21.119 --> 00:01:23.109 align:start position:0%
+pandas as pd and numpy as np so let's
+say<00:01:21.280><c> that</c><00:01:21.520><c> i</c><00:01:21.680><c> am</c><00:01:21.840><c> writing</c><00:01:22.159><c> this</c><00:01:22.400><c> text</c><00:01:22.799><c> i</c><00:01:22.960><c> am</c>
+
+00:01:23.109 --> 00:01:23.119 align:start position:0%
+say that i am writing this text i am
+ 
+
+00:01:23.119 --> 00:01:25.990 align:start position:0%
+say that i am writing this text i am
+sahil<00:01:23.920><c> now</c><00:01:24.159><c> i</c><00:01:24.320><c> want</c><00:01:24.479><c> to</c><00:01:24.640><c> know</c><00:01:25.040><c> if</c><00:01:25.200><c> this</c><00:01:25.439><c> text</c><00:01:25.840><c> is</c>
+
+00:01:25.990 --> 00:01:26.000 align:start position:0%
+sahil now i want to know if this text is
+ 
+
+00:01:26.000 --> 00:01:27.109 align:start position:0%
+sahil now i want to know if this text is
+digit
+
+00:01:27.109 --> 00:01:27.119 align:start position:0%
+digit
+ 
+
+00:01:27.119 --> 00:01:29.990 align:start position:0%
+digit
+or<00:01:27.280><c> not</c><00:01:27.920><c> right</c><00:01:28.560><c> obviously</c><00:01:29.040><c> it</c><00:01:29.200><c> is</c><00:01:29.360><c> a</c><00:01:29.439><c> string</c>
+
+00:01:29.990 --> 00:01:30.000 align:start position:0%
+or not right obviously it is a string
+ 
+
+00:01:30.000 --> 00:01:32.550 align:start position:0%
+or not right obviously it is a string
+and<00:01:30.079><c> it</c><00:01:30.320><c> is</c><00:01:30.400><c> not</c><00:01:30.560><c> having</c><00:01:30.880><c> any</c><00:01:31.119><c> digit</c><00:01:31.600><c> in</c><00:01:31.759><c> it</c><00:01:32.320><c> so</c>
+
+00:01:32.550 --> 00:01:32.560 align:start position:0%
+and it is not having any digit in it so
+ 
+
+00:01:32.560 --> 00:01:34.950 align:start position:0%
+and it is not having any digit in it so
+it<00:01:32.720><c> will</c><00:01:32.960><c> give</c><00:01:33.520><c> false</c><00:01:34.240><c> now</c><00:01:34.479><c> if</c><00:01:34.560><c> i</c><00:01:34.640><c> want</c><00:01:34.880><c> to</c>
+
+00:01:34.950 --> 00:01:34.960 align:start position:0%
+it will give false now if i want to
+ 
+
+00:01:34.960 --> 00:01:38.149 align:start position:0%
+it will give false now if i want to
+split<00:01:35.759><c> this</c><00:01:36.159><c> text</c><00:01:36.560><c> of</c><00:01:36.799><c> i</c><00:01:36.960><c> am</c><00:01:37.119><c> sahil</c>
+
+00:01:38.149 --> 00:01:38.159 align:start position:0%
+split this text of i am sahil
+ 
+
+00:01:38.159 --> 00:01:40.310 align:start position:0%
+split this text of i am sahil
+from<00:01:38.320><c> the</c><00:01:38.479><c> spaces</c><00:01:39.119><c> so</c><00:01:39.280><c> it</c><00:01:39.439><c> will</c><00:01:39.600><c> be</c><00:01:39.759><c> split</c><00:01:40.079><c> into</c>
+
+00:01:40.310 --> 00:01:40.320 align:start position:0%
+from the spaces so it will be split into
+ 
+
+00:01:40.320 --> 00:01:44.389 align:start position:0%
+from the spaces so it will be split into
+a<00:01:40.400><c> list</c><00:01:40.720><c> of</c><00:01:40.960><c> three</c><00:01:41.200><c> words</c>
+
+00:01:44.389 --> 00:01:44.399 align:start position:0%
+ 
+ 
+
+00:01:44.399 --> 00:01:47.910 align:start position:0%
+ 
+right<00:01:45.200><c> now</c><00:01:45.439><c> if</c><00:01:45.600><c> i</c><00:01:45.680><c> write</c><00:01:46.079><c> a</c><00:01:46.320><c> equal</c><00:01:46.560><c> to</c><00:01:46.720><c> 5</c>
+
+00:01:47.910 --> 00:01:47.920 align:start position:0%
+right now if i write a equal to 5
+ 
+
+00:01:47.920 --> 00:01:51.429 align:start position:0%
+right now if i write a equal to 5
+and<00:01:48.159><c> a</c><00:01:48.799><c> is</c><00:01:48.960><c> digit</c><00:01:49.759><c> now</c><00:01:50.240><c> so</c><00:01:50.399><c> this</c><00:01:50.880><c> is</c><00:01:51.040><c> digit</c>
+
+00:01:51.429 --> 00:01:51.439 align:start position:0%
+and a is digit now so this is digit
+ 
+
+00:01:51.439 --> 00:01:53.510 align:start position:0%
+and a is digit now so this is digit
+function<00:01:52.320><c> is</c><00:01:52.479><c> intelligent</c><00:01:53.040><c> enough</c><00:01:53.280><c> to</c>
+
+00:01:53.510 --> 00:01:53.520 align:start position:0%
+function is intelligent enough to
+ 
+
+00:01:53.520 --> 00:01:56.870 align:start position:0%
+function is intelligent enough to
+understand<00:01:54.079><c> that</c><00:01:54.799><c> 5</c><00:01:55.200><c> is</c><00:01:55.360><c> a</c><00:01:55.439><c> number</c><00:01:56.000><c> right</c><00:01:56.640><c> so</c>
+
+00:01:56.870 --> 00:01:56.880 align:start position:0%
+understand that 5 is a number right so
+ 
+
+00:01:56.880 --> 00:01:59.590 align:start position:0%
+understand that 5 is a number right so
+is<00:01:57.280><c> it</c><00:01:57.520><c> is</c><00:01:57.680><c> equal</c><00:01:57.920><c> to</c><00:01:58.079><c> true</c>
+
+00:01:59.590 --> 00:01:59.600 align:start position:0%
+is it is equal to true
+ 
+
+00:01:59.600 --> 00:02:01.429 align:start position:0%
+is it is equal to true
+now<00:01:59.759><c> let's</c><00:02:00.000><c> say</c><00:02:00.159><c> that</c><00:02:00.479><c> i</c><00:02:00.560><c> have</c><00:02:00.719><c> these</c><00:02:00.960><c> random</c>
+
+00:02:01.429 --> 00:02:01.439 align:start position:0%
+now let's say that i have these random
+ 
+
+00:02:01.439 --> 00:02:02.630 align:start position:0%
+now let's say that i have these random
+names
+
+00:02:02.630 --> 00:02:02.640 align:start position:0%
+names
+ 
+
+00:02:02.640 --> 00:02:03.670 align:start position:0%
+names
+uh
+
+00:02:03.670 --> 00:02:03.680 align:start position:0%
+uh
+ 
+
+00:02:03.680 --> 00:02:05.350 align:start position:0%
+uh
+i<00:02:03.840><c> have</c><00:02:04.000><c> just</c><00:02:04.320><c> typed</c><00:02:04.640><c> in</c><00:02:04.719><c> to</c><00:02:04.880><c> give</c><00:02:05.040><c> you</c><00:02:05.200><c> an</c>
+
+00:02:05.350 --> 00:02:05.360 align:start position:0%
+i have just typed in to give you an
+ 
+
+00:02:05.360 --> 00:02:06.310 align:start position:0%
+i have just typed in to give you an
+example
+
+00:02:06.310 --> 00:02:06.320 align:start position:0%
+example
+ 
+
+00:02:06.320 --> 00:02:09.749 align:start position:0%
+example
+in<00:02:06.399><c> this</c><00:02:06.719><c> the</c><00:02:06.960><c> fifth</c><00:02:08.000><c> element</c><00:02:08.560><c> is</c><00:02:08.720><c> a</c><00:02:08.800><c> number</c>
+
+00:02:09.749 --> 00:02:09.759 align:start position:0%
+in this the fifth element is a number
+ 
+
+00:02:09.759 --> 00:02:12.630 align:start position:0%
+in this the fifth element is a number
+but<00:02:10.000><c> others</c><00:02:10.399><c> are</c><00:02:10.560><c> string</c><00:02:11.200><c> right</c><00:02:11.840><c> so</c><00:02:12.400><c> if</c><00:02:12.560><c> i</c>
+
+00:02:12.630 --> 00:02:12.640 align:start position:0%
+but others are string right so if i
+ 
+
+00:02:12.640 --> 00:02:15.270 align:start position:0%
+but others are string right so if i
+convert<00:02:13.360><c> this</c><00:02:13.599><c> list</c><00:02:13.920><c> into</c><00:02:14.239><c> series</c>
+
+00:02:15.270 --> 00:02:15.280 align:start position:0%
+convert this list into series
+ 
+
+00:02:15.280 --> 00:02:16.949 align:start position:0%
+convert this list into series
+it<00:02:15.440><c> will</c><00:02:15.599><c> look</c><00:02:15.840><c> like</c><00:02:16.000><c> this</c>
+
+00:02:16.949 --> 00:02:16.959 align:start position:0%
+it will look like this
+ 
+
+00:02:16.959 --> 00:02:20.070 align:start position:0%
+it will look like this
+now<00:02:17.120><c> i</c><00:02:17.280><c> want</c><00:02:17.520><c> to</c><00:02:17.760><c> convert</c><00:02:18.560><c> the</c><00:02:18.720><c> full</c><00:02:19.120><c> series</c>
+
+00:02:20.070 --> 00:02:20.080 align:start position:0%
+now i want to convert the full series
+ 
+
+00:02:20.080 --> 00:02:22.630 align:start position:0%
+now i want to convert the full series
+into<00:02:20.959><c> upper</c><00:02:21.360><c> case</c>
+
+00:02:22.630 --> 00:02:22.640 align:start position:0%
+into upper case
+ 
+
+00:02:22.640 --> 00:02:24.470 align:start position:0%
+into upper case
+i<00:02:22.879><c> can</c><00:02:23.040><c> use</c><00:02:23.280><c> this</c><00:02:23.520><c> function</c>
+
+00:02:24.470 --> 00:02:24.480 align:start position:0%
+i can use this function
+ 
+
+00:02:24.480 --> 00:02:27.589 align:start position:0%
+i can use this function
+names<00:02:25.120><c> dot</c><00:02:25.520><c> str</c><00:02:26.319><c> dot</c><00:02:26.720><c> upper</c>
+
+00:02:27.589 --> 00:02:27.599 align:start position:0%
+names dot str dot upper
+ 
+
+00:02:27.599 --> 00:02:29.510 align:start position:0%
+names dot str dot upper
+obviously<00:02:28.080><c> names</c>
+
+00:02:29.510 --> 00:02:29.520 align:start position:0%
+obviously names
+ 
+
+00:02:29.520 --> 00:02:32.630 align:start position:0%
+obviously names
+uh<00:02:30.080><c> dot</c><00:02:30.319><c> str</c><00:02:30.800><c> means</c><00:02:31.120><c> that</c><00:02:31.360><c> i</c><00:02:31.519><c> want</c><00:02:31.760><c> to</c><00:02:32.160><c> use</c><00:02:32.480><c> the</c>
+
+00:02:32.630 --> 00:02:32.640 align:start position:0%
+uh dot str means that i want to use the
+ 
+
+00:02:32.640 --> 00:02:35.430 align:start position:0%
+uh dot str means that i want to use the
+string<00:02:32.959><c> function</c><00:02:33.360><c> over</c><00:02:33.680><c> it</c><00:02:34.160><c> so</c><00:02:34.319><c> dot</c><00:02:34.640><c> htr</c><00:02:35.120><c> dot</c>
+
+00:02:35.430 --> 00:02:35.440 align:start position:0%
+string function over it so dot htr dot
+ 
+
+00:02:35.440 --> 00:02:38.229 align:start position:0%
+string function over it so dot htr dot
+upper<00:02:36.239><c> to</c><00:02:36.400><c> convert</c><00:02:37.040><c> the</c><00:02:37.280><c> full</c><00:02:37.519><c> series</c><00:02:37.920><c> into</c>
+
+00:02:38.229 --> 00:02:38.239 align:start position:0%
+upper to convert the full series into
+ 
+
+00:02:38.239 --> 00:02:41.110 align:start position:0%
+upper to convert the full series into
+uppercase<00:02:39.360><c> now</c><00:02:39.519><c> if</c><00:02:39.680><c> you</c><00:02:39.840><c> print</c><00:02:40.160><c> it</c><00:02:40.800><c> all</c><00:02:40.959><c> the</c>
+
+00:02:41.110 --> 00:02:41.120 align:start position:0%
+uppercase now if you print it all the
+ 
+
+00:02:41.120 --> 00:02:42.869 align:start position:0%
+uppercase now if you print it all the
+values<00:02:41.599><c> are</c><00:02:41.760><c> being</c><00:02:42.239><c> converted</c><00:02:42.720><c> into</c>
+
+00:02:42.869 --> 00:02:42.879 align:start position:0%
+values are being converted into
+ 
+
+00:02:42.879 --> 00:02:44.710 align:start position:0%
+values are being converted into
+uppercase<00:02:43.519><c> except</c><00:02:43.840><c> this</c><00:02:44.000><c> number</c><00:02:44.239><c> obviously</c>
+
+00:02:44.710 --> 00:02:44.720 align:start position:0%
+uppercase except this number obviously
+ 
+
+00:02:44.720 --> 00:02:47.030 align:start position:0%
+uppercase except this number obviously
+but<00:02:45.040><c> now</c><00:02:45.200><c> again</c><00:02:45.519><c> if</c><00:02:45.680><c> you</c><00:02:45.760><c> print</c><00:02:46.000><c> the</c><00:02:46.160><c> names</c><00:02:46.800><c> it</c>
+
+00:02:47.030 --> 00:02:47.040 align:start position:0%
+but now again if you print the names it
+ 
+
+00:02:47.040 --> 00:02:49.430 align:start position:0%
+but now again if you print the names it
+has<00:02:47.200><c> not</c><00:02:47.360><c> been</c><00:02:47.599><c> affected</c><00:02:48.239><c> the</c><00:02:48.480><c> original</c><00:02:48.879><c> names</c>
+
+00:02:49.430 --> 00:02:49.440 align:start position:0%
+has not been affected the original names
+ 
+
+00:02:49.440 --> 00:02:52.070 align:start position:0%
+has not been affected the original names
+series<00:02:49.920><c> is</c><00:02:50.080><c> as</c><00:02:50.239><c> it</c><00:02:50.400><c> is</c><00:02:51.120><c> now</c><00:02:51.519><c> let's</c><00:02:51.680><c> say</c><00:02:51.920><c> that</c>
+
+00:02:52.070 --> 00:02:52.080 align:start position:0%
+series is as it is now let's say that
+ 
+
+00:02:52.080 --> 00:02:53.830 align:start position:0%
+series is as it is now let's say that
+you<00:02:52.239><c> want</c><00:02:52.400><c> to</c><00:02:52.640><c> see</c>
+
+00:02:53.830 --> 00:02:53.840 align:start position:0%
+you want to see
+ 
+
+00:02:53.840 --> 00:02:56.550 align:start position:0%
+you want to see
+a<00:02:54.000><c> digit</c><00:02:54.400><c> function</c><00:02:55.120><c> over</c><00:02:55.440><c> your</c><00:02:55.760><c> full</c>
+
+00:02:56.550 --> 00:02:56.560 align:start position:0%
+a digit function over your full
+ 
+
+00:02:56.560 --> 00:02:58.070 align:start position:0%
+a digit function over your full
+series<00:02:57.200><c> right</c>
+
+00:02:58.070 --> 00:02:58.080 align:start position:0%
+series right
+ 
+
+00:02:58.080 --> 00:03:00.229 align:start position:0%
+series right
+now<00:02:58.319><c> it</c><00:02:58.480><c> will</c><00:02:58.640><c> give</c><00:02:58.879><c> you</c><00:02:59.040><c> values</c><00:02:59.519><c> of</c><00:02:59.760><c> true</c><00:03:00.000><c> and</c>
+
+00:03:00.229 --> 00:03:00.239 align:start position:0%
+now it will give you values of true and
+ 
+
+00:03:00.239 --> 00:03:01.910 align:start position:0%
+now it will give you values of true and
+false<00:03:00.640><c> over</c><00:03:00.959><c> the</c>
+
+00:03:01.910 --> 00:03:01.920 align:start position:0%
+false over the
+ 
+
+00:03:01.920 --> 00:03:02.949 align:start position:0%
+false over the
+series
+
+00:03:02.949 --> 00:03:02.959 align:start position:0%
+series
+ 
+
+00:03:02.959 --> 00:03:04.710 align:start position:0%
+series
+obviously<00:03:03.360><c> the</c><00:03:03.519><c> first</c><00:03:03.920><c> four</c>
+
+00:03:04.710 --> 00:03:04.720 align:start position:0%
+obviously the first four
+ 
+
+00:03:04.720 --> 00:03:07.190 align:start position:0%
+obviously the first four
+entries<00:03:05.680><c> are</c><00:03:06.000><c> not</c><00:03:06.239><c> digit</c>
+
+00:03:07.190 --> 00:03:07.200 align:start position:0%
+entries are not digit
+ 
+
+00:03:07.200 --> 00:03:09.589 align:start position:0%
+entries are not digit
+so<00:03:07.519><c> the</c><00:03:07.680><c> boolean</c><00:03:08.080><c> answer</c><00:03:08.400><c> is</c><00:03:08.560><c> false</c>
+
+00:03:09.589 --> 00:03:09.599 align:start position:0%
+so the boolean answer is false
+ 
+
+00:03:09.599 --> 00:03:10.470 align:start position:0%
+so the boolean answer is false
+and
+
+00:03:10.470 --> 00:03:10.480 align:start position:0%
+and
+ 
+
+00:03:10.480 --> 00:03:13.910 align:start position:0%
+and
+because<00:03:10.879><c> 34</c><00:03:11.360><c> is</c><00:03:11.519><c> a</c><00:03:11.599><c> number</c><00:03:11.920><c> it</c><00:03:12.080><c> is</c><00:03:12.239><c> true</c>
+
+00:03:13.910 --> 00:03:13.920 align:start position:0%
+because 34 is a number it is true
+ 
+
+00:03:13.920 --> 00:03:16.830 align:start position:0%
+because 34 is a number it is true
+now<00:03:14.239><c> let's</c><00:03:14.800><c> take</c><00:03:15.040><c> an</c><00:03:15.200><c> example</c><00:03:15.840><c> of</c><00:03:16.080><c> fintech</c>
+
+00:03:16.830 --> 00:03:16.840 align:start position:0%
+now let's take an example of fintech
+ 
+
+00:03:16.840 --> 00:03:19.110 align:start position:0%
+now let's take an example of fintech
+companies<00:03:17.920><c> i</c><00:03:18.080><c> mean</c><00:03:18.319><c> i</c><00:03:18.480><c> have</c><00:03:18.720><c> it</c><00:03:18.879><c> i</c><00:03:18.959><c> have</c>
+
+00:03:19.110 --> 00:03:19.120 align:start position:0%
+companies i mean i have it i have
+ 
+
+00:03:19.120 --> 00:03:20.070 align:start position:0%
+companies i mean i have it i have
+written
+
+00:03:20.070 --> 00:03:20.080 align:start position:0%
+written
+ 
+
+00:03:20.080 --> 00:03:23.509 align:start position:0%
+written
+names<00:03:20.480><c> like</c><00:03:20.640><c> this</c><00:03:21.280><c> so</c><00:03:21.920><c> gog</c><00:03:22.640><c> for</c><00:03:22.879><c> google</c><00:03:23.280><c> then</c>
+
+00:03:23.509 --> 00:03:23.519 align:start position:0%
+names like this so gog for google then
+ 
+
+00:03:23.519 --> 00:03:26.070 align:start position:0%
+names like this so gog for google then
+amazon<00:03:24.000><c> apple</c><00:03:24.879><c> and</c><00:03:25.040><c> the</c><00:03:25.200><c> second</c><00:03:25.519><c> element</c><00:03:25.920><c> is</c>
+
+00:03:26.070 --> 00:03:26.080 align:start position:0%
+amazon apple and the second element is
+ 
+
+00:03:26.080 --> 00:03:29.910 align:start position:0%
+amazon apple and the second element is
+hdfc<00:03:26.720><c> jpmorgan</c><00:03:27.519><c> and</c><00:03:27.920><c> blackrock</c><00:03:28.959><c> if</c><00:03:29.120><c> i</c><00:03:29.280><c> see</c><00:03:29.599><c> the</c>
+
+00:03:29.910 --> 00:03:29.920 align:start position:0%
+hdfc jpmorgan and blackrock if i see the
+ 
+
+00:03:29.920 --> 00:03:32.869 align:start position:0%
+hdfc jpmorgan and blackrock if i see the
+length<00:03:30.400><c> of</c><00:03:30.720><c> this</c><00:03:31.200><c> list</c><00:03:32.159><c> it</c><00:03:32.319><c> will</c><00:03:32.480><c> give</c><00:03:32.640><c> me</c>
+
+00:03:32.869 --> 00:03:32.879 align:start position:0%
+length of this list it will give me
+ 
+
+00:03:32.879 --> 00:03:35.430 align:start position:0%
+length of this list it will give me
+output<00:03:33.200><c> of</c><00:03:33.440><c> 2</c><00:03:34.159><c> right</c><00:03:34.720><c> because</c><00:03:34.959><c> there</c><00:03:35.120><c> are</c><00:03:35.280><c> only</c>
+
+00:03:35.430 --> 00:03:35.440 align:start position:0%
+output of 2 right because there are only
+ 
+
+00:03:35.440 --> 00:03:37.910 align:start position:0%
+output of 2 right because there are only
+two<00:03:35.680><c> elements</c><00:03:36.400><c> it</c><00:03:36.560><c> is</c><00:03:36.640><c> the</c><00:03:36.799><c> first</c><00:03:36.959><c> string</c>
+
+00:03:37.910 --> 00:03:37.920 align:start position:0%
+two elements it is the first string
+ 
+
+00:03:37.920 --> 00:03:40.789 align:start position:0%
+two elements it is the first string
+and<00:03:38.080><c> this</c><00:03:38.319><c> is</c><00:03:38.400><c> the</c><00:03:38.799><c> second</c><00:03:39.120><c> string</c>
+
+00:03:40.789 --> 00:03:40.799 align:start position:0%
+and this is the second string
+ 
+
+00:03:40.799 --> 00:03:42.710 align:start position:0%
+and this is the second string
+now<00:03:41.040><c> if</c><00:03:41.200><c> i</c><00:03:41.280><c> want</c><00:03:41.440><c> to</c><00:03:41.599><c> convert</c>
+
+00:03:42.710 --> 00:03:42.720 align:start position:0%
+now if i want to convert
+ 
+
+00:03:42.720 --> 00:03:45.350 align:start position:0%
+now if i want to convert
+this<00:03:42.959><c> list</c><00:03:43.280><c> into</c><00:03:43.599><c> series</c><00:03:44.480><c> what</c><00:03:44.720><c> i</c><00:03:44.799><c> will</c><00:03:44.959><c> do</c><00:03:45.200><c> is</c>
+
+00:03:45.350 --> 00:03:45.360 align:start position:0%
+this list into series what i will do is
+ 
+
+00:03:45.360 --> 00:03:47.750 align:start position:0%
+this list into series what i will do is
+i<00:03:45.440><c> have</c><00:03:46.239><c> used</c><00:03:46.560><c> this</c><00:03:46.799><c> video</c><00:03:47.120><c> dot</c><00:03:47.360><c> series</c>
+
+00:03:47.750 --> 00:03:47.760 align:start position:0%
+i have used this video dot series
+ 
+
+00:03:47.760 --> 00:03:48.789 align:start position:0%
+i have used this video dot series
+fintech
+
+00:03:48.789 --> 00:03:48.799 align:start position:0%
+fintech
+ 
+
+00:03:48.799 --> 00:03:51.350 align:start position:0%
+fintech
+and<00:03:48.959><c> i</c><00:03:49.040><c> have</c><00:03:49.200><c> saved</c><00:03:49.519><c> it</c><00:03:49.680><c> into</c><00:03:49.920><c> ticks</c>
+
+00:03:51.350 --> 00:03:51.360 align:start position:0%
+and i have saved it into ticks
+ 
+
+00:03:51.360 --> 00:03:53.110 align:start position:0%
+and i have saved it into ticks
+now<00:03:51.599><c> it</c><00:03:51.760><c> looks</c><00:03:52.000><c> like</c><00:03:52.239><c> this</c>
+
+00:03:53.110 --> 00:03:53.120 align:start position:0%
+now it looks like this
+ 
+
+00:03:53.120 --> 00:03:56.070 align:start position:0%
+now it looks like this
+zero<00:03:53.519><c> element</c><00:03:54.080><c> is</c><00:03:54.239><c> having</c><00:03:54.560><c> this</c><00:03:55.200><c> string</c><00:03:55.760><c> and</c>
+
+00:03:56.070 --> 00:03:56.080 align:start position:0%
+zero element is having this string and
+ 
+
+00:03:56.080 --> 00:03:58.070 align:start position:0%
+zero element is having this string and
+one<00:03:56.319><c> element</c><00:03:56.799><c> is</c><00:03:56.879><c> having</c><00:03:57.200><c> the</c>
+
+00:03:58.070 --> 00:03:58.080 align:start position:0%
+one element is having the
+ 
+
+00:03:58.080 --> 00:03:59.270 align:start position:0%
+one element is having the
+second<00:03:58.400><c> string</c>
+
+00:03:59.270 --> 00:03:59.280 align:start position:0%
+second string
+ 
+
+00:03:59.280 --> 00:04:02.070 align:start position:0%
+second string
+now<00:03:59.519><c> let's</c><00:03:59.760><c> say</c><00:04:00.000><c> that</c><00:04:00.159><c> i</c><00:04:00.319><c> want</c><00:04:00.560><c> to</c><00:04:00.720><c> split</c><00:04:01.200><c> this</c>
+
+00:04:02.070 --> 00:04:02.080 align:start position:0%
+now let's say that i want to split this
+ 
+
+00:04:02.080 --> 00:04:04.470 align:start position:0%
+now let's say that i want to split this
+first<00:04:02.319><c> string</c>
+
+00:04:04.470 --> 00:04:04.480 align:start position:0%
+first string
+ 
+
+00:04:04.480 --> 00:04:07.270 align:start position:0%
+first string
+where<00:04:04.799><c> the</c><00:04:04.959><c> commas</c><00:04:05.519><c> are</c><00:04:05.599><c> there</c><00:04:06.239><c> right</c>
+
+00:04:07.270 --> 00:04:07.280 align:start position:0%
+where the commas are there right
+ 
+
+00:04:07.280 --> 00:04:10.149 align:start position:0%
+where the commas are there right
+i<00:04:07.439><c> want</c><00:04:07.599><c> to</c><00:04:07.760><c> split</c><00:04:08.080><c> this</c><00:04:08.400><c> with</c><00:04:08.640><c> commas</c><00:04:09.519><c> so</c><00:04:09.920><c> tech</c>
+
+00:04:10.149 --> 00:04:10.159 align:start position:0%
+i want to split this with commas so tech
+ 
+
+00:04:10.159 --> 00:04:11.429 align:start position:0%
+i want to split this with commas so tech
+dot<00:04:10.480><c> split</c>
+
+00:04:11.429 --> 00:04:11.439 align:start position:0%
+dot split
+ 
+
+00:04:11.439 --> 00:04:12.949 align:start position:0%
+dot split
+with<00:04:11.760><c> a</c><00:04:11.840><c> comma</c>
+
+00:04:12.949 --> 00:04:12.959 align:start position:0%
+with a comma
+ 
+
+00:04:12.959 --> 00:04:15.670 align:start position:0%
+with a comma
+it<00:04:13.120><c> means</c><00:04:13.439><c> that</c><00:04:13.599><c> it</c><00:04:13.680><c> will</c><00:04:13.920><c> break</c><00:04:14.560><c> this</c><00:04:15.200><c> string</c>
+
+00:04:15.670 --> 00:04:15.680 align:start position:0%
+it means that it will break this string
+ 
+
+00:04:15.680 --> 00:04:16.870 align:start position:0%
+it means that it will break this string
+into
+
+00:04:16.870 --> 00:04:16.880 align:start position:0%
+into
+ 
+
+00:04:16.880 --> 00:04:21.110 align:start position:0%
+into
+multiple<00:04:17.919><c> strings</c><00:04:18.880><c> and</c><00:04:19.359><c> this</c><00:04:19.600><c> is</c><00:04:19.759><c> now</c><00:04:20.160><c> 0</c><00:04:20.479><c> 1</c><00:04:20.639><c> 2</c><00:04:20.959><c> 3</c>
+
+00:04:21.110 --> 00:04:21.120 align:start position:0%
+multiple strings and this is now 0 1 2 3
+ 
+
+00:04:21.120 --> 00:04:23.430 align:start position:0%
+multiple strings and this is now 0 1 2 3
+elements<00:04:21.519><c> within</c><00:04:21.840><c> a</c><00:04:21.919><c> list</c>
+
+00:04:23.430 --> 00:04:23.440 align:start position:0%
+elements within a list
+ 
+
+00:04:23.440 --> 00:04:26.030 align:start position:0%
+elements within a list
+now<00:04:23.600><c> what</c><00:04:23.759><c> will</c><00:04:23.919><c> happen</c><00:04:24.320><c> if</c><00:04:24.479><c> i</c><00:04:24.560><c> do</c><00:04:24.720><c> this</c>
+
+00:04:26.030 --> 00:04:26.040 align:start position:0%
+now what will happen if i do this
+ 
+
+00:04:26.040 --> 00:04:30.070 align:start position:0%
+now what will happen if i do this
+text.hti.split<00:04:27.120><c> with</c><00:04:27.360><c> a</c><00:04:27.440><c> comma</c><00:04:28.240><c> dot</c><00:04:28.560><c> htr0</c><00:04:29.759><c> any</c>
+
+00:04:30.070 --> 00:04:30.080 align:start position:0%
+text.hti.split with a comma dot htr0 any
+ 
+
+00:04:30.080 --> 00:04:31.590 align:start position:0%
+text.hti.split with a comma dot htr0 any
+guesses
+
+00:04:31.590 --> 00:04:31.600 align:start position:0%
+guesses
+ 
+
+00:04:31.600 --> 00:04:34.390 align:start position:0%
+guesses
+you<00:04:31.759><c> can</c><00:04:32.000><c> see</c><00:04:32.160><c> that</c><00:04:32.479><c> text</c><00:04:33.199><c> looks</c><00:04:33.520><c> like</c><00:04:33.680><c> this</c>
+
+00:04:34.390 --> 00:04:34.400 align:start position:0%
+you can see that text looks like this
+ 
+
+00:04:34.400 --> 00:04:35.350 align:start position:0%
+you can see that text looks like this
+right
+
+00:04:35.350 --> 00:04:35.360 align:start position:0%
+right
+ 
+
+00:04:35.360 --> 00:04:38.469 align:start position:0%
+right
+and<00:04:35.840><c> if</c><00:04:36.080><c> you</c><00:04:36.400><c> split</c><00:04:36.720><c> it</c><00:04:36.800><c> by</c><00:04:37.040><c> a</c><00:04:37.120><c> comma</c><00:04:37.600><c> it</c><00:04:37.759><c> will</c>
+
+00:04:38.469 --> 00:04:38.479 align:start position:0%
+and if you split it by a comma it will
+ 
+
+00:04:38.479 --> 00:04:41.270 align:start position:0%
+and if you split it by a comma it will
+do<00:04:38.720><c> it</c><00:04:39.280><c> the</c><00:04:39.520><c> same</c><00:04:39.840><c> way</c><00:04:40.400><c> so</c>
+
+00:04:41.270 --> 00:04:41.280 align:start position:0%
+do it the same way so
+ 
+
+00:04:41.280 --> 00:04:45.030 align:start position:0%
+do it the same way so
+g<00:04:41.759><c> a</c><00:04:42.080><c> amazon</c><00:04:42.800><c> and</c><00:04:43.440><c> apple</c><00:04:44.080><c> google</c><00:04:44.400><c> amazon</c><00:04:44.800><c> and</c>
+
+00:04:45.030 --> 00:04:45.040 align:start position:0%
+g a amazon and apple google amazon and
+ 
+
+00:04:45.040 --> 00:04:48.469 align:start position:0%
+g a amazon and apple google amazon and
+apple<00:04:45.440><c> will</c><00:04:45.600><c> be</c><00:04:46.080><c> the</c><00:04:46.320><c> three</c><00:04:46.479><c> elements</c><00:04:47.360><c> but</c><00:04:47.680><c> now</c>
+
+00:04:48.469 --> 00:04:48.479 align:start position:0%
+apple will be the three elements but now
+ 
+
+00:04:48.479 --> 00:04:50.070 align:start position:0%
+apple will be the three elements but now
+you<00:04:48.720><c> are</c><00:04:48.880><c> you</c><00:04:49.040><c> want</c><00:04:49.280><c> to</c>
+
+00:04:50.070 --> 00:04:50.080 align:start position:0%
+you are you want to
+ 
+
+00:04:50.080 --> 00:04:52.790 align:start position:0%
+you are you want to
+print<00:04:50.479><c> only</c><00:04:50.880><c> the</c><00:04:51.360><c> first</c><00:04:51.680><c> element</c>
+
+00:04:52.790 --> 00:04:52.800 align:start position:0%
+print only the first element
+ 
+
+00:04:52.800 --> 00:04:54.790 align:start position:0%
+print only the first element
+from<00:04:53.120><c> throughout</c><00:04:53.440><c> the</c><00:04:53.600><c> series</c><00:04:54.160><c> so</c><00:04:54.400><c> only</c>
+
+00:04:54.790 --> 00:04:54.800 align:start position:0%
+from throughout the series so only
+ 
+
+00:04:54.800 --> 00:04:57.270 align:start position:0%
+from throughout the series so only
+google<00:04:55.199><c> and</c><00:04:55.360><c> hdfc</c><00:04:55.840><c> will</c><00:04:56.000><c> get</c><00:04:56.240><c> printed</c><00:04:57.040><c> let's</c>
+
+00:04:57.270 --> 00:04:57.280 align:start position:0%
+google and hdfc will get printed let's
+ 
+
+00:04:57.280 --> 00:04:59.110 align:start position:0%
+google and hdfc will get printed let's
+see
+
+00:04:59.110 --> 00:04:59.120 align:start position:0%
+see
+ 
+
+00:04:59.120 --> 00:05:02.150 align:start position:0%
+see
+yeah<00:04:59.840><c> so</c><00:05:00.000><c> the</c><00:05:00.160><c> first</c><00:05:00.479><c> argument</c><00:05:01.120><c> of</c><00:05:01.440><c> both</c><00:05:01.759><c> the</c>
+
+00:05:02.150 --> 00:05:02.160 align:start position:0%
+yeah so the first argument of both the
+ 
+
+00:05:02.160 --> 00:05:04.469 align:start position:0%
+yeah so the first argument of both the
+series<00:05:02.560><c> elements</c><00:05:03.120><c> have</c><00:05:03.280><c> been</c><00:05:03.520><c> printed</c>
+
+00:05:04.469 --> 00:05:04.479 align:start position:0%
+series elements have been printed
+ 
+
+00:05:04.479 --> 00:05:07.749 align:start position:0%
+series elements have been printed
+google<00:05:04.960><c> and</c><00:05:05.120><c> sdfc</c>
+
+00:05:07.749 --> 00:05:07.759 align:start position:0%
+google and sdfc
+ 
+
+00:05:07.759 --> 00:05:10.870 align:start position:0%
+google and sdfc
+now<00:05:08.400><c> let's</c><00:05:08.639><c> say</c><00:05:08.880><c> that</c><00:05:09.039><c> you</c><00:05:09.199><c> want</c><00:05:09.440><c> to</c>
+
+00:05:10.870 --> 00:05:10.880 align:start position:0%
+now let's say that you want to
+ 
+
+00:05:10.880 --> 00:05:13.270 align:start position:0%
+now let's say that you want to
+print<00:05:11.680><c> the</c><00:05:12.080><c> full</c>
+
+00:05:13.270 --> 00:05:13.280 align:start position:0%
+print the full
+ 
+
+00:05:13.280 --> 00:05:16.790 align:start position:0%
+print the full
+version<00:05:13.919><c> right</c><00:05:14.479><c> so</c><00:05:14.720><c> when</c><00:05:14.960><c> you</c><00:05:15.360><c> do</c><00:05:15.520><c> the</c><00:05:15.680><c> split</c>
+
+00:05:16.790 --> 00:05:16.800 align:start position:0%
+version right so when you do the split
+ 
+
+00:05:16.800 --> 00:05:19.029 align:start position:0%
+version right so when you do the split
+and<00:05:17.120><c> you</c><00:05:17.440><c> do</c><00:05:17.600><c> it</c><00:05:17.680><c> with</c><00:05:17.840><c> a</c><00:05:17.919><c> comma</c><00:05:18.400><c> you</c><00:05:18.560><c> can</c><00:05:18.800><c> give</c>
+
+00:05:19.029 --> 00:05:19.039 align:start position:0%
+and you do it with a comma you can give
+ 
+
+00:05:19.039 --> 00:05:21.430 align:start position:0%
+and you do it with a comma you can give
+the<00:05:19.520><c> value</c><00:05:19.919><c> of</c><00:05:20.160><c> expand</c><00:05:20.560><c> equally</c><00:05:20.880><c> true</c><00:05:21.120><c> as</c><00:05:21.280><c> the</c>
+
+00:05:21.430 --> 00:05:21.440 align:start position:0%
+the value of expand equally true as the
+ 
+
+00:05:21.440 --> 00:05:23.590 align:start position:0%
+the value of expand equally true as the
+argument<00:05:21.840><c> within</c><00:05:22.080><c> the</c><00:05:22.240><c> split</c><00:05:22.560><c> function</c><00:05:23.440><c> it</c>
+
+00:05:23.590 --> 00:05:23.600 align:start position:0%
+argument within the split function it
+ 
+
+00:05:23.600 --> 00:05:26.550 align:start position:0%
+argument within the split function it
+will<00:05:23.840><c> give</c><00:05:24.080><c> you</c><00:05:24.639><c> the</c><00:05:24.800><c> detailed</c><00:05:25.680><c> version</c><00:05:26.320><c> so</c>
+
+00:05:26.550 --> 00:05:26.560 align:start position:0%
+will give you the detailed version so
+ 
+
+00:05:26.560 --> 00:05:29.189 align:start position:0%
+will give you the detailed version so
+zero<00:05:26.880><c> one</c><00:05:27.199><c> two</c><00:05:27.919><c> uh</c><00:05:28.240><c> google</c><00:05:28.560><c> amazon</c><00:05:28.960><c> apple</c>
+
+00:05:29.189 --> 00:05:29.199 align:start position:0%
+zero one two uh google amazon apple
+ 
+
+00:05:29.199 --> 00:05:31.830 align:start position:0%
+zero one two uh google amazon apple
+hdfcg<00:05:29.919><c> morgan</c><00:05:30.240><c> and</c><00:05:30.320><c> blackrock</c><00:05:31.120><c> so</c><00:05:31.360><c> all</c><00:05:31.600><c> the</c>
+
+00:05:31.830 --> 00:05:31.840 align:start position:0%
+hdfcg morgan and blackrock so all the
+ 
+
+00:05:31.840 --> 00:05:34.629 align:start position:0%
+hdfcg morgan and blackrock so all the
+names<00:05:32.560><c> have</c><00:05:32.800><c> been</c><00:05:32.960><c> split</c><00:05:33.759><c> and</c><00:05:34.000><c> it</c><00:05:34.240><c> has</c><00:05:34.400><c> been</c>
+
+00:05:34.629 --> 00:05:34.639 align:start position:0%
+names have been split and it has been
+ 
+
+00:05:34.639 --> 00:05:36.070 align:start position:0%
+names have been split and it has been
+converted<00:05:35.199><c> into</c>
+
+00:05:36.070 --> 00:05:36.080 align:start position:0%
+converted into
+ 
+
+00:05:36.080 --> 00:05:38.950 align:start position:0%
+converted into
+a<00:05:36.639><c> 2d</c><00:05:37.039><c> array</c><00:05:37.280><c> now</c><00:05:37.759><c> so</c><00:05:38.080><c> two</c><00:05:38.320><c> rows</c><00:05:38.560><c> and</c><00:05:38.720><c> three</c>
+
+00:05:38.950 --> 00:05:38.960 align:start position:0%
+a 2d array now so two rows and three
+ 
+
+00:05:38.960 --> 00:05:39.990 align:start position:0%
+a 2d array now so two rows and three
+columns
+
+00:05:39.990 --> 00:05:40.000 align:start position:0%
+columns
+ 
+
+00:05:40.000 --> 00:05:41.029 align:start position:0%
+columns
+now<00:05:40.240><c> let's</c>
+
+00:05:41.029 --> 00:05:41.039 align:start position:0%
+now let's
+ 
+
+00:05:41.039 --> 00:05:45.270 align:start position:0%
+now let's
+work<00:05:41.360><c> on</c><00:05:41.520><c> stacking</c><00:05:42.000><c> the</c><00:05:42.160><c> string</c><00:05:42.560><c> calls</c>
+
+00:05:45.270 --> 00:05:45.280 align:start position:0%
+ 
+ 
+
+00:05:45.280 --> 00:05:46.950 align:start position:0%
+ 
+so<00:05:45.440><c> let's</c><00:05:45.680><c> say</c><00:05:45.840><c> that</c><00:05:46.080><c> i</c><00:05:46.160><c> have</c><00:05:46.320><c> some</c><00:05:46.560><c> random</c>
+
+00:05:46.950 --> 00:05:46.960 align:start position:0%
+so let's say that i have some random
+ 
+
+00:05:46.960 --> 00:05:47.909 align:start position:0%
+so let's say that i have some random
+names
+
+00:05:47.909 --> 00:05:47.919 align:start position:0%
+names
+ 
+
+00:05:47.919 --> 00:05:49.830 align:start position:0%
+names
+uh<00:05:48.320><c> but</c><00:05:48.639><c> now</c>
+
+00:05:49.830 --> 00:05:49.840 align:start position:0%
+uh but now
+ 
+
+00:05:49.840 --> 00:05:51.670 align:start position:0%
+uh but now
+but<00:05:50.000><c> this</c><00:05:50.160><c> time</c><00:05:50.400><c> i</c><00:05:50.479><c> have</c><00:05:50.639><c> added</c><00:05:50.960><c> extra</c><00:05:51.280><c> space</c>
+
+00:05:51.670 --> 00:05:51.680 align:start position:0%
+but this time i have added extra space
+ 
+
+00:05:51.680 --> 00:05:52.950 align:start position:0%
+but this time i have added extra space
+here
+
+00:05:52.950 --> 00:05:52.960 align:start position:0%
+here
+ 
+
+00:05:52.960 --> 00:05:55.749 align:start position:0%
+here
+extra<00:05:53.360><c> space</c><00:05:53.680><c> is</c><00:05:53.840><c> here</c><00:05:54.080><c> also</c><00:05:54.560><c> and</c><00:05:54.720><c> here</c><00:05:55.039><c> also</c>
+
+00:05:55.749 --> 00:05:55.759 align:start position:0%
+extra space is here also and here also
+ 
+
+00:05:55.759 --> 00:05:57.590 align:start position:0%
+extra space is here also and here also
+and<00:05:55.919><c> within</c><00:05:56.319><c> this</c><00:05:56.479><c> string</c><00:05:56.880><c> there</c><00:05:57.120><c> is</c><00:05:57.199><c> this</c>
+
+00:05:57.590 --> 00:05:57.600 align:start position:0%
+and within this string there is this
+ 
+
+00:05:57.600 --> 00:05:58.790 align:start position:0%
+and within this string there is this
+column
+
+00:05:58.790 --> 00:05:58.800 align:start position:0%
+column
+ 
+
+00:05:58.800 --> 00:06:00.230 align:start position:0%
+column
+now
+
+00:06:00.230 --> 00:06:00.240 align:start position:0%
+now
+ 
+
+00:06:00.240 --> 00:06:03.189 align:start position:0%
+now
+if<00:06:00.479><c> i</c><00:06:00.639><c> run</c><00:06:00.880><c> this</c><00:06:01.120><c> as</c><00:06:01.360><c> a</c><00:06:01.520><c> series</c>
+
+00:06:03.189 --> 00:06:03.199 align:start position:0%
+if i run this as a series
+ 
+
+00:06:03.199 --> 00:06:05.270 align:start position:0%
+if i run this as a series
+so<00:06:03.440><c> this</c><00:06:03.680><c> is</c><00:06:03.840><c> how</c><00:06:04.000><c> it</c><00:06:04.160><c> looks</c><00:06:04.479><c> like</c>
+
+00:06:05.270 --> 00:06:05.280 align:start position:0%
+so this is how it looks like
+ 
+
+00:06:05.280 --> 00:06:09.430 align:start position:0%
+so this is how it looks like
+it<00:06:05.440><c> is</c><00:06:05.600><c> a</c><00:06:05.759><c> object</c><00:06:06.639><c> having</c><00:06:07.039><c> three</c><00:06:07.280><c> values</c><00:06:08.240><c> with</c>
+
+00:06:09.430 --> 00:06:09.440 align:start position:0%
+it is a object having three values with
+ 
+
+00:06:09.440 --> 00:06:12.469 align:start position:0%
+it is a object having three values with
+spacing<00:06:10.160><c> at</c><00:06:10.720><c> different</c><00:06:11.039><c> locations</c>
+
+00:06:12.469 --> 00:06:12.479 align:start position:0%
+spacing at different locations
+ 
+
+00:06:12.479 --> 00:06:16.070 align:start position:0%
+spacing at different locations
+now<00:06:13.120><c> uh</c><00:06:13.759><c> if</c><00:06:14.000><c> i</c><00:06:14.160><c> want</c><00:06:14.400><c> to</c><00:06:14.639><c> first</c><00:06:14.960><c> replace</c>
+
+00:06:16.070 --> 00:06:16.080 align:start position:0%
+now uh if i want to first replace
+ 
+
+00:06:16.080 --> 00:06:17.350 align:start position:0%
+now uh if i want to first replace
+this<00:06:16.400><c> colon</c>
+
+00:06:17.350 --> 00:06:17.360 align:start position:0%
+this colon
+ 
+
+00:06:17.360 --> 00:06:19.350 align:start position:0%
+this colon
+with<00:06:18.000><c> nothing</c>
+
+00:06:19.350 --> 00:06:19.360 align:start position:0%
+with nothing
+ 
+
+00:06:19.360 --> 00:06:22.070 align:start position:0%
+with nothing
+i<00:06:19.600><c> can</c><00:06:19.840><c> simply</c><00:06:20.560><c> do</c><00:06:20.720><c> it</c><00:06:20.880><c> as</c><00:06:21.120><c> random</c><00:06:21.600><c> names</c><00:06:21.840><c> dot</c>
+
+00:06:22.070 --> 00:06:22.080 align:start position:0%
+i can simply do it as random names dot
+ 
+
+00:06:22.080 --> 00:06:24.790 align:start position:0%
+i can simply do it as random names dot
+str<00:06:22.479><c> dot</c><00:06:22.720><c> replace</c><00:06:23.680><c> with</c><00:06:23.840><c> the</c><00:06:24.000><c> old</c><00:06:24.240><c> value</c><00:06:24.639><c> and</c>
+
+00:06:24.790 --> 00:06:24.800 align:start position:0%
+str dot replace with the old value and
+ 
+
+00:06:24.800 --> 00:06:26.550 align:start position:0%
+str dot replace with the old value and
+with<00:06:24.960><c> the</c><00:06:25.120><c> new</c><00:06:25.360><c> value</c><00:06:25.759><c> right</c><00:06:26.000><c> so</c><00:06:26.160><c> within</c><00:06:26.479><c> the</c>
+
+00:06:26.550 --> 00:06:26.560 align:start position:0%
+with the new value right so within the
+ 
+
+00:06:26.560 --> 00:06:28.629 align:start position:0%
+with the new value right so within the
+replace<00:06:26.960><c> function</c><00:06:27.680><c> there</c><00:06:27.919><c> has</c><00:06:28.080><c> to</c><00:06:28.160><c> be</c><00:06:28.319><c> two</c>
+
+00:06:28.629 --> 00:06:28.639 align:start position:0%
+replace function there has to be two
+ 
+
+00:06:28.639 --> 00:06:29.749 align:start position:0%
+replace function there has to be two
+arguments
+
+00:06:29.749 --> 00:06:29.759 align:start position:0%
+arguments
+ 
+
+00:06:29.759 --> 00:06:32.629 align:start position:0%
+arguments
+the<00:06:29.919><c> old</c><00:06:30.160><c> value</c><00:06:30.720><c> and</c><00:06:30.880><c> the</c><00:06:31.280><c> new</c><00:06:31.440><c> value</c><00:06:32.160><c> now</c><00:06:32.319><c> if</c><00:06:32.479><c> i</c>
+
+00:06:32.629 --> 00:06:32.639 align:start position:0%
+the old value and the new value now if i
+ 
+
+00:06:32.639 --> 00:06:35.590 align:start position:0%
+the old value and the new value now if i
+run<00:06:32.880><c> this</c><00:06:34.319><c> notice</c><00:06:34.720><c> that</c>
+
+00:06:35.590 --> 00:06:35.600 align:start position:0%
+run this notice that
+ 
+
+00:06:35.600 --> 00:06:38.390 align:start position:0%
+run this notice that
+this<00:06:35.919><c> green</c><00:06:36.639><c> value</c><00:06:37.120><c> is</c><00:06:37.280><c> the</c>
+
+00:06:38.390 --> 00:06:38.400 align:start position:0%
+this green value is the
+ 
+
+00:06:38.400 --> 00:06:39.670 align:start position:0%
+this green value is the
+command<00:06:38.800><c> here</c>
+
+00:06:39.670 --> 00:06:39.680 align:start position:0%
+command here
+ 
+
+00:06:39.680 --> 00:06:41.830 align:start position:0%
+command here
+so<00:06:39.919><c> if</c><00:06:40.080><c> you</c><00:06:40.240><c> run</c><00:06:40.479><c> this</c>
+
+00:06:41.830 --> 00:06:41.840 align:start position:0%
+so if you run this
+ 
+
+00:06:41.840 --> 00:06:43.990 align:start position:0%
+so if you run this
+you<00:06:42.080><c> will</c><00:06:42.240><c> find</c><00:06:42.720><c> that</c>
+
+00:06:43.990 --> 00:06:44.000 align:start position:0%
+you will find that
+ 
+
+00:06:44.000 --> 00:06:46.710 align:start position:0%
+you will find that
+that<00:06:44.240><c> colon</c><00:06:44.720><c> has</c><00:06:44.880><c> been</c><00:06:45.039><c> removed</c>
+
+00:06:46.710 --> 00:06:46.720 align:start position:0%
+that colon has been removed
+ 
+
+00:06:46.720 --> 00:06:49.430 align:start position:0%
+that colon has been removed
+right<00:06:47.520><c> now</c><00:06:47.759><c> if</c><00:06:48.000><c> you</c><00:06:48.160><c> want</c><00:06:48.479><c> to</c>
+
+00:06:49.430 --> 00:06:49.440 align:start position:0%
+right now if you want to
+ 
+
+00:06:49.440 --> 00:06:50.629 align:start position:0%
+right now if you want to
+also
+
+00:06:50.629 --> 00:06:50.639 align:start position:0%
+also
+ 
+
+00:06:50.639 --> 00:06:53.670 align:start position:0%
+also
+remove<00:06:50.960><c> the</c><00:06:51.199><c> spaces</c><00:06:51.840><c> extra</c><00:06:52.240><c> spaces</c><00:06:53.280><c> you</c><00:06:53.520><c> can</c>
+
+00:06:53.670 --> 00:06:53.680 align:start position:0%
+remove the spaces extra spaces you can
+ 
+
+00:06:53.680 --> 00:06:55.189 align:start position:0%
+remove the spaces extra spaces you can
+do<00:06:53.919><c> it</c><00:06:54.080><c> like</c><00:06:54.400><c> this</c>
+
+00:06:55.189 --> 00:06:55.199 align:start position:0%
+do it like this
+ 
+
+00:06:55.199 --> 00:06:57.110 align:start position:0%
+do it like this
+that
+
+00:06:57.110 --> 00:06:57.120 align:start position:0%
+that
+ 
+
+00:06:57.120 --> 00:07:00.710 align:start position:0%
+that
+you<00:06:57.280><c> can</c><00:06:57.520><c> add</c><00:06:57.759><c> a</c><00:06:58.319><c> dot</c><00:06:58.639><c> sti</c><00:06:59.120><c> dot</c><00:06:59.360><c> strip</c><00:06:59.680><c> function</c>
+
+00:07:00.710 --> 00:07:00.720 align:start position:0%
+you can add a dot sti dot strip function
+ 
+
+00:07:00.720 --> 00:07:03.029 align:start position:0%
+you can add a dot sti dot strip function
+so<00:07:01.039><c> we</c><00:07:01.199><c> are</c><00:07:01.360><c> stacking</c><00:07:02.160><c> multiple</c><00:07:02.639><c> string</c>
+
+00:07:03.029 --> 00:07:03.039 align:start position:0%
+so we are stacking multiple string
+ 
+
+00:07:03.039 --> 00:07:05.270 align:start position:0%
+so we are stacking multiple string
+functions<00:07:03.759><c> one</c><00:07:04.000><c> over</c><00:07:04.240><c> the</c><00:07:04.400><c> other</c><00:07:04.800><c> now</c><00:07:04.960><c> let's</c>
+
+00:07:05.270 --> 00:07:05.280 align:start position:0%
+functions one over the other now let's
+ 
+
+00:07:05.280 --> 00:07:07.749 align:start position:0%
+functions one over the other now let's
+say<00:07:05.440><c> that</c><00:07:06.160><c> by</c><00:07:06.400><c> removing</c><00:07:06.880><c> the</c><00:07:07.039><c> column</c><00:07:07.360><c> the</c><00:07:07.520><c> work</c>
+
+00:07:07.749 --> 00:07:07.759 align:start position:0%
+say that by removing the column the work
+ 
+
+00:07:07.759 --> 00:07:09.990 align:start position:0%
+say that by removing the column the work
+was<00:07:08.000><c> not</c><00:07:08.240><c> done</c><00:07:08.800><c> i</c><00:07:09.039><c> also</c><00:07:09.360><c> want</c><00:07:09.520><c> to</c><00:07:09.680><c> do</c><00:07:09.840><c> the</c>
+
+00:07:09.990 --> 00:07:10.000 align:start position:0%
+was not done i also want to do the
+ 
+
+00:07:10.000 --> 00:07:12.469 align:start position:0%
+was not done i also want to do the
+stripping<00:07:10.479><c> of</c><00:07:10.639><c> the</c><00:07:10.880><c> extra</c><00:07:11.280><c> spaces</c><00:07:12.160><c> on</c><00:07:12.319><c> the</c>
+
+00:07:12.469 --> 00:07:12.479 align:start position:0%
+stripping of the extra spaces on the
+ 
+
+00:07:12.479 --> 00:07:14.550 align:start position:0%
+stripping of the extra spaces on the
+left<00:07:12.800><c> and</c><00:07:12.880><c> the</c><00:07:13.039><c> right</c><00:07:13.680><c> so</c><00:07:13.919><c> if</c><00:07:14.080><c> you</c><00:07:14.240><c> want</c><00:07:14.400><c> to</c>
+
+00:07:14.550 --> 00:07:14.560 align:start position:0%
+left and the right so if you want to
+ 
+
+00:07:14.560 --> 00:07:16.950 align:start position:0%
+left and the right so if you want to
+only<00:07:14.800><c> remove</c><00:07:15.120><c> the</c><00:07:15.280><c> right</c><00:07:15.599><c> space</c><00:07:16.000><c> you</c><00:07:16.160><c> can</c>
+
+00:07:16.950 --> 00:07:16.960 align:start position:0%
+only remove the right space you can
+ 
+
+00:07:16.960 --> 00:07:19.029 align:start position:0%
+only remove the right space you can
+use<00:07:17.199><c> a</c><00:07:17.280><c> command</c><00:07:17.680><c> of</c><00:07:17.919><c> r</c><00:07:18.080><c> strip</c>
+
+00:07:19.029 --> 00:07:19.039 align:start position:0%
+use a command of r strip
+ 
+
+00:07:19.039 --> 00:07:21.029 align:start position:0%
+use a command of r strip
+if<00:07:19.199><c> you</c><00:07:19.360><c> want</c><00:07:19.599><c> to</c><00:07:19.840><c> remove</c><00:07:20.319><c> only</c><00:07:20.639><c> the</c><00:07:20.800><c> left</c>
+
+00:07:21.029 --> 00:07:21.039 align:start position:0%
+if you want to remove only the left
+ 
+
+00:07:21.039 --> 00:07:23.270 align:start position:0%
+if you want to remove only the left
+space<00:07:21.440><c> you</c><00:07:21.599><c> can</c><00:07:21.840><c> do</c><00:07:22.000><c> the</c><00:07:22.240><c> l</c><00:07:22.479><c> strip</c>
+
+00:07:23.270 --> 00:07:23.280 align:start position:0%
+space you can do the l strip
+ 
+
+00:07:23.280 --> 00:07:26.550 align:start position:0%
+space you can do the l strip
+but<00:07:23.599><c> if</c><00:07:23.759><c> you</c><00:07:23.919><c> use</c><00:07:24.240><c> this</c><00:07:24.800><c> dot</c><00:07:25.039><c> strip</c><00:07:25.360><c> function</c>
+
+00:07:26.550 --> 00:07:26.560 align:start position:0%
+but if you use this dot strip function
+ 
+
+00:07:26.560 --> 00:07:28.230 align:start position:0%
+but if you use this dot strip function
+both<00:07:26.880><c> the</c><00:07:27.120><c> spaces</c>
+
+00:07:28.230 --> 00:07:28.240 align:start position:0%
+both the spaces
+ 
+
+00:07:28.240 --> 00:07:30.070 align:start position:0%
+both the spaces
+left<00:07:28.479><c> hand</c><00:07:28.639><c> side</c><00:07:28.960><c> and</c><00:07:29.039><c> the</c><00:07:29.120><c> right</c><00:07:29.360><c> hand</c><00:07:29.599><c> side</c>
+
+00:07:30.070 --> 00:07:30.080 align:start position:0%
+left hand side and the right hand side
+ 
+
+00:07:30.080 --> 00:07:31.350 align:start position:0%
+left hand side and the right hand side
+will<00:07:30.240><c> be</c><00:07:30.400><c> removed</c>
+
+00:07:31.350 --> 00:07:31.360 align:start position:0%
+will be removed
+ 
+
+00:07:31.360 --> 00:07:33.189 align:start position:0%
+will be removed
+so<00:07:31.520><c> if</c><00:07:31.759><c> i</c><00:07:31.840><c> run</c><00:07:32.000><c> this</c><00:07:32.240><c> now</c>
+
+00:07:33.189 --> 00:07:33.199 align:start position:0%
+so if i run this now
+ 
+
+00:07:33.199 --> 00:07:35.510 align:start position:0%
+so if i run this now
+you<00:07:33.360><c> will</c><00:07:33.520><c> notice</c><00:07:34.400><c> that</c><00:07:34.720><c> both</c><00:07:34.960><c> the</c><00:07:35.039><c> spaces</c>
+
+00:07:35.510 --> 00:07:35.520 align:start position:0%
+you will notice that both the spaces
+ 
+
+00:07:35.520 --> 00:07:37.589 align:start position:0%
+you will notice that both the spaces
+have<00:07:35.680><c> been</c><00:07:35.840><c> removed</c><00:07:36.400><c> and</c>
+
+00:07:37.589 --> 00:07:37.599 align:start position:0%
+have been removed and
+ 
+
+00:07:37.599 --> 00:07:40.550 align:start position:0%
+have been removed and
+i<00:07:37.680><c> mean</c><00:07:38.000><c> you</c><00:07:38.160><c> can</c><00:07:38.400><c> verify</c><00:07:38.880><c> it</c><00:07:39.520><c> in</c><00:07:39.680><c> a</c><00:07:39.759><c> way</c><00:07:39.919><c> that</c><00:07:40.240><c> d</c>
+
+00:07:40.550 --> 00:07:40.560 align:start position:0%
+i mean you can verify it in a way that d
+ 
+
+00:07:40.560 --> 00:07:44.629 align:start position:0%
+i mean you can verify it in a way that d
+w<00:07:40.960><c> and</c><00:07:41.199><c> s</c><00:07:41.520><c> are</c><00:07:42.080><c> in</c><00:07:42.240><c> the</c><00:07:42.479><c> same</c><00:07:43.120><c> lined</c><00:07:43.520><c> manner</c><00:07:43.919><c> now</c>
+
+00:07:44.629 --> 00:07:44.639 align:start position:0%
+w and s are in the same lined manner now
+ 
+
+00:07:44.639 --> 00:07:46.469 align:start position:0%
+w and s are in the same lined manner now
+in<00:07:44.800><c> the</c><00:07:44.960><c> earlier</c><00:07:45.440><c> version</c><00:07:45.840><c> it</c><00:07:46.000><c> was</c><00:07:46.240><c> not</c>
+
+00:07:46.469 --> 00:07:46.479 align:start position:0%
+in the earlier version it was not
+ 
+
+00:07:46.479 --> 00:07:48.550 align:start position:0%
+in the earlier version it was not
+aligned
+
+00:07:48.550 --> 00:07:48.560 align:start position:0%
+aligned
+ 
+
+00:07:48.560 --> 00:07:51.189 align:start position:0%
+aligned
+now<00:07:48.720><c> if</c><00:07:48.879><c> you</c><00:07:49.039><c> want</c><00:07:49.280><c> to</c><00:07:49.919><c> capitalize</c><00:07:50.639><c> the</c><00:07:50.879><c> first</c>
+
+00:07:51.189 --> 00:07:51.199 align:start position:0%
+now if you want to capitalize the first
+ 
+
+00:07:51.199 --> 00:07:54.070 align:start position:0%
+now if you want to capitalize the first
+letter<00:07:51.599><c> of</c><00:07:51.759><c> the</c><00:07:51.919><c> string</c><00:07:52.720><c> so</c><00:07:52.879><c> you</c><00:07:53.120><c> can</c><00:07:53.520><c> also</c>
+
+00:07:54.070 --> 00:07:54.080 align:start position:0%
+letter of the string so you can also
+ 
+
+00:07:54.080 --> 00:07:57.670 align:start position:0%
+letter of the string so you can also
+stack<00:07:54.720><c> a</c><00:07:54.960><c> sdr</c><00:07:55.440><c> dot</c><00:07:55.680><c> capitalize</c><00:07:56.240><c> over</c><00:07:56.560><c> it</c><00:07:57.120><c> and</c>
+
+00:07:57.670 --> 00:07:57.680 align:start position:0%
+stack a sdr dot capitalize over it and
+ 
+
+00:07:57.680 --> 00:07:59.430 align:start position:0%
+stack a sdr dot capitalize over it and
+same<00:07:58.080><c> string</c><00:07:58.400><c> will</c><00:07:58.479><c> be</c><00:07:58.639><c> returned</c><00:07:59.039><c> with</c><00:07:59.280><c> the</c>
+
+00:07:59.430 --> 00:07:59.440 align:start position:0%
+same string will be returned with the
+ 
+
+00:07:59.440 --> 00:08:02.469 align:start position:0%
+same string will be returned with the
+first<00:07:59.759><c> letter</c><00:08:00.160><c> capitalized</c><00:08:01.360><c> so</c><00:08:01.520><c> this</c><00:08:01.759><c> is</c><00:08:02.000><c> how</c>
+
+00:08:02.469 --> 00:08:02.479 align:start position:0%
+first letter capitalized so this is how
+ 
+
+00:08:02.479 --> 00:08:04.950 align:start position:0%
+first letter capitalized so this is how
+you<00:08:02.639><c> can</c><00:08:03.199><c> do</c><00:08:03.440><c> multiple</c><00:08:03.919><c> things</c><00:08:04.319><c> and</c><00:08:04.479><c> even</c><00:08:04.800><c> you</c>
+
+00:08:04.950 --> 00:08:04.960 align:start position:0%
+you can do multiple things and even you
+ 
+
+00:08:04.960 --> 00:08:07.589 align:start position:0%
+you can do multiple things and even you
+can<00:08:05.360><c> do</c><00:08:05.599><c> a</c><00:08:05.759><c> upper</c><00:08:06.080><c> case</c><00:08:06.479><c> if</c><00:08:06.720><c> you</c>
+
+00:08:07.589 --> 00:08:07.599 align:start position:0%
+can do a upper case if you
+ 
+
+00:08:07.599 --> 00:08:09.670 align:start position:0%
+can do a upper case if you
+want<00:08:07.840><c> to</c><00:08:07.919><c> do</c><00:08:08.080><c> a</c><00:08:08.240><c> upper</c><00:08:08.639><c> case</c>
+
+00:08:09.670 --> 00:08:09.680 align:start position:0%
+want to do a upper case
+ 
+
+00:08:09.680 --> 00:08:11.909 align:start position:0%
+want to do a upper case
+if<00:08:09.840><c> you</c><00:08:10.000><c> want</c><00:08:10.160><c> to</c><00:08:10.400><c> see</c><00:08:10.879><c> the</c><00:08:11.039><c> string</c><00:08:11.360><c> in</c><00:08:11.599><c> upper</c>
+
+00:08:11.909 --> 00:08:11.919 align:start position:0%
+if you want to see the string in upper
+ 
+
+00:08:11.919 --> 00:08:13.350 align:start position:0%
+if you want to see the string in upper
+case<00:08:12.160><c> you</c><00:08:12.319><c> can</c>
+
+00:08:13.350 --> 00:08:13.360 align:start position:0%
+case you can
+ 
+
+00:08:13.360 --> 00:08:15.670 align:start position:0%
+case you can
+use<00:08:13.599><c> this</c><00:08:14.000><c> dot</c><00:08:14.319><c> upper</c><00:08:14.639><c> function</c><00:08:15.360><c> all</c><00:08:15.520><c> the</c>
+
+00:08:15.670 --> 00:08:15.680 align:start position:0%
+use this dot upper function all the
+ 
+
+00:08:15.680 --> 00:08:17.670 align:start position:0%
+use this dot upper function all the
+characters<00:08:16.160><c> will</c><00:08:16.319><c> be</c>
+
+00:08:17.670 --> 00:08:17.680 align:start position:0%
+characters will be
+ 
+
+00:08:17.680 --> 00:08:20.230 align:start position:0%
+characters will be
+in<00:08:17.759><c> the</c><00:08:17.919><c> upper</c><00:08:18.240><c> case</c>
+
+00:08:20.230 --> 00:08:20.240 align:start position:0%
+in the upper case
+ 
+
+00:08:20.240 --> 00:08:22.710 align:start position:0%
+in the upper case
+now<00:08:20.479><c> this</c><00:08:21.039><c> same</c><00:08:21.360><c> thing</c><00:08:21.840><c> that</c><00:08:22.080><c> we</c><00:08:22.240><c> have</c><00:08:22.400><c> done</c>
+
+00:08:22.710 --> 00:08:22.720 align:start position:0%
+now this same thing that we have done
+ 
+
+00:08:22.720 --> 00:08:26.629 align:start position:0%
+now this same thing that we have done
+here<00:08:23.440><c> can</c><00:08:23.840><c> also</c><00:08:24.240><c> be</c><00:08:24.400><c> done</c><00:08:25.120><c> using</c><00:08:25.759><c> the</c><00:08:26.319><c> custom</c>
+
+00:08:26.629 --> 00:08:26.639 align:start position:0%
+here can also be done using the custom
+ 
+
+00:08:26.639 --> 00:08:29.270 align:start position:0%
+here can also be done using the custom
+apply<00:08:27.039><c> call</c><00:08:27.520><c> so</c><00:08:27.759><c> let's</c><00:08:28.000><c> do</c><00:08:28.160><c> it</c><00:08:28.400><c> now</c><00:08:29.039><c> if</c><00:08:29.199><c> you</c>
+
+00:08:29.270 --> 00:08:29.280 align:start position:0%
+apply call so let's do it now if you
+ 
+
+00:08:29.280 --> 00:08:32.149 align:start position:0%
+apply call so let's do it now if you
+want<00:08:29.599><c> to</c><00:08:29.840><c> apply</c><00:08:30.240><c> a</c><00:08:30.400><c> custom</c><00:08:30.800><c> apply</c><00:08:31.199><c> function</c>
+
+00:08:32.149 --> 00:08:32.159 align:start position:0%
+want to apply a custom apply function
+ 
+
+00:08:32.159 --> 00:08:35.350 align:start position:0%
+want to apply a custom apply function
+over<00:08:32.479><c> the</c><00:08:32.719><c> full</c><00:08:33.200><c> series</c><00:08:33.839><c> or</c><00:08:34.159><c> data</c><00:08:34.479><c> frame</c><00:08:35.120><c> what</c>
+
+00:08:35.350 --> 00:08:35.360 align:start position:0%
+over the full series or data frame what
+ 
+
+00:08:35.360 --> 00:08:37.589 align:start position:0%
+over the full series or data frame what
+you<00:08:35.440><c> can</c><00:08:35.599><c> do</c><00:08:35.839><c> is</c><00:08:36.080><c> you</c><00:08:36.240><c> can</c><00:08:36.479><c> define</c><00:08:36.880><c> your</c><00:08:37.120><c> own</c>
+
+00:08:37.589 --> 00:08:37.599 align:start position:0%
+you can do is you can define your own
+ 
+
+00:08:37.599 --> 00:08:40.149 align:start position:0%
+you can do is you can define your own
+function<00:08:38.080><c> clean</c><00:08:38.880><c> with</c><00:08:39.120><c> the</c><00:08:39.279><c> name</c><00:08:39.519><c> as</c><00:08:39.680><c> argument</c>
+
+00:08:40.149 --> 00:08:40.159 align:start position:0%
+function clean with the name as argument
+ 
+
+00:08:40.159 --> 00:08:42.310 align:start position:0%
+function clean with the name as argument
+now<00:08:40.399><c> and</c><00:08:40.479><c> within</c><00:08:40.800><c> the</c><00:08:40.880><c> function</c><00:08:41.279><c> you</c><00:08:41.440><c> can</c><00:08:42.000><c> give</c>
+
+00:08:42.310 --> 00:08:42.320 align:start position:0%
+now and within the function you can give
+ 
+
+00:08:42.320 --> 00:08:45.110 align:start position:0%
+now and within the function you can give
+three<00:08:43.039><c> entries</c><00:08:43.519><c> here</c><00:08:44.080><c> every</c><00:08:44.399><c> time</c><00:08:44.640><c> the</c><00:08:44.800><c> name</c>
+
+00:08:45.110 --> 00:08:45.120 align:start position:0%
+three entries here every time the name
+ 
+
+00:08:45.120 --> 00:08:48.389 align:start position:0%
+three entries here every time the name
+is<00:08:45.279><c> being</c><00:08:45.519><c> updated</c><00:08:46.160><c> first</c><00:08:46.640><c> name</c><00:08:46.880><c> dot</c><00:08:47.200><c> replace</c>
+
+00:08:48.389 --> 00:08:48.399 align:start position:0%
+is being updated first name dot replace
+ 
+
+00:08:48.399 --> 00:08:51.030 align:start position:0%
+is being updated first name dot replace
+uh<00:08:48.800><c> old</c><00:08:49.040><c> value</c><00:08:49.360><c> and</c><00:08:49.440><c> new</c><00:08:49.680><c> value</c><00:08:50.160><c> right</c><00:08:50.800><c> then</c>
+
+00:08:51.030 --> 00:08:51.040 align:start position:0%
+uh old value and new value right then
+ 
+
+00:08:51.040 --> 00:08:52.949 align:start position:0%
+uh old value and new value right then
+you<00:08:51.200><c> can</c><00:08:51.519><c> do</c><00:08:51.680><c> the</c><00:08:51.839><c> stripping</c><00:08:52.480><c> and</c><00:08:52.640><c> then</c><00:08:52.880><c> you</c>
+
+00:08:52.949 --> 00:08:52.959 align:start position:0%
+you can do the stripping and then you
+ 
+
+00:08:52.959 --> 00:08:55.590 align:start position:0%
+you can do the stripping and then you
+can<00:08:53.120><c> do</c><00:08:53.279><c> the</c><00:08:53.360><c> capitalization</c><00:08:54.560><c> so</c>
+
+00:08:55.590 --> 00:08:55.600 align:start position:0%
+can do the capitalization so
+ 
+
+00:08:55.600 --> 00:08:57.990 align:start position:0%
+can do the capitalization so
+one<00:08:55.920><c> after</c><00:08:56.160><c> the</c><00:08:56.399><c> other</c><00:08:56.959><c> all</c><00:08:57.200><c> the</c><00:08:57.440><c> three</c><00:08:57.760><c> things</c>
+
+00:08:57.990 --> 00:08:58.000 align:start position:0%
+one after the other all the three things
+ 
+
+00:08:58.000 --> 00:09:00.310 align:start position:0%
+one after the other all the three things
+will<00:08:58.160><c> be</c><00:08:58.399><c> done</c><00:08:58.720><c> first</c><00:08:58.959><c> the</c><00:08:59.040><c> replacement</c>
+
+00:09:00.310 --> 00:09:00.320 align:start position:0%
+will be done first the replacement
+ 
+
+00:09:00.320 --> 00:09:02.550 align:start position:0%
+will be done first the replacement
+second<00:09:00.560><c> stripping</c><00:09:01.040><c> of</c><00:09:01.120><c> the</c><00:09:01.279><c> extra</c><00:09:01.519><c> spaces</c><00:09:02.399><c> and</c>
+
+00:09:02.550 --> 00:09:02.560 align:start position:0%
+second stripping of the extra spaces and
+ 
+
+00:09:02.560 --> 00:09:05.990 align:start position:0%
+second stripping of the extra spaces and
+then<00:09:02.800><c> capitalizing</c><00:09:04.080><c> of</c><00:09:04.320><c> the</c><00:09:04.560><c> string</c>
+
+00:09:05.990 --> 00:09:06.000 align:start position:0%
+then capitalizing of the string
+ 
+
+00:09:06.000 --> 00:09:07.670 align:start position:0%
+then capitalizing of the string
+will<00:09:06.240><c> be</c><00:09:06.399><c> done</c><00:09:06.880><c> first</c><00:09:07.120><c> letter</c><00:09:07.440><c> will</c><00:09:07.600><c> be</c>
+
+00:09:07.670 --> 00:09:07.680 align:start position:0%
+will be done first letter will be
+ 
+
+00:09:07.680 --> 00:09:08.949 align:start position:0%
+will be done first letter will be
+capitalized
+
+00:09:08.949 --> 00:09:08.959 align:start position:0%
+capitalized
+ 
+
+00:09:08.959 --> 00:09:11.269 align:start position:0%
+capitalized
+so<00:09:09.440><c> this</c><00:09:09.680><c> is</c><00:09:09.839><c> a</c><00:09:09.920><c> custom</c><00:09:10.240><c> function</c><00:09:10.880><c> right</c><00:09:11.120><c> now</c>
+
+00:09:11.269 --> 00:09:11.279 align:start position:0%
+so this is a custom function right now
+ 
+
+00:09:11.279 --> 00:09:13.190 align:start position:0%
+so this is a custom function right now
+it<00:09:11.360><c> is</c><00:09:11.519><c> not</c><00:09:11.760><c> doing</c><00:09:12.000><c> anything</c><00:09:12.720><c> now</c><00:09:12.880><c> if</c><00:09:13.040><c> you</c>
+
+00:09:13.190 --> 00:09:13.200 align:start position:0%
+it is not doing anything now if you
+ 
+
+00:09:13.200 --> 00:09:15.670 align:start position:0%
+it is not doing anything now if you
+apply<00:09:13.519><c> this</c><00:09:13.760><c> dot</c><00:09:14.080><c> apply</c><00:09:14.480><c> function</c>
+
+00:09:15.670 --> 00:09:15.680 align:start position:0%
+apply this dot apply function
+ 
+
+00:09:15.680 --> 00:09:16.710 align:start position:0%
+apply this dot apply function
+over
+
+00:09:16.710 --> 00:09:16.720 align:start position:0%
+over
+ 
+
+00:09:16.720 --> 00:09:18.949 align:start position:0%
+over
+a<00:09:16.959><c> series</c><00:09:17.360><c> or</c><00:09:17.519><c> a</c><00:09:17.600><c> data</c><00:09:17.920><c> frame</c><00:09:18.240><c> it</c><00:09:18.399><c> will</c><00:09:18.640><c> apply</c>
+
+00:09:18.949 --> 00:09:18.959 align:start position:0%
+a series or a data frame it will apply
+ 
+
+00:09:18.959 --> 00:09:20.949 align:start position:0%
+a series or a data frame it will apply
+this<00:09:19.200><c> custom</c><00:09:19.680><c> cleaning</c>
+
+00:09:20.949 --> 00:09:20.959 align:start position:0%
+this custom cleaning
+ 
+
+00:09:20.959 --> 00:09:23.910 align:start position:0%
+this custom cleaning
+over<00:09:21.279><c> the</c><00:09:21.519><c> full</c><00:09:22.320><c> series</c><00:09:23.120><c> right</c>
+
+00:09:23.910 --> 00:09:23.920 align:start position:0%
+over the full series right
+ 
+
+00:09:23.920 --> 00:09:27.190 align:start position:0%
+over the full series right
+so<00:09:24.080><c> now</c><00:09:24.320><c> random</c><00:09:24.880><c> names</c><00:09:25.279><c> dot</c><00:09:25.680><c> apply</c><00:09:26.160><c> clean</c>
+
+00:09:27.190 --> 00:09:27.200 align:start position:0%
+so now random names dot apply clean
+ 
+
+00:09:27.200 --> 00:09:29.590 align:start position:0%
+so now random names dot apply clean
+will<00:09:27.519><c> get</c><00:09:27.760><c> you</c><00:09:28.240><c> the</c><00:09:28.480><c> same</c><00:09:28.800><c> answer</c><00:09:29.200><c> that</c><00:09:29.360><c> was</c>
+
+00:09:29.590 --> 00:09:29.600 align:start position:0%
+will get you the same answer that was
+ 
+
+00:09:29.600 --> 00:09:31.030 align:start position:0%
+will get you the same answer that was
+coming<00:09:29.920><c> earlier</c>
+
+00:09:31.030 --> 00:09:31.040 align:start position:0%
+coming earlier
+ 
+
+00:09:31.040 --> 00:09:33.350 align:start position:0%
+coming earlier
+all<00:09:31.279><c> the</c><00:09:31.440><c> three</c><00:09:31.680><c> things</c><00:09:32.320><c> instead</c><00:09:32.720><c> of</c><00:09:32.800><c> stacking</c>
+
+00:09:33.350 --> 00:09:33.360 align:start position:0%
+all the three things instead of stacking
+ 
+
+00:09:33.360 --> 00:09:35.509 align:start position:0%
+all the three things instead of stacking
+now<00:09:33.600><c> this</c><00:09:33.839><c> time</c><00:09:34.080><c> we</c><00:09:34.240><c> have</c><00:09:34.399><c> done</c><00:09:34.640><c> a</c><00:09:35.120><c> custom</c>
+
+00:09:35.509 --> 00:09:35.519 align:start position:0%
+now this time we have done a custom
+ 
+
+00:09:35.519 --> 00:09:37.190 align:start position:0%
+now this time we have done a custom
+apply<00:09:35.920><c> function</c><00:09:36.320><c> call</c>
+
+00:09:37.190 --> 00:09:37.200 align:start position:0%
+apply function call
+ 
+
+00:09:37.200 --> 00:09:40.230 align:start position:0%
+apply function call
+so<00:09:37.440><c> i</c><00:09:37.600><c> hope</c><00:09:38.240><c> you</c><00:09:38.399><c> have</c><00:09:38.640><c> learnt</c><00:09:39.120><c> about</c><00:09:39.920><c> how</c><00:09:40.160><c> to</c>
+
+00:09:40.230 --> 00:09:40.240 align:start position:0%
+so i hope you have learnt about how to
+ 
+
+00:09:40.240 --> 00:09:43.269 align:start position:0%
+so i hope you have learnt about how to
+use<00:09:40.560><c> apply</c><00:09:41.040><c> function</c><00:09:41.839><c> with</c><00:09:42.080><c> this</c><00:09:42.320><c> kind</c><00:09:42.640><c> of</c>
+
+00:09:43.269 --> 00:09:43.279 align:start position:0%
+use apply function with this kind of
+ 
+
+00:09:43.279 --> 00:09:44.790 align:start position:0%
+use apply function with this kind of
+string<00:09:43.680><c> functions</c>
+
+00:09:44.790 --> 00:09:44.800 align:start position:0%
+string functions
+ 
+
+00:09:44.800 --> 00:09:47.990 align:start position:0%
+string functions
+right<00:09:45.440><c> and</c><00:09:45.760><c> also</c><00:09:46.240><c> you</c><00:09:46.480><c> saw</c><00:09:47.200><c> that</c>
+
+00:09:47.990 --> 00:09:48.000 align:start position:0%
+right and also you saw that
+ 
+
+00:09:48.000 --> 00:09:51.269 align:start position:0%
+right and also you saw that
+this<00:09:48.240><c> is</c><00:09:48.399><c> how</c><00:09:48.640><c> we</c><00:09:48.880><c> stack</c><00:09:49.760><c> multiple</c><00:09:50.800><c> string</c>
+
+00:09:51.269 --> 00:09:51.279 align:start position:0%
+this is how we stack multiple string
+ 
+
+00:09:51.279 --> 00:09:53.110 align:start position:0%
+this is how we stack multiple string
+calls
+
+00:09:53.110 --> 00:09:53.120 align:start position:0%
+calls
+ 
+
+00:09:53.120 --> 00:09:54.790 align:start position:0%
+calls
+over<00:09:53.440><c> a</c><00:09:53.519><c> series</c>
+
+00:09:54.790 --> 00:09:54.800 align:start position:0%
+over a series
+ 
+
+00:09:54.800 --> 00:09:58.230 align:start position:0%
+over a series
+and<00:09:55.040><c> we</c><00:09:55.519><c> also</c><00:09:56.160><c> saw</c><00:09:56.399><c> that</c><00:09:57.040><c> how</c><00:09:57.279><c> to</c>
+
+00:09:58.230 --> 00:09:58.240 align:start position:0%
+and we also saw that how to
+ 
+
+00:09:58.240 --> 00:10:00.310 align:start position:0%
+and we also saw that how to
+apply<00:09:58.720><c> different</c><00:09:59.040><c> string</c><00:09:59.440><c> functions</c><00:10:00.000><c> over</c>
+
+00:10:00.310 --> 00:10:00.320 align:start position:0%
+apply different string functions over
+ 
+
+00:10:00.320 --> 00:10:03.590 align:start position:0%
+apply different string functions over
+series<00:10:01.120><c> so</c><00:10:01.440><c> one</c><00:10:01.680><c> by</c><00:10:01.839><c> one</c><00:10:02.160><c> also</c><00:10:02.640><c> and</c><00:10:02.959><c> after</c>
+
+00:10:03.590 --> 00:10:03.600 align:start position:0%
+series so one by one also and after
+ 
+
+00:10:03.600 --> 00:10:06.310 align:start position:0%
+series so one by one also and after
+after<00:10:03.920><c> that</c><00:10:04.240><c> we</c><00:10:04.480><c> also</c><00:10:04.800><c> saw</c><00:10:05.040><c> how</c><00:10:05.440><c> to</c>
+
+00:10:06.310 --> 00:10:06.320 align:start position:0%
+after that we also saw how to
+ 
+
+00:10:06.320 --> 00:10:08.150 align:start position:0%
+after that we also saw how to
+do<00:10:06.480><c> it</c><00:10:06.640><c> over</c><00:10:06.959><c> a</c><00:10:07.279><c> list</c>
+
+00:10:08.150 --> 00:10:08.160 align:start position:0%
+do it over a list
+ 
+
+00:10:08.160 --> 00:10:10.949 align:start position:0%
+do it over a list
+within<00:10:08.560><c> a</c><00:10:08.880><c> string</c><00:10:09.760><c> if</c><00:10:10.079><c> there</c><00:10:10.320><c> are</c><00:10:10.480><c> multiple</c>
+
+00:10:10.949 --> 00:10:10.959 align:start position:0%
+within a string if there are multiple
+ 
+
+00:10:10.959 --> 00:10:13.110 align:start position:0%
+within a string if there are multiple
+commas<00:10:11.519><c> we</c><00:10:11.680><c> can</c><00:10:11.839><c> split</c><00:10:12.240><c> it</c><00:10:12.399><c> into</c><00:10:12.640><c> multiple</c>
+
+00:10:13.110 --> 00:10:13.120 align:start position:0%
+commas we can split it into multiple
+ 
+
+00:10:13.120 --> 00:10:15.509 align:start position:0%
+commas we can split it into multiple
+parts<00:10:13.839><c> the</c><00:10:14.000><c> way</c><00:10:14.240><c> we</c><00:10:14.399><c> did</c><00:10:14.640><c> here</c>
+
+00:10:15.509 --> 00:10:15.519 align:start position:0%
+parts the way we did here
+ 
+
+00:10:15.519 --> 00:10:16.949 align:start position:0%
+parts the way we did here
+in<00:10:15.680><c> the</c><00:10:15.839><c> 2d</c>
+
+00:10:16.949 --> 00:10:16.959 align:start position:0%
+in the 2d
+ 
+
+00:10:16.959 --> 00:10:21.030 align:start position:0%
+in the 2d
+array<00:10:17.839><c> right</c><00:10:18.560><c> now</c><00:10:18.880><c> after</c><00:10:19.200><c> that</c><00:10:19.440><c> we</c><00:10:19.680><c> also</c><00:10:20.000><c> saw</c>
+
+00:10:21.030 --> 00:10:21.040 align:start position:0%
+array right now after that we also saw
+ 
+
+00:10:21.040 --> 00:10:22.389 align:start position:0%
+array right now after that we also saw
+these<00:10:21.279><c> things</c>
+
+00:10:22.389 --> 00:10:22.399 align:start position:0%
+these things
+ 
+
+00:10:22.399 --> 00:10:24.790 align:start position:0%
+these things
+now<00:10:22.640><c> in</c><00:10:22.800><c> the</c><00:10:22.959><c> end</c><00:10:23.120><c> i</c><00:10:23.279><c> would</c><00:10:23.440><c> like</c><00:10:23.760><c> to</c><00:10:24.320><c> tell</c><00:10:24.560><c> you</c>
+
+00:10:24.790 --> 00:10:24.800 align:start position:0%
+now in the end i would like to tell you
+ 
+
+00:10:24.800 --> 00:10:25.910 align:start position:0%
+now in the end i would like to tell you
+that
+
+00:10:25.910 --> 00:10:25.920 align:start position:0%
+that
+ 
+
+00:10:25.920 --> 00:10:27.829 align:start position:0%
+that
+so<00:10:26.160><c> if</c><00:10:26.240><c> you</c><00:10:26.320><c> want</c><00:10:26.560><c> to</c><00:10:26.640><c> learn</c><00:10:26.959><c> more</c><00:10:27.120><c> you</c><00:10:27.279><c> can</c><00:10:27.680><c> go</c>
+
+00:10:27.829 --> 00:10:27.839 align:start position:0%
+so if you want to learn more you can go
+ 
+
+00:10:27.839 --> 00:10:30.069 align:start position:0%
+so if you want to learn more you can go
+to<00:10:28.000><c> this</c><00:10:28.240><c> playlist</c><00:10:28.800><c> and</c>
+
+00:10:30.069 --> 00:10:30.079 align:start position:0%
+to this playlist and
+ 
+
+00:10:30.079 --> 00:10:32.389 align:start position:0%
+to this playlist and
+start<00:10:30.480><c> watching</c><00:10:30.800><c> all</c><00:10:30.959><c> the</c><00:10:31.120><c> videos</c>
+
+00:10:32.389 --> 00:10:32.399 align:start position:0%
+start watching all the videos
+ 
+
+00:10:32.399 --> 00:10:33.990 align:start position:0%
+start watching all the videos
+and<00:10:32.640><c> if</c><00:10:32.720><c> you</c><00:10:32.880><c> want</c><00:10:33.040><c> to</c><00:10:33.120><c> do</c><00:10:33.279><c> the</c><00:10:33.440><c> practice</c><00:10:33.839><c> of</c>
+
+00:10:33.990 --> 00:10:34.000 align:start position:0%
+and if you want to do the practice of
+ 
+
+00:10:34.000 --> 00:10:35.829 align:start position:0%
+and if you want to do the practice of
+this<00:10:34.160><c> code</c><00:10:34.399><c> what</c><00:10:34.640><c> you</c><00:10:34.720><c> can</c><00:10:34.880><c> do</c><00:10:35.120><c> is</c><00:10:35.279><c> you</c><00:10:35.360><c> can</c><00:10:35.680><c> go</c>
+
+00:10:35.829 --> 00:10:35.839 align:start position:0%
+this code what you can do is you can go
+ 
+
+00:10:35.839 --> 00:10:37.829 align:start position:0%
+this code what you can do is you can go
+to<00:10:36.079><c> my</c><00:10:36.320><c> github</c><00:10:36.720><c> page</c>
+
+00:10:37.829 --> 00:10:37.839 align:start position:0%
+to my github page
+ 
+
+00:10:37.839 --> 00:10:39.829 align:start position:0%
+to my github page
+i<00:10:38.000><c> will</c><00:10:38.160><c> add</c><00:10:38.320><c> the</c><00:10:38.480><c> link</c><00:10:39.120><c> in</c><00:10:39.200><c> the</c><00:10:39.360><c> description</c>
+
+00:10:39.829 --> 00:10:39.839 align:start position:0%
+i will add the link in the description
+ 
+
+00:10:39.839 --> 00:10:42.389 align:start position:0%
+i will add the link in the description
+of<00:10:39.920><c> this</c><00:10:40.160><c> video</c><00:10:41.040><c> you</c><00:10:41.200><c> can</c><00:10:41.440><c> come</c><00:10:41.600><c> to</c><00:10:41.760><c> this</c><00:10:42.000><c> page</c>
+
+00:10:42.389 --> 00:10:42.399 align:start position:0%
+of this video you can come to this page
+ 
+
+00:10:42.399 --> 00:10:43.590 align:start position:0%
+of this video you can come to this page
+and
+
+00:10:43.590 --> 00:10:43.600 align:start position:0%
+and
+ 
+
+00:10:43.600 --> 00:10:45.350 align:start position:0%
+and
+within<00:10:44.000><c> the</c>
+
+00:10:45.350 --> 00:10:45.360 align:start position:0%
+within the
+ 
+
+00:10:45.360 --> 00:10:47.670 align:start position:0%
+within the
+repository<00:10:46.000><c> of</c><00:10:46.079><c> python</c><00:10:46.399><c> for</c><00:10:46.560><c> data</c><00:10:46.880><c> science</c>
+
+00:10:47.670 --> 00:10:47.680 align:start position:0%
+repository of python for data science
+ 
+
+00:10:47.680 --> 00:10:49.430 align:start position:0%
+repository of python for data science
+you<00:10:47.839><c> can</c><00:10:48.160><c> go</c><00:10:48.399><c> to</c><00:10:48.560><c> this</c>
+
+00:10:49.430 --> 00:10:49.440 align:start position:0%
+you can go to this
+ 
+
+00:10:49.440 --> 00:10:51.670 align:start position:0%
+you can go to this
+pandas<00:10:49.920><c> text</c><00:10:50.160><c> methods</c><00:10:50.880><c> and</c><00:10:51.040><c> within</c><00:10:51.360><c> this</c><00:10:51.519><c> you</c>
+
+00:10:51.670 --> 00:10:51.680 align:start position:0%
+pandas text methods and within this you
+ 
+
+00:10:51.680 --> 00:10:53.509 align:start position:0%
+pandas text methods and within this you
+will<00:10:51.839><c> find</c><00:10:52.079><c> the</c><00:10:52.160><c> same</c><00:10:52.399><c> piece</c><00:10:52.640><c> of</c><00:10:52.800><c> code</c><00:10:53.120><c> that</c><00:10:53.360><c> we</c>
+
+00:10:53.509 --> 00:10:53.519 align:start position:0%
+will find the same piece of code that we
+ 
+
+00:10:53.519 --> 00:10:56.230 align:start position:0%
+will find the same piece of code that we
+have<00:10:53.760><c> just</c><00:10:54.079><c> studied</c><00:10:54.959><c> okay</c>
+
+00:10:56.230 --> 00:10:56.240 align:start position:0%
+have just studied okay
+ 
+
+00:10:56.240 --> 00:10:59.350 align:start position:0%
+have just studied okay
+you<00:10:56.399><c> can</c><00:10:56.800><c> actually</c><00:10:57.440><c> start</c><00:10:57.839><c> working</c><00:10:58.160><c> on</c><00:10:58.399><c> it</c>
+
+00:10:59.350 --> 00:10:59.360 align:start position:0%
+you can actually start working on it
+ 
+
+00:10:59.360 --> 00:11:01.590 align:start position:0%
+you can actually start working on it
+open<00:10:59.680><c> in</c><00:10:59.760><c> collab</c><00:11:00.240><c> and</c><00:11:00.399><c> then</c>
+
+00:11:01.590 --> 00:11:01.600 align:start position:0%
+open in collab and then
+ 
+
+00:11:01.600 --> 00:11:03.910 align:start position:0%
+open in collab and then
+convert<00:11:02.240><c> all</c><00:11:02.399><c> the</c><00:11:02.640><c> strings</c><00:11:03.040><c> into</c><00:11:03.360><c> the</c><00:11:03.519><c> way</c><00:11:03.760><c> you</c>
+
+00:11:03.910 --> 00:11:03.920 align:start position:0%
+convert all the strings into the way you
+ 
+
+00:11:03.920 --> 00:11:06.949 align:start position:0%
+convert all the strings into the way you
+want<00:11:04.480><c> you</c><00:11:04.640><c> can</c><00:11:04.880><c> work</c><00:11:05.200><c> on</c><00:11:05.680><c> this</c><00:11:06.000><c> piece</c><00:11:06.240><c> of</c><00:11:06.399><c> code</c>
+
+00:11:06.949 --> 00:11:06.959 align:start position:0%
+want you can work on this piece of code
+ 
+
+00:11:06.959 --> 00:11:08.790 align:start position:0%
+want you can work on this piece of code
+on<00:11:07.120><c> your</c><00:11:07.360><c> end</c>
+
+00:11:08.790 --> 00:11:08.800 align:start position:0%
+on your end
+ 
+
+00:11:08.800 --> 00:11:10.870 align:start position:0%
+on your end
+so<00:11:09.040><c> do</c><00:11:09.200><c> subscribe</c><00:11:09.680><c> to</c><00:11:09.760><c> this</c><00:11:10.000><c> channel</c><00:11:10.640><c> thank</c>
+
+00:11:10.870 --> 00:11:10.880 align:start position:0%
+so do subscribe to this channel thank
+ 
+
+00:11:10.880 --> 00:11:14.880 align:start position:0%
+so do subscribe to this channel thank
+you<00:11:11.120><c> and</c><00:11:11.200><c> let's</c><00:11:11.440><c> meet</c><00:11:11.680><c> in</c><00:11:11.760><c> the</c><00:11:11.920><c> next</c><00:11:12.079><c> video</c>
+

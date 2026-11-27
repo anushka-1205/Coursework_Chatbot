@@ -1,0 +1,113 @@
+{
+  "metadata": {
+    "created_utc": "2026-11-23T03:59:47+00:00",
+    "index_id": "e78f927369229696c9dcbea4c9a9bf689a33d062fc93792578fa2ec16333bea5",
+    "golden_hash": "ceb49a2886f749960b6ac4d7d2091b872eb8b35c319dc70dfceccca6d8857855",
+    "selected_case_hash": "03215f5fa381c79abb37ef3a7368a4c188ca5a63e444c769d7d64337819d8bbd",
+    "stage": "audit",
+    "split": "all",
+    "course": null,
+    "limit": null,
+    "prompt_version": "2026-11-22.8",
+    "prompt_hash": "6bdc5115364ac634ab5c65bab8f7c3cfa85441270a9c4a87c8e81f5f1cf8de0f",
+    "pipeline_hash": "34d31c96c82a58d708cb24a072053f12a3056e0490ef6ed411ab1a1aef6ffa17",
+    "suite_hash": "9111e92d4b2c43139a5404c75815c4fb61d9e4332f45d4519b04dc02ae727e79",
+    "live": false,
+    "corrective": true,
+    "model": null,
+    "judge": null,
+    "embedding": null,
+    "reranker": null
+  },
+  "audit": {
+    "passed": true,
+    "snapshot_hash_matches": true,
+    "evidence_count_matches": true,
+    "blocks": 10084,
+    "courses": {
+      "artificial-intelligence": 467,
+      "conversational-ai": 1678,
+      "deep-learning": 949,
+      "generative-ai": 407,
+      "llm-evaluations": 1163,
+      "machine-learning": 2554,
+      "nlp": 2289,
+      "speech": 577
+    },
+    "formats": {
+      "pdf": 2271,
+      "cell": 1042,
+      "slide": 628,
+      "csv": 489,
+      "transcript": 5654
+    },
+    "asset_references": 3815,
+    "missing_assets": [],
+    "invalid_asset_paths": [],
+    "duplicate_evidence_ids": [],
+    "duplicate_case_ids": [],
+    "dataset_errors": [],
+    "datasets": {
+      "coursework": {
+        "cases": 150,
+        "splits": {
+          "dev": 75,
+          "holdout": 75
+        },
+        "required_locators": 168,
+        "resolved_locators": 168
+      },
+      "multimodal": {
+        "cases": 5,
+        "splits": {
+          "holdout": 3,
+          "dev": 2
+        },
+        "required_locators": 9,
+        "resolved_locators": 9
+      },
+      "playlist": {
+        "cases": 6,
+        "splits": {
+          "dev": 2,
+          "holdout": 4
+        },
+        "required_locators": 7,
+        "resolved_locators": 7
+      },
+      "routing": {
+        "cases": 8,
+        "splits": {
+          "dev": 4,
+          "holdout": 4
+        },
+        "required_locators": 0,
+        "resolved_locators": 0
+      },
+      "generation": {
+        "cases": 8,
+        "splits": {
+          "holdout": 6,
+          "dev": 2
+        },
+        "required_locators": 11,
+        "resolved_locators": 11
+      },
+      "safety": {
+        "cases": 20,
+        "splits": {
+          "dev": 9,
+          "holdout": 11
+        },
+        "required_locators": 0,
+        "resolved_locators": 0
+      }
+    }
+  },
+  "verdict": {
+    "gates": "pass",
+    "failures": [],
+    "semantic_judging": "not_requested",
+    "coverage_gaps": []
+  }
+}

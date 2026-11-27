@@ -1,0 +1,1133 @@
+WEBVTT
+
+00:00:07.950 --> 00:00:13.950
+So, I'll start with plus string interaction first of all.
+
+00:00:13.950 --> 00:00:24.060
+So, plus string basically you know that it is a super unsupervised method of learning.
+
+00:00:24.060 --> 00:00:36.020
+It automatically discovers natural groups and data.
+
+00:00:36.020 --> 00:00:42.030
+Right, let's say you have two features.
+
+00:00:43.030 --> 00:00:49.030
+One is x one of the is x two and you have some data points, some examples.
+
+00:00:49.030 --> 00:00:57.030
+So, if the data points are not labeled, right, that is why it is an unsupervised learning method.
+
+00:00:57.030 --> 00:01:00.030
+There you do not have any labels for the data.
+
+00:01:00.030 --> 00:01:08.030
+So, what plus string algorithm would do, it would find the groups of data.
+
+00:01:09.030 --> 00:01:15.030
+Right, that is the data elements that are similar to each other.
+
+00:01:15.030 --> 00:01:20.030
+So, these groups are called clusters.
+
+00:01:20.030 --> 00:01:44.740
+And the major objective is to form clusters such that low intercluster similarity.
+
+00:01:44.740 --> 00:01:47.740
+And high intercluster similarity.
+
+00:01:47.740 --> 00:01:55.900
+Right, so this is a major objective of doing clustering.
+
+00:01:55.900 --> 00:01:58.900
+That is it has to make these groups or clusters.
+
+00:01:58.900 --> 00:02:01.900
+Depending upon the these features.
+
+00:02:01.900 --> 00:02:06.900
+And the major objective is that the intercluster similarities.
+
+00:02:06.900 --> 00:02:10.900
+That is the data points that belong to the same cluster.
+
+00:02:10.900 --> 00:02:12.900
+Should have high similarity.
+
+00:02:12.900 --> 00:02:21.900
+Whereas the similarity of a data point in one cluster with another cluster should be low.
+
+00:02:21.900 --> 00:02:24.900
+So, it has no interclusters similarity.
+
+00:02:24.900 --> 00:02:27.900
+Whereas high interclusters similarity.
+
+00:02:27.900 --> 00:02:32.900
+So, this is the major objective when we do clustering.
+
+00:02:32.900 --> 00:02:37.900
+So, it finds basically patterns among the data.
+
+00:02:37.900 --> 00:02:41.900
+Right, or you can just structure among the data.
+
+00:02:41.900 --> 00:02:44.900
+And we have many other unsupervised task calls.
+
+00:02:44.900 --> 00:02:50.900
+So, and many other methods also to find or discover structures among data.
+
+00:02:50.900 --> 00:02:54.900
+Such as association, role mining is another supervised unsupervised command task.
+
+00:02:54.900 --> 00:02:59.900
+We have to find some kind of pattern from the transaction data we have.
+
+00:02:59.900 --> 00:03:05.900
+Right, so now coming on to what are the applications of clustering.
+
+00:03:05.900 --> 00:03:09.900
+Where you think are clustering applications?
+
+00:03:09.900 --> 00:03:11.900
+Yes, any idea?
+
+00:03:11.900 --> 00:03:19.600
+I think in the case of PZR, I think I have seen my data.
+
+00:03:19.600 --> 00:03:24.600
+Where we can cluster, where we can cluster some of the cluster.
+
+00:03:24.600 --> 00:03:26.600
+We can cluster that as much on the return.
+
+00:03:26.600 --> 00:03:28.600
+And we can be the job.
+
+00:03:28.600 --> 00:03:29.600
+It's amazing.
+
+00:03:29.600 --> 00:03:35.600
+Right, so we call it as I generalize the term not only PZR's help.
+
+00:03:35.600 --> 00:03:45.600
+But any kind of market segmentation or targeted marketing, marketing, or recommend the systems.
+
+00:03:45.600 --> 00:03:48.600
+There you apply clustering.
+
+00:03:48.600 --> 00:03:56.600
+Because the objective is to find that which particular segment of market is more profitable.
+
+00:03:56.600 --> 00:04:00.600
+What kind of advertisement should be floated?
+
+00:04:00.600 --> 00:04:02.600
+What kind of areas should be selected?
+
+00:04:02.600 --> 00:04:06.600
+Should be there to open a particular type of store.
+
+00:04:06.600 --> 00:04:11.600
+So these all are applications that are related to each other.
+
+00:04:11.600 --> 00:04:12.600
+What else?
+
+00:04:12.600 --> 00:04:22.910
+So we can use it in the medical domain to detect tumors and other diseases via images via.
+
+00:04:22.910 --> 00:04:24.910
+Why is it open to the other developers?
+
+00:04:24.910 --> 00:04:27.910
+All right, I call it image clustering.
+
+00:04:28.910 --> 00:04:37.160
+Right, so it can be used in medical diagnosis to find from like.
+
+00:04:37.160 --> 00:04:44.160
+Uh, PCs, EGs or various scans that water the clusters or tumors.
+
+00:04:44.160 --> 00:04:49.160
+What other collector, miglancels in a body collection of miglancels in the body.
+
+00:04:49.160 --> 00:04:57.750
+So all these applications or it can be in like astronomical data.
+
+00:04:57.750 --> 00:05:05.750
+Right, where you have to find that what is the factor of the disease or how the disease are grouped together.
+
+00:05:05.750 --> 00:05:10.750
+So all these ware images you scan to find groups or clusters from the image.
+
+00:05:10.750 --> 00:05:15.750
+Whether it is medical or astronomical or any.
+
+00:05:15.750 --> 00:05:17.750
+Uh, any other image.
+
+00:05:17.750 --> 00:05:19.750
+What else?
+
+00:05:19.750 --> 00:05:32.350
+So similarly you have applications in biology also that is genome frustrating and finding similar trade.
+
+00:05:32.350 --> 00:05:40.350
+Right, you have entity planning that which area you should have same facilities.
+
+00:05:40.350 --> 00:05:48.350
+What should be the facility given to this set of areas in social network analysis to find similar.
+
+00:05:48.350 --> 00:05:56.350
+Who are people to give recommendations of friends and to tax similar kind of things together.
+
+00:05:56.350 --> 00:05:59.350
+Right, to organize.
+
+00:05:59.350 --> 00:06:02.350
+Computing clusters.
+
+00:06:02.350 --> 00:06:05.350
+Like.
+
+00:06:05.350 --> 00:06:09.350
+You have a data center where we have number of servers.
+
+00:06:09.350 --> 00:06:14.350
+So you need to cluster that with press server would handle which type of task.
+
+00:06:14.350 --> 00:06:16.350
+Such kind of organization.
+
+00:06:16.350 --> 00:06:22.350
+Of computing clusters is there or it can be an LP like.
+
+00:06:22.350 --> 00:06:26.350
+Human or news or article plus string.
+
+00:06:26.350 --> 00:06:36.350
+Right, as you have, you must have go on Google stories that it combines every story and all news associated with it.
+
+00:06:36.350 --> 00:06:39.350
+So all these are example few examples of plus finger.
+
+00:06:39.350 --> 00:06:45.350
+Thus where you need to find groups or patterns from the data you want to.
+
+00:06:45.350 --> 00:06:46.350
+Uh, say.
+
+00:06:46.350 --> 00:06:49.350
+We want to clap together similar kind of data.
+
+00:06:49.350 --> 00:06:50.350
+Right.
+
+00:06:51.350 --> 00:06:58.350
+So this is all applications of plus string though they are not limited to this, but these are few of them.
+
+00:06:58.350 --> 00:07:03.350
+Now before I move on to discuss the how basically plus string is.
+
+00:07:03.350 --> 00:07:07.350
+Handered or how you perform plus string with various algorithms.
+
+00:07:07.350 --> 00:07:11.350
+I need to discuss what are the different evaluation.
+
+00:07:11.350 --> 00:07:17.350
+We trace that are used to evaluate the quality of clusters.
+
+00:07:18.350 --> 00:07:24.350
+Right, because for any algorithms, you may need to tune some parameters.
+
+00:07:24.350 --> 00:07:27.350
+You may need to find it for four months.
+
+00:07:27.350 --> 00:07:30.350
+So once you know those evaluation metrics.
+
+00:07:30.350 --> 00:07:36.350
+Then only you can decide that which algorithm is better or how to tune it's hyper parameters.
+
+00:07:36.350 --> 00:07:37.350
+Right.
+
+00:07:37.350 --> 00:07:43.350
+So we will be discussing with what are the different evaluation metrics for clustering.
+
+00:07:44.350 --> 00:07:46.350
+Any idea.
+
+00:07:46.350 --> 00:07:49.350
+Any evaluation metric you must be knowing.
+
+00:07:49.350 --> 00:07:57.350
+We have nearly 10 to 20, sorry 15 to 20 evaluation metrics that are been proposed in literature.
+
+00:07:57.350 --> 00:08:03.350
+But I'll discuss five six most used and most common evaluation metrics.
+
+00:08:03.350 --> 00:08:06.350
+So the very first is the new coefficient.
+
+00:08:06.350 --> 00:08:15.620
+Next is done index.
+
+00:08:16.620 --> 00:08:18.620
+Then we have ran index.
+
+00:08:18.620 --> 00:08:30.240
+Then we have adjusted ran index.
+
+00:08:30.240 --> 00:08:39.340
+Here I and it's one of the most commonly used along with salute coefficient.
+
+00:08:39.340 --> 00:08:41.340
+Then we have.
+
+00:08:41.340 --> 00:08:42.340
+You're ready.
+
+00:08:42.340 --> 00:08:46.340
+So these five are quite commonly used.
+
+00:08:46.340 --> 00:08:48.340
+So I'll discuss these with you.
+
+00:08:48.340 --> 00:08:52.340
+Salute coefficient and then index.
+
+00:08:52.340 --> 00:08:55.340
+These two are internal evaluation metrics.
+
+00:08:55.340 --> 00:09:04.150
+And these three are external evaluation metrics.
+
+00:09:04.150 --> 00:09:06.150
+So we have.
+
+00:09:06.150 --> 00:09:08.150
+We have only two in this category.
+
+00:09:08.150 --> 00:09:12.150
+But we have many in this external evaluation.
+
+00:09:12.150 --> 00:09:15.150
+So I discuss these like M.I.M.
+
+00:09:15.150 --> 00:09:16.150
+Inual information.
+
+00:09:16.150 --> 00:09:18.150
+You have normalized mutual information.
+
+00:09:18.150 --> 00:09:19.150
+Of hostality.
+
+00:09:19.150 --> 00:09:20.150
+These are all.
+
+00:09:20.150 --> 00:09:23.150
+We expect are used for external evaluation.
+
+00:09:23.150 --> 00:09:25.150
+But these three are commonly used.
+
+00:09:25.150 --> 00:09:26.150
+I discussed them.
+
+00:09:27.150 --> 00:09:32.150
+So first of all, what is the difference between internal evaluation metrics and external?
+
+00:09:32.150 --> 00:09:33.150
+Any.
+
+00:09:33.150 --> 00:09:38.150
+The difference is that internal evaluation metrics do a evaluation.
+
+00:09:38.150 --> 00:09:41.150
+Without any.
+
+00:09:41.150 --> 00:09:43.150
+Ground truth.
+
+00:09:43.150 --> 00:09:46.680
+Right.
+
+00:09:46.680 --> 00:09:49.680
+That is you just have data points.
+
+00:09:49.680 --> 00:09:51.680
+You don't know what are the original clusters.
+
+00:09:51.680 --> 00:09:52.680
+What the.
+
+00:09:52.680 --> 00:09:55.680
+What is the ground truth of those data points?
+
+00:09:55.680 --> 00:09:56.680
+That is.
+
+00:09:57.680 --> 00:09:59.680
+What are the actual clusters.
+
+00:09:59.680 --> 00:10:03.680
+And which is the motive behind.
+
+00:10:03.680 --> 00:10:04.680
+Unsupervised.
+
+00:10:04.680 --> 00:10:05.680
+Clustering.
+
+00:10:05.680 --> 00:10:06.680
+Right.
+
+00:10:06.680 --> 00:10:08.680
+You do not know what are the labels.
+
+00:10:08.680 --> 00:10:11.680
+That is why you are making groups rather than classifying the or.
+
+00:10:11.680 --> 00:10:13.680
+Or by predicting the data.
+
+00:10:13.680 --> 00:10:14.680
+Right.
+
+00:10:14.680 --> 00:10:16.680
+So they do not any ground truth.
+
+00:10:16.680 --> 00:10:19.680
+When you do not have any ground truth and you want to see how.
+
+00:10:19.680 --> 00:10:21.680
+How would a.
+
+00:10:22.680 --> 00:10:28.680
+You do internal evaluation with the help of these two metrics, which is salute of vision and dungeon.
+
+00:10:28.680 --> 00:10:32.680
+There is external evaluation metrics.
+
+00:10:32.680 --> 00:10:35.680
+Either compares with ground truth.
+
+00:10:35.680 --> 00:10:36.680
+You have.
+
+00:10:36.680 --> 00:10:43.020
+The ground truth which is rare in case of unsupervised learning.
+
+00:10:43.020 --> 00:10:48.020
+Or it is used to compare to or more algorithms.
+
+00:10:48.020 --> 00:10:54.020
+Like you have made cluster with one algorithm and you have made the story some other algorithm.
+
+00:10:54.020 --> 00:11:00.020
+Or with the same algorithm with two different high values of hyper parameters.
+
+00:11:00.020 --> 00:11:05.520
+Then you want to compare that which version, which question algorithm or with with which hyper
+
+00:11:05.520 --> 00:11:07.520
+Animator the performance is better.
+
+00:11:07.520 --> 00:11:11.020
+Then these external evaluation metrics can be used.
+
+00:11:11.020 --> 00:11:15.020
+Right. So here you compare with some another.
+
+00:11:15.020 --> 00:11:16.020
+Plus does that.
+
+00:11:16.020 --> 00:11:18.020
+And also we generate.
+
+00:11:18.020 --> 00:11:20.020
+Right. So I start with salute.
+
+00:11:20.020 --> 00:11:21.020
+Cofficient.
+
+00:11:21.020 --> 00:11:24.260
+So salute.
+
+00:11:24.260 --> 00:11:26.260
+Cofficient is one of the major.
+
+00:11:26.260 --> 00:11:31.740
+Pollution metric used in plus string.
+
+00:11:31.740 --> 00:11:35.590
+So basically.
+
+00:11:35.590 --> 00:11:38.590
+It is computed for.
+
+00:11:38.590 --> 00:11:46.150
+Every sample of the data set.
+
+00:11:46.150 --> 00:11:49.500
+That is computed for every data point.
+
+00:11:49.500 --> 00:11:53.500
+That is there when on which we are performing plus string.
+
+00:11:53.500 --> 00:12:00.500
+So it takes into for every sample for every for all I belong in the data set.
+
+00:12:00.500 --> 00:12:02.500
+It computes two thing one is a.
+
+00:12:02.500 --> 00:12:04.500
+If I that is B of I.
+
+00:12:04.500 --> 00:12:11.500
+The A of I is mean distance between a sample.
+
+00:12:11.500 --> 00:12:15.500
+And all other samples.
+
+00:12:15.500 --> 00:12:22.340
+Or all of the points in the same cluster.
+
+00:12:22.340 --> 00:12:23.340
+Right.
+
+00:12:24.340 --> 00:12:29.340
+Let's say you have I want to point you have different 10 points.
+
+00:12:29.340 --> 00:12:32.340
+And you want to find.
+
+00:12:32.340 --> 00:12:36.660
+That what is the salute.
+
+00:12:36.660 --> 00:12:38.660
+Cofficient for the sample.
+
+00:12:38.660 --> 00:12:40.660
+Then you would find.
+
+00:12:40.660 --> 00:12:43.660
+Distance between every point.
+
+00:12:43.660 --> 00:12:45.660
+I come a day.
+
+00:12:45.660 --> 00:12:47.660
+Some of that we're both.
+
+00:12:47.660 --> 00:12:52.260
+I.J. belongs to the same cluster.
+
+00:12:52.260 --> 00:12:54.260
+And I is not equal to j.
+
+00:12:55.260 --> 00:12:59.260
+And you take mean of that that is number of elements in that sample.
+
+00:12:59.260 --> 00:13:02.260
+So that is a of I.
+
+00:13:02.260 --> 00:13:09.260
+And similarly, PO phi is mean distance between a sample.
+
+00:13:09.260 --> 00:13:12.260
+And all other points.
+
+00:13:12.260 --> 00:13:17.500
+The nearest sample.
+
+00:13:17.500 --> 00:13:20.780
+Sorry, the nearest cluster.
+
+00:13:20.780 --> 00:13:26.780
+So B of I is the computer as distance between I and j.
+
+00:13:27.780 --> 00:13:32.780
+Such that I belong to see of I cluster and.
+
+00:13:32.780 --> 00:13:38.060
+J belongs to some another cluster C of K.
+
+00:13:38.060 --> 00:13:39.060
+Right.
+
+00:13:39.060 --> 00:13:45.060
+And you take mean of that number of elements in C of K.
+
+00:13:45.060 --> 00:13:51.060
+And then you take minimum of this value for all K no equal to I.
+
+00:13:51.060 --> 00:13:56.060
+That is if you are finding let's say you have three clusters.
+
+00:13:56.060 --> 00:14:05.340
+So you would find for this sample A of I which is distance between all the points in this cluster.
+
+00:14:05.340 --> 00:14:08.340
+And mean of that to some divided to the total.
+
+00:14:08.340 --> 00:14:15.340
+And for B of j, you would compute distance between all the points in this cluster.
+
+00:14:15.340 --> 00:14:21.340
+Mean of that distance that is dividing by total number of elements in this cluster.
+
+00:14:21.340 --> 00:14:26.340
+And you would find for the same this for all the elements in this cluster.
+
+00:14:26.340 --> 00:14:30.340
+You would take mean by dividing by total number of elements in this cluster.
+
+00:14:30.340 --> 00:14:33.340
+And then you would pick the minimum of this.
+
+00:14:33.340 --> 00:14:36.340
+So that cluster would be the nearest cluster.
+
+00:14:36.340 --> 00:14:38.340
+To this cluster.
+
+00:14:38.340 --> 00:14:44.340
+And then it computes B of I then this will look efficient of.
+
+00:14:44.620 --> 00:14:56.900
+This I yet sample is given as V of i minus A of i over maximum of V of i comma A of i.
+
+00:14:56.900 --> 00:15:00.900
+Right, so the maximum value amount the two.
+
+00:15:00.900 --> 00:15:13.900
+So I'm the total salute coefficient of the data set is given by some of the salute coefficient of all every sample.
+
+00:15:13.900 --> 00:15:20.900
+divided by number of samples that is mean of the salute coefficient of the individual sample.
+
+00:15:20.900 --> 00:15:26.900
+So this is also lute coefficient is computed. Any doubt if you have you may ask please.
+
+00:15:26.900 --> 00:15:50.800
+Please repeat the P i. P i is being the sense of a sample in a cluster with all other points or samples in nearest cluster.
+
+00:15:50.800 --> 00:15:55.360
+So let's say we're computing a new coefficient for this sample.
+
+00:15:55.360 --> 00:16:02.960
+So you would compute mean distance of this sample with all the points in another sample,
+
+00:16:03.840 --> 00:16:10.960
+another cluster. With this cluster also and with this cluster also, you would find mean distance
+
+00:16:10.960 --> 00:16:18.240
+with this and mean distance with this. And then you would take minimum of that distance,
+
+00:16:18.240 --> 00:16:23.920
+whether it means distance of the point from this cluster is minimum or this is minimum.
+
+00:16:23.920 --> 00:16:27.920
+So that is the B of i for this sample i.
+
+00:16:29.280 --> 00:16:35.520
+So that is an nearest cluster whose mean distance is minimum.
+
+00:16:37.040 --> 00:16:37.760
+In here.
+
+00:16:39.760 --> 00:16:44.080
+Okay, now when what range is the value of this would lie?
+
+00:16:44.640 --> 00:16:47.200
+So it lies between minus 1 to 1.
+
+00:16:47.200 --> 00:16:59.900
+right though one is ideal. This means that it is if it is one,
+
+00:16:59.900 --> 00:17:06.300
+that it means that it is highly dense plus string and which is
+
+00:17:06.300 --> 00:17:10.300
+difficult to achieve but more close it is towards one better is the model.
+
+00:17:10.300 --> 00:17:13.780
+And if it is minus one, then it means totally incorrect
+
+00:17:13.780 --> 00:17:22.400
+plus string. Because in that case, you would get minus one when
+
+00:17:22.400 --> 00:17:36.220
+then 1 minus when you say that your phi is greater than 0 phi, then what would happen?
+
+00:17:36.220 --> 00:17:44.460
+Then it would be 0 phi minus 0 phi over 0 phi.
+
+00:17:44.460 --> 00:17:49.640
+So, if I write so it is 1 minus a alpha over b of i, when b i is greater than a i.
+
+00:17:49.640 --> 00:17:57.640
+And when b i is less than a alpha i, then it is a of i over b of i minus 1.
+
+00:17:57.640 --> 00:18:05.360
+So, when this is 0, only this is minus 1 is possible.
+
+00:18:05.360 --> 00:18:08.360
+And which means total incorrect plus 3.
+
+00:18:08.360 --> 00:18:13.360
+The mean distance is 0 between the element in the cluster.
+
+00:18:13.360 --> 00:18:23.360
+And then it is 0 when this SOQ curve can is 0, it means that you have overlapping clusters.
+
+00:18:23.360 --> 00:18:28.360
+That is objects are overlapping between clusters.
+
+00:18:28.360 --> 00:18:31.360
+So then you get a 0 value of CQ curve.
+
+00:18:31.360 --> 00:18:42.360
+But this is you see is the most important metric and is used to tune parameters and check performance of most of the algorithms.
+
+00:18:42.360 --> 00:18:46.360
+So, it is the most widely used a metric.
+
+00:18:46.360 --> 00:18:51.860
+Now, second metric is done index.
+
+00:18:51.860 --> 00:19:01.860
+So, done index is somewhat similar as what it does is it computes first of all,
+
+00:19:01.860 --> 00:19:12.730
+distance between each pair of object and pressure
+
+00:19:12.730 --> 00:19:26.760
+and the object in other cluster. Right. So it compute that signal to a cluster. So it
+
+00:19:26.760 --> 00:19:35.760
+computes distance between each pair in one cluster and one in another cluster. And if you are multiple
+
+00:19:35.760 --> 00:19:43.760
+clusters then it makes all possible pairs. And then it finds the minimum of all pair
+
+00:19:43.760 --> 00:19:48.760
+distance, which is called as minimum separation.
+
+00:19:50.120 --> 00:19:53.640
+That this is the minimum separation between the clusters.
+
+00:19:53.640 --> 00:19:55.940
+And then it also computes
+
+00:19:57.840 --> 00:20:03.170
+distance between objects of same cluster.
+
+00:20:03.170 --> 00:20:08.660
+So it makes fear in the same cluster
+
+00:20:08.660 --> 00:20:12.020
+and it finds the distance in each sphere
+
+00:20:12.020 --> 00:20:13.500
+and in each regular cluster.
+
+00:20:13.500 --> 00:20:17.500
+and picks maximum distance of that.
+
+00:20:18.700 --> 00:20:24.500
+Maximum period distance, which is called as maximum diameter in a cluster.
+
+00:20:25.500 --> 00:20:38.430
+And then it finds done index as minimum separation divided by maximum diameter.
+
+00:20:38.430 --> 00:20:44.480
+So, done index you see what it does it.
+
+00:21:13.640 --> 00:21:18.640
+So, now coming on to a third which is ran index.
+
+00:21:18.640 --> 00:21:25.920
+So, ran index is actually a measure to find
+
+00:21:25.920 --> 00:21:42.130
+our similar your clustering results are to the ground truth.
+
+00:21:42.130 --> 00:21:46.130
+Right? Or some other algorithm.
+
+00:21:46.130 --> 00:21:51.130
+But usually it is same algorithm with different hyperparameters.
+
+00:21:51.130 --> 00:21:58.130
+So, if you have M of objects that you have to cluster or N data points that you have to cluster,
+
+00:21:58.130 --> 00:22:04.130
+what it does it makes pairs of those N objects.
+
+00:22:04.130 --> 00:22:14.940
+Can you tell me therefore, N objects how many pairs are possible?
+
+00:22:14.940 --> 00:22:16.760
+Nc2.
+
+00:22:16.760 --> 00:22:17.560
+Nc2.
+
+00:22:17.560 --> 00:22:19.940
+So it is n factorial over
+
+00:22:20.560 --> 00:22:23.260
+That is n2-1 by 2.
+
+00:22:23.940 --> 00:22:26.540
+So these many peers it makes.
+
+00:22:27.680 --> 00:22:30.040
+And then it computes two factor.
+
+00:22:30.040 --> 00:22:32.800
+One is called A other is called B.
+
+00:22:32.800 --> 00:22:35.360
+So A is number of peers
+
+00:22:36.640 --> 00:22:38.260
+that lie in
+
+00:22:39.020 --> 00:22:40.660
+same set of
+
+00:22:41.160 --> 00:22:42.680
+C1 and C2.
+
+00:22:42.680 --> 00:22:47.720
+1. Seetu 2. The string algorithms which we are comparing
+
+00:22:47.720 --> 00:22:51.320
+or it can be one clustering algorithm and another is the ground truth.
+
+00:22:51.320 --> 00:23:01.320
+Right? So, it says how many pairs are there that lie in the same cluster of both the algorithms
+
+00:23:01.320 --> 00:23:14.880
+and these how many pairs that lie in the front side of C1 and C2.
+
+00:23:14.880 --> 00:23:19.520
+And then you compute rad in x as a plus b over n c 2.
+
+00:23:19.520 --> 00:23:28.830
+So, I give you example here,
+
+00:23:28.830 --> 00:23:37.510
+let's say you have 5 objects, a b c d and e.
+
+00:23:37.510 --> 00:23:42.570
+So, let's say 1 cluster in algorithm,
+
+00:23:42.570 --> 00:23:44.810
+groups a b c.
+
+00:23:44.810 --> 00:23:52.140
+APC, let's say this is C1 which is booting ABC together and D&D another cluster, right?
+
+00:23:52.140 --> 00:23:58.140
+And you have another cluster in algorithm in which you are booting A and B together,
+
+00:23:58.140 --> 00:24:04.520
+but C, D and E, another cluster, right?
+
+00:24:04.520 --> 00:24:16.840
+So for these five objects, you see that 5C2 which is 10 pairs are possible,
+
+00:24:16.840 --> 00:24:30.840
+Specifically, if you see AB, AC, AD, A, E, and similarly, BC, B, D, B, E, C, D, and C, E, and D,
+
+00:24:30.840 --> 00:24:41.840
+So these are 10 pairs possible. Now, A is how many of these pairs lie in same cluster, in both
+
+00:24:41.840 --> 00:24:56.550
+7 and 7. So can you tell me how many you see a b lies in the same cluster in both.
+
+00:24:56.550 --> 00:25:04.550
+And similarly to E lies in same cluster in both. So there are only two pairs which lie in the same cluster in both.
+
+00:25:04.550 --> 00:25:16.320
+When you have these lie in same or different cluster in both. So this does not lie in different cluster in both.
+
+00:25:16.320 --> 00:25:24.560
+both a d lies in different cluster a lies here and a lies here and both right similarly a e also lies
+
+00:25:25.600 --> 00:25:34.160
+similarly we have a d and d a. So these are four things because b c lies in the same cluster in this
+
+00:25:34.720 --> 00:25:41.920
+c a lies in the same cluster in this and similarly c t lies in the same cluster here. So you have b equal to 4.
+
+00:25:41.920 --> 00:25:50.320
+So your random index is 2 plus 4 divided by 10, right, which is 0.6.
+
+00:25:51.920 --> 00:25:58.480
+So this is how you compute random index and can you tell me the range in which this these
+
+00:25:58.480 --> 00:26:19.730
+value would lie is 0 to 1, 0 to 1. So better is more closer to 1, better it would be
+
+00:26:19.730 --> 00:26:27.050
+the clustering algorithm, the better the performance would be. Right. So, mostly when you compare it with
+
+00:26:27.050 --> 00:26:36.650
+ground, ground truth, then only you can get to know what is the utility of land index. Right. Otherwise,
+
+00:26:36.970 --> 00:26:43.530
+you will just see key topic baseline, the crow let's say, see one is your baseline and you keep on changing
+
+00:26:43.530 --> 00:26:45.530
+I'll go to them, like...
+
+00:26:45.530 --> 00:26:50.640
+algorithm like C2, C3, C4 and you see that which of these changes you get higher value of
+
+00:26:50.640 --> 00:27:10.230
+random index. What my point? If you have any doubt, you please ask. So, let's we have adjusted
+
+00:27:10.230 --> 00:27:18.430
+random index. So, what is the limitation of random index you found? Any limitation of random
+
+00:27:18.430 --> 00:27:43.120
+Next up, you'll see that it will need to make high number of pairs, right?
+
+00:27:43.120 --> 00:27:48.120
+It need to make high number of pairs from the given objects.
+
+00:27:48.120 --> 00:27:57.120
+Because you see when let's say, and this one, one lag, then it need to make one lag C2.
+
+00:27:57.120 --> 00:28:01.720
+or one like into 99,000 divided by two pairs.
+
+00:28:01.720 --> 00:28:04.120
+And then check how many of them line same
+
+00:28:04.120 --> 00:28:06.520
+and how many of them are in different.
+
+00:28:06.520 --> 00:28:11.320
+So it is computationally quite expensive.
+
+00:28:11.320 --> 00:28:16.020
+So what we do, we make, we are just this RAM index.
+
+00:28:16.020 --> 00:28:18.320
+And that adjusted version is for us,
+
+00:28:18.320 --> 00:28:21.320
+adjusted RAM index, here I am.
+
+00:28:21.320 --> 00:28:23.920
+And in this we make rather than making,
+
+00:28:23.920 --> 00:28:32.910
+these many pairs we make a contingency table or it is similar to confusion matrix you create
+
+00:28:32.910 --> 00:28:39.950
+in classification right it is somewhat similar. So, it is contingency table is basically a table
+
+00:28:39.950 --> 00:28:54.430
+with M rows and N columns where MR number of clusters number of clusters made by C1 algorithm
+
+00:28:54.430 --> 00:29:03.790
+first algorithm and n is number of clusters made by the second algorithm or your
+
+00:29:03.790 --> 00:29:12.460
+ground to. Right. So let's say if both of you them both of them return 3 by 3 or 2
+
+00:29:12.460 --> 00:29:20.780
+2 groups like we have discussed on here then it would be a 2 by 2 matrix. So it would be
+
+00:29:20.780 --> 00:29:26.700
+cluster 1 cluster 2 of your first algorithm and this would be cluster 1
+
+00:29:26.700 --> 00:29:35.100
+cluster 2 of your second algorithm. And each entry i comma j in this cell denotes that
+
+00:29:35.100 --> 00:29:42.780
+how many common objects belong to clustering algorithm i and clustering algorithm j. That is in
+
+00:29:42.780 --> 00:29:44.140
+the first cluster.
+
+00:29:44.140 --> 00:29:50.640
+how many common elements are there in both the element? That would be one one. Similarly
+
+00:29:50.640 --> 00:29:55.800
+one two means that how many common elements are there in the first cluster of first
+
+00:29:55.800 --> 00:30:01.120
+algorithm and second cluster of second algorithm. Similarly two one means that how many
+
+00:30:01.120 --> 00:30:09.160
+common elements are there in second cluster of first algorithm and first cluster of
+
+00:30:09.160 --> 00:30:22.920
+second algorithm and so on. Right. So then you compute a r i as summation i j n i j c 2 minus
+
+00:30:22.920 --> 00:30:39.920
+summation of A i c 2 for all i, summation of j, j c 2 divided by n c 2 over 1 by 2, summation
+
+00:30:39.920 --> 00:30:54.360
+of A i c 2 plus summation of B j c 2 minus summation of A i c 2 for all i and summation
+
+00:30:54.360 --> 00:31:04.680
+of j B j c 2 for all j divided by l c 2. I am sure the formula is not clear to you, but
+
+00:31:04.680 --> 00:31:09.160
+and then you water the end, Bg and then if you will an example.
+
+00:31:09.160 --> 00:31:26.860
+So A is sum of contingency cells in rho i and Bg sum of contingency cell in rho g.
+
+00:31:26.860 --> 00:31:40.440
+Sorry, in column g. And N ij is number of examples common in plus to the i and j.
+
+00:31:40.440 --> 00:31:48.440
+I give you the same example then it would be clear as we have discussed that there are two algorithms.
+
+00:31:48.440 --> 00:31:56.440
+The first algorithm gives you two cluster which are a b and c and the second algorithm gives you d.
+
+00:31:56.440 --> 00:32:02.440
+Right. This is the first second cluster it gives you is d. This is the first algorithm.
+
+00:32:02.440 --> 00:32:12.040
+and the second algorithm give you a b and cd. So this is 2 by 2 contingency matrix. Now
+
+00:32:12.040 --> 00:32:17.960
+these values would be here you have 2 objects common which are a b. Here you have one object
+
+00:32:17.960 --> 00:32:27.880
+common. Here you have no object common and here you have 2 object common. Right. So any doubt
+
+00:32:27.880 --> 00:32:33.160
+up till now was BND are common here.
+
+00:32:33.160 --> 00:32:40.160
+So, your submission N i j for all i j means N i j c 2.
+
+00:32:40.160 --> 00:32:43.160
+It is submission N i j c 2.
+
+00:32:43.160 --> 00:32:45.160
+It means for every cell 2.
+
+00:32:45.160 --> 00:32:58.940
+every set, 2c2, 1c2 plus 0c2 plus 2c2. So, this is 1, this is 0, this is also 0 and this is
+
+00:32:58.940 --> 00:33:09.230
+1. So, this value is 2. Now, similarly, summation a i c2 for all i, where it is sum of
+
+00:33:09.230 --> 00:33:19.630
+can see cells and row I. So for every row you have to compute the sum which is 3 here and
+
+00:33:19.630 --> 00:33:29.410
+2 here for each and then you have to take its combination with 2 elements. So 3c2 plus 2c2.
+
+00:33:29.970 --> 00:33:40.130
+So 3c2 is 3 and 2c2 is 1 so it is 4. Similarly, P of jc2 for all j where it is summer wall
+
+00:33:40.130 --> 00:33:48.850
+efficiency columns. So it is 2 and 3. So again it is 2c2 plus tc2 which is 1 plus 3
+
+00:33:48.850 --> 00:34:02.740
+4. So is it clear? Now your adjusted land index would be sum total of this NIJ 2 minus
+
+00:34:02.740 --> 00:34:19.660
+summation A i j B plus B i j by n sorry it is in 2 divided by n c 2. So, it is
+
+00:34:19.660 --> 00:34:31.100
+summation A i j's A i's 4 j's 4 divided by n c 2 is 10 for 5 elements. Then it is
+
+00:34:31.100 --> 00:34:44.380
+half of AI plus BG minus this factor again. So it is 2 minus 1.6 over 8 by 2 is 4 minus 1.6.
+
+00:34:44.780 --> 00:34:51.260
+So this is nearly all get this thing. So this is how you compute adjusted random index just by
+
+00:34:51.260 --> 00:35:00.370
+making a contingency matrix and computing how many elements are seen and then only for those
+
+00:35:00.370 --> 00:35:08.090
+common pairs you make combinations of two. So this is how you are just the land index
+
+00:35:08.090 --> 00:35:18.880
+code. Any doubt you can please ask. So last metric is purity. So purity is also
+
+00:35:18.880 --> 00:35:37.800
+an external evaluation metric and it is the percentage of total number of objects that are
+
+00:35:37.800 --> 00:35:39.800
+classifier directly.
+
+00:35:45.420 --> 00:36:07.420
+So, purity is measured as maximum of CI intersection TJ for all J divided by 1 by n.
+
+00:36:07.420 --> 00:36:22.380
+Where n are total objects, AR number of clusters CI is cluster n,
+
+00:36:22.380 --> 00:36:30.820
+Clustering algorithm 1, Pjs, cluster in,
+
+00:36:30.820 --> 00:36:35.950
+ground to thought based like algorithm.
+
+00:36:35.950 --> 00:36:44.300
+So what it do is that for a clustering algorithm,
+
+00:36:44.300 --> 00:36:51.060
+see one, let's say, how much we have clusters it make.
+
+00:36:51.060 --> 00:36:56.300
+How many are common with the ground to it makes maximum of that.
+
+00:36:56.300 --> 00:36:59.980
+And it repeats it for every cluster it has made.
+
+00:36:59.980 --> 00:37:06.980
+So in simple words, the density matrix which we have just made, that area you have a BC, area of DE,
+
+00:37:06.980 --> 00:37:17.610
+area you have a BC and CDE. So there are two, one and there you have zero and here you have two.
+
+00:37:17.610 --> 00:37:27.610
+So it finds maximum of this, which is two, maximum of this, which is two, right.
+
+00:37:27.610 --> 00:37:35.610
+and it divides by total samples you have, which is fine. So it is 4 by 5 that is 0.8.
+
+00:37:37.450 --> 00:37:48.410
+That is for every cluster what is the common samples in with the ground truth and maximum
+
+00:37:48.410 --> 00:37:55.530
+of those for each cluster of the cluster in algorithm. So in each row of contingency matrix
+
+00:37:55.530 --> 00:38:01.610
+It finds the maximum value at those maximum values and divide by the total samples you have.
+
+00:38:01.610 --> 00:38:03.530
+So this is how purity is computed.
+
+00:38:04.730 --> 00:38:11.450
+Again, it lies between 0 and 1 and higher is the value better is more plus thing what, or plus string algorithm.
+
+00:38:12.890 --> 00:38:20.650
+So any doubt, these are all evaluation matrix of use which are quite exclusively used in
+
+00:38:20.650 --> 00:38:25.290
+a plus string to your event.
+

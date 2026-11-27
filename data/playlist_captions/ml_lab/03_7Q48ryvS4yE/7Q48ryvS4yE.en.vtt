@@ -1,0 +1,3552 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.480 --> 00:00:03.270 align:start position:0%
+ 
+so<00:00:01.199><c> we</c><00:00:01.520><c> have</c><00:00:02.000><c> four</c><00:00:02.240><c> types</c><00:00:02.560><c> of</c><00:00:02.639><c> data</c><00:00:02.879><c> structures</c>
+
+00:00:03.270 --> 00:00:03.280 align:start position:0%
+so we have four types of data structures
+ 
+
+00:00:03.280 --> 00:00:05.910 align:start position:0%
+so we have four types of data structures
+which<00:00:03.439><c> we</c><00:00:03.679><c> will</c><00:00:03.840><c> be</c><00:00:03.919><c> covering</c><00:00:04.319><c> in</c><00:00:04.400><c> this</c><00:00:04.640><c> video</c>
+
+00:00:05.910 --> 00:00:05.920 align:start position:0%
+which we will be covering in this video
+ 
+
+00:00:05.920 --> 00:00:09.190 align:start position:0%
+which we will be covering in this video
+they<00:00:06.160><c> are</c><00:00:06.560><c> lists</c><00:00:07.279><c> dictionaries</c><00:00:08.320><c> tuples</c><00:00:09.040><c> and</c>
+
+00:00:09.190 --> 00:00:09.200 align:start position:0%
+they are lists dictionaries tuples and
+ 
+
+00:00:09.200 --> 00:00:10.549 align:start position:0%
+they are lists dictionaries tuples and
+sets
+
+00:00:10.549 --> 00:00:10.559 align:start position:0%
+sets
+ 
+
+00:00:10.559 --> 00:00:12.549 align:start position:0%
+sets
+so<00:00:10.800><c> let's</c><00:00:11.040><c> start</c><00:00:11.280><c> with</c><00:00:11.440><c> the</c><00:00:11.599><c> list</c><00:00:12.080><c> so</c><00:00:12.240><c> this</c><00:00:12.480><c> is</c>
+
+00:00:12.549 --> 00:00:12.559 align:start position:0%
+so let's start with the list so this is
+ 
+
+00:00:12.559 --> 00:00:13.749 align:start position:0%
+so let's start with the list so this is
+the<00:00:12.639><c> first</c><00:00:12.799><c> data</c><00:00:13.120><c> structure</c><00:00:13.360><c> which</c><00:00:13.519><c> we</c><00:00:13.679><c> are</c>
+
+00:00:13.749 --> 00:00:13.759 align:start position:0%
+the first data structure which we are
+ 
+
+00:00:13.759 --> 00:00:15.589 align:start position:0%
+the first data structure which we are
+covering<00:00:14.559><c> list</c>
+
+00:00:15.589 --> 00:00:15.599 align:start position:0%
+covering list
+ 
+
+00:00:15.599 --> 00:00:17.510 align:start position:0%
+covering list
+so<00:00:15.679><c> lists</c><00:00:16.080><c> are</c><00:00:16.240><c> the</c><00:00:16.400><c> mutable</c><00:00:16.800><c> data</c><00:00:17.119><c> structures</c>
+
+00:00:17.510 --> 00:00:17.520 align:start position:0%
+so lists are the mutable data structures
+ 
+
+00:00:17.520 --> 00:00:19.269 align:start position:0%
+so lists are the mutable data structures
+that<00:00:17.760><c> hold</c><00:00:18.080><c> an</c><00:00:18.400><c> ordered</c><00:00:18.800><c> collection</c><00:00:19.199><c> of</c>
+
+00:00:19.269 --> 00:00:19.279 align:start position:0%
+that hold an ordered collection of
+ 
+
+00:00:19.279 --> 00:00:20.310 align:start position:0%
+that hold an ordered collection of
+elements
+
+00:00:20.310 --> 00:00:20.320 align:start position:0%
+elements
+ 
+
+00:00:20.320 --> 00:00:22.070 align:start position:0%
+elements
+so<00:00:20.480><c> what</c><00:00:20.640><c> does</c><00:00:20.800><c> this</c><00:00:21.039><c> mean</c>
+
+00:00:22.070 --> 00:00:22.080 align:start position:0%
+so what does this mean
+ 
+
+00:00:22.080 --> 00:00:24.230 align:start position:0%
+so what does this mean
+whatever<00:00:22.480><c> the</c><00:00:22.560><c> sequence</c><00:00:23.039><c> you</c><00:00:23.199><c> will</c><00:00:23.439><c> put</c><00:00:23.840><c> for</c>
+
+00:00:24.230 --> 00:00:24.240 align:start position:0%
+whatever the sequence you will put for
+ 
+
+00:00:24.240 --> 00:00:27.269 align:start position:0%
+whatever the sequence you will put for
+each<00:00:24.640><c> value</c><00:00:25.439><c> it</c><00:00:25.680><c> will</c><00:00:25.920><c> be</c><00:00:26.240><c> constant</c><00:00:27.039><c> the</c>
+
+00:00:27.269 --> 00:00:27.279 align:start position:0%
+each value it will be constant the
+ 
+
+00:00:27.279 --> 00:00:29.189 align:start position:0%
+each value it will be constant the
+sequence<00:00:27.680><c> will</c><00:00:27.840><c> not</c><00:00:28.080><c> change</c><00:00:28.720><c> unless</c><00:00:29.039><c> you</c>
+
+00:00:29.189 --> 00:00:29.199 align:start position:0%
+sequence will not change unless you
+ 
+
+00:00:29.199 --> 00:00:32.229 align:start position:0%
+sequence will not change unless you
+replace<00:00:29.519><c> the</c><00:00:29.679><c> value</c><00:00:30.320><c> it</c><00:00:30.560><c> works</c><00:00:31.039><c> same</c><00:00:31.439><c> as</c><00:00:31.920><c> that</c>
+
+00:00:32.229 --> 00:00:32.239 align:start position:0%
+replace the value it works same as that
+ 
+
+00:00:32.239 --> 00:00:36.069 align:start position:0%
+replace the value it works same as that
+of<00:00:32.399><c> an</c><00:00:32.640><c> array</c><00:00:33.200><c> in</c><00:00:33.360><c> cc</c><00:00:33.760><c> plus</c><00:00:34.079><c> plus</c><00:00:34.719><c> so</c><00:00:35.040><c> list</c><00:00:35.520><c> is</c><00:00:35.680><c> a</c>
+
+00:00:36.069 --> 00:00:36.079 align:start position:0%
+of an array in cc plus plus so list is a
+ 
+
+00:00:36.079 --> 00:00:38.310 align:start position:0%
+of an array in cc plus plus so list is a
+mutable<00:00:36.480><c> data</c><00:00:36.800><c> structure</c><00:00:37.680><c> with</c><00:00:38.000><c> ordered</c>
+
+00:00:38.310 --> 00:00:38.320 align:start position:0%
+mutable data structure with ordered
+ 
+
+00:00:38.320 --> 00:00:40.950 align:start position:0%
+mutable data structure with ordered
+collection<00:00:38.640><c> of</c><00:00:38.800><c> elements</c><00:00:39.520><c> it</c><00:00:39.760><c> means</c><00:00:40.480><c> now</c><00:00:40.800><c> what</c>
+
+00:00:40.950 --> 00:00:40.960 align:start position:0%
+collection of elements it means now what
+ 
+
+00:00:40.960 --> 00:00:43.510 align:start position:0%
+collection of elements it means now what
+is<00:00:41.120><c> mutable</c><00:00:41.760><c> mutable</c><00:00:42.160><c> means</c><00:00:42.480><c> changeable</c><00:00:43.120><c> so</c>
+
+00:00:43.510 --> 00:00:43.520 align:start position:0%
+is mutable mutable means changeable so
+ 
+
+00:00:43.520 --> 00:00:45.430 align:start position:0%
+is mutable mutable means changeable so
+the<00:00:43.680><c> elements</c><00:00:44.160><c> can</c><00:00:44.399><c> be</c><00:00:44.559><c> changed</c><00:00:44.960><c> it</c><00:00:45.120><c> can</c><00:00:45.280><c> be</c>
+
+00:00:45.430 --> 00:00:45.440 align:start position:0%
+the elements can be changed it can be
+ 
+
+00:00:45.440 --> 00:00:47.350 align:start position:0%
+the elements can be changed it can be
+updated<00:00:46.239><c> and</c><00:00:46.480><c> overall</c><00:00:46.800><c> list</c><00:00:47.039><c> will</c><00:00:47.200><c> be</c>
+
+00:00:47.350 --> 00:00:47.360 align:start position:0%
+updated and overall list will be
+ 
+
+00:00:47.360 --> 00:00:48.389 align:start position:0%
+updated and overall list will be
+affected
+
+00:00:48.389 --> 00:00:48.399 align:start position:0%
+affected
+ 
+
+00:00:48.399 --> 00:00:51.189 align:start position:0%
+affected
+we<00:00:48.719><c> saw</c><00:00:49.039><c> in</c><00:00:49.120><c> the</c><00:00:49.200><c> last</c><00:00:49.520><c> video</c><00:00:50.160><c> that</c><00:00:50.320><c> strings</c><00:00:51.039><c> do</c>
+
+00:00:51.189 --> 00:00:51.199 align:start position:0%
+we saw in the last video that strings do
+ 
+
+00:00:51.199 --> 00:00:53.670 align:start position:0%
+we saw in the last video that strings do
+not<00:00:51.360><c> get</c><00:00:51.520><c> affected</c><00:00:51.920><c> they</c><00:00:52.000><c> are</c><00:00:52.160><c> immutable</c><00:00:53.120><c> but</c>
+
+00:00:53.670 --> 00:00:53.680 align:start position:0%
+not get affected they are immutable but
+ 
+
+00:00:53.680 --> 00:00:56.069 align:start position:0%
+not get affected they are immutable but
+lists<00:00:54.160><c> are</c><00:00:54.399><c> mutable</c><00:00:55.120><c> and</c><00:00:55.280><c> this</c><00:00:55.520><c> less</c><00:00:55.760><c> data</c>
+
+00:00:56.069 --> 00:00:56.079 align:start position:0%
+lists are mutable and this less data
+ 
+
+00:00:56.079 --> 00:00:58.630 align:start position:0%
+lists are mutable and this less data
+structure<00:00:56.480><c> can</c><00:00:56.719><c> be</c><00:00:57.360><c> changed</c><00:00:58.079><c> by</c><00:00:58.239><c> changing</c><00:00:58.559><c> the</c>
+
+00:00:58.630 --> 00:00:58.640 align:start position:0%
+structure can be changed by changing the
+ 
+
+00:00:58.640 --> 00:01:01.750 align:start position:0%
+structure can be changed by changing the
+particular<00:00:59.039><c> value</c><00:00:59.359><c> in</c><00:00:59.520><c> it</c><00:00:59.920><c> so</c><00:01:00.079><c> let's</c><00:01:00.320><c> begin</c>
+
+00:01:01.750 --> 00:01:01.760 align:start position:0%
+particular value in it so let's begin
+ 
+
+00:01:01.760 --> 00:01:04.310 align:start position:0%
+particular value in it so let's begin
+so<00:01:02.160><c> in</c><00:01:02.320><c> the</c><00:01:02.480><c> first</c><00:01:02.719><c> cell</c><00:01:03.039><c> you</c><00:01:03.199><c> can</c><00:01:03.440><c> see</c><00:01:04.000><c> i</c><00:01:04.159><c> have</c>
+
+00:01:04.310 --> 00:01:04.320 align:start position:0%
+so in the first cell you can see i have
+ 
+
+00:01:04.320 --> 00:01:07.030 align:start position:0%
+so in the first cell you can see i have
+put<00:01:04.479><c> the</c><00:01:04.640><c> square</c><00:01:05.040><c> bracket</c><00:01:05.439><c> and</c><00:01:05.600><c> i</c><00:01:05.760><c> put</c><00:01:06.000><c> 1</c><00:01:06.159><c> 2</c><00:01:06.400><c> 3</c><00:01:06.560><c> 4</c>
+
+00:01:07.030 --> 00:01:07.040 align:start position:0%
+put the square bracket and i put 1 2 3 4
+ 
+
+00:01:07.040 --> 00:01:09.109 align:start position:0%
+put the square bracket and i put 1 2 3 4
+so<00:01:07.200><c> these</c><00:01:07.439><c> are</c><00:01:07.520><c> the</c><00:01:07.680><c> four</c><00:01:07.920><c> objects</c><00:01:08.320><c> in</c><00:01:08.479><c> order</c>
+
+00:01:09.109 --> 00:01:09.119 align:start position:0%
+so these are the four objects in order
+ 
+
+00:01:09.119 --> 00:01:11.190 align:start position:0%
+so these are the four objects in order
+this<00:01:09.360><c> order</c><00:01:09.680><c> is</c><00:01:09.840><c> constant</c><00:01:10.320><c> now</c><00:01:10.720><c> let's</c><00:01:11.040><c> run</c>
+
+00:01:11.190 --> 00:01:11.200 align:start position:0%
+this order is constant now let's run
+ 
+
+00:01:11.200 --> 00:01:14.230 align:start position:0%
+this order is constant now let's run
+this
+
+00:01:14.230 --> 00:01:14.240 align:start position:0%
+ 
+ 
+
+00:01:14.240 --> 00:01:17.270 align:start position:0%
+ 
+so<00:01:14.400><c> 1</c><00:01:14.560><c> 2</c><00:01:14.720><c> 3</c><00:01:14.880><c> 4</c><00:01:15.119><c> is</c><00:01:15.200><c> printed</c><00:01:16.080><c> now</c><00:01:16.320><c> again</c><00:01:16.880><c> if</c><00:01:17.040><c> i</c><00:01:17.119><c> do</c>
+
+00:01:17.270 --> 00:01:17.280 align:start position:0%
+so 1 2 3 4 is printed now again if i do
+ 
+
+00:01:17.280 --> 00:01:19.030 align:start position:0%
+so 1 2 3 4 is printed now again if i do
+it<00:01:17.439><c> for</c><00:01:17.600><c> boolean</c><00:01:17.920><c> values</c><00:01:18.320><c> true</c><00:01:18.479><c> true</c><00:01:18.720><c> false</c>
+
+00:01:19.030 --> 00:01:19.040 align:start position:0%
+it for boolean values true true false
+ 
+
+00:01:19.040 --> 00:01:23.429 align:start position:0%
+it for boolean values true true false
+false<00:01:19.840><c> these</c><00:01:20.080><c> values</c><00:01:20.479><c> will</c><00:01:20.640><c> be</c><00:01:21.280><c> same</c><00:01:21.600><c> as</c><00:01:21.840><c> it</c><00:01:22.000><c> is</c>
+
+00:01:23.429 --> 00:01:23.439 align:start position:0%
+false these values will be same as it is
+ 
+
+00:01:23.439 --> 00:01:25.429 align:start position:0%
+false these values will be same as it is
+now<00:01:23.759><c> let's</c><00:01:24.000><c> define</c><00:01:24.400><c> a</c><00:01:24.479><c> student</c><00:01:24.799><c> list</c><00:01:25.200><c> with</c>
+
+00:01:25.429 --> 00:01:25.439 align:start position:0%
+now let's define a student list with
+ 
+
+00:01:25.439 --> 00:01:27.350 align:start position:0%
+now let's define a student list with
+names<00:01:25.759><c> a</c><00:01:25.920><c> b</c><00:01:26.080><c> and</c><00:01:26.159><c> c</c><00:01:26.400><c> let's</c><00:01:26.560><c> say</c><00:01:26.880><c> that</c><00:01:27.040><c> there</c><00:01:27.200><c> are</c>
+
+00:01:27.350 --> 00:01:27.360 align:start position:0%
+names a b and c let's say that there are
+ 
+
+00:01:27.360 --> 00:01:30.069 align:start position:0%
+names a b and c let's say that there are
+three<00:01:27.600><c> strings</c><00:01:28.000><c> a</c><00:01:28.159><c> b</c><00:01:28.320><c> and</c><00:01:28.479><c> c</c><00:01:28.960><c> and</c><00:01:29.119><c> this</c><00:01:29.600><c> list</c><00:01:29.920><c> is</c>
+
+00:01:30.069 --> 00:01:30.079 align:start position:0%
+three strings a b and c and this list is
+ 
+
+00:01:30.079 --> 00:01:31.270 align:start position:0%
+three strings a b and c and this list is
+being<00:01:30.320><c> printed</c>
+
+00:01:31.270 --> 00:01:31.280 align:start position:0%
+being printed
+ 
+
+00:01:31.280 --> 00:01:34.069 align:start position:0%
+being printed
+we<00:01:31.439><c> can</c><00:01:31.680><c> also</c><00:01:32.079><c> find</c><00:01:32.400><c> the</c><00:01:32.640><c> length</c><00:01:32.960><c> of</c><00:01:33.119><c> a</c>
+
+00:01:34.069 --> 00:01:34.079 align:start position:0%
+we can also find the length of a
+ 
+
+00:01:34.079 --> 00:01:36.789 align:start position:0%
+we can also find the length of a
+list<00:01:34.799><c> by</c><00:01:35.040><c> using</c><00:01:35.280><c> this</c><00:01:35.520><c> length</c><00:01:35.759><c> function</c><00:01:36.560><c> which</c>
+
+00:01:36.789 --> 00:01:36.799 align:start position:0%
+list by using this length function which
+ 
+
+00:01:36.799 --> 00:01:39.109 align:start position:0%
+list by using this length function which
+is<00:01:37.040><c> inbuilt</c><00:01:37.360><c> function</c><00:01:37.680><c> of</c><00:01:37.759><c> python</c><00:01:38.560><c> so</c><00:01:38.799><c> it</c><00:01:38.960><c> will</c>
+
+00:01:39.109 --> 00:01:39.119 align:start position:0%
+is inbuilt function of python so it will
+ 
+
+00:01:39.119 --> 00:01:41.350 align:start position:0%
+is inbuilt function of python so it will
+be<00:01:39.280><c> printing</c><00:01:39.759><c> three</c><00:01:40.479><c> why</c><00:01:40.799><c> because</c><00:01:41.040><c> there</c><00:01:41.200><c> are</c>
+
+00:01:41.350 --> 00:01:41.360 align:start position:0%
+be printing three why because there are
+ 
+
+00:01:41.360 --> 00:01:43.270 align:start position:0%
+be printing three why because there are
+three<00:01:41.600><c> names</c><00:01:42.240><c> right</c>
+
+00:01:43.270 --> 00:01:43.280 align:start position:0%
+three names right
+ 
+
+00:01:43.280 --> 00:01:44.630 align:start position:0%
+three names right
+let's<00:01:43.439><c> say</c><00:01:43.600><c> that</c><00:01:43.759><c> these</c><00:01:44.000><c> are</c><00:01:44.079><c> the</c><00:01:44.159><c> three</c><00:01:44.320><c> names</c>
+
+00:01:44.630 --> 00:01:44.640 align:start position:0%
+let's say that these are the three names
+ 
+
+00:01:44.640 --> 00:01:45.990 align:start position:0%
+let's say that these are the three names
+of<00:01:44.720><c> the</c><00:01:44.799><c> students</c><00:01:45.200><c> so</c><00:01:45.439><c> three</c><00:01:45.680><c> is</c><00:01:45.759><c> being</c>
+
+00:01:45.990 --> 00:01:46.000 align:start position:0%
+of the students so three is being
+ 
+
+00:01:46.000 --> 00:01:47.510 align:start position:0%
+of the students so three is being
+printed<00:01:46.320><c> the</c><00:01:46.399><c> length</c><00:01:46.720><c> of</c><00:01:46.799><c> the</c><00:01:46.960><c> list</c><00:01:47.200><c> is</c><00:01:47.280><c> being</c>
+
+00:01:47.510 --> 00:01:47.520 align:start position:0%
+printed the length of the list is being
+ 
+
+00:01:47.520 --> 00:01:49.590 align:start position:0%
+printed the length of the list is being
+printed
+
+00:01:49.590 --> 00:01:49.600 align:start position:0%
+printed
+ 
+
+00:01:49.600 --> 00:01:51.350 align:start position:0%
+printed
+so<00:01:49.759><c> this</c><00:01:50.000><c> is</c><00:01:50.079><c> the</c><00:01:50.240><c> empty</c><00:01:50.560><c> list</c>
+
+00:01:51.350 --> 00:01:51.360 align:start position:0%
+so this is the empty list
+ 
+
+00:01:51.360 --> 00:01:52.789 align:start position:0%
+so this is the empty list
+let's<00:01:51.520><c> say</c><00:01:51.680><c> you</c><00:01:51.840><c> want</c><00:01:52.079><c> to</c>
+
+00:01:52.789 --> 00:01:52.799 align:start position:0%
+let's say you want to
+ 
+
+00:01:52.799 --> 00:01:55.030 align:start position:0%
+let's say you want to
+run<00:01:53.040><c> a</c><00:01:53.200><c> program</c><00:01:53.680><c> let's</c><00:01:53.920><c> say</c><00:01:54.159><c> you</c><00:01:54.399><c> are</c><00:01:54.640><c> working</c>
+
+00:01:55.030 --> 00:01:55.040 align:start position:0%
+run a program let's say you are working
+ 
+
+00:01:55.040 --> 00:01:57.270 align:start position:0%
+run a program let's say you are working
+with<00:01:55.280><c> a</c><00:01:55.600><c> for</c><00:01:55.840><c> loop</c><00:01:56.399><c> and</c><00:01:56.560><c> the</c><00:01:56.640><c> values</c><00:01:57.040><c> will</c><00:01:57.119><c> be</c>
+
+00:01:57.270 --> 00:01:57.280 align:start position:0%
+with a for loop and the values will be
+ 
+
+00:01:57.280 --> 00:01:59.590 align:start position:0%
+with a for loop and the values will be
+updated<00:01:58.079><c> and</c><00:01:58.240><c> you</c><00:01:58.399><c> want</c><00:01:58.560><c> to</c><00:01:58.719><c> store</c><00:01:59.040><c> each</c><00:01:59.280><c> value</c>
+
+00:01:59.590 --> 00:01:59.600 align:start position:0%
+updated and you want to store each value
+ 
+
+00:01:59.600 --> 00:02:02.709 align:start position:0%
+updated and you want to store each value
+in<00:01:59.759><c> a</c><00:01:59.840><c> list</c><00:02:00.399><c> so</c><00:02:00.560><c> initially</c><00:02:01.119><c> you</c><00:02:01.600><c> might</c><00:02:02.000><c> want</c><00:02:02.320><c> to</c>
+
+00:02:02.709 --> 00:02:02.719 align:start position:0%
+in a list so initially you might want to
+ 
+
+00:02:02.719 --> 00:02:05.429 align:start position:0%
+in a list so initially you might want to
+have<00:02:02.960><c> a</c><00:02:03.200><c> empty</c><00:02:03.520><c> list</c><00:02:03.920><c> so</c><00:02:04.079><c> this</c><00:02:04.320><c> is</c><00:02:04.479><c> how</c><00:02:05.040><c> you</c><00:02:05.200><c> can</c>
+
+00:02:05.429 --> 00:02:05.439 align:start position:0%
+have a empty list so this is how you can
+ 
+
+00:02:05.439 --> 00:02:09.109 align:start position:0%
+have a empty list so this is how you can
+define<00:02:05.840><c> an</c><00:02:06.000><c> empty</c><00:02:06.240><c> list</c><00:02:06.799><c> okay</c>
+
+00:02:09.109 --> 00:02:09.119 align:start position:0%
+define an empty list okay
+ 
+
+00:02:09.119 --> 00:02:10.869 align:start position:0%
+define an empty list okay
+obviously<00:02:09.520><c> you</c><00:02:09.679><c> will</c><00:02:09.840><c> have</c><00:02:10.000><c> to</c><00:02:10.160><c> give</c><00:02:10.319><c> it</c><00:02:10.640><c> in</c><00:02:10.800><c> a</c>
+
+00:02:10.869 --> 00:02:10.879 align:start position:0%
+obviously you will have to give it in a
+ 
+
+00:02:10.879 --> 00:02:12.790 align:start position:0%
+obviously you will have to give it in a
+variable<00:02:11.280><c> name</c><00:02:11.520><c> let's</c><00:02:11.680><c> say</c><00:02:11.920><c> a</c><00:02:12.080><c> equal</c><00:02:12.319><c> to</c><00:02:12.480><c> this</c>
+
+00:02:12.790 --> 00:02:12.800 align:start position:0%
+variable name let's say a equal to this
+ 
+
+00:02:12.800 --> 00:02:16.070 align:start position:0%
+variable name let's say a equal to this
+blank<00:02:13.120><c> list</c><00:02:13.680><c> and</c><00:02:14.319><c> then</c><00:02:14.560><c> you</c><00:02:14.720><c> can</c><00:02:14.959><c> append</c><00:02:15.760><c> every</c>
+
+00:02:16.070 --> 00:02:16.080 align:start position:0%
+blank list and then you can append every
+ 
+
+00:02:16.080 --> 00:02:18.229 align:start position:0%
+blank list and then you can append every
+time<00:02:16.640><c> within</c><00:02:17.040><c> that</c><00:02:17.360><c> a</c>
+
+00:02:18.229 --> 00:02:18.239 align:start position:0%
+time within that a
+ 
+
+00:02:18.239 --> 00:02:20.869 align:start position:0%
+time within that a
+the<00:02:18.400><c> value</c><00:02:19.040><c> will</c><00:02:19.200><c> be</c><00:02:19.360><c> appended</c><00:02:20.319><c> from</c><00:02:20.640><c> empty</c>
+
+00:02:20.869 --> 00:02:20.879 align:start position:0%
+the value will be appended from empty
+ 
+
+00:02:20.879 --> 00:02:23.910 align:start position:0%
+the value will be appended from empty
+list<00:02:21.120><c> to</c><00:02:22.239><c> whatever</c><00:02:22.640><c> amount</c><00:02:22.959><c> of</c><00:02:23.440><c> values</c><00:02:23.840><c> you</c>
+
+00:02:23.910 --> 00:02:23.920 align:start position:0%
+list to whatever amount of values you
+ 
+
+00:02:23.920 --> 00:02:26.470 align:start position:0%
+list to whatever amount of values you
+want<00:02:24.080><c> to</c><00:02:24.160><c> put</c><00:02:24.400><c> into</c><00:02:24.640><c> it</c>
+
+00:02:26.470 --> 00:02:26.480 align:start position:0%
+want to put into it
+ 
+
+00:02:26.480 --> 00:02:27.589 align:start position:0%
+want to put into it
+so<00:02:26.640><c> let's</c><00:02:26.879><c> say</c>
+
+00:02:27.589 --> 00:02:27.599 align:start position:0%
+so let's say
+ 
+
+00:02:27.599 --> 00:02:29.830 align:start position:0%
+so let's say
+that<00:02:27.760><c> we</c><00:02:28.000><c> have</c><00:02:28.160><c> a</c><00:02:28.239><c> list</c><00:02:28.800><c> prime</c><00:02:29.040><c> ministers</c>
+
+00:02:29.830 --> 00:02:29.840 align:start position:0%
+that we have a list prime ministers
+ 
+
+00:02:29.840 --> 00:02:32.309 align:start position:0%
+that we have a list prime ministers
+equal<00:02:30.160><c> to</c><00:02:30.319><c> this</c><00:02:30.959><c> doctrine</c><00:02:31.440><c> mohn</c><00:02:31.680><c> singh</c><00:02:32.080><c> and</c>
+
+00:02:32.309 --> 00:02:32.319 align:start position:0%
+equal to this doctrine mohn singh and
+ 
+
+00:02:32.319 --> 00:02:34.869 align:start position:0%
+equal to this doctrine mohn singh and
+pandit<00:02:32.640><c> johar</c><00:02:33.280><c> nadu</c><00:02:34.160><c> so</c><00:02:34.319><c> these</c><00:02:34.560><c> are</c><00:02:34.640><c> the</c><00:02:34.720><c> two</c>
+
+00:02:34.869 --> 00:02:34.879 align:start position:0%
+pandit johar nadu so these are the two
+ 
+
+00:02:34.879 --> 00:02:36.710 align:start position:0%
+pandit johar nadu so these are the two
+names<00:02:35.120><c> initially</c><00:02:35.680><c> i</c><00:02:35.760><c> am</c><00:02:35.920><c> putting</c><00:02:36.400><c> in</c><00:02:36.480><c> the</c>
+
+00:02:36.710 --> 00:02:36.720 align:start position:0%
+names initially i am putting in the
+ 
+
+00:02:36.720 --> 00:02:38.309 align:start position:0%
+names initially i am putting in the
+prime<00:02:36.959><c> minister's</c><00:02:37.440><c> list</c>
+
+00:02:38.309 --> 00:02:38.319 align:start position:0%
+prime minister's list
+ 
+
+00:02:38.319 --> 00:02:41.670 align:start position:0%
+prime minister's list
+so<00:02:38.879><c> if</c><00:02:39.040><c> i</c><00:02:39.200><c> append</c><00:02:39.599><c> shri</c><00:02:39.840><c> nirendra</c><00:02:40.319><c> modi</c>
+
+00:02:41.670 --> 00:02:41.680 align:start position:0%
+so if i append shri nirendra modi
+ 
+
+00:02:41.680 --> 00:02:43.830 align:start position:0%
+so if i append shri nirendra modi
+this<00:02:41.920><c> will</c><00:02:42.160><c> be</c><00:02:42.720><c> the</c>
+
+00:02:43.830 --> 00:02:43.840 align:start position:0%
+this will be the
+ 
+
+00:02:43.840 --> 00:02:45.190 align:start position:0%
+this will be the
+third
+
+00:02:45.190 --> 00:02:45.200 align:start position:0%
+third
+ 
+
+00:02:45.200 --> 00:02:46.949 align:start position:0%
+third
+value<00:02:45.599><c> within</c><00:02:45.920><c> the</c><00:02:46.080><c> list</c>
+
+00:02:46.949 --> 00:02:46.959 align:start position:0%
+value within the list
+ 
+
+00:02:46.959 --> 00:02:49.350 align:start position:0%
+value within the list
+now<00:02:47.120><c> if</c><00:02:47.360><c> i</c><00:02:47.519><c> print</c><00:02:48.080><c> the</c><00:02:48.239><c> prime</c><00:02:48.480><c> ministers</c><00:02:49.200><c> so</c>
+
+00:02:49.350 --> 00:02:49.360 align:start position:0%
+now if i print the prime ministers so
+ 
+
+00:02:49.360 --> 00:02:51.990 align:start position:0%
+now if i print the prime ministers so
+the<00:02:49.519><c> prime</c><00:02:49.760><c> minister's</c><00:02:50.720><c> list</c><00:02:51.200><c> is</c><00:02:51.599><c> being</c>
+
+00:02:51.990 --> 00:02:52.000 align:start position:0%
+the prime minister's list is being
+ 
+
+00:02:52.000 --> 00:02:53.190 align:start position:0%
+the prime minister's list is being
+updated
+
+00:02:53.190 --> 00:02:53.200 align:start position:0%
+updated
+ 
+
+00:02:53.200 --> 00:02:54.869 align:start position:0%
+updated
+right
+
+00:02:54.869 --> 00:02:54.879 align:start position:0%
+right
+ 
+
+00:02:54.879 --> 00:02:56.790 align:start position:0%
+right
+all<00:02:55.040><c> the</c><00:02:55.200><c> names</c><00:02:55.599><c> are</c><00:02:55.760><c> there</c>
+
+00:02:56.790 --> 00:02:56.800 align:start position:0%
+all the names are there
+ 
+
+00:02:56.800 --> 00:02:58.550 align:start position:0%
+all the names are there
+now<00:02:57.040><c> if</c><00:02:57.200><c> i</c>
+
+00:02:58.550 --> 00:02:58.560 align:start position:0%
+now if i
+ 
+
+00:02:58.560 --> 00:03:00.869 align:start position:0%
+now if i
+implement<00:02:59.120><c> a</c><00:02:59.280><c> pop</c><00:02:59.599><c> function</c><00:02:59.920><c> with</c><00:03:00.159><c> it</c>
+
+00:03:00.869 --> 00:03:00.879 align:start position:0%
+implement a pop function with it
+ 
+
+00:03:00.879 --> 00:03:03.670 align:start position:0%
+implement a pop function with it
+dot<00:03:01.200><c> pop</c><00:03:01.440><c> function</c><00:03:02.159><c> what</c><00:03:02.400><c> it</c><00:03:02.480><c> does</c><00:03:03.120><c> it</c><00:03:03.280><c> prints</c>
+
+00:03:03.670 --> 00:03:03.680 align:start position:0%
+dot pop function what it does it prints
+ 
+
+00:03:03.680 --> 00:03:06.630 align:start position:0%
+dot pop function what it does it prints
+the<00:03:03.920><c> last</c><00:03:04.239><c> value</c><00:03:04.800><c> and</c><00:03:05.040><c> also</c><00:03:05.280><c> it</c><00:03:05.440><c> removes</c><00:03:05.840><c> it</c>
+
+00:03:06.630 --> 00:03:06.640 align:start position:0%
+the last value and also it removes it
+ 
+
+00:03:06.640 --> 00:03:09.270 align:start position:0%
+the last value and also it removes it
+so<00:03:07.040><c> similar</c><00:03:07.360><c> to</c><00:03:07.519><c> stacks</c>
+
+00:03:09.270 --> 00:03:09.280 align:start position:0%
+so similar to stacks
+ 
+
+00:03:09.280 --> 00:03:11.990 align:start position:0%
+so similar to stacks
+in<00:03:09.440><c> stacks</c><00:03:10.080><c> we</c><00:03:10.319><c> remove</c><00:03:10.720><c> the</c><00:03:10.959><c> top</c><00:03:11.200><c> element</c>
+
+00:03:11.990 --> 00:03:12.000 align:start position:0%
+in stacks we remove the top element
+ 
+
+00:03:12.000 --> 00:03:14.070 align:start position:0%
+in stacks we remove the top element
+right<00:03:12.239><c> and</c><00:03:12.400><c> it</c><00:03:12.560><c> is</c><00:03:12.720><c> also</c><00:03:12.879><c> removed</c><00:03:13.519><c> it</c><00:03:13.760><c> is</c><00:03:13.840><c> also</c>
+
+00:03:14.070 --> 00:03:14.080 align:start position:0%
+right and it is also removed it is also
+ 
+
+00:03:14.080 --> 00:03:16.309 align:start position:0%
+right and it is also removed it is also
+printed<00:03:14.480><c> so</c><00:03:14.640><c> two</c><00:03:14.800><c> things</c><00:03:15.040><c> are</c><00:03:15.200><c> done</c><00:03:15.680><c> similarly</c>
+
+00:03:16.309 --> 00:03:16.319 align:start position:0%
+printed so two things are done similarly
+ 
+
+00:03:16.319 --> 00:03:18.790 align:start position:0%
+printed so two things are done similarly
+if<00:03:16.480><c> i</c><00:03:16.560><c> use</c><00:03:16.800><c> a</c><00:03:16.879><c> pop</c><00:03:17.120><c> function</c><00:03:17.519><c> here</c><00:03:18.239><c> sharing</c><00:03:18.640><c> in</c>
+
+00:03:18.790 --> 00:03:18.800 align:start position:0%
+if i use a pop function here sharing in
+ 
+
+00:03:18.800 --> 00:03:20.869 align:start position:0%
+if i use a pop function here sharing in
+remote<00:03:19.360><c> is</c><00:03:19.440><c> being</c><00:03:19.599><c> printed</c><00:03:20.080><c> but</c><00:03:20.319><c> it</c><00:03:20.560><c> has</c><00:03:20.720><c> been</c>
+
+00:03:20.869 --> 00:03:20.879 align:start position:0%
+remote is being printed but it has been
+ 
+
+00:03:20.879 --> 00:03:23.270 align:start position:0%
+remote is being printed but it has been
+removed<00:03:21.280><c> from</c><00:03:21.519><c> the</c><00:03:21.760><c> list</c><00:03:22.000><c> now</c><00:03:22.640><c> if</c><00:03:22.800><c> you</c><00:03:22.959><c> print</c>
+
+00:03:23.270 --> 00:03:23.280 align:start position:0%
+removed from the list now if you print
+ 
+
+00:03:23.280 --> 00:03:26.070 align:start position:0%
+removed from the list now if you print
+the<00:03:23.440><c> list</c><00:03:23.760><c> now</c><00:03:24.480><c> it</c><00:03:24.640><c> will</c><00:03:24.879><c> be</c><00:03:25.280><c> not</c><00:03:25.519><c> having</c><00:03:25.840><c> this</c>
+
+00:03:26.070 --> 00:03:26.080 align:start position:0%
+the list now it will be not having this
+ 
+
+00:03:26.080 --> 00:03:27.990 align:start position:0%
+the list now it will be not having this
+name<00:03:26.480><c> and</c><00:03:26.640><c> it</c><00:03:26.799><c> will</c><00:03:26.959><c> have</c><00:03:27.200><c> only</c><00:03:27.440><c> initial</c><00:03:27.760><c> two</c>
+
+00:03:27.990 --> 00:03:28.000 align:start position:0%
+name and it will have only initial two
+ 
+
+00:03:28.000 --> 00:03:30.710 align:start position:0%
+name and it will have only initial two
+names<00:03:28.319><c> which</c><00:03:28.560><c> we</c><00:03:28.720><c> have</c><00:03:28.959><c> initially</c><00:03:29.920><c> so</c><00:03:30.159><c> if</c><00:03:30.319><c> i</c>
+
+00:03:30.710 --> 00:03:30.720 align:start position:0%
+names which we have initially so if i
+ 
+
+00:03:30.720 --> 00:03:32.869 align:start position:0%
+names which we have initially so if i
+want<00:03:30.879><c> to</c><00:03:30.959><c> remove</c><00:03:31.280><c> a</c><00:03:31.360><c> particular</c><00:03:32.239><c> value</c><00:03:32.720><c> let's</c>
+
+00:03:32.869 --> 00:03:32.879 align:start position:0%
+want to remove a particular value let's
+ 
+
+00:03:32.879 --> 00:03:35.270 align:start position:0%
+want to remove a particular value let's
+say<00:03:33.200><c> i</c><00:03:33.280><c> want</c><00:03:33.440><c> to</c><00:03:33.599><c> remove</c><00:03:33.840><c> the</c><00:03:34.080><c> first</c><00:03:34.319><c> name</c><00:03:34.959><c> so</c>
+
+00:03:35.270 --> 00:03:35.280 align:start position:0%
+say i want to remove the first name so
+ 
+
+00:03:35.280 --> 00:03:37.350 align:start position:0%
+say i want to remove the first name so
+what<00:03:35.519><c> i</c><00:03:35.599><c> can</c><00:03:35.760><c> do</c><00:03:35.920><c> is</c><00:03:36.080><c> i</c><00:03:36.159><c> can</c><00:03:36.400><c> use</c><00:03:36.720><c> this</c><00:03:37.120><c> dot</c>
+
+00:03:37.350 --> 00:03:37.360 align:start position:0%
+what i can do is i can use this dot
+ 
+
+00:03:37.360 --> 00:03:38.789 align:start position:0%
+what i can do is i can use this dot
+remove
+
+00:03:38.789 --> 00:03:38.799 align:start position:0%
+remove
+ 
+
+00:03:38.799 --> 00:03:41.350 align:start position:0%
+remove
+function<00:03:39.599><c> right</c><00:03:39.920><c> dot</c><00:03:40.159><c> remove</c><00:03:40.400><c> function</c><00:03:40.959><c> with</c>
+
+00:03:41.350 --> 00:03:41.360 align:start position:0%
+function right dot remove function with
+ 
+
+00:03:41.360 --> 00:03:44.949 align:start position:0%
+function right dot remove function with
+exact<00:03:42.159><c> value</c><00:03:42.959><c> so</c><00:03:43.120><c> if</c><00:03:43.280><c> i</c><00:03:43.440><c> do</c><00:03:43.599><c> this</c><00:03:44.319><c> the</c><00:03:44.560><c> first</c>
+
+00:03:44.949 --> 00:03:44.959 align:start position:0%
+exact value so if i do this the first
+ 
+
+00:03:44.959 --> 00:03:47.350 align:start position:0%
+exact value so if i do this the first
+name<00:03:45.920><c> in</c><00:03:46.000><c> the</c><00:03:46.159><c> list</c><00:03:46.400><c> will</c><00:03:46.560><c> be</c><00:03:46.640><c> removed</c><00:03:47.040><c> in</c><00:03:47.120><c> this</c>
+
+00:03:47.350 --> 00:03:47.360 align:start position:0%
+name in the list will be removed in this
+ 
+
+00:03:47.360 --> 00:03:50.710 align:start position:0%
+name in the list will be removed in this
+case<00:03:47.760><c> and</c><00:03:48.319><c> only</c><00:03:48.560><c> one</c><00:03:48.799><c> name</c><00:03:49.040><c> will</c><00:03:49.200><c> be</c><00:03:49.360><c> left</c>
+
+00:03:50.710 --> 00:03:50.720 align:start position:0%
+case and only one name will be left
+ 
+
+00:03:50.720 --> 00:03:54.149 align:start position:0%
+case and only one name will be left
+so<00:03:50.879><c> this</c><00:03:51.120><c> is</c><00:03:51.280><c> how</c><00:03:51.760><c> we</c><00:03:52.159><c> manipulate</c><00:03:52.720><c> this</c>
+
+00:03:54.149 --> 00:03:54.159 align:start position:0%
+so this is how we manipulate this
+ 
+
+00:03:54.159 --> 00:03:55.990 align:start position:0%
+so this is how we manipulate this
+now
+
+00:03:55.990 --> 00:03:56.000 align:start position:0%
+now
+ 
+
+00:03:56.000 --> 00:03:57.429 align:start position:0%
+now
+remember<00:03:56.480><c> this</c>
+
+00:03:57.429 --> 00:03:57.439 align:start position:0%
+remember this
+ 
+
+00:03:57.439 --> 00:04:00.949 align:start position:0%
+remember this
+if<00:03:57.680><c> i</c><00:03:57.840><c> write</c><00:03:58.080><c> this</c><00:03:58.720><c> who</c><00:03:59.200><c> in</c><00:03:59.360><c> 4d</c><00:03:59.760><c> it</c><00:04:00.000><c> means</c><00:04:00.720><c> that</c>
+
+00:04:00.949 --> 00:04:00.959 align:start position:0%
+if i write this who in 4d it means that
+ 
+
+00:04:00.959 --> 00:04:03.750 align:start position:0%
+if i write this who in 4d it means that
+this<00:04:01.200><c> string</c><00:04:01.599><c> is</c><00:04:01.680><c> being</c><00:04:01.920><c> tested</c><00:04:02.799><c> to</c><00:04:03.040><c> be</c><00:04:03.360><c> in</c>
+
+00:04:03.750 --> 00:04:03.760 align:start position:0%
+this string is being tested to be in
+ 
+
+00:04:03.760 --> 00:04:04.789 align:start position:0%
+this string is being tested to be in
+this<00:04:04.080><c> one</c>
+
+00:04:04.789 --> 00:04:04.799 align:start position:0%
+this one
+ 
+
+00:04:04.799 --> 00:04:06.869 align:start position:0%
+this one
+if<00:04:05.040><c> it</c><00:04:05.200><c> is</c><00:04:05.360><c> matching</c><00:04:05.840><c> it</c><00:04:06.000><c> will</c><00:04:06.239><c> print</c><00:04:06.560><c> true</c>
+
+00:04:06.869 --> 00:04:06.879 align:start position:0%
+if it is matching it will print true
+ 
+
+00:04:06.879 --> 00:04:08.550 align:start position:0%
+if it is matching it will print true
+else<00:04:07.120><c> false</c><00:04:07.439><c> in</c><00:04:07.599><c> this</c><00:04:07.760><c> case</c><00:04:08.000><c> it</c><00:04:08.080><c> will</c><00:04:08.239><c> be</c><00:04:08.319><c> true</c>
+
+00:04:08.550 --> 00:04:08.560 align:start position:0%
+else false in this case it will be true
+ 
+
+00:04:08.560 --> 00:04:10.070 align:start position:0%
+else false in this case it will be true
+because<00:04:08.879><c> fo</c><00:04:09.439><c> is</c>
+
+00:04:10.070 --> 00:04:10.080 align:start position:0%
+because fo is
+ 
+
+00:04:10.080 --> 00:04:12.869 align:start position:0%
+because fo is
+present<00:04:10.560><c> in</c><00:04:10.720><c> 2d</c>
+
+00:04:12.869 --> 00:04:12.879 align:start position:0%
+present in 2d
+ 
+
+00:04:12.879 --> 00:04:15.589 align:start position:0%
+present in 2d
+now<00:04:13.200><c> if</c><00:04:13.360><c> i</c><00:04:14.159><c> make</c><00:04:14.400><c> a</c><00:04:14.560><c> list</c><00:04:14.879><c> of</c><00:04:15.120><c> sunday</c><00:04:15.519><c> and</c>
+
+00:04:15.589 --> 00:04:15.599 align:start position:0%
+now if i make a list of sunday and
+ 
+
+00:04:15.599 --> 00:04:16.710 align:start position:0%
+now if i make a list of sunday and
+monday
+
+00:04:16.710 --> 00:04:16.720 align:start position:0%
+monday
+ 
+
+00:04:16.720 --> 00:04:18.949 align:start position:0%
+monday
+right<00:04:17.120><c> days</c><00:04:17.519><c> equal</c><00:04:17.840><c> to</c><00:04:18.160><c> list</c><00:04:18.479><c> of</c><00:04:18.560><c> sunday</c><00:04:18.880><c> and</c>
+
+00:04:18.949 --> 00:04:18.959 align:start position:0%
+right days equal to list of sunday and
+ 
+
+00:04:18.959 --> 00:04:21.189 align:start position:0%
+right days equal to list of sunday and
+monday
+
+00:04:21.189 --> 00:04:21.199 align:start position:0%
+monday
+ 
+
+00:04:21.199 --> 00:04:22.870 align:start position:0%
+monday
+now<00:04:21.359><c> i</c><00:04:21.519><c> want</c><00:04:21.680><c> to</c><00:04:21.840><c> check</c><00:04:22.160><c> if</c><00:04:22.400><c> sunday</c><00:04:22.720><c> is</c>
+
+00:04:22.870 --> 00:04:22.880 align:start position:0%
+now i want to check if sunday is
+ 
+
+00:04:22.880 --> 00:04:25.430 align:start position:0%
+now i want to check if sunday is
+available<00:04:23.280><c> in</c><00:04:23.440><c> days</c><00:04:24.000><c> days</c><00:04:24.320><c> is</c><00:04:24.400><c> a</c><00:04:24.560><c> list</c><00:04:24.800><c> here</c><00:04:25.280><c> so</c>
+
+00:04:25.430 --> 00:04:25.440 align:start position:0%
+available in days days is a list here so
+ 
+
+00:04:25.440 --> 00:04:27.270 align:start position:0%
+available in days days is a list here so
+it<00:04:25.520><c> will</c><00:04:25.680><c> be</c><00:04:25.840><c> true</c><00:04:26.560><c> but</c>
+
+00:04:27.270 --> 00:04:27.280 align:start position:0%
+it will be true but
+ 
+
+00:04:27.280 --> 00:04:29.990 align:start position:0%
+it will be true but
+with<00:04:27.520><c> if</c><00:04:27.680><c> i</c><00:04:27.840><c> write</c><00:04:28.400><c> sunday</c><00:04:28.880><c> with</c><00:04:29.120><c> capital</c><00:04:29.680><c> s</c><00:04:29.840><c> it</c>
+
+00:04:29.990 --> 00:04:30.000 align:start position:0%
+with if i write sunday with capital s it
+ 
+
+00:04:30.000 --> 00:04:32.710 align:start position:0%
+with if i write sunday with capital s it
+is<00:04:30.320><c> false</c><00:04:30.880><c> why</c><00:04:31.120><c> because</c><00:04:31.600><c> capital</c><00:04:32.080><c> s</c><00:04:32.240><c> sunday</c><00:04:32.639><c> is</c>
+
+00:04:32.710 --> 00:04:32.720 align:start position:0%
+is false why because capital s sunday is
+ 
+
+00:04:32.720 --> 00:04:34.469 align:start position:0%
+is false why because capital s sunday is
+not<00:04:32.880><c> available</c><00:04:33.360><c> in</c><00:04:33.440><c> days</c><00:04:33.919><c> so</c><00:04:34.080><c> it</c><00:04:34.160><c> will</c><00:04:34.320><c> be</c>
+
+00:04:34.469 --> 00:04:34.479 align:start position:0%
+not available in days so it will be
+ 
+
+00:04:34.479 --> 00:04:35.430 align:start position:0%
+not available in days so it will be
+false
+
+00:04:35.430 --> 00:04:35.440 align:start position:0%
+false
+ 
+
+00:04:35.440 --> 00:04:38.230 align:start position:0%
+false
+similarly<00:04:36.479><c> if</c><00:04:36.639><c> you</c><00:04:36.800><c> write</c><00:04:37.120><c> saturday</c><00:04:37.840><c> not</c><00:04:38.080><c> in</c>
+
+00:04:38.230 --> 00:04:38.240 align:start position:0%
+similarly if you write saturday not in
+ 
+
+00:04:38.240 --> 00:04:39.749 align:start position:0%
+similarly if you write saturday not in
+days<00:04:38.880><c> now</c>
+
+00:04:39.749 --> 00:04:39.759 align:start position:0%
+days now
+ 
+
+00:04:39.759 --> 00:04:42.390 align:start position:0%
+days now
+norton<00:04:40.160><c> means</c><00:04:40.800><c> obviously</c><00:04:41.680><c> it</c><00:04:41.840><c> should</c><00:04:42.080><c> not</c><00:04:42.240><c> be</c>
+
+00:04:42.390 --> 00:04:42.400 align:start position:0%
+norton means obviously it should not be
+ 
+
+00:04:42.400 --> 00:04:44.070 align:start position:0%
+norton means obviously it should not be
+there<00:04:42.639><c> so</c><00:04:42.800><c> saturday</c><00:04:43.199><c> was</c><00:04:43.360><c> not</c><00:04:43.600><c> in</c><00:04:43.680><c> the</c><00:04:43.759><c> list</c><00:04:44.000><c> so</c>
+
+00:04:44.070 --> 00:04:44.080 align:start position:0%
+there so saturday was not in the list so
+ 
+
+00:04:44.080 --> 00:04:46.550 align:start position:0%
+there so saturday was not in the list so
+it<00:04:44.240><c> will</c><00:04:44.400><c> be</c><00:04:44.560><c> true</c><00:04:45.199><c> sunday</c><00:04:45.600><c> not</c><00:04:45.840><c> in</c><00:04:45.919><c> days</c><00:04:46.160><c> false</c>
+
+00:04:46.550 --> 00:04:46.560 align:start position:0%
+it will be true sunday not in days false
+ 
+
+00:04:46.560 --> 00:04:48.550 align:start position:0%
+it will be true sunday not in days false
+why<00:04:46.960><c> because</c><00:04:47.280><c> sunday</c><00:04:47.600><c> was</c><00:04:47.759><c> there</c><00:04:48.000><c> in</c><00:04:48.240><c> days</c>
+
+00:04:48.550 --> 00:04:48.560 align:start position:0%
+why because sunday was there in days
+ 
+
+00:04:48.560 --> 00:04:49.830 align:start position:0%
+why because sunday was there in days
+list
+
+00:04:49.830 --> 00:04:49.840 align:start position:0%
+list
+ 
+
+00:04:49.840 --> 00:04:52.469 align:start position:0%
+list
+now<00:04:50.080><c> mixed</c><00:04:50.240><c> data</c><00:04:50.560><c> types</c><00:04:50.960><c> in</c><00:04:51.199><c> list</c><00:04:51.840><c> so</c><00:04:52.080><c> list</c><00:04:52.400><c> has</c>
+
+00:04:52.469 --> 00:04:52.479 align:start position:0%
+now mixed data types in list so list has
+ 
+
+00:04:52.479 --> 00:04:55.430 align:start position:0%
+now mixed data types in list so list has
+this<00:04:52.720><c> property</c><00:04:53.199><c> that</c><00:04:53.440><c> you</c><00:04:53.600><c> can</c><00:04:53.840><c> also</c>
+
+00:04:55.430 --> 00:04:55.440 align:start position:0%
+this property that you can also
+ 
+
+00:04:55.440 --> 00:04:58.070 align:start position:0%
+this property that you can also
+keep<00:04:55.680><c> the</c><00:04:55.840><c> order</c><00:04:56.240><c> but</c><00:04:56.639><c> also</c><00:04:56.960><c> you</c><00:04:57.120><c> can</c><00:04:57.520><c> use</c>
+
+00:04:58.070 --> 00:04:58.080 align:start position:0%
+keep the order but also you can use
+ 
+
+00:04:58.080 --> 00:05:00.150 align:start position:0%
+keep the order but also you can use
+different<00:04:58.560><c> types</c><00:04:58.960><c> of</c><00:04:59.199><c> data</c>
+
+00:05:00.150 --> 00:05:00.160 align:start position:0%
+different types of data
+ 
+
+00:05:00.160 --> 00:05:02.629 align:start position:0%
+different types of data
+within<00:05:00.400><c> the</c><00:05:00.560><c> list</c><00:05:01.120><c> so</c><00:05:01.360><c> i</c><00:05:01.440><c> have</c><00:05:01.600><c> an</c><00:05:01.759><c> integer</c><00:05:02.400><c> as</c>
+
+00:05:02.629 --> 00:05:02.639 align:start position:0%
+within the list so i have an integer as
+ 
+
+00:05:02.639 --> 00:05:04.550 align:start position:0%
+within the list so i have an integer as
+well<00:05:02.880><c> as</c><00:05:03.039><c> i</c><00:05:03.199><c> have</c><00:05:03.360><c> a</c><00:05:03.440><c> name</c>
+
+00:05:04.550 --> 00:05:04.560 align:start position:0%
+well as i have a name
+ 
+
+00:05:04.560 --> 00:05:07.110 align:start position:0%
+well as i have a name
+the<00:05:04.720><c> string</c><00:05:05.520><c> so</c><00:05:05.919><c> integer</c><00:05:06.400><c> and</c><00:05:06.479><c> string</c><00:05:06.960><c> are</c>
+
+00:05:07.110 --> 00:05:07.120 align:start position:0%
+the string so integer and string are
+ 
+
+00:05:07.120 --> 00:05:08.870 align:start position:0%
+the string so integer and string are
+together<00:05:07.600><c> in</c><00:05:07.680><c> this</c><00:05:07.919><c> list</c>
+
+00:05:08.870 --> 00:05:08.880 align:start position:0%
+together in this list
+ 
+
+00:05:08.880 --> 00:05:10.950 align:start position:0%
+together in this list
+now<00:05:09.039><c> ideally</c><00:05:09.759><c> list</c><00:05:10.080><c> cannot</c><00:05:10.320><c> be</c><00:05:10.479><c> a</c><00:05:10.560><c> variable</c>
+
+00:05:10.950 --> 00:05:10.960 align:start position:0%
+now ideally list cannot be a variable
+ 
+
+00:05:10.960 --> 00:05:13.590 align:start position:0%
+now ideally list cannot be a variable
+name<00:05:11.360><c> so</c><00:05:11.759><c> let's</c><00:05:12.000><c> say</c><00:05:12.160><c> i</c><00:05:12.240><c> wanted</c><00:05:12.560><c> to</c><00:05:12.960><c> write</c><00:05:13.360><c> this</c>
+
+00:05:13.590 --> 00:05:13.600 align:start position:0%
+name so let's say i wanted to write this
+ 
+
+00:05:13.600 --> 00:05:15.830 align:start position:0%
+name so let's say i wanted to write this
+list<00:05:13.919><c> as</c><00:05:14.479><c> last</c><00:05:15.039><c> list</c>
+
+00:05:15.830 --> 00:05:15.840 align:start position:0%
+list as last list
+ 
+
+00:05:15.840 --> 00:05:18.310 align:start position:0%
+list as last list
+notice<00:05:16.240><c> the</c><00:05:16.320><c> color</c><00:05:16.639><c> change</c><00:05:17.039><c> it</c><00:05:17.199><c> means</c><00:05:17.440><c> it</c><00:05:17.600><c> is</c><00:05:17.759><c> a</c>
+
+00:05:18.310 --> 00:05:18.320 align:start position:0%
+notice the color change it means it is a
+ 
+
+00:05:18.320 --> 00:05:20.790 align:start position:0%
+notice the color change it means it is a
+predefined<00:05:18.880><c> keyword</c><00:05:19.600><c> instead</c><00:05:20.000><c> we</c><00:05:20.160><c> will</c><00:05:20.320><c> write</c>
+
+00:05:20.790 --> 00:05:20.800 align:start position:0%
+predefined keyword instead we will write
+ 
+
+00:05:20.800 --> 00:05:23.110 align:start position:0%
+predefined keyword instead we will write
+something<00:05:21.199><c> else</c><00:05:21.759><c> so</c><00:05:21.919><c> my</c><00:05:22.160><c> list</c><00:05:22.400><c> equal</c><00:05:22.639><c> to</c><00:05:22.800><c> this</c>
+
+00:05:23.110 --> 00:05:23.120 align:start position:0%
+something else so my list equal to this
+ 
+
+00:05:23.120 --> 00:05:25.430 align:start position:0%
+something else so my list equal to this
+and<00:05:23.280><c> then</c><00:05:23.520><c> printing</c><00:05:23.919><c> the</c><00:05:24.080><c> list</c>
+
+00:05:25.430 --> 00:05:25.440 align:start position:0%
+and then printing the list
+ 
+
+00:05:25.440 --> 00:05:27.189 align:start position:0%
+and then printing the list
+now<00:05:25.680><c> if</c><00:05:26.000><c> i</c>
+
+00:05:27.189 --> 00:05:27.199 align:start position:0%
+now if i
+ 
+
+00:05:27.199 --> 00:05:29.830 align:start position:0%
+now if i
+change<00:05:27.520><c> this</c><00:05:27.680><c> value</c><00:05:28.240><c> my</c><00:05:28.400><c> list</c><00:05:28.960><c> first</c><00:05:29.280><c> value</c><00:05:29.680><c> at</c>
+
+00:05:29.830 --> 00:05:29.840 align:start position:0%
+change this value my list first value at
+ 
+
+00:05:29.840 --> 00:05:31.909 align:start position:0%
+change this value my list first value at
+zeroth<00:05:30.080><c> location</c><00:05:30.479><c> to</c><00:05:30.639><c> be</c><00:05:30.800><c> 20</c><00:05:31.520><c> what</c><00:05:31.759><c> will</c>
+
+00:05:31.909 --> 00:05:31.919 align:start position:0%
+zeroth location to be 20 what will
+ 
+
+00:05:31.919 --> 00:05:33.430 align:start position:0%
+zeroth location to be 20 what will
+happen
+
+00:05:33.430 --> 00:05:33.440 align:start position:0%
+happen
+ 
+
+00:05:33.440 --> 00:05:36.230 align:start position:0%
+happen
+so<00:05:33.919><c> the</c><00:05:34.080><c> values</c><00:05:34.639><c> will</c><00:05:34.800><c> be</c><00:05:34.960><c> updated</c><00:05:35.840><c> only</c><00:05:36.080><c> the</c>
+
+00:05:36.230 --> 00:05:36.240 align:start position:0%
+so the values will be updated only the
+ 
+
+00:05:36.240 --> 00:05:38.390 align:start position:0%
+so the values will be updated only the
+10<00:05:36.560><c> will</c><00:05:36.720><c> be</c><00:05:37.039><c> dated</c><00:05:37.360><c> to</c><00:05:37.520><c> 20</c>
+
+00:05:38.390 --> 00:05:38.400 align:start position:0%
+10 will be dated to 20
+ 
+
+00:05:38.400 --> 00:05:40.230 align:start position:0%
+10 will be dated to 20
+and<00:05:38.639><c> if</c><00:05:38.880><c> now</c><00:05:39.120><c> you</c><00:05:39.199><c> print</c><00:05:39.520><c> the</c><00:05:39.680><c> list</c><00:05:39.919><c> it</c><00:05:40.080><c> will</c>
+
+00:05:40.230 --> 00:05:40.240 align:start position:0%
+and if now you print the list it will
+ 
+
+00:05:40.240 --> 00:05:42.950 align:start position:0%
+and if now you print the list it will
+have<00:05:40.479><c> 20</c><00:05:41.039><c> and</c><00:05:41.199><c> sahel</c>
+
+00:05:42.950 --> 00:05:42.960 align:start position:0%
+have 20 and sahel
+ 
+
+00:05:42.960 --> 00:05:45.749 align:start position:0%
+have 20 and sahel
+okay<00:05:43.520><c> now</c><00:05:43.759><c> nesting</c><00:05:44.240><c> in</c><00:05:44.320><c> list</c><00:05:44.880><c> how</c><00:05:45.120><c> to</c><00:05:45.280><c> work</c>
+
+00:05:45.749 --> 00:05:45.759 align:start position:0%
+okay now nesting in list how to work
+ 
+
+00:05:45.759 --> 00:05:47.350 align:start position:0%
+okay now nesting in list how to work
+with<00:05:45.919><c> the</c><00:05:46.240><c> nesting</c>
+
+00:05:47.350 --> 00:05:47.360 align:start position:0%
+with the nesting
+ 
+
+00:05:47.360 --> 00:05:49.590 align:start position:0%
+with the nesting
+so<00:05:47.600><c> nest</c><00:05:47.919><c> list</c><00:05:48.160><c> can</c><00:05:48.400><c> be</c><00:05:48.720><c> 10</c>
+
+00:05:49.590 --> 00:05:49.600 align:start position:0%
+so nest list can be 10
+ 
+
+00:05:49.600 --> 00:05:53.830 align:start position:0%
+so nest list can be 10
+20<00:05:50.560><c> and</c><00:05:50.800><c> 30</c><00:05:51.120><c> and</c><00:05:51.280><c> 20</c><00:05:51.840><c> are</c><00:05:52.320><c> in</c><00:05:52.560><c> itself</c><00:05:52.960><c> a</c><00:05:53.120><c> list</c>
+
+00:05:53.830 --> 00:05:53.840 align:start position:0%
+20 and 30 and 20 are in itself a list
+ 
+
+00:05:53.840 --> 00:05:55.990 align:start position:0%
+20 and 30 and 20 are in itself a list
+now<00:05:54.000><c> there</c><00:05:54.240><c> are</c><00:05:54.320><c> three</c><00:05:54.560><c> values</c><00:05:54.960><c> in</c><00:05:55.039><c> this</c><00:05:55.280><c> list</c>
+
+00:05:55.990 --> 00:05:56.000 align:start position:0%
+now there are three values in this list
+ 
+
+00:05:56.000 --> 00:05:58.150 align:start position:0%
+now there are three values in this list
+10<00:05:56.240><c> and</c><00:05:56.400><c> 20</c><00:05:56.720><c> are</c><00:05:56.800><c> two</c><00:05:56.960><c> individual</c><00:05:57.440><c> integers</c>
+
+00:05:58.150 --> 00:05:58.160 align:start position:0%
+10 and 20 are two individual integers
+ 
+
+00:05:58.160 --> 00:06:00.070 align:start position:0%
+10 and 20 are two individual integers
+the<00:05:58.479><c> third</c>
+
+00:06:00.070 --> 00:06:00.080 align:start position:0%
+the third
+ 
+
+00:06:00.080 --> 00:06:02.309 align:start position:0%
+the third
+object<00:06:00.479><c> in</c><00:06:00.560><c> this</c><00:06:00.800><c> list</c><00:06:01.120><c> is</c><00:06:01.280><c> 30</c><00:06:01.520><c> comma</c><00:06:01.840><c> 40</c><00:06:02.160><c> which</c>
+
+00:06:02.309 --> 00:06:02.319 align:start position:0%
+object in this list is 30 comma 40 which
+ 
+
+00:06:02.319 --> 00:06:04.309 align:start position:0%
+object in this list is 30 comma 40 which
+is<00:06:02.400><c> a</c><00:06:02.479><c> list</c><00:06:02.720><c> in</c><00:06:02.880><c> itself</c>
+
+00:06:04.309 --> 00:06:04.319 align:start position:0%
+is a list in itself
+ 
+
+00:06:04.319 --> 00:06:06.870 align:start position:0%
+is a list in itself
+okay<00:06:04.960><c> now</c><00:06:05.120><c> if</c><00:06:05.280><c> i</c><00:06:05.360><c> define</c><00:06:05.680><c> this</c>
+
+00:06:06.870 --> 00:06:06.880 align:start position:0%
+okay now if i define this
+ 
+
+00:06:06.880 --> 00:06:09.350 align:start position:0%
+okay now if i define this
+now<00:06:07.360><c> let's</c><00:06:07.600><c> say</c><00:06:07.759><c> that</c><00:06:08.000><c> i</c><00:06:08.080><c> am</c><00:06:08.479><c> writing</c><00:06:08.800><c> this</c>
+
+00:06:09.350 --> 00:06:09.360 align:start position:0%
+now let's say that i am writing this
+ 
+
+00:06:09.360 --> 00:06:11.430 align:start position:0%
+now let's say that i am writing this
+next<00:06:09.680><c> list</c><00:06:10.080><c> 2</c><00:06:10.479><c> and</c><00:06:10.639><c> 1</c>
+
+00:06:11.430 --> 00:06:11.440 align:start position:0%
+next list 2 and 1
+ 
+
+00:06:11.440 --> 00:06:14.469 align:start position:0%
+next list 2 and 1
+so<00:06:11.680><c> this</c><00:06:11.919><c> looks</c><00:06:12.160><c> like</c><00:06:12.400><c> a</c><00:06:12.479><c> 2d</c><00:06:12.880><c> array</c><00:06:13.440><c> right</c><00:06:14.160><c> so</c>
+
+00:06:14.469 --> 00:06:14.479 align:start position:0%
+so this looks like a 2d array right so
+ 
+
+00:06:14.479 --> 00:06:16.550 align:start position:0%
+so this looks like a 2d array right so
+this<00:06:14.720><c> means</c><00:06:15.440><c> that</c><00:06:15.759><c> i</c><00:06:15.919><c> have</c><00:06:16.080><c> to</c><00:06:16.160><c> reach</c><00:06:16.400><c> this</c>
+
+00:06:16.550 --> 00:06:16.560 align:start position:0%
+this means that i have to reach this
+ 
+
+00:06:16.560 --> 00:06:20.150 align:start position:0%
+this means that i have to reach this
+location<00:06:17.039><c> 2</c><00:06:17.440><c> it</c><00:06:17.600><c> means</c><00:06:18.080><c> 10</c><00:06:18.800><c> 20</c><00:06:19.440><c> and</c><00:06:19.600><c> this</c><00:06:19.840><c> 30</c>
+
+00:06:20.150 --> 00:06:20.160 align:start position:0%
+location 2 it means 10 20 and this 30
+ 
+
+00:06:20.160 --> 00:06:22.790 align:start position:0%
+location 2 it means 10 20 and this 30
+40.<00:06:20.720><c> so</c><00:06:20.880><c> 30</c><00:06:21.199><c> 40</c><00:06:21.600><c> is</c><00:06:21.840><c> 2</c>
+
+00:06:22.790 --> 00:06:22.800 align:start position:0%
+40. so 30 40 is 2
+ 
+
+00:06:22.800 --> 00:06:25.350 align:start position:0%
+40. so 30 40 is 2
+right<00:06:23.520><c> and</c><00:06:23.840><c> 1</c><00:06:24.160><c> means</c>
+
+00:06:25.350 --> 00:06:25.360 align:start position:0%
+right and 1 means
+ 
+
+00:06:25.360 --> 00:06:28.710 align:start position:0%
+right and 1 means
+within<00:06:25.680><c> this</c><00:06:26.319><c> 30</c><00:06:26.720><c> is</c><00:06:26.880><c> 0</c><00:06:27.440><c> 40</c><00:06:27.840><c> is</c><00:06:28.000><c> 1</c><00:06:28.400><c> so</c><00:06:28.560><c> the</c>
+
+00:06:28.710 --> 00:06:28.720 align:start position:0%
+within this 30 is 0 40 is 1 so the
+ 
+
+00:06:28.720 --> 00:06:31.990 align:start position:0%
+within this 30 is 0 40 is 1 so the
+output<00:06:29.120><c> will</c><00:06:29.280><c> be</c><00:06:29.840><c> 40.</c>
+
+00:06:31.990 --> 00:06:32.000 align:start position:0%
+output will be 40.
+ 
+
+00:06:32.000 --> 00:06:34.309 align:start position:0%
+output will be 40.
+so<00:06:32.240><c> i</c><00:06:32.319><c> hope</c><00:06:32.560><c> you</c><00:06:32.720><c> understood</c><00:06:33.280><c> what</c><00:06:33.520><c> is</c><00:06:33.680><c> being</c>
+
+00:06:34.309 --> 00:06:34.319 align:start position:0%
+so i hope you understood what is being
+ 
+
+00:06:34.319 --> 00:06:35.430 align:start position:0%
+so i hope you understood what is being
+told<00:06:34.639><c> here</c>
+
+00:06:35.430 --> 00:06:35.440 align:start position:0%
+told here
+ 
+
+00:06:35.440 --> 00:06:37.510 align:start position:0%
+told here
+moving<00:06:35.759><c> ahead</c><00:06:36.479><c> now</c><00:06:36.720><c> let's</c><00:06:36.960><c> talk</c><00:06:37.199><c> about</c><00:06:37.360><c> the</c>
+
+00:06:37.510 --> 00:06:37.520 align:start position:0%
+moving ahead now let's talk about the
+ 
+
+00:06:37.520 --> 00:06:39.670 align:start position:0%
+moving ahead now let's talk about the
+index<00:06:37.759><c> positions</c><00:06:38.240><c> and</c><00:06:38.400><c> the</c><00:06:38.479><c> slicing</c>
+
+00:06:39.670 --> 00:06:39.680 align:start position:0%
+index positions and the slicing
+ 
+
+00:06:39.680 --> 00:06:42.309 align:start position:0%
+index positions and the slicing
+it<00:06:39.919><c> applies</c><00:06:40.319><c> for</c><00:06:40.479><c> both</c><00:06:40.720><c> the</c><00:06:40.880><c> list</c><00:06:41.120><c> and</c><00:06:41.280><c> string</c>
+
+00:06:42.309 --> 00:06:42.319 align:start position:0%
+it applies for both the list and string
+ 
+
+00:06:42.319 --> 00:06:44.550 align:start position:0%
+it applies for both the list and string
+let's<00:06:42.479><c> see</c><00:06:43.120><c> now</c><00:06:43.280><c> let's</c><00:06:43.520><c> say</c><00:06:43.680><c> that</c><00:06:43.919><c> iron</c><00:06:44.240><c> man</c><00:06:44.479><c> is</c>
+
+00:06:44.550 --> 00:06:44.560 align:start position:0%
+let's see now let's say that iron man is
+ 
+
+00:06:44.560 --> 00:06:47.430 align:start position:0%
+let's see now let's say that iron man is
+equal<00:06:44.800><c> to</c><00:06:44.880><c> iron</c><00:06:45.199><c> man</c><00:06:45.360><c> there's</c><00:06:45.600><c> a</c><00:06:46.160><c> string</c><00:06:46.479><c> here</c>
+
+00:06:47.430 --> 00:06:47.440 align:start position:0%
+equal to iron man there's a string here
+ 
+
+00:06:47.440 --> 00:06:49.990 align:start position:0%
+equal to iron man there's a string here
+within<00:06:47.759><c> this</c><00:06:48.240><c> notice</c><00:06:48.639><c> that</c><00:06:49.280><c> the</c><00:06:49.520><c> indexing</c>
+
+00:06:49.990 --> 00:06:50.000 align:start position:0%
+within this notice that the indexing
+ 
+
+00:06:50.000 --> 00:06:52.950 align:start position:0%
+within this notice that the indexing
+start<00:06:50.319><c> from</c><00:06:50.560><c> 0</c><00:06:51.199><c> if</c><00:06:51.360><c> i</c><00:06:51.520><c> want</c><00:06:51.759><c> to</c><00:06:51.919><c> print</c><00:06:52.400><c> i</c><00:06:52.800><c> in</c>
+
+00:06:52.950 --> 00:06:52.960 align:start position:0%
+start from 0 if i want to print i in
+ 
+
+00:06:52.960 --> 00:06:56.070 align:start position:0%
+start from 0 if i want to print i in
+this<00:06:53.360><c> i</c><00:06:53.520><c> will</c><00:06:53.759><c> have</c><00:06:53.919><c> to</c><00:06:54.080><c> write</c><00:06:54.639><c> iron</c><00:06:55.039><c> man</c><00:06:55.440><c> 0</c>
+
+00:06:56.070 --> 00:06:56.080 align:start position:0%
+this i will have to write iron man 0
+ 
+
+00:06:56.080 --> 00:06:58.950 align:start position:0%
+this i will have to write iron man 0
+right<00:06:56.479><c> only</c><00:06:56.800><c> i</c><00:06:56.880><c> will</c><00:06:57.039><c> be</c><00:06:57.199><c> printed</c><00:06:58.000><c> as</c><00:06:58.240><c> it</c><00:06:58.400><c> is</c>
+
+00:06:58.950 --> 00:06:58.960 align:start position:0%
+right only i will be printed as it is
+ 
+
+00:06:58.960 --> 00:07:00.830 align:start position:0%
+right only i will be printed as it is
+and<00:06:59.120><c> then</c><00:06:59.360><c> accordingly</c><00:07:00.000><c> 1</c><00:07:00.240><c> to</c>
+
+00:07:00.830 --> 00:07:00.840 align:start position:0%
+and then accordingly 1 to
+ 
+
+00:07:00.840 --> 00:07:02.870 align:start position:0%
+and then accordingly 1 to
+6.<00:07:01.919><c> okay</c>
+
+00:07:02.870 --> 00:07:02.880 align:start position:0%
+6. okay
+ 
+
+00:07:02.880 --> 00:07:05.510 align:start position:0%
+6. okay
+so<00:07:03.120><c> if</c><00:07:03.280><c> i</c><00:07:03.360><c> write</c><00:07:03.919><c> length</c><00:07:04.319><c> of</c><00:07:04.479><c> iron</c><00:07:04.800><c> man</c><00:07:05.199><c> so</c><00:07:05.360><c> this</c>
+
+00:07:05.510 --> 00:07:05.520 align:start position:0%
+so if i write length of iron man so this
+ 
+
+00:07:05.520 --> 00:07:07.430 align:start position:0%
+so if i write length of iron man so this
+string<00:07:05.840><c> has</c><00:07:06.080><c> a</c><00:07:06.160><c> length</c><00:07:06.400><c> of</c><00:07:06.560><c> seven</c><00:07:07.120><c> there</c><00:07:07.280><c> are</c>
+
+00:07:07.430 --> 00:07:07.440 align:start position:0%
+string has a length of seven there are
+ 
+
+00:07:07.440 --> 00:07:09.430 align:start position:0%
+string has a length of seven there are
+seven<00:07:07.680><c> characters</c><00:07:08.639><c> right</c>
+
+00:07:09.430 --> 00:07:09.440 align:start position:0%
+seven characters right
+ 
+
+00:07:09.440 --> 00:07:11.430 align:start position:0%
+seven characters right
+the<00:07:09.599><c> index</c><00:07:10.000><c> might</c><00:07:10.240><c> be</c><00:07:10.400><c> from</c><00:07:10.560><c> zero</c><00:07:10.800><c> to</c><00:07:10.960><c> six</c><00:07:11.280><c> but</c>
+
+00:07:11.430 --> 00:07:11.440 align:start position:0%
+the index might be from zero to six but
+ 
+
+00:07:11.440 --> 00:07:13.029 align:start position:0%
+the index might be from zero to six but
+the<00:07:11.599><c> length</c><00:07:11.840><c> will</c><00:07:12.000><c> be</c><00:07:12.160><c> seven</c>
+
+00:07:13.029 --> 00:07:13.039 align:start position:0%
+the length will be seven
+ 
+
+00:07:13.039 --> 00:07:15.670 align:start position:0%
+the length will be seven
+now<00:07:13.280><c> if</c><00:07:13.440><c> i</c><00:07:13.759><c> want</c><00:07:13.919><c> to</c><00:07:14.080><c> print</c><00:07:14.400><c> iron</c><00:07:14.639><c> man</c><00:07:14.960><c> 1</c><00:07:15.440><c> it</c>
+
+00:07:15.670 --> 00:07:15.680 align:start position:0%
+now if i want to print iron man 1 it
+ 
+
+00:07:15.680 --> 00:07:16.710 align:start position:0%
+now if i want to print iron man 1 it
+means
+
+00:07:16.710 --> 00:07:16.720 align:start position:0%
+means
+ 
+
+00:07:16.720 --> 00:07:18.230 align:start position:0%
+means
+that
+
+00:07:18.230 --> 00:07:18.240 align:start position:0%
+that
+ 
+
+00:07:18.240 --> 00:07:19.430 align:start position:0%
+that
+within<00:07:18.639><c> this</c>
+
+00:07:19.430 --> 00:07:19.440 align:start position:0%
+within this
+ 
+
+00:07:19.440 --> 00:07:22.309 align:start position:0%
+within this
+i<00:07:19.680><c> was</c><00:07:19.919><c> at</c><00:07:20.080><c> 0</c><00:07:20.319><c> location</c><00:07:20.880><c> 1</c><00:07:21.120><c> was</c><00:07:21.440><c> r</c><00:07:21.759><c> you</c><00:07:21.919><c> can</c><00:07:22.080><c> see</c>
+
+00:07:22.309 --> 00:07:22.319 align:start position:0%
+i was at 0 location 1 was r you can see
+ 
+
+00:07:22.319 --> 00:07:25.110 align:start position:0%
+i was at 0 location 1 was r you can see
+here<00:07:22.960><c> also</c><00:07:23.599><c> right</c><00:07:24.000><c> so</c><00:07:24.240><c> r</c><00:07:24.479><c> will</c><00:07:24.560><c> be</c><00:07:24.720><c> printed</c><00:07:25.039><c> in</c>
+
+00:07:25.110 --> 00:07:25.120 align:start position:0%
+here also right so r will be printed in
+ 
+
+00:07:25.120 --> 00:07:27.670 align:start position:0%
+here also right so r will be printed in
+this<00:07:25.360><c> case</c>
+
+00:07:27.670 --> 00:07:27.680 align:start position:0%
+ 
+ 
+
+00:07:27.680 --> 00:07:29.029 align:start position:0%
+ 
+now<00:07:27.919><c> let's</c>
+
+00:07:29.029 --> 00:07:29.039 align:start position:0%
+now let's
+ 
+
+00:07:29.039 --> 00:07:30.629 align:start position:0%
+now let's
+understand<00:07:29.520><c> this</c><00:07:29.759><c> thing</c>
+
+00:07:30.629 --> 00:07:30.639 align:start position:0%
+understand this thing
+ 
+
+00:07:30.639 --> 00:07:32.390 align:start position:0%
+understand this thing
+if<00:07:30.880><c> i</c><00:07:30.960><c> write</c><00:07:31.199><c> minus</c><00:07:31.599><c> 1</c>
+
+00:07:32.390 --> 00:07:32.400 align:start position:0%
+if i write minus 1
+ 
+
+00:07:32.400 --> 00:07:35.670 align:start position:0%
+if i write minus 1
+it<00:07:32.639><c> means</c><00:07:33.199><c> start</c><00:07:33.520><c> from</c><00:07:33.759><c> the</c><00:07:34.000><c> end</c><00:07:34.639><c> and</c><00:07:35.120><c> move</c><00:07:35.520><c> one</c>
+
+00:07:35.670 --> 00:07:35.680 align:start position:0%
+it means start from the end and move one
+ 
+
+00:07:35.680 --> 00:07:38.469 align:start position:0%
+it means start from the end and move one
+location<00:07:36.560><c> so</c><00:07:36.720><c> what</c><00:07:36.960><c> will</c><00:07:37.120><c> be</c><00:07:37.280><c> the</c><00:07:37.759><c> value</c><00:07:38.319><c> it</c>
+
+00:07:38.469 --> 00:07:38.479 align:start position:0%
+location so what will be the value it
+ 
+
+00:07:38.479 --> 00:07:39.670 align:start position:0%
+location so what will be the value it
+will<00:07:38.639><c> be</c><00:07:38.880><c> n</c>
+
+00:07:39.670 --> 00:07:39.680 align:start position:0%
+will be n
+ 
+
+00:07:39.680 --> 00:07:41.749 align:start position:0%
+will be n
+because<00:07:40.000><c> iron</c><00:07:40.240><c> man</c><00:07:40.479><c> has</c><00:07:40.800><c> n</c><00:07:40.960><c> in</c><00:07:41.039><c> the</c><00:07:41.280><c> end</c>
+
+00:07:41.749 --> 00:07:41.759 align:start position:0%
+because iron man has n in the end
+ 
+
+00:07:41.759 --> 00:07:43.589 align:start position:0%
+because iron man has n in the end
+similarly<00:07:42.319><c> if</c><00:07:42.400><c> i</c><00:07:42.479><c> want</c><00:07:42.720><c> to</c><00:07:42.880><c> print</c><00:07:43.120><c> the</c><00:07:43.280><c> sixth</c>
+
+00:07:43.589 --> 00:07:43.599 align:start position:0%
+similarly if i want to print the sixth
+ 
+
+00:07:43.599 --> 00:07:45.029 align:start position:0%
+similarly if i want to print the sixth
+location<00:07:44.080><c> so</c><00:07:44.240><c> it</c><00:07:44.319><c> will</c><00:07:44.479><c> be</c><00:07:44.560><c> zero</c><00:07:44.720><c> one</c><00:07:44.879><c> two</c>
+
+00:07:45.029 --> 00:07:45.039 align:start position:0%
+location so it will be zero one two
+ 
+
+00:07:45.039 --> 00:07:47.350 align:start position:0%
+location so it will be zero one two
+three<00:07:45.199><c> four</c><00:07:45.360><c> five</c><00:07:45.520><c> six</c><00:07:46.080><c> again</c><00:07:46.560><c> n</c>
+
+00:07:47.350 --> 00:07:47.360 align:start position:0%
+three four five six again n
+ 
+
+00:07:47.360 --> 00:07:49.670 align:start position:0%
+three four five six again n
+length<00:07:47.599><c> of</c><00:07:47.759><c> iron</c><00:07:48.000><c> man</c><00:07:48.319><c> was</c><00:07:48.639><c> seven</c><00:07:49.120><c> seven</c><00:07:49.360><c> minus</c>
+
+00:07:49.670 --> 00:07:49.680 align:start position:0%
+length of iron man was seven seven minus
+ 
+
+00:07:49.680 --> 00:07:53.430 align:start position:0%
+length of iron man was seven seven minus
+one<00:07:49.840><c> is</c><00:07:50.000><c> six</c><00:07:50.560><c> so</c><00:07:50.800><c> again</c><00:07:51.120><c> adam</c><00:07:51.520><c> and</c><00:07:51.680><c> six</c><00:07:52.240><c> is</c><00:07:52.479><c> n</c>
+
+00:07:53.430 --> 00:07:53.440 align:start position:0%
+one is six so again adam and six is n
+ 
+
+00:07:53.440 --> 00:07:55.270 align:start position:0%
+one is six so again adam and six is n
+iron<00:07:53.759><c> man</c><00:07:53.919><c> minus</c><00:07:54.240><c> seven</c><00:07:54.560><c> starting</c><00:07:54.879><c> from</c><00:07:55.120><c> the</c>
+
+00:07:55.270 --> 00:07:55.280 align:start position:0%
+iron man minus seven starting from the
+ 
+
+00:07:55.280 --> 00:07:56.869 align:start position:0%
+iron man minus seven starting from the
+end<00:07:55.520><c> move</c><00:07:55.759><c> seven</c><00:07:56.000><c> locations</c><00:07:56.400><c> one</c><00:07:56.560><c> two</c><00:07:56.720><c> three</c>
+
+00:07:56.869 --> 00:07:56.879 align:start position:0%
+end move seven locations one two three
+ 
+
+00:07:56.879 --> 00:07:58.869 align:start position:0%
+end move seven locations one two three
+four<00:07:57.039><c> five</c><00:07:57.199><c> six</c><00:07:57.360><c> seven</c><00:07:57.919><c> so</c><00:07:58.160><c> you</c><00:07:58.400><c> will</c><00:07:58.560><c> be</c>
+
+00:07:58.869 --> 00:07:58.879 align:start position:0%
+four five six seven so you will be
+ 
+
+00:07:58.879 --> 00:08:01.430 align:start position:0%
+four five six seven so you will be
+moving<00:07:59.280><c> from</c><00:07:59.599><c> end</c><00:07:59.840><c> to</c><00:08:00.000><c> eventually</c><00:08:00.560><c> i</c><00:08:00.960><c> of</c><00:08:01.120><c> iron</c>
+
+00:08:01.430 --> 00:08:01.440 align:start position:0%
+moving from end to eventually i of iron
+ 
+
+00:08:01.440 --> 00:08:04.309 align:start position:0%
+moving from end to eventually i of iron
+man<00:08:02.000><c> so</c><00:08:02.160><c> i</c><00:08:02.400><c> will</c><00:08:02.560><c> be</c><00:08:02.800><c> printed</c><00:08:03.199><c> in</c><00:08:03.280><c> this</c><00:08:03.520><c> case</c>
+
+00:08:04.309 --> 00:08:04.319 align:start position:0%
+man so i will be printed in this case
+ 
+
+00:08:04.319 --> 00:08:05.110 align:start position:0%
+man so i will be printed in this case
+and
+
+00:08:05.110 --> 00:08:05.120 align:start position:0%
+and
+ 
+
+00:08:05.120 --> 00:08:07.510 align:start position:0%
+and
+iron<00:08:05.440><c> one</c><00:08:05.599><c> zero</c><00:08:06.080><c> means</c><00:08:06.560><c> i</c><00:08:06.800><c> only</c><00:08:07.120><c> the</c><00:08:07.280><c> first</c>
+
+00:08:07.510 --> 00:08:07.520 align:start position:0%
+iron one zero means i only the first
+ 
+
+00:08:07.520 --> 00:08:10.950 align:start position:0%
+iron one zero means i only the first
+value<00:08:07.840><c> say</c><00:08:08.080><c> n</c><00:08:08.319><c> n</c><00:08:08.560><c> n</c><00:08:09.120><c> and</c><00:08:09.360><c> i</c><00:08:09.680><c> i</c><00:08:10.160><c> so</c><00:08:10.319><c> these</c><00:08:10.560><c> are</c><00:08:10.639><c> the</c>
+
+00:08:10.950 --> 00:08:10.960 align:start position:0%
+value say n n n and i i so these are the
+ 
+
+00:08:10.960 --> 00:08:13.749 align:start position:0%
+value say n n n and i i so these are the
+five<00:08:11.199><c> values</c><00:08:11.520><c> which</c><00:08:11.759><c> are</c><00:08:11.919><c> being</c><00:08:12.080><c> printed</c>
+
+00:08:13.749 --> 00:08:13.759 align:start position:0%
+five values which are being printed
+ 
+
+00:08:13.759 --> 00:08:15.990 align:start position:0%
+five values which are being printed
+okay<00:08:14.240><c> moving</c><00:08:14.479><c> ahead</c>
+
+00:08:15.990 --> 00:08:16.000 align:start position:0%
+okay moving ahead
+ 
+
+00:08:16.000 --> 00:08:19.110 align:start position:0%
+okay moving ahead
+so<00:08:16.160><c> let's</c><00:08:16.400><c> say</c><00:08:16.720><c> that</c><00:08:17.039><c> i</c><00:08:17.120><c> have</c><00:08:17.280><c> this</c><00:08:18.000><c> list</c><00:08:18.319><c> of</c><00:08:18.800><c> tv</c>
+
+00:08:19.110 --> 00:08:19.120 align:start position:0%
+so let's say that i have this list of tv
+ 
+
+00:08:19.120 --> 00:08:22.070 align:start position:0%
+so let's say that i have this list of tv
+series<00:08:19.919><c> flash</c><00:08:20.479><c> arrow</c><00:08:20.960><c> grayson</c><00:08:21.440><c> acme</c>
+
+00:08:22.070 --> 00:08:22.080 align:start position:0%
+series flash arrow grayson acme
+ 
+
+00:08:22.080 --> 00:08:24.309 align:start position:0%
+series flash arrow grayson acme
+elementary<00:08:22.720><c> and</c><00:08:22.879><c> share</c><00:08:23.120><c> lock</c>
+
+00:08:24.309 --> 00:08:24.319 align:start position:0%
+elementary and share lock
+ 
+
+00:08:24.319 --> 00:08:25.589 align:start position:0%
+elementary and share lock
+so
+
+00:08:25.589 --> 00:08:25.599 align:start position:0%
+so
+ 
+
+00:08:25.599 --> 00:08:28.230 align:start position:0%
+so
+let's<00:08:26.000><c> work</c><00:08:26.240><c> with</c><00:08:26.479><c> this</c><00:08:26.720><c> list</c><00:08:27.199><c> with</c><00:08:27.599><c> tv</c><00:08:27.919><c> series</c>
+
+00:08:28.230 --> 00:08:28.240 align:start position:0%
+let's work with this list with tv series
+ 
+
+00:08:28.240 --> 00:08:31.589 align:start position:0%
+let's work with this list with tv series
+names<00:08:28.879><c> so</c><00:08:29.120><c> length</c><00:08:29.440><c> is</c><00:08:29.840><c> 5</c><00:08:30.400><c> obviously</c><00:08:31.199><c> now</c><00:08:31.360><c> if</c><00:08:31.520><c> i</c>
+
+00:08:31.589 --> 00:08:31.599 align:start position:0%
+names so length is 5 obviously now if i
+ 
+
+00:08:31.599 --> 00:08:33.909 align:start position:0%
+names so length is 5 obviously now if i
+want<00:08:31.840><c> to</c><00:08:32.000><c> print</c><00:08:32.240><c> tv</c><00:08:32.560><c> series</c><00:08:32.880><c> 0</c>
+
+00:08:33.909 --> 00:08:33.919 align:start position:0%
+want to print tv series 0
+ 
+
+00:08:33.919 --> 00:08:36.389 align:start position:0%
+want to print tv series 0
+it<00:08:34.000><c> will</c><00:08:34.159><c> be</c><00:08:34.320><c> the</c><00:08:34.399><c> first</c><00:08:34.640><c> name</c><00:08:35.039><c> right</c><00:08:35.839><c> so</c><00:08:36.080><c> flash</c>
+
+00:08:36.389 --> 00:08:36.399 align:start position:0%
+it will be the first name right so flash
+ 
+
+00:08:36.399 --> 00:08:38.949 align:start position:0%
+it will be the first name right so flash
+will<00:08:36.560><c> be</c><00:08:36.640><c> printed</c><00:08:37.440><c> in</c><00:08:37.599><c> this</c><00:08:37.839><c> case</c><00:08:38.560><c> if</c><00:08:38.719><c> i</c><00:08:38.800><c> write</c>
+
+00:08:38.949 --> 00:08:38.959 align:start position:0%
+will be printed in this case if i write
+ 
+
+00:08:38.959 --> 00:08:41.990 align:start position:0%
+will be printed in this case if i write
+tvc<00:08:39.360><c> this</c><00:08:39.519><c> minus</c><00:08:39.839><c> one</c><00:08:40.080><c> it</c><00:08:40.240><c> means</c><00:08:40.959><c> the</c>
+
+00:08:41.990 --> 00:08:42.000 align:start position:0%
+tvc this minus one it means the
+ 
+
+00:08:42.000 --> 00:08:45.590 align:start position:0%
+tvc this minus one it means the
+first<00:08:42.320><c> value</c><00:08:43.039><c> starting</c><00:08:43.440><c> from</c><00:08:43.680><c> end</c><00:08:44.399><c> so</c><00:08:44.959><c> it</c><00:08:45.120><c> is</c>
+
+00:08:45.590 --> 00:08:45.600 align:start position:0%
+first value starting from end so it is
+ 
+
+00:08:45.600 --> 00:08:49.110 align:start position:0%
+first value starting from end so it is
+sherlock<00:08:46.399><c> and</c><00:08:46.640><c> minus</c><00:08:46.959><c> two</c><00:08:47.120><c> means</c><00:08:47.920><c> elementary</c>
+
+00:08:49.110 --> 00:08:49.120 align:start position:0%
+sherlock and minus two means elementary
+ 
+
+00:08:49.120 --> 00:08:49.990 align:start position:0%
+sherlock and minus two means elementary
+okay
+
+00:08:49.990 --> 00:08:50.000 align:start position:0%
+okay
+ 
+
+00:08:50.000 --> 00:08:52.630 align:start position:0%
+okay
+okay<00:08:50.320><c> printing</c><00:08:50.800><c> these</c><00:08:51.120><c> it</c><00:08:51.279><c> should</c><00:08:51.519><c> be</c><00:08:52.160><c> flash</c>
+
+00:08:52.630 --> 00:08:52.640 align:start position:0%
+okay printing these it should be flash
+ 
+
+00:08:52.640 --> 00:08:55.030 align:start position:0%
+okay printing these it should be flash
+share<00:08:52.880><c> log</c><00:08:53.040><c> and</c><00:08:53.200><c> elementary</c><00:08:54.240><c> right</c>
+
+00:08:55.030 --> 00:08:55.040 align:start position:0%
+share log and elementary right
+ 
+
+00:08:55.040 --> 00:08:57.190 align:start position:0%
+share log and elementary right
+moving<00:08:55.360><c> ahead</c><00:08:55.920><c> if</c><00:08:56.160><c> i</c><00:08:56.240><c> want</c><00:08:56.480><c> to</c>
+
+00:08:57.190 --> 00:08:57.200 align:start position:0%
+moving ahead if i want to
+ 
+
+00:08:57.200 --> 00:09:00.070 align:start position:0%
+moving ahead if i want to
+print<00:08:57.519><c> this</c><00:08:58.160><c> one</c><00:08:58.480><c> colon</c><00:08:58.800><c> code</c><00:08:59.360><c> it</c><00:08:59.600><c> means</c><00:08:59.839><c> that</c>
+
+00:09:00.070 --> 00:09:00.080 align:start position:0%
+print this one colon code it means that
+ 
+
+00:09:00.080 --> 00:09:02.790 align:start position:0%
+print this one colon code it means that
+start<00:09:00.320><c> from</c><00:09:00.560><c> one</c><00:09:00.880><c> including</c><00:09:01.279><c> the</c><00:09:01.519><c> one</c><00:09:02.080><c> value</c>
+
+00:09:02.790 --> 00:09:02.800 align:start position:0%
+start from one including the one value
+ 
+
+00:09:02.800 --> 00:09:04.150 align:start position:0%
+start from one including the one value
+but<00:09:03.040><c> till</c><00:09:03.360><c> four</c>
+
+00:09:04.150 --> 00:09:04.160 align:start position:0%
+but till four
+ 
+
+00:09:04.160 --> 00:09:06.150 align:start position:0%
+but till four
+so<00:09:04.560><c> you</c><00:09:04.720><c> do</c><00:09:04.880><c> not</c><00:09:05.120><c> have</c><00:09:05.279><c> to</c><00:09:05.440><c> include</c><00:09:05.760><c> the</c><00:09:05.920><c> four</c>
+
+00:09:06.150 --> 00:09:06.160 align:start position:0%
+so you do not have to include the four
+ 
+
+00:09:06.160 --> 00:09:08.630 align:start position:0%
+so you do not have to include the four
+you<00:09:06.480><c> you</c><00:09:06.640><c> have</c><00:09:06.800><c> to</c><00:09:06.959><c> keep</c><00:09:07.200><c> it</c><00:09:07.360><c> exclusive</c>
+
+00:09:08.630 --> 00:09:08.640 align:start position:0%
+you you have to keep it exclusive
+ 
+
+00:09:08.640 --> 00:09:10.230 align:start position:0%
+you you have to keep it exclusive
+so
+
+00:09:10.230 --> 00:09:10.240 align:start position:0%
+so
+ 
+
+00:09:10.240 --> 00:09:12.389 align:start position:0%
+so
+one<00:09:10.560><c> two</c><00:09:10.800><c> three</c><00:09:11.040><c> will</c><00:09:11.200><c> be</c><00:09:11.360><c> printed</c><00:09:11.920><c> okay</c><00:09:12.240><c> let's</c>
+
+00:09:12.389 --> 00:09:12.399 align:start position:0%
+one two three will be printed okay let's
+ 
+
+00:09:12.399 --> 00:09:15.509 align:start position:0%
+one two three will be printed okay let's
+see<00:09:12.640><c> one</c><00:09:12.800><c> two</c><00:09:12.959><c> three</c><00:09:13.200><c> names</c><00:09:14.000><c> so</c><00:09:14.320><c> this</c><00:09:14.560><c> is</c><00:09:14.720><c> one</c>
+
+00:09:15.509 --> 00:09:15.519 align:start position:0%
+see one two three names so this is one
+ 
+
+00:09:15.519 --> 00:09:18.150 align:start position:0%
+see one two three names so this is one
+this<00:09:15.760><c> is</c><00:09:16.000><c> two</c><00:09:16.399><c> and</c><00:09:16.560><c> this</c><00:09:16.720><c> is</c><00:09:16.880><c> three</c><00:09:17.519><c> okay</c><00:09:17.839><c> arrow</c>
+
+00:09:18.150 --> 00:09:18.160 align:start position:0%
+this is two and this is three okay arrow
+ 
+
+00:09:18.160 --> 00:09:19.670 align:start position:0%
+this is two and this is three okay arrow
+grayson<00:09:18.480><c> at</c><00:09:18.640><c> me</c><00:09:18.800><c> and</c><00:09:18.880><c> elementary</c><00:09:19.360><c> should</c><00:09:19.519><c> be</c>
+
+00:09:19.670 --> 00:09:19.680 align:start position:0%
+grayson at me and elementary should be
+ 
+
+00:09:19.680 --> 00:09:24.790 align:start position:0%
+grayson at me and elementary should be
+the<00:09:19.760><c> output</c><00:09:20.160><c> let's</c><00:09:20.399><c> see</c>
+
+00:09:24.790 --> 00:09:24.800 align:start position:0%
+ 
+ 
+
+00:09:24.800 --> 00:09:25.829 align:start position:0%
+ 
+okay
+
+00:09:25.829 --> 00:09:25.839 align:start position:0%
+okay
+ 
+
+00:09:25.839 --> 00:09:28.870 align:start position:0%
+okay
+moving<00:09:26.160><c> ahead</c><00:09:26.560><c> again</c><00:09:26.959><c> now</c><00:09:27.360><c> three</c><00:09:27.839><c> to</c><00:09:28.080><c> five</c><00:09:28.640><c> so</c>
+
+00:09:28.870 --> 00:09:28.880 align:start position:0%
+moving ahead again now three to five so
+ 
+
+00:09:28.880 --> 00:09:30.470 align:start position:0%
+moving ahead again now three to five so
+include<00:09:29.360><c> third</c>
+
+00:09:30.470 --> 00:09:30.480 align:start position:0%
+include third
+ 
+
+00:09:30.480 --> 00:09:32.389 align:start position:0%
+include third
+but<00:09:30.720><c> exclude</c><00:09:31.200><c> five</c><00:09:31.519><c> so</c><00:09:31.680><c> three</c><00:09:31.920><c> and</c><00:09:32.080><c> four</c><00:09:32.240><c> will</c>
+
+00:09:32.389 --> 00:09:32.399 align:start position:0%
+but exclude five so three and four will
+ 
+
+00:09:32.399 --> 00:09:33.590 align:start position:0%
+but exclude five so three and four will
+be<00:09:32.560><c> printed</c>
+
+00:09:33.590 --> 00:09:33.600 align:start position:0%
+be printed
+ 
+
+00:09:33.600 --> 00:09:35.670 align:start position:0%
+be printed
+so<00:09:33.839><c> zero</c><00:09:34.160><c> one</c><00:09:34.399><c> two</c><00:09:34.880><c> three</c>
+
+00:09:35.670 --> 00:09:35.680 align:start position:0%
+so zero one two three
+ 
+
+00:09:35.680 --> 00:09:38.389 align:start position:0%
+so zero one two three
+and<00:09:35.920><c> 4</c><00:09:36.560><c> so</c><00:09:36.720><c> elementary</c><00:09:37.440><c> and</c><00:09:37.680><c> sherlock</c><00:09:38.080><c> will</c><00:09:38.240><c> be</c>
+
+00:09:38.389 --> 00:09:38.399 align:start position:0%
+and 4 so elementary and sherlock will be
+ 
+
+00:09:38.399 --> 00:09:42.070 align:start position:0%
+and 4 so elementary and sherlock will be
+printed<00:09:39.200><c> in</c><00:09:39.279><c> this</c><00:09:39.519><c> case</c>
+
+00:09:42.070 --> 00:09:42.080 align:start position:0%
+ 
+ 
+
+00:09:42.080 --> 00:09:43.590 align:start position:0%
+ 
+iron<00:09:42.480><c> man</c>
+
+00:09:43.590 --> 00:09:43.600 align:start position:0%
+iron man
+ 
+
+00:09:43.600 --> 00:09:45.430 align:start position:0%
+iron man
+0<00:09:43.920><c> 2</c><00:09:44.160><c> 3</c><00:09:44.480><c> it</c><00:09:44.640><c> means</c>
+
+00:09:45.430 --> 00:09:45.440 align:start position:0%
+0 2 3 it means
+ 
+
+00:09:45.440 --> 00:09:48.070 align:start position:0%
+0 2 3 it means
+within<00:09:45.839><c> iron</c><00:09:46.240><c> man</c><00:09:46.480><c> which</c><00:09:46.720><c> was</c><00:09:46.880><c> a</c><00:09:46.959><c> string</c><00:09:47.760><c> we</c>
+
+00:09:48.070 --> 00:09:48.080 align:start position:0%
+within iron man which was a string we
+ 
+
+00:09:48.080 --> 00:09:50.389 align:start position:0%
+within iron man which was a string we
+had<00:09:48.640><c> allocated</c><00:09:49.360><c> initially</c>
+
+00:09:50.389 --> 00:09:50.399 align:start position:0%
+had allocated initially
+ 
+
+00:09:50.399 --> 00:09:53.190 align:start position:0%
+had allocated initially
+so<00:09:50.720><c> capital</c><00:09:51.200><c> i</c><00:09:51.440><c> was</c><00:09:51.600><c> the</c><00:09:51.760><c> zeroth</c><00:09:52.080><c> location</c>
+
+00:09:53.190 --> 00:09:53.200 align:start position:0%
+so capital i was the zeroth location
+ 
+
+00:09:53.200 --> 00:09:56.710 align:start position:0%
+so capital i was the zeroth location
+r<00:09:53.519><c> o</c><00:09:53.680><c> n</c><00:09:54.000><c> so</c><00:09:54.240><c> i</c><00:09:54.560><c> r</c><00:09:54.800><c> o</c><00:09:55.040><c> n</c><00:09:55.200><c> 0</c><00:09:55.519><c> 1</c><00:09:55.760><c> 2</c>
+
+00:09:56.710 --> 00:09:56.720 align:start position:0%
+r o n so i r o n 0 1 2
+ 
+
+00:09:56.720 --> 00:09:59.030 align:start position:0%
+r o n so i r o n 0 1 2
+but<00:09:56.959><c> not</c><00:09:57.120><c> the</c><00:09:57.279><c> three</c><00:09:57.519><c> so</c><00:09:57.839><c> only</c><00:09:58.160><c> i</c><00:09:58.480><c> r</c><00:09:58.640><c> o</c><00:09:58.800><c> will</c><00:09:58.880><c> be</c>
+
+00:09:59.030 --> 00:09:59.040 align:start position:0%
+but not the three so only i r o will be
+ 
+
+00:09:59.040 --> 00:10:02.790 align:start position:0%
+but not the three so only i r o will be
+printed<00:09:59.440><c> in</c><00:09:59.519><c> this</c><00:09:59.680><c> case</c>
+
+00:10:02.790 --> 00:10:02.800 align:start position:0%
+ 
+ 
+
+00:10:02.800 --> 00:10:04.550 align:start position:0%
+ 
+now<00:10:03.200><c> if</c><00:10:03.360><c> you</c><00:10:03.519><c> do</c><00:10:03.680><c> not</c><00:10:03.839><c> want</c><00:10:04.079><c> to</c><00:10:04.160><c> give</c><00:10:04.399><c> the</c>
+
+00:10:04.550 --> 00:10:04.560 align:start position:0%
+now if you do not want to give the
+ 
+
+00:10:04.560 --> 00:10:05.990 align:start position:0%
+now if you do not want to give the
+starting<00:10:04.959><c> value</c>
+
+00:10:05.990 --> 00:10:06.000 align:start position:0%
+starting value
+ 
+
+00:10:06.000 --> 00:10:08.310 align:start position:0%
+starting value
+it<00:10:06.160><c> will</c><00:10:06.320><c> start</c><00:10:06.640><c> from</c><00:10:06.800><c> the</c><00:10:06.959><c> first</c><00:10:07.680><c> but</c><00:10:07.920><c> it</c><00:10:08.079><c> will</c>
+
+00:10:08.310 --> 00:10:08.320 align:start position:0%
+it will start from the first but it will
+ 
+
+00:10:08.320 --> 00:10:11.190 align:start position:0%
+it will start from the first but it will
+go<00:10:08.720><c> till</c><00:10:08.959><c> this</c><00:10:09.200><c> number</c><00:10:09.920><c> excluding</c><00:10:10.480><c> it</c><00:10:10.800><c> so</c><00:10:10.959><c> zero</c>
+
+00:10:11.190 --> 00:10:11.200 align:start position:0%
+go till this number excluding it so zero
+ 
+
+00:10:11.200 --> 00:10:14.790 align:start position:0%
+go till this number excluding it so zero
+one<00:10:11.440><c> two</c><00:10:11.680><c> again</c><00:10:12.240><c> again</c><00:10:12.640><c> iro</c><00:10:13.040><c> will</c><00:10:13.200><c> be</c><00:10:13.360><c> printed</c>
+
+00:10:14.790 --> 00:10:14.800 align:start position:0%
+one two again again iro will be printed
+ 
+
+00:10:14.800 --> 00:10:15.829 align:start position:0%
+one two again again iro will be printed
+right
+
+00:10:15.829 --> 00:10:15.839 align:start position:0%
+right
+ 
+
+00:10:15.839 --> 00:10:18.630 align:start position:0%
+right
+so<00:10:16.079><c> within</c><00:10:16.399><c> tv</c><00:10:16.640><c> series</c><00:10:17.040><c> also</c><00:10:17.440><c> that</c><00:10:17.680><c> list</c><00:10:18.320><c> it</c><00:10:18.480><c> is</c>
+
+00:10:18.630 --> 00:10:18.640 align:start position:0%
+so within tv series also that list it is
+ 
+
+00:10:18.640 --> 00:10:20.389 align:start position:0%
+so within tv series also that list it is
+valid<00:10:18.880><c> zero</c><00:10:19.200><c> one</c><00:10:19.360><c> two</c><00:10:19.600><c> the</c><00:10:19.680><c> first</c><00:10:19.920><c> three</c><00:10:20.160><c> names</c>
+
+00:10:20.389 --> 00:10:20.399 align:start position:0%
+valid zero one two the first three names
+ 
+
+00:10:20.399 --> 00:10:23.110 align:start position:0%
+valid zero one two the first three names
+of<00:10:20.480><c> the</c><00:10:20.560><c> tv</c><00:10:20.800><c> series</c><00:10:21.040><c> will</c><00:10:21.200><c> be</c><00:10:21.360><c> printed</c>
+
+00:10:23.110 --> 00:10:23.120 align:start position:0%
+of the tv series will be printed
+ 
+
+00:10:23.120 --> 00:10:24.949 align:start position:0%
+of the tv series will be printed
+and<00:10:23.440><c> in</c><00:10:23.600><c> this</c><00:10:23.839><c> case</c><00:10:24.079><c> we</c><00:10:24.240><c> have</c><00:10:24.320><c> not</c><00:10:24.560><c> given</c><00:10:24.800><c> the</c>
+
+00:10:24.949 --> 00:10:24.959 align:start position:0%
+and in this case we have not given the
+ 
+
+00:10:24.959 --> 00:10:27.350 align:start position:0%
+and in this case we have not given the
+ending<00:10:25.279><c> value</c><00:10:25.680><c> it</c><00:10:25.920><c> means</c><00:10:26.480><c> starting</c><00:10:26.800><c> from</c><00:10:26.959><c> two</c>
+
+00:10:27.350 --> 00:10:27.360 align:start position:0%
+ending value it means starting from two
+ 
+
+00:10:27.360 --> 00:10:29.670 align:start position:0%
+ending value it means starting from two
+you<00:10:27.600><c> have</c><00:10:27.760><c> to</c><00:10:27.920><c> go</c><00:10:28.079><c> till</c><00:10:28.399><c> end</c>
+
+00:10:29.670 --> 00:10:29.680 align:start position:0%
+you have to go till end
+ 
+
+00:10:29.680 --> 00:10:31.750 align:start position:0%
+you have to go till end
+so<00:10:29.839><c> grayson</c><00:10:30.240><c> at</c><00:10:30.480><c> me</c><00:10:30.720><c> elementary</c><00:10:31.360><c> and</c><00:10:31.440><c> sherlock</c>
+
+00:10:31.750 --> 00:10:31.760 align:start position:0%
+so grayson at me elementary and sherlock
+ 
+
+00:10:31.760 --> 00:10:33.670 align:start position:0%
+so grayson at me elementary and sherlock
+will<00:10:31.839><c> be</c><00:10:32.000><c> printed</c><00:10:32.640><c> so</c><00:10:32.880><c> if</c><00:10:32.959><c> you</c><00:10:33.040><c> want</c><00:10:33.279><c> to</c><00:10:33.440><c> print</c>
+
+00:10:33.670 --> 00:10:33.680 align:start position:0%
+will be printed so if you want to print
+ 
+
+00:10:33.680 --> 00:10:35.590 align:start position:0%
+will be printed so if you want to print
+the<00:10:33.760><c> full</c><00:10:34.160><c> tv</c><00:10:34.480><c> series</c>
+
+00:10:35.590 --> 00:10:35.600 align:start position:0%
+the full tv series
+ 
+
+00:10:35.600 --> 00:10:38.470 align:start position:0%
+the full tv series
+list<00:10:36.399><c> you</c><00:10:36.560><c> can</c><00:10:36.800><c> put</c><00:10:37.040><c> a</c><00:10:37.120><c> colon</c><00:10:37.760><c> without</c><00:10:38.240><c> the</c>
+
+00:10:38.470 --> 00:10:38.480 align:start position:0%
+list you can put a colon without the
+ 
+
+00:10:38.480 --> 00:10:40.230 align:start position:0%
+list you can put a colon without the
+starting<00:10:38.959><c> and</c><00:10:39.040><c> land</c><00:10:39.279><c> value</c><00:10:39.680><c> the</c><00:10:39.839><c> full</c><00:10:40.000><c> tv</c>
+
+00:10:40.230 --> 00:10:40.240 align:start position:0%
+starting and land value the full tv
+ 
+
+00:10:40.240 --> 00:10:42.470 align:start position:0%
+starting and land value the full tv
+series<00:10:40.560><c> will</c><00:10:40.720><c> be</c><00:10:40.800><c> printed</c>
+
+00:10:42.470 --> 00:10:42.480 align:start position:0%
+series will be printed
+ 
+
+00:10:42.480 --> 00:10:43.350 align:start position:0%
+series will be printed
+now
+
+00:10:43.350 --> 00:10:43.360 align:start position:0%
+now
+ 
+
+00:10:43.360 --> 00:10:47.590 align:start position:0%
+now
+2<00:10:43.760><c> colon</c><00:10:44.079><c> -2</c><00:10:45.200><c> so</c><00:10:46.000><c> 2</c><00:10:46.240><c> is</c><00:10:46.399><c> the</c><00:10:46.560><c> starting</c><00:10:46.880><c> point</c><00:10:47.360><c> 0</c>
+
+00:10:47.590 --> 00:10:47.600 align:start position:0%
+2 colon -2 so 2 is the starting point 0
+ 
+
+00:10:47.600 --> 00:10:50.470 align:start position:0%
+2 colon -2 so 2 is the starting point 0
+1<00:10:47.839><c> 2</c><00:10:48.320><c> okay</c><00:10:48.959><c> and</c><00:10:49.360><c> minus</c><00:10:49.680><c> 2</c><00:10:49.920><c> is</c><00:10:50.000><c> the</c><00:10:50.079><c> endpoint</c>
+
+00:10:50.470 --> 00:10:50.480 align:start position:0%
+1 2 okay and minus 2 is the endpoint
+ 
+
+00:10:50.480 --> 00:10:53.030 align:start position:0%
+1 2 okay and minus 2 is the endpoint
+minus<00:10:50.720><c> 2</c><00:10:50.880><c> means</c><00:10:51.120><c> minus</c><00:10:51.519><c> 1</c><00:10:51.760><c> minus</c><00:10:52.079><c> 2</c><00:10:52.560><c> so</c><00:10:52.720><c> this</c><00:10:52.959><c> is</c>
+
+00:10:53.030 --> 00:10:53.040 align:start position:0%
+minus 2 means minus 1 minus 2 so this is
+ 
+
+00:10:53.040 --> 00:10:55.030 align:start position:0%
+minus 2 means minus 1 minus 2 so this is
+the<00:10:53.200><c> end</c><00:10:53.360><c> point</c><00:10:53.680><c> obviously</c><00:10:54.079><c> you</c><00:10:54.240><c> have</c><00:10:54.640><c> you</c><00:10:54.880><c> do</c>
+
+00:10:55.030 --> 00:10:55.040 align:start position:0%
+the end point obviously you have you do
+ 
+
+00:10:55.040 --> 00:10:56.550 align:start position:0%
+the end point obviously you have you do
+not<00:10:55.279><c> have</c><00:10:55.600><c> to</c>
+
+00:10:56.550 --> 00:10:56.560 align:start position:0%
+not have to
+ 
+
+00:10:56.560 --> 00:10:58.949 align:start position:0%
+not have to
+include<00:10:56.959><c> this</c><00:10:57.440><c> so</c><00:10:57.680><c> only</c><00:10:58.000><c> this</c><00:10:58.480><c> name</c><00:10:58.640><c> will</c><00:10:58.880><c> be</c>
+
+00:10:58.949 --> 00:10:58.959 align:start position:0%
+include this so only this name will be
+ 
+
+00:10:58.959 --> 00:11:01.990 align:start position:0%
+include this so only this name will be
+printed<00:10:59.600><c> let's</c><00:10:59.839><c> see</c>
+
+00:11:01.990 --> 00:11:02.000 align:start position:0%
+printed let's see
+ 
+
+00:11:02.000 --> 00:11:04.069 align:start position:0%
+printed let's see
+only<00:11:02.240><c> one</c><00:11:02.399><c> name</c><00:11:02.720><c> is</c><00:11:02.800><c> being</c><00:11:03.120><c> printed</c>
+
+00:11:04.069 --> 00:11:04.079 align:start position:0%
+only one name is being printed
+ 
+
+00:11:04.079 --> 00:11:05.509 align:start position:0%
+only one name is being printed
+now<00:11:04.240><c> moving</c><00:11:04.560><c> to</c><00:11:04.720><c> the</c>
+
+00:11:05.509 --> 00:11:05.519 align:start position:0%
+now moving to the
+ 
+
+00:11:05.519 --> 00:11:07.670 align:start position:0%
+now moving to the
+second<00:11:06.160><c> type</c><00:11:06.399><c> of</c><00:11:06.640><c> data</c><00:11:06.880><c> structure</c>
+
+00:11:07.670 --> 00:11:07.680 align:start position:0%
+second type of data structure
+ 
+
+00:11:07.680 --> 00:11:10.230 align:start position:0%
+second type of data structure
+dictionaries<00:11:08.800><c> so</c><00:11:09.040><c> this</c><00:11:09.279><c> is</c>
+
+00:11:10.230 --> 00:11:10.240 align:start position:0%
+dictionaries so this is
+ 
+
+00:11:10.240 --> 00:11:12.470 align:start position:0%
+dictionaries so this is
+unordered<00:11:11.040><c> so</c><00:11:11.360><c> in</c><00:11:11.440><c> this</c><00:11:11.760><c> we</c><00:11:12.000><c> have</c><00:11:12.160><c> to</c><00:11:12.240><c> work</c>
+
+00:11:12.470 --> 00:11:12.480 align:start position:0%
+unordered so in this we have to work
+ 
+
+00:11:12.480 --> 00:11:14.790 align:start position:0%
+unordered so in this we have to work
+with<00:11:12.640><c> the</c><00:11:12.720><c> key</c><00:11:12.880><c> value</c><00:11:13.200><c> here</c><00:11:13.920><c> i</c><00:11:14.079><c> will</c><00:11:14.480><c> just</c><00:11:14.640><c> show</c>
+
+00:11:14.790 --> 00:11:14.800 align:start position:0%
+with the key value here i will just show
+ 
+
+00:11:14.800 --> 00:11:16.230 align:start position:0%
+with the key value here i will just show
+the<00:11:14.959><c> example</c>
+
+00:11:16.230 --> 00:11:16.240 align:start position:0%
+the example
+ 
+
+00:11:16.240 --> 00:11:18.630 align:start position:0%
+the example
+but<00:11:16.560><c> in</c><00:11:16.720><c> this</c><00:11:16.959><c> case</c><00:11:17.600><c> unordered</c><00:11:18.000><c> collection</c><00:11:18.560><c> is</c>
+
+00:11:18.630 --> 00:11:18.640 align:start position:0%
+but in this case unordered collection is
+ 
+
+00:11:18.640 --> 00:11:21.590 align:start position:0%
+but in this case unordered collection is
+there<00:11:19.279><c> so</c><00:11:19.760><c> even</c><00:11:20.079><c> when</c><00:11:20.320><c> you</c><00:11:20.640><c> have</c>
+
+00:11:21.590 --> 00:11:21.600 align:start position:0%
+there so even when you have
+ 
+
+00:11:21.600 --> 00:11:23.910 align:start position:0%
+there so even when you have
+allocated<00:11:22.399><c> five</c><00:11:22.800><c> let's</c><00:11:23.040><c> say</c><00:11:23.200><c> five</c><00:11:23.440><c> names</c><00:11:23.760><c> in</c>
+
+00:11:23.910 --> 00:11:23.920 align:start position:0%
+allocated five let's say five names in
+ 
+
+00:11:23.920 --> 00:11:24.949 align:start position:0%
+allocated five let's say five names in
+the
+
+00:11:24.949 --> 00:11:24.959 align:start position:0%
+the
+ 
+
+00:11:24.959 --> 00:11:26.069 align:start position:0%
+the
+dictionary
+
+00:11:26.069 --> 00:11:26.079 align:start position:0%
+dictionary
+ 
+
+00:11:26.079 --> 00:11:29.110 align:start position:0%
+dictionary
+with<00:11:26.320><c> key</c><00:11:26.560><c> and</c><00:11:26.720><c> value</c><00:11:28.079><c> if</c><00:11:28.240><c> you</c><00:11:28.399><c> print</c><00:11:28.800><c> the</c><00:11:28.959><c> full</c>
+
+00:11:29.110 --> 00:11:29.120 align:start position:0%
+with key and value if you print the full
+ 
+
+00:11:29.120 --> 00:11:31.110 align:start position:0%
+with key and value if you print the full
+dictionary<00:11:29.760><c> it</c><00:11:29.920><c> is</c><00:11:30.079><c> not</c><00:11:30.240><c> granted</c><00:11:30.880><c> that</c><00:11:31.040><c> the</c>
+
+00:11:31.110 --> 00:11:31.120 align:start position:0%
+dictionary it is not granted that the
+ 
+
+00:11:31.120 --> 00:11:33.990 align:start position:0%
+dictionary it is not granted that the
+sequence<00:11:31.519><c> will</c><00:11:31.680><c> remain</c><00:11:32.079><c> same</c><00:11:32.480><c> while</c><00:11:32.800><c> printing</c>
+
+00:11:33.990 --> 00:11:34.000 align:start position:0%
+sequence will remain same while printing
+ 
+
+00:11:34.000 --> 00:11:35.350 align:start position:0%
+sequence will remain same while printing
+that<00:11:34.240><c> is</c><00:11:34.399><c> creating</c><00:11:34.720><c> the</c><00:11:34.800><c> associations</c>
+
+00:11:35.350 --> 00:11:35.360 align:start position:0%
+that is creating the associations
+ 
+
+00:11:35.360 --> 00:11:36.870 align:start position:0%
+that is creating the associations
+between<00:11:35.600><c> the</c><00:11:35.680><c> two</c><00:11:35.839><c> pieces</c><00:11:36.240><c> of</c><00:11:36.320><c> data</c><00:11:36.640><c> so</c><00:11:36.800><c> we</c>
+
+00:11:36.870 --> 00:11:36.880 align:start position:0%
+between the two pieces of data so we
+ 
+
+00:11:36.880 --> 00:11:39.110 align:start position:0%
+between the two pieces of data so we
+will<00:11:37.120><c> see</c><00:11:37.360><c> that</c><00:11:37.600><c> how</c><00:11:37.839><c> this</c><00:11:38.480><c> key</c><00:11:38.640><c> value</c><00:11:38.880><c> pair</c>
+
+00:11:39.110 --> 00:11:39.120 align:start position:0%
+will see that how this key value pair
+ 
+
+00:11:39.120 --> 00:11:41.750 align:start position:0%
+will see that how this key value pair
+works<00:11:39.920><c> so</c><00:11:40.160><c> let's</c><00:11:40.399><c> say</c><00:11:40.880><c> that</c>
+
+00:11:41.750 --> 00:11:41.760 align:start position:0%
+works so let's say that
+ 
+
+00:11:41.760 --> 00:11:44.389 align:start position:0%
+works so let's say that
+rohit<00:11:42.000><c> sharma</c><00:11:42.480><c> has</c><00:11:42.720><c> his</c><00:11:42.880><c> jersey</c><00:11:43.200><c> number</c><00:11:43.440><c> as</c><00:11:43.600><c> 45</c>
+
+00:11:44.389 --> 00:11:44.399 align:start position:0%
+rohit sharma has his jersey number as 45
+ 
+
+00:11:44.399 --> 00:11:45.990 align:start position:0%
+rohit sharma has his jersey number as 45
+so<00:11:44.560><c> this</c><00:11:44.720><c> is</c><00:11:44.880><c> a</c><00:11:44.959><c> key</c><00:11:45.120><c> value</c><00:11:45.360><c> pair</c><00:11:45.680><c> and</c><00:11:45.760><c> this</c>
+
+00:11:45.990 --> 00:11:46.000 align:start position:0%
+so this is a key value pair and this
+ 
+
+00:11:46.000 --> 00:11:49.190 align:start position:0%
+so this is a key value pair and this
+rohi<00:11:46.320><c> sharma</c><00:11:46.800><c> is</c><00:11:46.880><c> the</c><00:11:47.040><c> key</c><00:11:47.519><c> value</c><00:11:47.839><c> is</c><00:11:48.000><c> 45</c>
+
+00:11:49.190 --> 00:11:49.200 align:start position:0%
+rohi sharma is the key value is 45
+ 
+
+00:11:49.200 --> 00:11:50.310 align:start position:0%
+rohi sharma is the key value is 45
+and
+
+00:11:50.310 --> 00:11:50.320 align:start position:0%
+and
+ 
+
+00:11:50.320 --> 00:11:53.430 align:start position:0%
+and
+obviously<00:11:50.880><c> value</c><00:11:51.600><c> can</c><00:11:51.839><c> be</c><00:11:52.079><c> same</c>
+
+00:11:53.430 --> 00:11:53.440 align:start position:0%
+obviously value can be same
+ 
+
+00:11:53.440 --> 00:11:56.790 align:start position:0%
+obviously value can be same
+let's<00:11:53.680><c> say</c><00:11:53.839><c> that</c><00:11:54.560><c> this</c><00:11:54.880><c> was</c><00:11:55.120><c> a</c><00:11:55.200><c> case</c><00:11:55.519><c> of</c><00:11:56.240><c> a</c><00:11:56.480><c> food</c>
+
+00:11:56.790 --> 00:11:56.800 align:start position:0%
+let's say that this was a case of a food
+ 
+
+00:11:56.800 --> 00:11:58.310 align:start position:0%
+let's say that this was a case of a food
+menu<00:11:57.120><c> in</c><00:11:57.200><c> a</c><00:11:57.279><c> restaurant</c>
+
+00:11:58.310 --> 00:11:58.320 align:start position:0%
+menu in a restaurant
+ 
+
+00:11:58.320 --> 00:12:00.550 align:start position:0%
+menu in a restaurant
+so<00:11:58.880><c> let's</c><00:11:59.040><c> say</c><00:11:59.200><c> this</c><00:11:59.440><c> was</c><00:11:59.600><c> a</c><00:11:59.680><c> rupee</c>
+
+00:12:00.550 --> 00:12:00.560 align:start position:0%
+so let's say this was a rupee
+ 
+
+00:12:00.560 --> 00:12:03.910 align:start position:0%
+so let's say this was a rupee
+this<00:12:00.880><c> this</c><00:12:01.040><c> was</c><00:12:01.279><c> the</c><00:12:01.360><c> price</c><00:12:01.680><c> of</c><00:12:01.839><c> a</c><00:12:02.480><c> food</c><00:12:03.120><c> so</c><00:12:03.360><c> 45</c>
+
+00:12:03.910 --> 00:12:03.920 align:start position:0%
+this this was the price of a food so 45
+ 
+
+00:12:03.920 --> 00:12:06.550 align:start position:0%
+this this was the price of a food so 45
+can<00:12:04.079><c> be</c><00:12:04.240><c> price</c><00:12:04.480><c> of</c><00:12:04.560><c> multiple</c><00:12:05.040><c> things</c><00:12:05.279><c> right</c><00:12:05.920><c> so</c>
+
+00:12:06.550 --> 00:12:06.560 align:start position:0%
+can be price of multiple things right so
+ 
+
+00:12:06.560 --> 00:12:08.710 align:start position:0%
+can be price of multiple things right so
+value<00:12:07.040><c> can</c><00:12:07.360><c> be</c><00:12:07.519><c> duplicate</c>
+
+00:12:08.710 --> 00:12:08.720 align:start position:0%
+value can be duplicate
+ 
+
+00:12:08.720 --> 00:12:10.710 align:start position:0%
+value can be duplicate
+but<00:12:08.959><c> key</c><00:12:09.279><c> has</c><00:12:09.440><c> to</c><00:12:09.519><c> be</c><00:12:09.680><c> unique</c>
+
+00:12:10.710 --> 00:12:10.720 align:start position:0%
+but key has to be unique
+ 
+
+00:12:10.720 --> 00:12:12.470 align:start position:0%
+but key has to be unique
+okay<00:12:11.040><c> so</c><00:12:11.200><c> p</c><00:12:11.360><c> must</c><00:12:11.519><c> be</c><00:12:11.680><c> unique</c><00:12:11.920><c> and</c><00:12:12.079><c> value</c><00:12:12.320><c> can</c>
+
+00:12:12.470 --> 00:12:12.480 align:start position:0%
+okay so p must be unique and value can
+ 
+
+00:12:12.480 --> 00:12:14.150 align:start position:0%
+okay so p must be unique and value can
+be<00:12:12.560><c> repeated</c>
+
+00:12:14.150 --> 00:12:14.160 align:start position:0%
+be repeated
+ 
+
+00:12:14.160 --> 00:12:15.190 align:start position:0%
+be repeated
+so<00:12:14.320><c> let's</c>
+
+00:12:15.190 --> 00:12:15.200 align:start position:0%
+so let's
+ 
+
+00:12:15.200 --> 00:12:17.990 align:start position:0%
+so let's
+generate<00:12:15.920><c> this</c><00:12:16.160><c> dictionary</c><00:12:16.720><c> in</c><00:12:16.880><c> which</c><00:12:17.440><c> i</c><00:12:17.600><c> have</c>
+
+00:12:17.990 --> 00:12:18.000 align:start position:0%
+generate this dictionary in which i have
+ 
+
+00:12:18.000 --> 00:12:20.230 align:start position:0%
+generate this dictionary in which i have
+named<00:12:18.320><c> it</c><00:12:18.480><c> as</c><00:12:18.639><c> jersey</c><00:12:18.959><c> number</c>
+
+00:12:20.230 --> 00:12:20.240 align:start position:0%
+named it as jersey number
+ 
+
+00:12:20.240 --> 00:12:22.710 align:start position:0%
+named it as jersey number
+i<00:12:20.399><c> have</c><00:12:20.800><c> taken</c><00:12:21.200><c> four</c><00:12:21.440><c> batchmen</c><00:12:22.399><c> with</c><00:12:22.560><c> their</c>
+
+00:12:22.710 --> 00:12:22.720 align:start position:0%
+i have taken four batchmen with their
+ 
+
+00:12:22.720 --> 00:12:25.670 align:start position:0%
+i have taken four batchmen with their
+jersey<00:12:23.040><c> numbers</c><00:12:23.839><c> as</c><00:12:24.079><c> key</c><00:12:24.240><c> value</c><00:12:24.560><c> pair</c>
+
+00:12:25.670 --> 00:12:25.680 align:start position:0%
+jersey numbers as key value pair
+ 
+
+00:12:25.680 --> 00:12:27.910 align:start position:0%
+jersey numbers as key value pair
+so<00:12:25.839><c> let's</c><00:12:26.079><c> define</c><00:12:26.480><c> it</c><00:12:26.959><c> now</c><00:12:27.120><c> if</c><00:12:27.279><c> i</c><00:12:27.440><c> print</c><00:12:27.680><c> this</c>
+
+00:12:27.910 --> 00:12:27.920 align:start position:0%
+so let's define it now if i print this
+ 
+
+00:12:27.920 --> 00:12:29.829 align:start position:0%
+so let's define it now if i print this
+dictionary
+
+00:12:29.829 --> 00:12:29.839 align:start position:0%
+dictionary
+ 
+
+00:12:29.839 --> 00:12:32.629 align:start position:0%
+dictionary
+this<00:12:30.079><c> will</c><00:12:30.240><c> be</c><00:12:30.399><c> printed</c>
+
+00:12:32.629 --> 00:12:32.639 align:start position:0%
+this will be printed
+ 
+
+00:12:32.639 --> 00:12:34.389 align:start position:0%
+this will be printed
+right<00:12:33.120><c> so</c>
+
+00:12:34.389 --> 00:12:34.399 align:start position:0%
+right so
+ 
+
+00:12:34.399 --> 00:12:36.710 align:start position:0%
+right so
+if<00:12:34.639><c> i</c><00:12:35.040><c> print</c><00:12:35.360><c> the</c><00:12:35.519><c> length</c><00:12:35.839><c> of</c><00:12:36.000><c> this</c><00:12:36.160><c> dictionary</c>
+
+00:12:36.710 --> 00:12:36.720 align:start position:0%
+if i print the length of this dictionary
+ 
+
+00:12:36.720 --> 00:12:38.230 align:start position:0%
+if i print the length of this dictionary
+now
+
+00:12:38.230 --> 00:12:38.240 align:start position:0%
+now
+ 
+
+00:12:38.240 --> 00:12:40.790 align:start position:0%
+now
+it<00:12:38.720><c> looks</c><00:12:39.040><c> like</c><00:12:39.360><c> eight</c><00:12:39.680><c> values</c><00:12:40.240><c> but</c><00:12:40.480><c> there</c><00:12:40.639><c> are</c>
+
+00:12:40.790 --> 00:12:40.800 align:start position:0%
+it looks like eight values but there are
+ 
+
+00:12:40.800 --> 00:12:41.990 align:start position:0%
+it looks like eight values but there are
+only<00:12:41.040><c> four</c>
+
+00:12:41.990 --> 00:12:42.000 align:start position:0%
+only four
+ 
+
+00:12:42.000 --> 00:12:43.910 align:start position:0%
+only four
+in<00:12:42.160><c> dictionary</c><00:12:42.800><c> because</c><00:12:43.120><c> it</c><00:12:43.279><c> is</c><00:12:43.360><c> a</c><00:12:43.440><c> key</c><00:12:43.600><c> value</c>
+
+00:12:43.910 --> 00:12:43.920 align:start position:0%
+in dictionary because it is a key value
+ 
+
+00:12:43.920 --> 00:12:46.230 align:start position:0%
+in dictionary because it is a key value
+pair<00:12:44.240><c> so</c><00:12:44.399><c> key</c><00:12:44.639><c> value</c><00:12:45.040><c> is</c><00:12:45.120><c> being</c><00:12:45.360><c> considered</c><00:12:45.839><c> as</c>
+
+00:12:46.230 --> 00:12:46.240 align:start position:0%
+pair so key value is being considered as
+ 
+
+00:12:46.240 --> 00:12:47.829 align:start position:0%
+pair so key value is being considered as
+one
+
+00:12:47.829 --> 00:12:47.839 align:start position:0%
+one
+ 
+
+00:12:47.839 --> 00:12:49.910 align:start position:0%
+one
+so<00:12:48.079><c> length</c><00:12:48.399><c> is</c><00:12:48.639><c> four</c>
+
+00:12:49.910 --> 00:12:49.920 align:start position:0%
+so length is four
+ 
+
+00:12:49.920 --> 00:12:51.829 align:start position:0%
+so length is four
+so<00:12:50.079><c> jersey</c><00:12:50.480><c> number</c><00:12:50.720><c> of</c><00:12:50.800><c> rohit</c><00:12:51.120><c> sharma</c><00:12:51.519><c> will</c><00:12:51.680><c> be</c>
+
+00:12:51.829 --> 00:12:51.839 align:start position:0%
+so jersey number of rohit sharma will be
+ 
+
+00:12:51.839 --> 00:12:54.710 align:start position:0%
+so jersey number of rohit sharma will be
+printed<00:12:52.240><c> in</c><00:12:52.320><c> this</c><00:12:52.560><c> case</c>
+
+00:12:54.710 --> 00:12:54.720 align:start position:0%
+printed in this case
+ 
+
+00:12:54.720 --> 00:12:56.870 align:start position:0%
+printed in this case
+but<00:12:54.959><c> now</c><00:12:55.279><c> if</c><00:12:55.440><c> i</c><00:12:55.600><c> want</c><00:12:55.839><c> to</c><00:12:56.000><c> print</c><00:12:56.320><c> jersey</c><00:12:56.639><c> number</c>
+
+00:12:56.870 --> 00:12:56.880 align:start position:0%
+but now if i want to print jersey number
+ 
+
+00:12:56.880 --> 00:12:59.430 align:start position:0%
+but now if i want to print jersey number
+of<00:12:57.040><c> yuvraj</c><00:12:57.519><c> singh</c><00:12:58.160><c> obviously</c><00:12:58.880><c> this</c><00:12:59.120><c> name</c><00:12:59.360><c> is</c>
+
+00:12:59.430 --> 00:12:59.440 align:start position:0%
+of yuvraj singh obviously this name is
+ 
+
+00:12:59.440 --> 00:13:03.430 align:start position:0%
+of yuvraj singh obviously this name is
+not<00:12:59.680><c> in</c><00:12:59.760><c> the</c><00:12:59.920><c> list</c><00:13:00.560><c> so</c><00:13:00.720><c> there</c><00:13:00.959><c> will</c><00:13:01.120><c> be</c><00:13:01.279><c> error</c>
+
+00:13:03.430 --> 00:13:03.440 align:start position:0%
+not in the list so there will be error
+ 
+
+00:13:03.440 --> 00:13:05.350 align:start position:0%
+not in the list so there will be error
+right<00:13:04.000><c> so</c><00:13:04.160><c> what</c><00:13:04.320><c> to</c><00:13:04.480><c> do</c><00:13:04.639><c> now</c>
+
+00:13:05.350 --> 00:13:05.360 align:start position:0%
+right so what to do now
+ 
+
+00:13:05.360 --> 00:13:07.829 align:start position:0%
+right so what to do now
+jersey<00:13:05.680><c> number</c><00:13:06.000><c> is</c><00:13:06.480><c> equal</c><00:13:06.720><c> to</c><00:13:06.800><c> 11</c>
+
+00:13:07.829 --> 00:13:07.839 align:start position:0%
+jersey number is equal to 11
+ 
+
+00:13:07.839 --> 00:13:09.030 align:start position:0%
+jersey number is equal to 11
+right
+
+00:13:09.030 --> 00:13:09.040 align:start position:0%
+right
+ 
+
+00:13:09.040 --> 00:13:11.110 align:start position:0%
+right
+okay<00:13:09.360><c> so</c><00:13:09.519><c> let's</c>
+
+00:13:11.110 --> 00:13:11.120 align:start position:0%
+okay so let's
+ 
+
+00:13:11.120 --> 00:13:14.310 align:start position:0%
+okay so let's
+do<00:13:11.360><c> this</c><00:13:11.600><c> one</c><00:13:12.240><c> so</c><00:13:12.560><c> this</c><00:13:12.880><c> key</c><00:13:13.120><c> value</c><00:13:13.920><c> has</c><00:13:14.079><c> been</c>
+
+00:13:14.310 --> 00:13:14.320 align:start position:0%
+do this one so this key value has been
+ 
+
+00:13:14.320 --> 00:13:16.310 align:start position:0%
+do this one so this key value has been
+added<00:13:14.560><c> to</c><00:13:14.800><c> the</c><00:13:15.120><c> dictionary</c>
+
+00:13:16.310 --> 00:13:16.320 align:start position:0%
+added to the dictionary
+ 
+
+00:13:16.320 --> 00:13:18.550 align:start position:0%
+added to the dictionary
+now<00:13:16.560><c> if</c><00:13:16.639><c> you</c><00:13:16.880><c> print</c><00:13:17.200><c> it</c><00:13:17.680><c> dictionary</c><00:13:18.160><c> will</c><00:13:18.320><c> not</c>
+
+00:13:18.550 --> 00:13:18.560 align:start position:0%
+now if you print it dictionary will not
+ 
+
+00:13:18.560 --> 00:13:21.670 align:start position:0%
+now if you print it dictionary will not
+retain<00:13:18.959><c> the</c><00:13:19.200><c> order</c><00:13:20.000><c> but</c><00:13:20.639><c> there</c><00:13:20.880><c> will</c><00:13:21.040><c> be</c><00:13:21.360><c> five</c>
+
+00:13:21.670 --> 00:13:21.680 align:start position:0%
+retain the order but there will be five
+ 
+
+00:13:21.680 --> 00:13:23.110 align:start position:0%
+retain the order but there will be five
+names<00:13:22.000><c> now</c>
+
+00:13:23.110 --> 00:13:23.120 align:start position:0%
+names now
+ 
+
+00:13:23.120 --> 00:13:25.430 align:start position:0%
+names now
+so<00:13:23.360><c> amazon</c><00:13:23.920><c> is</c><00:13:24.000><c> the</c><00:13:24.240><c> at</c><00:13:24.399><c> the</c><00:13:24.480><c> top</c>
+
+00:13:25.430 --> 00:13:25.440 align:start position:0%
+so amazon is the at the top
+ 
+
+00:13:25.440 --> 00:13:28.069 align:start position:0%
+so amazon is the at the top
+but<00:13:26.000><c> i</c><00:13:26.240><c> did</c><00:13:26.399><c> not</c><00:13:26.560><c> put</c><00:13:26.800><c> amazonia</c><00:13:27.519><c> at</c><00:13:27.680><c> the</c><00:13:27.760><c> top</c><00:13:28.000><c> in</c>
+
+00:13:28.069 --> 00:13:28.079 align:start position:0%
+but i did not put amazonia at the top in
+ 
+
+00:13:28.079 --> 00:13:29.990 align:start position:0%
+but i did not put amazonia at the top in
+the<00:13:28.240><c> list</c>
+
+00:13:29.990 --> 00:13:30.000 align:start position:0%
+the list
+ 
+
+00:13:30.000 --> 00:13:31.990 align:start position:0%
+the list
+so<00:13:30.240><c> initially</c><00:13:30.800><c> this</c><00:13:31.040><c> was</c>
+
+00:13:31.990 --> 00:13:32.000 align:start position:0%
+so initially this was
+ 
+
+00:13:32.000 --> 00:13:34.870 align:start position:0%
+so initially this was
+at<00:13:32.160><c> the</c><00:13:32.320><c> fourth</c><00:13:32.639><c> number</c><00:13:33.200><c> even</c><00:13:33.519><c> here</c><00:13:34.079><c> this</c><00:13:34.560><c> came</c>
+
+00:13:34.870 --> 00:13:34.880 align:start position:0%
+at the fourth number even here this came
+ 
+
+00:13:34.880 --> 00:13:37.269 align:start position:0%
+at the fourth number even here this came
+first<00:13:35.680><c> so</c>
+
+00:13:37.269 --> 00:13:37.279 align:start position:0%
+first so
+ 
+
+00:13:37.279 --> 00:13:38.389 align:start position:0%
+first so
+yeah
+
+00:13:38.389 --> 00:13:38.399 align:start position:0%
+yeah
+ 
+
+00:13:38.399 --> 00:13:40.629 align:start position:0%
+yeah
+the<00:13:38.639><c> order</c><00:13:39.040><c> is</c><00:13:39.120><c> not</c><00:13:39.279><c> being</c><00:13:39.440><c> maintained</c>
+
+00:13:40.629 --> 00:13:40.639 align:start position:0%
+the order is not being maintained
+ 
+
+00:13:40.639 --> 00:13:42.470 align:start position:0%
+the order is not being maintained
+it's<00:13:40.880><c> okay</c>
+
+00:13:42.470 --> 00:13:42.480 align:start position:0%
+it's okay
+ 
+
+00:13:42.480 --> 00:13:45.990 align:start position:0%
+it's okay
+now
+
+00:13:45.990 --> 00:13:46.000 align:start position:0%
+ 
+ 
+
+00:13:46.000 --> 00:13:49.430 align:start position:0%
+ 
+this<00:13:46.320><c> has</c><00:13:46.480><c> been</c><00:13:46.839><c> added</c><00:13:47.920><c> but</c><00:13:48.480><c> let's</c><00:13:48.639><c> say</c><00:13:48.800><c> that</c><00:13:49.279><c> i</c>
+
+00:13:49.430 --> 00:13:49.440 align:start position:0%
+this has been added but let's say that i
+ 
+
+00:13:49.440 --> 00:13:51.670 align:start position:0%
+this has been added but let's say that i
+realized<00:13:50.240><c> that</c><00:13:50.560><c> you're</c><00:13:50.800><c> asking</c><00:13:51.199><c> jesse</c><00:13:51.440><c> number</c>
+
+00:13:51.670 --> 00:13:51.680 align:start position:0%
+realized that you're asking jesse number
+ 
+
+00:13:51.680 --> 00:13:54.550 align:start position:0%
+realized that you're asking jesse number
+was<00:13:51.839><c> not</c><00:13:52.000><c> eleven</c><00:13:52.320><c> it</c><00:13:52.399><c> was</c><00:13:52.560><c> twelve</c><00:13:53.279><c> so</c><00:13:54.000><c> to</c><00:13:54.160><c> edit</c>
+
+00:13:54.550 --> 00:13:54.560 align:start position:0%
+was not eleven it was twelve so to edit
+ 
+
+00:13:54.560 --> 00:13:56.870 align:start position:0%
+was not eleven it was twelve so to edit
+it<00:13:54.959><c> i</c><00:13:55.120><c> can</c><00:13:55.360><c> just</c><00:13:55.600><c> write</c><00:13:55.839><c> jersey</c><00:13:56.160><c> number</c><00:13:56.399><c> eight</c>
+
+00:13:56.870 --> 00:13:56.880 align:start position:0%
+it i can just write jersey number eight
+ 
+
+00:13:56.880 --> 00:13:58.629 align:start position:0%
+it i can just write jersey number eight
+equal<00:13:57.120><c> to</c><00:13:57.279><c> twelve</c><00:13:57.839><c> that</c><00:13:58.079><c> value</c><00:13:58.480><c> will</c><00:13:58.560><c> be</c>
+
+00:13:58.629 --> 00:13:58.639 align:start position:0%
+equal to twelve that value will be
+ 
+
+00:13:58.639 --> 00:14:00.710 align:start position:0%
+equal to twelve that value will be
+replaced<00:13:59.040><c> eleven</c><00:13:59.440><c> will</c><00:13:59.600><c> be</c><00:14:00.079><c> replaced</c><00:14:00.560><c> by</c>
+
+00:14:00.710 --> 00:14:00.720 align:start position:0%
+replaced eleven will be replaced by
+ 
+
+00:14:00.720 --> 00:14:02.550 align:start position:0%
+replaced eleven will be replaced by
+twelve<00:14:01.120><c> now</c><00:14:01.279><c> if</c><00:14:01.440><c> i</c><00:14:01.600><c> print</c><00:14:01.920><c> it</c><00:14:02.079><c> it</c><00:14:02.240><c> will</c><00:14:02.399><c> be</c>
+
+00:14:02.550 --> 00:14:02.560 align:start position:0%
+twelve now if i print it it will be
+ 
+
+00:14:02.560 --> 00:14:04.629 align:start position:0%
+twelve now if i print it it will be
+showing<00:14:03.199><c> the</c><00:14:03.360><c> number</c><00:14:03.680><c> as</c><00:14:03.839><c> well</c>
+
+00:14:04.629 --> 00:14:04.639 align:start position:0%
+showing the number as well
+ 
+
+00:14:04.639 --> 00:14:06.710 align:start position:0%
+showing the number as well
+okay<00:14:05.199><c> so</c><00:14:05.360><c> this</c><00:14:05.600><c> is</c><00:14:05.680><c> how</c><00:14:05.839><c> the</c><00:14:05.920><c> key</c><00:14:06.160><c> value</c><00:14:06.399><c> pairs</c>
+
+00:14:06.710 --> 00:14:06.720 align:start position:0%
+okay so this is how the key value pairs
+ 
+
+00:14:06.720 --> 00:14:09.670 align:start position:0%
+okay so this is how the key value pairs
+can<00:14:06.880><c> be</c><00:14:07.040><c> manipulated</c><00:14:08.160><c> now</c><00:14:08.399><c> if</c><00:14:08.560><c> i</c><00:14:08.800><c> pop</c><00:14:09.120><c> ms</c><00:14:09.440><c> only</c>
+
+00:14:09.670 --> 00:14:09.680 align:start position:0%
+can be manipulated now if i pop ms only
+ 
+
+00:14:09.680 --> 00:14:13.670 align:start position:0%
+can be manipulated now if i pop ms only
+out<00:14:09.839><c> of</c><00:14:09.920><c> the</c><00:14:10.000><c> list</c><00:14:10.720><c> so</c><00:14:10.959><c> it</c><00:14:11.040><c> will</c><00:14:11.279><c> be</c>
+
+00:14:13.670 --> 00:14:13.680 align:start position:0%
+ 
+ 
+
+00:14:13.680 --> 00:14:15.750 align:start position:0%
+ 
+removing<00:14:14.240><c> that</c>
+
+00:14:15.750 --> 00:14:15.760 align:start position:0%
+removing that
+ 
+
+00:14:15.760 --> 00:14:17.590 align:start position:0%
+removing that
+key<00:14:15.920><c> value</c><00:14:16.160><c> pair</c><00:14:16.480><c> from</c><00:14:16.639><c> the</c>
+
+00:14:17.590 --> 00:14:17.600 align:start position:0%
+key value pair from the
+ 
+
+00:14:17.600 --> 00:14:19.189 align:start position:0%
+key value pair from the
+dictionary
+
+00:14:19.189 --> 00:14:19.199 align:start position:0%
+dictionary
+ 
+
+00:14:19.199 --> 00:14:22.389 align:start position:0%
+dictionary
+and<00:14:19.839><c> it</c><00:14:20.000><c> will</c><00:14:20.240><c> also</c><00:14:20.560><c> print</c><00:14:20.880><c> the</c><00:14:21.519><c> value</c><00:14:22.000><c> not</c><00:14:22.240><c> the</c>
+
+00:14:22.389 --> 00:14:22.399 align:start position:0%
+and it will also print the value not the
+ 
+
+00:14:22.399 --> 00:14:26.230 align:start position:0%
+and it will also print the value not the
+key<00:14:22.720><c> but</c><00:14:22.959><c> only</c><00:14:23.199><c> the</c><00:14:23.360><c> value</c><00:14:24.000><c> of</c><00:14:24.160><c> that</c><00:14:24.480><c> key</c>
+
+00:14:26.230 --> 00:14:26.240 align:start position:0%
+key but only the value of that key
+ 
+
+00:14:26.240 --> 00:14:29.189 align:start position:0%
+key but only the value of that key
+now<00:14:26.399><c> if</c><00:14:26.560><c> i</c><00:14:26.720><c> print</c><00:14:27.040><c> the</c><00:14:27.279><c> jazzy</c><00:14:27.600><c> num</c>
+
+00:14:29.189 --> 00:14:29.199 align:start position:0%
+now if i print the jazzy num
+ 
+
+00:14:29.199 --> 00:14:34.230 align:start position:0%
+now if i print the jazzy num
+so<00:14:29.360><c> these</c><00:14:29.680><c> four</c><00:14:29.839><c> names</c><00:14:30.160><c> are</c><00:14:30.240><c> there</c><00:14:30.560><c> now</c>
+
+00:14:34.230 --> 00:14:34.240 align:start position:0%
+ 
+ 
+
+00:14:34.240 --> 00:14:36.470 align:start position:0%
+ 
+now<00:14:34.399><c> let's</c><00:14:34.720><c> check</c>
+
+00:14:36.470 --> 00:14:36.480 align:start position:0%
+now let's check
+ 
+
+00:14:36.480 --> 00:14:38.790 align:start position:0%
+now let's check
+of<00:14:36.639><c> the</c><00:14:36.800><c> presence</c><00:14:37.279><c> of</c><00:14:37.440><c> key</c><00:14:38.160><c> within</c><00:14:38.480><c> the</c>
+
+00:14:38.790 --> 00:14:38.800 align:start position:0%
+of the presence of key within the
+ 
+
+00:14:38.800 --> 00:14:39.910 align:start position:0%
+of the presence of key within the
+dictionary
+
+00:14:39.910 --> 00:14:39.920 align:start position:0%
+dictionary
+ 
+
+00:14:39.920 --> 00:14:42.629 align:start position:0%
+dictionary
+so<00:14:40.639><c> rohi</c><00:14:40.959><c> sharma</c><00:14:41.279><c> was</c><00:14:41.600><c> in</c><00:14:41.680><c> the</c>
+
+00:14:42.629 --> 00:14:42.639 align:start position:0%
+so rohi sharma was in the
+ 
+
+00:14:42.639 --> 00:14:44.550 align:start position:0%
+so rohi sharma was in the
+dictionary<00:14:43.440><c> so</c><00:14:43.680><c> true</c>
+
+00:14:44.550 --> 00:14:44.560 align:start position:0%
+dictionary so true
+ 
+
+00:14:44.560 --> 00:14:46.710 align:start position:0%
+dictionary so true
+now<00:14:44.800><c> in</c><00:14:44.959><c> the</c><00:14:45.040><c> next</c><00:14:45.360><c> two</c>
+
+00:14:46.710 --> 00:14:46.720 align:start position:0%
+now in the next two
+ 
+
+00:14:46.720 --> 00:14:49.110 align:start position:0%
+now in the next two
+commands<00:14:47.279><c> we</c><00:14:47.440><c> are</c><00:14:47.600><c> also</c><00:14:48.079><c> again</c><00:14:48.399><c> checking</c><00:14:48.800><c> in</c>
+
+00:14:49.110 --> 00:14:49.120 align:start position:0%
+commands we are also again checking in
+ 
+
+00:14:49.120 --> 00:14:51.269 align:start position:0%
+commands we are also again checking in
+and<00:14:49.279><c> not</c><00:14:49.519><c> in</c><00:14:50.000><c> so</c><00:14:50.160><c> bhumra</c><00:14:50.639><c> was</c><00:14:50.800><c> not</c><00:14:51.040><c> in</c><00:14:51.120><c> the</c>
+
+00:14:51.269 --> 00:14:51.279 align:start position:0%
+and not in so bhumra was not in the
+ 
+
+00:14:51.279 --> 00:14:54.310 align:start position:0%
+and not in so bhumra was not in the
+jersey<00:14:51.600><c> number</c><00:14:52.320><c> so</c><00:14:52.560><c> bhumra</c><00:14:53.040><c> in</c><00:14:53.199><c> jersey</c><00:14:53.600><c> number</c>
+
+00:14:54.310 --> 00:14:54.320 align:start position:0%
+jersey number so bhumra in jersey number
+ 
+
+00:14:54.320 --> 00:14:57.030 align:start position:0%
+jersey number so bhumra in jersey number
+will<00:14:54.560><c> give</c><00:14:54.800><c> us</c><00:14:55.040><c> false</c><00:14:55.839><c> but</c><00:14:56.480><c> i</c><00:14:56.560><c> have</c><00:14:56.720><c> written</c>
+
+00:14:57.030 --> 00:14:57.040 align:start position:0%
+will give us false but i have written
+ 
+
+00:14:57.040 --> 00:14:59.670 align:start position:0%
+will give us false but i have written
+panda<00:14:57.440><c> not</c><00:14:57.760><c> in</c><00:14:58.160><c> jersey</c><00:14:58.480><c> number</c><00:14:58.880><c> it</c><00:14:59.040><c> means</c><00:14:59.519><c> it</c>
+
+00:14:59.670 --> 00:14:59.680 align:start position:0%
+panda not in jersey number it means it
+ 
+
+00:14:59.680 --> 00:15:02.310 align:start position:0%
+panda not in jersey number it means it
+is<00:14:59.839><c> true</c><00:15:00.240><c> why</c><00:15:00.480><c> because</c><00:15:01.199><c> finder</c><00:15:01.600><c> was</c><00:15:01.839><c> not</c><00:15:02.079><c> not</c>
+
+00:15:02.310 --> 00:15:02.320 align:start position:0%
+is true why because finder was not not
+ 
+
+00:15:02.320 --> 00:15:05.030 align:start position:0%
+is true why because finder was not not
+in<00:15:02.480><c> the</c><00:15:02.880><c> dictionary</c><00:15:03.760><c> so</c><00:15:03.920><c> jersey</c><00:15:04.320><c> num</c><00:15:04.800><c> dot</c>
+
+00:15:05.030 --> 00:15:05.040 align:start position:0%
+in the dictionary so jersey num dot
+ 
+
+00:15:05.040 --> 00:15:06.069 align:start position:0%
+in the dictionary so jersey num dot
+values
+
+00:15:06.069 --> 00:15:06.079 align:start position:0%
+values
+ 
+
+00:15:06.079 --> 00:15:08.550 align:start position:0%
+values
+now<00:15:06.320><c> only</c><00:15:06.800><c> the</c><00:15:06.959><c> values</c><00:15:07.279><c> will</c><00:15:07.440><c> be</c><00:15:07.600><c> printed</c>
+
+00:15:08.550 --> 00:15:08.560 align:start position:0%
+now only the values will be printed
+ 
+
+00:15:08.560 --> 00:15:09.350 align:start position:0%
+now only the values will be printed
+okay
+
+00:15:09.350 --> 00:15:09.360 align:start position:0%
+okay
+ 
+
+00:15:09.360 --> 00:15:10.310 align:start position:0%
+okay
+and
+
+00:15:10.310 --> 00:15:10.320 align:start position:0%
+and
+ 
+
+00:15:10.320 --> 00:15:11.990 align:start position:0%
+and
+if<00:15:10.480><c> you</c><00:15:10.560><c> want</c><00:15:10.720><c> to</c><00:15:10.880><c> check</c><00:15:11.120><c> if</c><00:15:11.279><c> that</c><00:15:11.440><c> value</c><00:15:11.839><c> is</c>
+
+00:15:11.990 --> 00:15:12.000 align:start position:0%
+if you want to check if that value is
+ 
+
+00:15:12.000 --> 00:15:13.269 align:start position:0%
+if you want to check if that value is
+there
+
+00:15:13.269 --> 00:15:13.279 align:start position:0%
+there
+ 
+
+00:15:13.279 --> 00:15:16.069 align:start position:0%
+there
+you<00:15:13.519><c> can</c><00:15:14.000><c> do</c><00:15:14.240><c> it</c><00:15:14.560><c> by</c><00:15:14.720><c> using</c><00:15:15.040><c> this</c><00:15:15.440><c> jersey</c><00:15:15.839><c> num</c>
+
+00:15:16.069 --> 00:15:16.079 align:start position:0%
+you can do it by using this jersey num
+ 
+
+00:15:16.079 --> 00:15:18.870 align:start position:0%
+you can do it by using this jersey num
+dot<00:15:16.320><c> values</c><00:15:16.720><c> function</c><00:15:17.440><c> so</c><00:15:17.680><c> 45</c><00:15:18.240><c> is</c><00:15:18.320><c> there</c><00:15:18.560><c> so</c>
+
+00:15:18.870 --> 00:15:18.880 align:start position:0%
+dot values function so 45 is there so
+ 
+
+00:15:18.880 --> 00:15:23.670 align:start position:0%
+dot values function so 45 is there so
+the<00:15:19.040><c> answer</c><00:15:19.279><c> will</c><00:15:19.440><c> be</c><00:15:19.680><c> true</c>
+
+00:15:23.670 --> 00:15:23.680 align:start position:0%
+ 
+ 
+
+00:15:23.680 --> 00:15:27.110 align:start position:0%
+ 
+now<00:15:23.920><c> let's</c><00:15:24.160><c> move</c><00:15:24.399><c> to</c><00:15:24.480><c> the</c><00:15:24.639><c> tuples</c>
+
+00:15:27.110 --> 00:15:27.120 align:start position:0%
+now let's move to the tuples
+ 
+
+00:15:27.120 --> 00:15:27.990 align:start position:0%
+now let's move to the tuples
+so
+
+00:15:27.990 --> 00:15:28.000 align:start position:0%
+so
+ 
+
+00:15:28.000 --> 00:15:30.069 align:start position:0%
+so
+tuples<00:15:29.040><c> means</c>
+
+00:15:30.069 --> 00:15:30.079 align:start position:0%
+tuples means
+ 
+
+00:15:30.079 --> 00:15:32.710 align:start position:0%
+tuples means
+that<00:15:30.320><c> it</c><00:15:30.480><c> works</c><00:15:30.880><c> like</c><00:15:31.120><c> a</c><00:15:31.199><c> list</c>
+
+00:15:32.710 --> 00:15:32.720 align:start position:0%
+that it works like a list
+ 
+
+00:15:32.720 --> 00:15:35.749 align:start position:0%
+that it works like a list
+and<00:15:33.199><c> it</c><00:15:33.680><c> is</c><00:15:34.000><c> immutable</c>
+
+00:15:35.749 --> 00:15:35.759 align:start position:0%
+and it is immutable
+ 
+
+00:15:35.759 --> 00:15:37.590 align:start position:0%
+and it is immutable
+right<00:15:36.079><c> immutable</c><00:15:36.639><c> means</c><00:15:36.880><c> it</c><00:15:37.040><c> cannot</c><00:15:37.440><c> be</c>
+
+00:15:37.590 --> 00:15:37.600 align:start position:0%
+right immutable means it cannot be
+ 
+
+00:15:37.600 --> 00:15:39.590 align:start position:0%
+right immutable means it cannot be
+changed<00:15:37.920><c> the</c><00:15:38.079><c> sequence</c><00:15:38.560><c> value</c>
+
+00:15:39.590 --> 00:15:39.600 align:start position:0%
+changed the sequence value
+ 
+
+00:15:39.600 --> 00:15:41.670 align:start position:0%
+changed the sequence value
+will<00:15:39.839><c> not</c><00:15:40.079><c> be</c><00:15:40.240><c> changed</c>
+
+00:15:41.670 --> 00:15:41.680 align:start position:0%
+will not be changed
+ 
+
+00:15:41.680 --> 00:15:43.670 align:start position:0%
+will not be changed
+and<00:15:42.000><c> even</c><00:15:42.320><c> it</c><00:15:42.720><c> even</c><00:15:42.959><c> the</c><00:15:43.040><c> value</c><00:15:43.279><c> cannot</c><00:15:43.600><c> be</c>
+
+00:15:43.670 --> 00:15:43.680 align:start position:0%
+and even it even the value cannot be
+ 
+
+00:15:43.680 --> 00:15:44.710 align:start position:0%
+and even it even the value cannot be
+replaced
+
+00:15:44.710 --> 00:15:44.720 align:start position:0%
+replaced
+ 
+
+00:15:44.720 --> 00:15:45.990 align:start position:0%
+replaced
+so<00:15:44.959><c> instead</c><00:15:45.360><c> of</c>
+
+00:15:45.990 --> 00:15:46.000 align:start position:0%
+so instead of
+ 
+
+00:15:46.000 --> 00:15:48.150 align:start position:0%
+so instead of
+square<00:15:46.320><c> brackets</c><00:15:46.720><c> you</c><00:15:46.800><c> can</c><00:15:46.959><c> use</c><00:15:47.199><c> this</c>
+
+00:15:48.150 --> 00:15:48.160 align:start position:0%
+square brackets you can use this
+ 
+
+00:15:48.160 --> 00:15:49.670 align:start position:0%
+square brackets you can use this
+round<00:15:48.480><c> bracket</c>
+
+00:15:49.670 --> 00:15:49.680 align:start position:0%
+round bracket
+ 
+
+00:15:49.680 --> 00:15:52.069 align:start position:0%
+round bracket
+to<00:15:50.000><c> generate</c><00:15:50.639><c> a</c><00:15:50.800><c> tuple</c>
+
+00:15:52.069 --> 00:15:52.079 align:start position:0%
+to generate a tuple
+ 
+
+00:15:52.079 --> 00:15:54.870 align:start position:0%
+to generate a tuple
+so<00:15:52.399><c> t</c><00:15:52.639><c> equal</c><00:15:52.880><c> to</c><00:15:53.120><c> 9</c><00:15:53.360><c> to</c><00:15:53.519><c> 0</c><00:15:54.000><c> all</c><00:15:54.160><c> the</c><00:15:54.320><c> 10</c><00:15:54.480><c> values</c>
+
+00:15:54.870 --> 00:15:54.880 align:start position:0%
+so t equal to 9 to 0 all the 10 values
+ 
+
+00:15:54.880 --> 00:15:56.710 align:start position:0%
+so t equal to 9 to 0 all the 10 values
+are<00:15:54.959><c> there</c><00:15:55.680><c> now</c><00:15:55.920><c> because</c><00:15:56.320><c> these</c><00:15:56.560><c> are</c>
+
+00:15:56.710 --> 00:15:56.720 align:start position:0%
+are there now because these are
+ 
+
+00:15:56.720 --> 00:15:59.430 align:start position:0%
+are there now because these are
+immutable<00:15:57.519><c> if</c><00:15:57.759><c> i</c><00:15:57.920><c> want</c><00:15:58.160><c> to</c><00:15:58.320><c> replace</c><00:15:58.800><c> the</c><00:15:58.959><c> 0th</c>
+
+00:15:59.430 --> 00:15:59.440 align:start position:0%
+immutable if i want to replace the 0th
+ 
+
+00:15:59.440 --> 00:16:02.870 align:start position:0%
+immutable if i want to replace the 0th
+value<00:16:00.160><c> if</c><00:16:00.320><c> i</c><00:16:00.480><c> give</c><00:16:00.720><c> it</c><00:16:00.880><c> a</c><00:16:01.360><c> new</c><00:16:02.000><c> it</c><00:16:02.160><c> will</c><00:16:02.320><c> give</c><00:16:02.560><c> us</c>
+
+00:16:02.870 --> 00:16:02.880 align:start position:0%
+value if i give it a new it will give us
+ 
+
+00:16:02.880 --> 00:16:05.350 align:start position:0%
+value if i give it a new it will give us
+error<00:16:03.600><c> why</c><00:16:04.240><c> because</c>
+
+00:16:05.350 --> 00:16:05.360 align:start position:0%
+error why because
+ 
+
+00:16:05.360 --> 00:16:07.910 align:start position:0%
+error why because
+this<00:16:05.839><c> does</c><00:16:06.079><c> not</c><00:16:06.240><c> support</c><00:16:06.880><c> the</c><00:16:07.120><c> assignment</c><00:16:07.759><c> the</c>
+
+00:16:07.910 --> 00:16:07.920 align:start position:0%
+this does not support the assignment the
+ 
+
+00:16:07.920 --> 00:16:10.069 align:start position:0%
+this does not support the assignment the
+assignment<00:16:08.480><c> is</c><00:16:08.560><c> not</c><00:16:08.720><c> supported</c><00:16:09.199><c> in</c><00:16:09.279><c> this</c><00:16:09.839><c> so</c>
+
+00:16:10.069 --> 00:16:10.079 align:start position:0%
+assignment is not supported in this so
+ 
+
+00:16:10.079 --> 00:16:16.790 align:start position:0%
+assignment is not supported in this so
+the<00:16:10.160><c> value</c><00:16:10.480><c> cannot</c><00:16:10.720><c> be</c><00:16:10.959><c> replaced</c>
+
+00:16:16.790 --> 00:16:16.800 align:start position:0%
+ 
+ 
+
+00:16:16.800 --> 00:16:18.949 align:start position:0%
+ 
+now<00:16:16.959><c> let's</c><00:16:17.199><c> move</c><00:16:17.440><c> to</c><00:16:17.600><c> the</c><00:16:17.759><c> last</c>
+
+00:16:18.949 --> 00:16:18.959 align:start position:0%
+now let's move to the last
+ 
+
+00:16:18.959 --> 00:16:20.790 align:start position:0%
+now let's move to the last
+data<00:16:19.279><c> structure</c>
+
+00:16:20.790 --> 00:16:20.800 align:start position:0%
+data structure
+ 
+
+00:16:20.800 --> 00:16:21.749 align:start position:0%
+data structure
+sets
+
+00:16:21.749 --> 00:16:21.759 align:start position:0%
+sets
+ 
+
+00:16:21.759 --> 00:16:23.990 align:start position:0%
+sets
+so<00:16:21.920><c> these</c><00:16:22.160><c> are</c><00:16:22.240><c> the</c><00:16:22.480><c> unordered</c><00:16:23.120><c> set</c><00:16:23.440><c> of</c><00:16:23.680><c> unique</c>
+
+00:16:23.990 --> 00:16:24.000 align:start position:0%
+so these are the unordered set of unique
+ 
+
+00:16:24.000 --> 00:16:25.030 align:start position:0%
+so these are the unordered set of unique
+elements
+
+00:16:25.030 --> 00:16:25.040 align:start position:0%
+elements
+ 
+
+00:16:25.040 --> 00:16:27.829 align:start position:0%
+elements
+so<00:16:25.759><c> in</c><00:16:25.920><c> curly</c><00:16:26.240><c> brackets</c><00:16:26.639><c> we</c><00:16:26.880><c> have</c><00:16:27.040><c> to</c><00:16:27.440><c> give</c><00:16:27.680><c> a</c>
+
+00:16:27.829 --> 00:16:27.839 align:start position:0%
+so in curly brackets we have to give a
+ 
+
+00:16:27.839 --> 00:16:31.189 align:start position:0%
+so in curly brackets we have to give a
+set<00:16:28.480><c> right</c><00:16:29.199><c> so</c><00:16:29.440><c> one</c><00:16:29.600><c> two</c><00:16:29.839><c> three</c><00:16:30.320><c> it</c><00:16:30.480><c> is</c><00:16:30.560><c> printed</c>
+
+00:16:31.189 --> 00:16:31.199 align:start position:0%
+set right so one two three it is printed
+ 
+
+00:16:31.199 --> 00:16:32.389 align:start position:0%
+set right so one two three it is printed
+as<00:16:31.360><c> it</c><00:16:31.519><c> is</c>
+
+00:16:32.389 --> 00:16:32.399 align:start position:0%
+as it is
+ 
+
+00:16:32.399 --> 00:16:35.189 align:start position:0%
+as it is
+but<00:16:32.639><c> in</c><00:16:32.800><c> this</c><00:16:33.120><c> case</c><00:16:33.519><c> even</c><00:16:33.759><c> if</c><00:16:34.000><c> i</c><00:16:34.240><c> have</c><00:16:34.800><c> put</c><00:16:35.040><c> the</c>
+
+00:16:35.189 --> 00:16:35.199 align:start position:0%
+but in this case even if i have put the
+ 
+
+00:16:35.199 --> 00:16:37.430 align:start position:0%
+but in this case even if i have put the
+duplicate<00:16:35.680><c> values</c><00:16:36.079><c> in</c><00:16:36.240><c> it</c>
+
+00:16:37.430 --> 00:16:37.440 align:start position:0%
+duplicate values in it
+ 
+
+00:16:37.440 --> 00:16:39.030 align:start position:0%
+duplicate values in it
+then<00:16:37.759><c> also</c><00:16:38.160><c> it</c><00:16:38.240><c> will</c><00:16:38.399><c> give</c><00:16:38.560><c> me</c><00:16:38.720><c> only</c><00:16:38.959><c> the</c>
+
+00:16:39.030 --> 00:16:39.040 align:start position:0%
+then also it will give me only the
+ 
+
+00:16:39.040 --> 00:16:42.150 align:start position:0%
+then also it will give me only the
+unique<00:16:39.360><c> values</c><00:16:40.160><c> so</c><00:16:40.320><c> this</c><00:16:40.560><c> is</c><00:16:40.639><c> how</c><00:16:41.040><c> sets</c><00:16:41.440><c> work</c>
+
+00:16:42.150 --> 00:16:42.160 align:start position:0%
+unique values so this is how sets work
+ 
+
+00:16:42.160 --> 00:16:44.790 align:start position:0%
+unique values so this is how sets work
+only<00:16:42.480><c> the</c><00:16:42.560><c> unique</c><00:16:42.880><c> values</c><00:16:43.199><c> will</c><00:16:43.360><c> be</c><00:16:43.759><c> taken</c>
+
+00:16:44.790 --> 00:16:44.800 align:start position:0%
+only the unique values will be taken
+ 
+
+00:16:44.800 --> 00:16:46.230 align:start position:0%
+only the unique values will be taken
+that's<00:16:45.120><c> it</c>
+
+00:16:46.230 --> 00:16:46.240 align:start position:0%
+that's it
+ 
+
+00:16:46.240 --> 00:16:48.150 align:start position:0%
+that's it
+thank<00:16:46.480><c> you</c><00:16:46.639><c> for</c><00:16:46.880><c> listening</c>
+
+00:16:48.150 --> 00:16:48.160 align:start position:0%
+thank you for listening
+ 
+
+00:16:48.160 --> 00:16:50.790 align:start position:0%
+thank you for listening
+that's<00:16:48.480><c> all</c><00:16:48.639><c> for</c><00:16:48.800><c> data</c><00:16:49.040><c> structures</c><00:16:49.440><c> in</c><00:16:49.519><c> python</c>
+
+00:16:50.790 --> 00:16:50.800 align:start position:0%
+that's all for data structures in python
+ 
+
+00:16:50.800 --> 00:16:52.389 align:start position:0%
+that's all for data structures in python
+in<00:16:50.959><c> next</c><00:16:51.199><c> video</c><00:16:51.519><c> we</c><00:16:51.680><c> will</c><00:16:51.759><c> be</c><00:16:51.920><c> moving</c><00:16:52.160><c> to</c><00:16:52.320><c> the</c>
+
+00:16:52.389 --> 00:16:52.399 align:start position:0%
+in next video we will be moving to the
+ 
+
+00:16:52.399 --> 00:16:53.829 align:start position:0%
+in next video we will be moving to the
+next<00:16:52.639><c> topic</c>
+
+00:16:53.829 --> 00:16:53.839 align:start position:0%
+next topic
+ 
+
+00:16:53.839 --> 00:16:55.430 align:start position:0%
+next topic
+the<00:16:54.079><c> code</c><00:16:54.399><c> of</c><00:16:54.560><c> this</c>
+
+00:16:55.430 --> 00:16:55.440 align:start position:0%
+the code of this
+ 
+
+00:16:55.440 --> 00:16:58.550 align:start position:0%
+the code of this
+exercise<00:16:56.560><c> is</c><00:16:56.720><c> given</c><00:16:56.959><c> in</c><00:16:57.120><c> the</c><00:16:57.199><c> description</c>
+
+00:16:58.550 --> 00:16:58.560 align:start position:0%
+exercise is given in the description
+ 
+
+00:16:58.560 --> 00:17:00.790 align:start position:0%
+exercise is given in the description
+the<00:16:58.880><c> github</c><00:16:59.279><c> link</c><00:16:59.440><c> will</c><00:16:59.600><c> be</c><00:16:59.759><c> provided</c>
+
+00:17:00.790 --> 00:17:00.800 align:start position:0%
+the github link will be provided
+ 
+
+00:17:00.800 --> 00:17:04.040 align:start position:0%
+the github link will be provided
+thank<00:17:01.040><c> you</c>
+

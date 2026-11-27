@@ -1,0 +1,99 @@
+{
+  "sources": [
+    {
+      "path": "07_1 Clustering Lecture 1.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "title": "07_1 Clustering Lecture 1",
+      "topic": "Clustering lecture 1",
+      "video_path": "CONTENT/07_1 Clustering Lecture 1.mp4",
+      "origin": "automatic_audio_transcription",
+      "model": "tiny",
+      "cue_count": 377,
+      "duration_seconds": 2313.358,
+      "languages": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "path": "07_2 Clustering Lecture 2.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "title": "07_2 Clustering Lecture 2",
+      "topic": "Clustering lecture 2",
+      "video_path": "CONTENT/07_2 Clustering Lecture 2.mp4",
+      "origin": "automatic_audio_transcription",
+      "model": "tiny",
+      "cue_count": 612,
+      "duration_seconds": 3946.046,
+      "languages": [
+        "en"
+      ]
+    },
+    {
+      "path": "07_3 Clustering Lecture 3.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "title": "07_3 Clustering Lecture 3",
+      "topic": "Clustering lecture 3",
+      "video_path": "CONTENT/07_3 Clustering Lecture 3.mp4",
+      "origin": "automatic_audio_transcription",
+      "model": "tiny",
+      "cue_count": 349,
+      "duration_seconds": 2427.321,
+      "languages": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "path": "15a_GRU_Backward_propagation (1).vtt",
+      "course_id": "nlp",
+      "role": "transcript",
+      "title": "15a_GRU_Backward_propagation (1)",
+      "topic": "Backpropagation in a gated recurrent unit",
+      "video_path": "CONTENT/15a_GRU_Backward_propagation (1).mp4",
+      "origin": "automatic_audio_transcription",
+      "model": "tiny",
+      "cue_count": 186,
+      "duration_seconds": 1430.571,
+      "languages": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "path": "17_Bidirectional_LSTMs (1).vtt",
+      "course_id": "nlp",
+      "role": "transcript",
+      "title": "17_Bidirectional_LSTMs (1)",
+      "topic": "Bidirectional long short-term memory networks",
+      "video_path": "CONTENT/17_Bidirectional_LSTMs (1).mp4",
+      "origin": "automatic_audio_transcription",
+      "model": "tiny",
+      "cue_count": 355,
+      "duration_seconds": 3020.949,
+      "languages": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "path": "GRU_Forward_propagation (1).vtt",
+      "course_id": "nlp",
+      "role": "transcript",
+      "title": "GRU_Forward_propagation (1)",
+      "topic": "Forward propagation in a gated recurrent unit",
+      "video_path": "CONTENT/GRU_Forward_propagation (1).mp4",
+      "origin": "automatic_audio_transcription",
+      "model": "tiny",
+      "cue_count": 309,
+      "duration_seconds": 2368.832,
+      "languages": [
+        "en",
+        "hi"
+      ]
+    }
+  ]
+}

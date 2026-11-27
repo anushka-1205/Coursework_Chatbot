@@ -1,0 +1,1616 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:12.070 align:start position:0%
+ 
+[Music]
+
+00:00:12.070 --> 00:00:12.080 align:start position:0%
+ 
+ 
+
+00:00:12.080 --> 00:00:13.030 align:start position:0%
+ 
+hello
+
+00:00:13.030 --> 00:00:13.040 align:start position:0%
+hello
+ 
+
+00:00:13.040 --> 00:00:16.230 align:start position:0%
+hello
+in<00:00:13.200><c> this</c><00:00:13.440><c> video</c><00:00:14.240><c> we</c><00:00:14.480><c> are</c><00:00:14.559><c> going</c><00:00:14.799><c> to</c><00:00:15.280><c> understand</c>
+
+00:00:16.230 --> 00:00:16.240 align:start position:0%
+in this video we are going to understand
+ 
+
+00:00:16.240 --> 00:00:19.109 align:start position:0%
+in this video we are going to understand
+how<00:00:16.400><c> to</c><00:00:16.640><c> implement</c><00:00:17.119><c> a</c><00:00:17.279><c> basic</c><00:00:17.680><c> cnn</c><00:00:18.160><c> model</c><00:00:18.880><c> for</c>
+
+00:00:19.109 --> 00:00:19.119 align:start position:0%
+how to implement a basic cnn model for
+ 
+
+00:00:19.119 --> 00:00:19.429 align:start position:0%
+how to implement a basic cnn model for
+the
+
+00:00:19.429 --> 00:00:19.439 align:start position:0%
+the
+ 
+
+00:00:19.439 --> 00:00:22.470 align:start position:0%
+the
+amnest<00:00:20.160><c> digit</c><00:00:20.720><c> classification</c>
+
+00:00:22.470 --> 00:00:22.480 align:start position:0%
+amnest digit classification
+ 
+
+00:00:22.480 --> 00:00:25.109 align:start position:0%
+amnest digit classification
+so<00:00:22.800><c> initially</c><00:00:23.279><c> we</c><00:00:23.439><c> will</c><00:00:23.600><c> be</c><00:00:23.760><c> importing</c><00:00:24.320><c> the</c>
+
+00:00:25.109 --> 00:00:25.119 align:start position:0%
+so initially we will be importing the
+ 
+
+00:00:25.119 --> 00:00:26.950 align:start position:0%
+so initially we will be importing the
+tensorflow<00:00:25.920><c> and</c><00:00:26.080><c> keras</c>
+
+00:00:26.950 --> 00:00:26.960 align:start position:0%
+tensorflow and keras
+ 
+
+00:00:26.960 --> 00:00:29.830 align:start position:0%
+tensorflow and keras
+using<00:00:27.199><c> these</c><00:00:27.439><c> commands</c><00:00:28.560><c> and</c><00:00:28.720><c> have</c><00:00:28.960><c> also</c>
+
+00:00:29.830 --> 00:00:29.840 align:start position:0%
+using these commands and have also
+ 
+
+00:00:29.840 --> 00:00:31.509 align:start position:0%
+using these commands and have also
+printed<00:00:30.320><c> the</c><00:00:30.400><c> version</c><00:00:30.720><c> of</c><00:00:30.800><c> tensorflow</c><00:00:31.439><c> it's</c>
+
+00:00:31.509 --> 00:00:31.519 align:start position:0%
+printed the version of tensorflow it's
+ 
+
+00:00:31.519 --> 00:00:32.630 align:start position:0%
+printed the version of tensorflow it's
+2.2
+
+00:00:32.630 --> 00:00:32.640 align:start position:0%
+2.2
+ 
+
+00:00:32.640 --> 00:00:35.030 align:start position:0%
+2.2
+now<00:00:32.800><c> we</c><00:00:32.960><c> will</c><00:00:33.120><c> get</c><00:00:33.280><c> the</c><00:00:33.440><c> data</c><00:00:33.760><c> set</c><00:00:34.559><c> so</c><00:00:34.800><c> this</c>
+
+00:00:35.030 --> 00:00:35.040 align:start position:0%
+now we will get the data set so this
+ 
+
+00:00:35.040 --> 00:00:37.670 align:start position:0%
+now we will get the data set so this
+amnest<00:00:35.440><c> dataset</c><00:00:35.920><c> is</c><00:00:36.079><c> available</c>
+
+00:00:37.670 --> 00:00:37.680 align:start position:0%
+amnest dataset is available
+ 
+
+00:00:37.680 --> 00:00:40.950 align:start position:0%
+amnest dataset is available
+in<00:00:37.840><c> the</c><00:00:38.879><c> kerastart</c><00:00:39.440><c> dataset</c><00:00:40.239><c> package</c>
+
+00:00:40.950 --> 00:00:40.960 align:start position:0%
+in the kerastart dataset package
+ 
+
+00:00:40.960 --> 00:00:42.549 align:start position:0%
+in the kerastart dataset package
+now<00:00:41.120><c> we</c><00:00:41.280><c> are</c><00:00:41.360><c> going</c><00:00:41.600><c> to</c><00:00:41.760><c> take</c><00:00:42.000><c> this</c><00:00:42.239><c> mnist</c>
+
+00:00:42.549 --> 00:00:42.559 align:start position:0%
+now we are going to take this mnist
+ 
+
+00:00:42.559 --> 00:00:44.310 align:start position:0%
+now we are going to take this mnist
+dataset<00:00:43.200><c> which</c><00:00:43.440><c> is</c><00:00:43.520><c> available</c>
+
+00:00:44.310 --> 00:00:44.320 align:start position:0%
+dataset which is available
+ 
+
+00:00:44.320 --> 00:00:46.549 align:start position:0%
+dataset which is available
+to<00:00:44.559><c> us</c><00:00:44.800><c> within</c><00:00:45.120><c> the</c><00:00:45.280><c> tensorflow</c><00:00:46.079><c> using</c><00:00:46.399><c> the</c>
+
+00:00:46.549 --> 00:00:46.559 align:start position:0%
+to us within the tensorflow using the
+ 
+
+00:00:46.559 --> 00:00:48.190 align:start position:0%
+to us within the tensorflow using the
+command
+
+00:00:48.190 --> 00:00:48.200 align:start position:0%
+command
+ 
+
+00:00:48.200 --> 00:00:51.990 align:start position:0%
+command
+tf.karas.dataset<00:00:49.280><c> mnist</c><00:00:50.079><c> in</c><00:00:50.160><c> this</c><00:00:50.399><c> section</c>
+
+00:00:51.990 --> 00:00:52.000 align:start position:0%
+tf.karas.dataset mnist in this section
+ 
+
+00:00:52.000 --> 00:00:54.869 align:start position:0%
+tf.karas.dataset mnist in this section
+using<00:00:52.320><c> the</c><00:00:52.719><c> load</c><00:00:53.039><c> data</c><00:00:53.440><c> function</c><00:00:54.320><c> we</c><00:00:54.480><c> will</c><00:00:54.719><c> be</c>
+
+00:00:54.869 --> 00:00:54.879 align:start position:0%
+using the load data function we will be
+ 
+
+00:00:54.879 --> 00:00:56.389 align:start position:0%
+using the load data function we will be
+getting<00:00:55.280><c> the</c><00:00:55.440><c> training</c><00:00:55.840><c> images</c>
+
+00:00:56.389 --> 00:00:56.399 align:start position:0%
+getting the training images
+ 
+
+00:00:56.399 --> 00:00:58.790 align:start position:0%
+getting the training images
+training<00:00:56.800><c> labels</c><00:00:57.520><c> test</c><00:00:57.840><c> images</c><00:00:58.320><c> and</c><00:00:58.480><c> test</c>
+
+00:00:58.790 --> 00:00:58.800 align:start position:0%
+training labels test images and test
+ 
+
+00:00:58.800 --> 00:01:00.630 align:start position:0%
+training labels test images and test
+labels
+
+00:01:00.630 --> 00:01:00.640 align:start position:0%
+labels
+ 
+
+00:01:00.640 --> 00:01:03.670 align:start position:0%
+labels
+get<00:01:00.879><c> ready</c><00:01:01.280><c> for</c><00:01:01.760><c> the</c><00:01:01.920><c> further</c><00:01:02.239><c> processing</c>
+
+00:01:03.670 --> 00:01:03.680 align:start position:0%
+get ready for the further processing
+ 
+
+00:01:03.680 --> 00:01:05.910 align:start position:0%
+get ready for the further processing
+so<00:01:04.320><c> once</c><00:01:04.640><c> the</c><00:01:04.879><c> training</c><00:01:05.199><c> images</c><00:01:05.519><c> and</c><00:01:05.600><c> test</c>
+
+00:01:05.910 --> 00:01:05.920 align:start position:0%
+so once the training images and test
+ 
+
+00:01:05.920 --> 00:01:07.030 align:start position:0%
+so once the training images and test
+images<00:01:06.560><c> are</c>
+
+00:01:07.030 --> 00:01:07.040 align:start position:0%
+images are
+ 
+
+00:01:07.040 --> 00:01:08.950 align:start position:0%
+images are
+segregated<00:01:08.000><c> we</c><00:01:08.159><c> can</c><00:01:08.320><c> check</c><00:01:08.560><c> how</c><00:01:08.720><c> many</c>
+
+00:01:08.950 --> 00:01:08.960 align:start position:0%
+segregated we can check how many
+ 
+
+00:01:08.960 --> 00:01:10.550 align:start position:0%
+segregated we can check how many
+training<00:01:09.280><c> images</c><00:01:09.680><c> and</c><00:01:09.760><c> test</c><00:01:10.080><c> images</c><00:01:10.479><c> are</c>
+
+00:01:10.550 --> 00:01:10.560 align:start position:0%
+training images and test images are
+ 
+
+00:01:10.560 --> 00:01:11.270 align:start position:0%
+training images and test images are
+there
+
+00:01:11.270 --> 00:01:11.280 align:start position:0%
+there
+ 
+
+00:01:11.280 --> 00:01:13.670 align:start position:0%
+there
+so<00:01:11.680><c> training</c><00:01:12.000><c> images</c><00:01:12.400><c> are</c><00:01:12.640><c> 60</c><00:01:13.040><c> 000</c><00:01:13.439><c> and</c><00:01:13.600><c> the</c>
+
+00:01:13.670 --> 00:01:13.680 align:start position:0%
+so training images are 60 000 and the
+ 
+
+00:01:13.680 --> 00:01:14.870 align:start position:0%
+so training images are 60 000 and the
+test<00:01:14.000><c> images</c><00:01:14.400><c> are</c><00:01:14.560><c> 10</c>
+
+00:01:14.870 --> 00:01:14.880 align:start position:0%
+test images are 10
+ 
+
+00:01:14.880 --> 00:01:17.910 align:start position:0%
+test images are 10
+000<00:01:15.680><c> now</c><00:01:16.000><c> we</c><00:01:16.159><c> want</c><00:01:16.400><c> to</c><00:01:16.640><c> reshape</c><00:01:17.360><c> our</c>
+
+00:01:17.910 --> 00:01:17.920 align:start position:0%
+000 now we want to reshape our
+ 
+
+00:01:17.920 --> 00:01:20.950 align:start position:0%
+000 now we want to reshape our
+data<00:01:18.960><c> to</c><00:01:19.119><c> be</c><00:01:19.280><c> processed</c><00:01:19.759><c> in</c><00:01:19.840><c> the</c><00:01:20.000><c> cnn</c>
+
+00:01:20.950 --> 00:01:20.960 align:start position:0%
+data to be processed in the cnn
+ 
+
+00:01:20.960 --> 00:01:23.590 align:start position:0%
+data to be processed in the cnn
+so<00:01:21.680><c> what</c><00:01:21.920><c> we</c><00:01:22.000><c> will</c><00:01:22.240><c> do</c><00:01:22.479><c> is</c><00:01:22.799><c> so</c><00:01:22.960><c> we</c><00:01:23.119><c> have</c><00:01:23.280><c> to</c><00:01:23.360><c> give</c>
+
+00:01:23.590 --> 00:01:23.600 align:start position:0%
+so what we will do is so we have to give
+ 
+
+00:01:23.600 --> 00:01:25.510 align:start position:0%
+so what we will do is so we have to give
+a<00:01:23.680><c> combined</c><00:01:24.159><c> shape</c><00:01:24.479><c> of</c><00:01:24.560><c> the</c><00:01:24.720><c> training</c><00:01:25.119><c> model</c>
+
+00:01:25.510 --> 00:01:25.520 align:start position:0%
+a combined shape of the training model
+ 
+
+00:01:25.520 --> 00:01:26.870 align:start position:0%
+a combined shape of the training model
+as<00:01:25.759><c> sixty</c><00:01:26.080><c> thousand</c>
+
+00:01:26.870 --> 00:01:26.880 align:start position:0%
+as sixty thousand
+ 
+
+00:01:26.880 --> 00:01:28.390 align:start position:0%
+as sixty thousand
+into<00:01:27.200><c> twenty</c><00:01:27.439><c> eight</c><00:01:27.680><c> into</c><00:01:27.920><c> twenty</c><00:01:28.080><c> eight</c><00:01:28.240><c> into</c>
+
+00:01:28.390 --> 00:01:28.400 align:start position:0%
+into twenty eight into twenty eight into
+ 
+
+00:01:28.400 --> 00:01:29.749 align:start position:0%
+into twenty eight into twenty eight into
+one<00:01:28.560><c> so</c><00:01:28.720><c> twenty</c><00:01:29.040><c> eight</c><00:01:29.200><c> into</c><00:01:29.439><c> twenty</c><00:01:29.600><c> eight</c>
+
+00:01:29.749 --> 00:01:29.759 align:start position:0%
+one so twenty eight into twenty eight
+ 
+
+00:01:29.759 --> 00:01:30.710 align:start position:0%
+one so twenty eight into twenty eight
+into<00:01:30.000><c> one</c>
+
+00:01:30.710 --> 00:01:30.720 align:start position:0%
+into one
+ 
+
+00:01:30.720 --> 00:01:33.190 align:start position:0%
+into one
+is<00:01:30.960><c> a</c><00:01:31.360><c> grayscale</c><00:01:32.000><c> image</c><00:01:32.400><c> and</c><00:01:32.560><c> sixty</c><00:01:32.880><c> thousand</c>
+
+00:01:33.190 --> 00:01:33.200 align:start position:0%
+is a grayscale image and sixty thousand
+ 
+
+00:01:33.200 --> 00:01:35.270 align:start position:0%
+is a grayscale image and sixty thousand
+is<00:01:33.280><c> the</c><00:01:33.439><c> number</c><00:01:33.680><c> of</c><00:01:33.840><c> images</c><00:01:34.240><c> available</c>
+
+00:01:35.270 --> 00:01:35.280 align:start position:0%
+is the number of images available
+ 
+
+00:01:35.280 --> 00:01:37.830 align:start position:0%
+is the number of images available
+so<00:01:36.079><c> after</c><00:01:36.400><c> this</c><00:01:36.799><c> we</c><00:01:37.040><c> can</c><00:01:37.280><c> do</c><00:01:37.520><c> the</c>
+
+00:01:37.830 --> 00:01:37.840 align:start position:0%
+so after this we can do the
+ 
+
+00:01:37.840 --> 00:01:39.030 align:start position:0%
+so after this we can do the
+normalization
+
+00:01:39.030 --> 00:01:39.040 align:start position:0%
+normalization
+ 
+
+00:01:39.040 --> 00:01:41.990 align:start position:0%
+normalization
+by<00:01:39.360><c> dividing</c><00:01:39.920><c> every</c><00:01:40.240><c> pixel</c><00:01:40.560><c> value</c><00:01:41.040><c> with</c><00:01:41.200><c> 255</c>
+
+00:01:41.990 --> 00:01:42.000 align:start position:0%
+by dividing every pixel value with 255
+ 
+
+00:01:42.000 --> 00:01:43.429 align:start position:0%
+by dividing every pixel value with 255
+so<00:01:42.159><c> that</c><00:01:42.479><c> our</c><00:01:42.720><c> values</c>
+
+00:01:43.429 --> 00:01:43.439 align:start position:0%
+so that our values
+ 
+
+00:01:43.439 --> 00:01:45.990 align:start position:0%
+so that our values
+are<00:01:43.759><c> in</c><00:01:43.840><c> the</c><00:01:44.000><c> range</c><00:01:44.320><c> of</c><00:01:44.479><c> 0</c><00:01:44.720><c> to</c><00:01:44.880><c> 1</c><00:01:45.119><c> only</c><00:01:45.759><c> same</c>
+
+00:01:45.990 --> 00:01:46.000 align:start position:0%
+are in the range of 0 to 1 only same
+ 
+
+00:01:46.000 --> 00:01:47.830 align:start position:0%
+are in the range of 0 to 1 only same
+will<00:01:46.159><c> be</c><00:01:46.320><c> done</c><00:01:46.560><c> for</c><00:01:46.720><c> the</c><00:01:46.799><c> test</c><00:01:47.119><c> images</c>
+
+00:01:47.830 --> 00:01:47.840 align:start position:0%
+will be done for the test images
+ 
+
+00:01:47.840 --> 00:01:51.510 align:start position:0%
+will be done for the test images
+so<00:01:48.159><c> after</c><00:01:48.479><c> running</c><00:01:48.799><c> this</c><00:01:49.119><c> we</c><00:01:49.360><c> are</c><00:01:50.159><c> ready</c><00:01:50.479><c> to</c>
+
+00:01:51.510 --> 00:01:51.520 align:start position:0%
+so after running this we are ready to
+ 
+
+00:01:51.520 --> 00:01:54.870 align:start position:0%
+so after running this we are ready to
+define<00:01:52.000><c> our</c><00:01:52.399><c> model</c><00:01:53.280><c> so</c><00:01:53.600><c> in</c><00:01:53.680><c> this</c><00:01:54.159><c> what</c><00:01:54.320><c> we</c><00:01:54.479><c> are</c>
+
+00:01:54.870 --> 00:01:54.880 align:start position:0%
+define our model so in this what we are
+ 
+
+00:01:54.880 --> 00:01:57.830 align:start position:0%
+define our model so in this what we are
+going<00:01:55.119><c> to</c><00:01:55.200><c> do</c><00:01:55.439><c> is</c><00:01:56.000><c> we</c><00:01:56.159><c> are</c><00:01:56.240><c> going</c><00:01:56.479><c> to</c><00:01:56.640><c> take</c><00:01:56.960><c> 16</c>
+
+00:01:57.830 --> 00:01:57.840 align:start position:0%
+going to do is we are going to take 16
+ 
+
+00:01:57.840 --> 00:02:00.389 align:start position:0%
+going to do is we are going to take 16
+filters<00:01:58.399><c> of</c><00:01:58.640><c> size</c><00:01:59.040><c> 3</c><00:01:59.280><c> comma</c><00:01:59.600><c> 3</c>
+
+00:02:00.389 --> 00:02:00.399 align:start position:0%
+filters of size 3 comma 3
+ 
+
+00:02:00.399 --> 00:02:03.350 align:start position:0%
+filters of size 3 comma 3
+and<00:02:01.520><c> going</c><00:02:01.759><c> to</c><00:02:01.920><c> use</c><00:02:02.079><c> the</c><00:02:02.240><c> relu</c><00:02:02.560><c> function</c><00:02:03.040><c> it</c><00:02:03.200><c> is</c>
+
+00:02:03.350 --> 00:02:03.360 align:start position:0%
+and going to use the relu function it is
+ 
+
+00:02:03.360 --> 00:02:04.789 align:start position:0%
+and going to use the relu function it is
+rectified<00:02:03.840><c> linear</c><00:02:04.240><c> unit</c>
+
+00:02:04.789 --> 00:02:04.799 align:start position:0%
+rectified linear unit
+ 
+
+00:02:04.799 --> 00:02:07.510 align:start position:0%
+rectified linear unit
+the<00:02:05.040><c> input</c><00:02:05.280><c> shape</c><00:02:05.520><c> will</c><00:02:05.680><c> be</c><00:02:05.840><c> 28</c><00:02:06.240><c> into</c><00:02:06.479><c> 28</c><00:02:07.200><c> into</c>
+
+00:02:07.510 --> 00:02:07.520 align:start position:0%
+the input shape will be 28 into 28 into
+ 
+
+00:02:07.520 --> 00:02:08.150 align:start position:0%
+the input shape will be 28 into 28 into
+one
+
+00:02:08.150 --> 00:02:08.160 align:start position:0%
+one
+ 
+
+00:02:08.160 --> 00:02:12.229 align:start position:0%
+one
+so<00:02:08.800><c> this</c><00:02:09.440><c> is</c><00:02:10.319><c> the</c><00:02:10.640><c> size</c><00:02:11.039><c> of</c><00:02:11.200><c> the</c><00:02:11.360><c> input</c><00:02:11.680><c> image</c>
+
+00:02:12.229 --> 00:02:12.239 align:start position:0%
+so this is the size of the input image
+ 
+
+00:02:12.239 --> 00:02:15.350 align:start position:0%
+so this is the size of the input image
+and<00:02:12.480><c> based</c><00:02:12.879><c> on</c><00:02:13.040><c> it</c><00:02:13.520><c> this</c><00:02:14.720><c> model</c><00:02:15.040><c> has</c><00:02:15.200><c> been</c>
+
+00:02:15.350 --> 00:02:15.360 align:start position:0%
+and based on it this model has been
+ 
+
+00:02:15.360 --> 00:02:16.070 align:start position:0%
+and based on it this model has been
+defined
+
+00:02:16.070 --> 00:02:16.080 align:start position:0%
+defined
+ 
+
+00:02:16.080 --> 00:02:18.309 align:start position:0%
+defined
+uh<00:02:16.720><c> two</c><00:02:16.879><c> convolution</c><00:02:17.440><c> layers</c><00:02:17.760><c> and</c><00:02:17.840><c> two</c><00:02:18.080><c> max</c>
+
+00:02:18.309 --> 00:02:18.319 align:start position:0%
+uh two convolution layers and two max
+ 
+
+00:02:18.319 --> 00:02:19.910 align:start position:0%
+uh two convolution layers and two max
+pool<00:02:18.480><c> layers</c><00:02:18.800><c> have</c><00:02:18.959><c> been</c><00:02:19.120><c> used</c>
+
+00:02:19.910 --> 00:02:19.920 align:start position:0%
+pool layers have been used
+ 
+
+00:02:19.920 --> 00:02:23.510 align:start position:0%
+pool layers have been used
+before<00:02:20.319><c> flattening</c><00:02:21.040><c> and</c><00:02:21.760><c> the</c><00:02:22.480><c> final</c>
+
+00:02:23.510 --> 00:02:23.520 align:start position:0%
+before flattening and the final
+ 
+
+00:02:23.520 --> 00:02:26.150 align:start position:0%
+before flattening and the final
+tense<00:02:23.840><c> layer</c><00:02:24.160><c> and</c><00:02:24.480><c> the</c><00:02:24.640><c> final</c><00:02:25.200><c> soft</c><00:02:25.520><c> max</c><00:02:25.840><c> layer</c>
+
+00:02:26.150 --> 00:02:26.160 align:start position:0%
+tense layer and the final soft max layer
+ 
+
+00:02:26.160 --> 00:02:26.869 align:start position:0%
+tense layer and the final soft max layer
+of
+
+00:02:26.869 --> 00:02:26.879 align:start position:0%
+of
+ 
+
+00:02:26.879 --> 00:02:29.110 align:start position:0%
+of
+prediction<00:02:27.760><c> i'm</c><00:02:28.000><c> also</c><00:02:28.319><c> printing</c><00:02:28.640><c> the</c><00:02:28.800><c> model</c>
+
+00:02:29.110 --> 00:02:29.120 align:start position:0%
+prediction i'm also printing the model
+ 
+
+00:02:29.120 --> 00:02:30.630 align:start position:0%
+prediction i'm also printing the model
+summary<00:02:29.599><c> so</c><00:02:29.920><c> let's</c><00:02:30.239><c> see</c>
+
+00:02:30.630 --> 00:02:30.640 align:start position:0%
+summary so let's see
+ 
+
+00:02:30.640 --> 00:02:35.990 align:start position:0%
+summary so let's see
+what<00:02:30.879><c> the</c><00:02:30.959><c> model</c><00:02:31.280><c> summary</c><00:02:34.840><c> is</c>
+
+00:02:35.990 --> 00:02:36.000 align:start position:0%
+what the model summary is
+ 
+
+00:02:36.000 --> 00:02:39.750 align:start position:0%
+what the model summary is
+you<00:02:36.160><c> can</c><00:02:36.319><c> see</c><00:02:36.560><c> clearly</c><00:02:37.519><c> that</c><00:02:37.920><c> uh</c><00:02:38.560><c> after</c>
+
+00:02:39.750 --> 00:02:39.760 align:start position:0%
+you can see clearly that uh after
+ 
+
+00:02:39.760 --> 00:02:42.229 align:start position:0%
+you can see clearly that uh after
+uh<00:02:40.000><c> giving</c><00:02:40.400><c> this</c><00:02:40.959><c> 16</c><00:02:41.360><c> values</c><00:02:41.760><c> of</c><00:02:41.920><c> three</c><00:02:42.080><c> by</c>
+
+00:02:42.229 --> 00:02:42.239 align:start position:0%
+uh giving this 16 values of three by
+ 
+
+00:02:42.239 --> 00:02:43.270 align:start position:0%
+uh giving this 16 values of three by
+three<00:02:42.400><c> filter</c>
+
+00:02:43.270 --> 00:02:43.280 align:start position:0%
+three filter
+ 
+
+00:02:43.280 --> 00:02:46.390 align:start position:0%
+three filter
+uh<00:02:44.080><c> what</c><00:02:44.319><c> is</c><00:02:44.480><c> the</c><00:02:44.640><c> effect</c><00:02:45.040><c> of</c><00:02:45.680><c> this</c><00:02:46.000><c> three</c><00:02:46.160><c> by</c>
+
+00:02:46.390 --> 00:02:46.400 align:start position:0%
+uh what is the effect of this three by
+ 
+
+00:02:46.400 --> 00:02:48.229 align:start position:0%
+uh what is the effect of this three by
+three<00:02:46.560><c> on</c><00:02:46.720><c> 28</c><00:02:47.120><c> into</c><00:02:47.440><c> 28</c>
+
+00:02:48.229 --> 00:02:48.239 align:start position:0%
+three on 28 into 28
+ 
+
+00:02:48.239 --> 00:02:51.430 align:start position:0%
+three on 28 into 28
+so<00:02:48.480><c> the</c><00:02:49.040><c> input</c><00:02:49.519><c> shape</c><00:02:50.000><c> becomes</c><00:02:50.959><c> uh</c>
+
+00:02:51.430 --> 00:02:51.440 align:start position:0%
+so the input shape becomes uh
+ 
+
+00:02:51.440 --> 00:02:54.630 align:start position:0%
+so the input shape becomes uh
+26<00:02:52.080><c> into</c><00:02:52.319><c> 26</c><00:02:52.879><c> into</c><00:02:53.120><c> 16</c>
+
+00:02:54.630 --> 00:02:54.640 align:start position:0%
+26 into 26 into 16
+ 
+
+00:02:54.640 --> 00:02:56.790 align:start position:0%
+26 into 26 into 16
+by<00:02:54.959><c> passing</c><00:02:55.280><c> into</c><00:02:55.519><c> the</c><00:02:55.599><c> quantity</c><00:02:56.400><c> so</c><00:02:56.560><c> what's</c>
+
+00:02:56.790 --> 00:02:56.800 align:start position:0%
+by passing into the quantity so what's
+ 
+
+00:02:56.800 --> 00:02:57.910 align:start position:0%
+by passing into the quantity so what's
+happening<00:02:57.200><c> here</c><00:02:57.519><c> is</c>
+
+00:02:57.910 --> 00:02:57.920 align:start position:0%
+happening here is
+ 
+
+00:02:57.920 --> 00:03:01.509 align:start position:0%
+happening here is
+suppose<00:02:58.400><c> we</c><00:02:58.640><c> have</c><00:02:58.879><c> a</c><00:02:59.440><c> 10</c><00:02:59.680><c> cross</c><00:03:00.000><c> 10</c><00:03:00.239><c> matrix</c>
+
+00:03:01.509 --> 00:03:01.519 align:start position:0%
+suppose we have a 10 cross 10 matrix
+ 
+
+00:03:01.519 --> 00:03:06.229 align:start position:0%
+suppose we have a 10 cross 10 matrix
+and<00:03:02.000><c> we</c><00:03:02.239><c> apply</c><00:03:02.640><c> 3</c><00:03:02.800><c> cross</c><00:03:03.120><c> three</c><00:03:03.280><c> filter</c><00:03:03.599><c> here</c>
+
+00:03:06.229 --> 00:03:06.239 align:start position:0%
+ 
+ 
+
+00:03:06.239 --> 00:03:07.670 align:start position:0%
+ 
+so<00:03:06.480><c> after</c><00:03:06.800><c> applying</c><00:03:07.120><c> three</c><00:03:07.280><c> cross</c><00:03:07.519><c> three</c>
+
+00:03:07.670 --> 00:03:07.680 align:start position:0%
+so after applying three cross three
+ 
+
+00:03:07.680 --> 00:03:10.149 align:start position:0%
+so after applying three cross three
+filter<00:03:08.480><c> uh</c><00:03:08.959><c> these</c><00:03:09.360><c> eight</c><00:03:09.599><c> values</c>
+
+00:03:10.149 --> 00:03:10.159 align:start position:0%
+filter uh these eight values
+ 
+
+00:03:10.159 --> 00:03:13.190 align:start position:0%
+filter uh these eight values
+this<00:03:10.560><c> this</c><00:03:10.879><c> this</c><00:03:12.159><c> all</c><00:03:12.400><c> the</c>
+
+00:03:13.190 --> 00:03:13.200 align:start position:0%
+this this this all the
+ 
+
+00:03:13.200 --> 00:03:16.229 align:start position:0%
+this this this all the
+highlighted<00:03:13.840><c> eight</c><00:03:14.159><c> values</c><00:03:14.560><c> will</c><00:03:14.800><c> be</c><00:03:15.200><c> used</c><00:03:15.920><c> in</c>
+
+00:03:16.229 --> 00:03:16.239 align:start position:0%
+highlighted eight values will be used in
+ 
+
+00:03:16.239 --> 00:03:18.949 align:start position:0%
+highlighted eight values will be used in
+finding<00:03:16.879><c> the</c><00:03:17.040><c> middle</c><00:03:17.360><c> value</c><00:03:18.159><c> so</c><00:03:18.400><c> when</c><00:03:18.640><c> we</c><00:03:18.800><c> find</c>
+
+00:03:18.949 --> 00:03:18.959 align:start position:0%
+finding the middle value so when we find
+ 
+
+00:03:18.959 --> 00:03:20.550 align:start position:0%
+finding the middle value so when we find
+this<00:03:19.200><c> middle</c><00:03:19.519><c> value</c>
+
+00:03:20.550 --> 00:03:20.560 align:start position:0%
+this middle value
+ 
+
+00:03:20.560 --> 00:03:24.949 align:start position:0%
+this middle value
+this<00:03:20.800><c> will</c><00:03:21.040><c> be</c><00:03:21.440><c> kept</c><00:03:23.040><c> safe</c><00:03:23.360><c> in</c><00:03:23.599><c> the</c>
+
+00:03:24.949 --> 00:03:24.959 align:start position:0%
+this will be kept safe in the
+ 
+
+00:03:24.959 --> 00:03:28.710 align:start position:0%
+this will be kept safe in the
+final<00:03:25.280><c> output</c>
+
+00:03:28.710 --> 00:03:28.720 align:start position:0%
+ 
+ 
+
+00:03:28.720 --> 00:03:30.710 align:start position:0%
+ 
+so<00:03:28.959><c> something</c><00:03:29.280><c> like</c><00:03:29.440><c> this</c><00:03:29.680><c> will</c><00:03:29.840><c> be</c><00:03:29.920><c> generated</c>
+
+00:03:30.710 --> 00:03:30.720 align:start position:0%
+so something like this will be generated
+ 
+
+00:03:30.720 --> 00:03:33.509 align:start position:0%
+so something like this will be generated
+and<00:03:30.799><c> this</c><00:03:31.040><c> value</c><00:03:31.360><c> will</c><00:03:31.440><c> be</c><00:03:31.599><c> copied</c><00:03:32.000><c> here</c>
+
+00:03:33.509 --> 00:03:33.519 align:start position:0%
+and this value will be copied here
+ 
+
+00:03:33.519 --> 00:03:36.869 align:start position:0%
+and this value will be copied here
+so<00:03:34.080><c> this</c><00:03:34.319><c> is</c><00:03:34.400><c> the</c><00:03:34.560><c> reason</c><00:03:34.959><c> that</c><00:03:35.680><c> in</c><00:03:35.840><c> 10</c><00:03:36.319><c> 10</c>
+
+00:03:36.869 --> 00:03:36.879 align:start position:0%
+so this is the reason that in 10 10
+ 
+
+00:03:36.879 --> 00:03:39.589 align:start position:0%
+so this is the reason that in 10 10
+our<00:03:37.120><c> first</c><00:03:37.519><c> row</c><00:03:37.920><c> is</c><00:03:38.080><c> discarded</c><00:03:39.120><c> our</c><00:03:39.360><c> first</c>
+
+00:03:39.589 --> 00:03:39.599 align:start position:0%
+our first row is discarded our first
+ 
+
+00:03:39.599 --> 00:03:41.670 align:start position:0%
+our first row is discarded our first
+column<00:03:40.000><c> is</c><00:03:40.080><c> discarded</c><00:03:40.720><c> similarly</c>
+
+00:03:41.670 --> 00:03:41.680 align:start position:0%
+column is discarded similarly
+ 
+
+00:03:41.680 --> 00:03:43.509 align:start position:0%
+column is discarded similarly
+the<00:03:41.840><c> last</c><00:03:42.159><c> column</c><00:03:42.560><c> and</c><00:03:42.640><c> the</c><00:03:42.799><c> last</c><00:03:43.120><c> row</c><00:03:43.360><c> are</c>
+
+00:03:43.509 --> 00:03:43.519 align:start position:0%
+the last column and the last row are
+ 
+
+00:03:43.519 --> 00:03:45.910 align:start position:0%
+the last column and the last row are
+also<00:03:43.760><c> discarded</c><00:03:44.560><c> so</c><00:03:44.799><c> that's</c><00:03:45.200><c> why</c><00:03:45.440><c> this</c><00:03:45.680><c> 10</c>
+
+00:03:45.910 --> 00:03:45.920 align:start position:0%
+also discarded so that's why this 10
+ 
+
+00:03:45.920 --> 00:03:46.710 align:start position:0%
+also discarded so that's why this 10
+cross<00:03:46.159><c> 10</c>
+
+00:03:46.710 --> 00:03:46.720 align:start position:0%
+cross 10
+ 
+
+00:03:46.720 --> 00:03:49.910 align:start position:0%
+cross 10
+will<00:03:46.959><c> become</c><00:03:47.280><c> 8</c><00:03:47.519><c> cross</c><00:03:47.840><c> 8</c><00:03:48.480><c> similarly</c><00:03:49.200><c> r28</c>
+
+00:03:49.910 --> 00:03:49.920 align:start position:0%
+will become 8 cross 8 similarly r28
+ 
+
+00:03:49.920 --> 00:03:52.149 align:start position:0%
+will become 8 cross 8 similarly r28
+cross<00:03:50.239><c> 28</c><00:03:50.799><c> has</c><00:03:51.040><c> become</c><00:03:51.360><c> 26</c>
+
+00:03:52.149 --> 00:03:52.159 align:start position:0%
+cross 28 has become 26
+ 
+
+00:03:52.159 --> 00:03:57.589 align:start position:0%
+cross 28 has become 26
+cross<00:03:52.480><c> 26</c>
+
+00:03:57.589 --> 00:03:57.599 align:start position:0%
+ 
+ 
+
+00:03:57.599 --> 00:04:00.070 align:start position:0%
+ 
+now<00:03:57.840><c> that</c><00:03:58.239><c> you</c><00:03:58.400><c> have</c><00:03:58.640><c> understood</c><00:03:59.200><c> how</c><00:03:59.360><c> this</c><00:03:59.599><c> 26</c>
+
+00:04:00.070 --> 00:04:00.080 align:start position:0%
+now that you have understood how this 26
+ 
+
+00:04:00.080 --> 00:04:02.630 align:start position:0%
+now that you have understood how this 26
+into<00:04:00.319><c> 26</c><00:04:00.799><c> has</c><00:04:00.959><c> come</c><00:04:01.200><c> but</c><00:04:01.360><c> this</c><00:04:01.599><c> max</c><00:04:01.920><c> pooling</c><00:04:02.319><c> 2d</c>
+
+00:04:02.630 --> 00:04:02.640 align:start position:0%
+into 26 has come but this max pooling 2d
+ 
+
+00:04:02.640 --> 00:04:03.509 align:start position:0%
+into 26 has come but this max pooling 2d
+will<00:04:02.879><c> do</c>
+
+00:04:03.509 --> 00:04:03.519 align:start position:0%
+will do
+ 
+
+00:04:03.519 --> 00:04:07.589 align:start position:0%
+will do
+is<00:04:03.760><c> that</c><00:04:04.959><c> now</c><00:04:05.200><c> once</c><00:04:05.519><c> my</c><00:04:06.000><c> 26</c><00:04:06.560><c> cross</c><00:04:06.799><c> 26</c><00:04:07.360><c> is</c>
+
+00:04:07.589 --> 00:04:07.599 align:start position:0%
+is that now once my 26 cross 26 is
+ 
+
+00:04:07.599 --> 00:04:09.830 align:start position:0%
+is that now once my 26 cross 26 is
+available<00:04:08.080><c> to</c><00:04:08.239><c> me</c>
+
+00:04:09.830 --> 00:04:09.840 align:start position:0%
+available to me
+ 
+
+00:04:09.840 --> 00:04:11.670 align:start position:0%
+available to me
+what<00:04:10.000><c> it</c><00:04:10.159><c> will</c><00:04:10.319><c> be</c><00:04:10.480><c> done</c><00:04:10.720><c> is</c><00:04:10.879><c> this</c><00:04:11.040><c> 2</c><00:04:11.200><c> cross</c><00:04:11.439><c> 2</c>
+
+00:04:11.670 --> 00:04:11.680 align:start position:0%
+what it will be done is this 2 cross 2
+ 
+
+00:04:11.680 --> 00:04:14.070 align:start position:0%
+what it will be done is this 2 cross 2
+filter<00:04:12.400><c> will</c><00:04:12.560><c> be</c><00:04:12.720><c> responsible</c><00:04:13.439><c> for</c><00:04:13.680><c> finding</c>
+
+00:04:14.070 --> 00:04:14.080 align:start position:0%
+filter will be responsible for finding
+ 
+
+00:04:14.080 --> 00:04:16.310 align:start position:0%
+filter will be responsible for finding
+the<00:04:14.400><c> maximum</c><00:04:14.879><c> value</c><00:04:15.200><c> out</c><00:04:15.360><c> of</c><00:04:15.439><c> these</c><00:04:15.680><c> four</c><00:04:15.920><c> so</c>
+
+00:04:16.310 --> 00:04:16.320 align:start position:0%
+the maximum value out of these four so
+ 
+
+00:04:16.320 --> 00:04:18.629 align:start position:0%
+the maximum value out of these four so
+out<00:04:16.560><c> of</c><00:04:16.720><c> all</c><00:04:16.959><c> these</c><00:04:17.280><c> four</c><00:04:17.759><c> the</c><00:04:18.000><c> maximum</c><00:04:18.400><c> value</c>
+
+00:04:18.629 --> 00:04:18.639 align:start position:0%
+out of all these four the maximum value
+ 
+
+00:04:18.639 --> 00:04:20.390 align:start position:0%
+out of all these four the maximum value
+will<00:04:18.799><c> be</c><00:04:18.959><c> taken</c><00:04:19.359><c> as</c><00:04:19.519><c> the</c><00:04:19.600><c> output</c>
+
+00:04:20.390 --> 00:04:20.400 align:start position:0%
+will be taken as the output
+ 
+
+00:04:20.400 --> 00:04:23.510 align:start position:0%
+will be taken as the output
+so<00:04:20.880><c> only</c><00:04:21.199><c> one</c><00:04:21.359><c> value</c><00:04:21.680><c> will</c><00:04:21.919><c> be</c><00:04:22.320><c> printed</c>
+
+00:04:23.510 --> 00:04:23.520 align:start position:0%
+so only one value will be printed
+ 
+
+00:04:23.520 --> 00:04:25.350 align:start position:0%
+so only one value will be printed
+and<00:04:23.759><c> rest</c><00:04:24.080><c> of</c><00:04:24.160><c> the</c><00:04:24.240><c> three</c><00:04:24.560><c> will</c><00:04:24.720><c> be</c><00:04:24.880><c> discarded</c>
+
+00:04:25.350 --> 00:04:25.360 align:start position:0%
+and rest of the three will be discarded
+ 
+
+00:04:25.360 --> 00:04:27.189 align:start position:0%
+and rest of the three will be discarded
+suppose<00:04:25.680><c> there</c><00:04:25.919><c> are</c><00:04:26.400><c> one</c>
+
+00:04:27.189 --> 00:04:27.199 align:start position:0%
+suppose there are one
+ 
+
+00:04:27.199 --> 00:04:30.230 align:start position:0%
+suppose there are one
+2<00:04:27.919><c> 4</c><00:04:28.320><c> and</c><00:04:28.800><c> 5</c><00:04:29.520><c> so</c><00:04:29.840><c> this</c>
+
+00:04:30.230 --> 00:04:30.240 align:start position:0%
+2 4 and 5 so this
+ 
+
+00:04:30.240 --> 00:04:32.550 align:start position:0%
+2 4 and 5 so this
+2<00:04:30.479><c> cross</c><00:04:30.720><c> 2</c><00:04:30.960><c> matrix</c><00:04:31.360><c> will</c><00:04:31.520><c> be</c><00:04:31.680><c> shift</c><00:04:32.080><c> converted</c>
+
+00:04:32.550 --> 00:04:32.560 align:start position:0%
+2 cross 2 matrix will be shift converted
+ 
+
+00:04:32.560 --> 00:04:34.469 align:start position:0%
+2 cross 2 matrix will be shift converted
+to<00:04:32.720><c> 5</c>
+
+00:04:34.469 --> 00:04:34.479 align:start position:0%
+to 5
+ 
+
+00:04:34.479 --> 00:04:37.670 align:start position:0%
+to 5
+so<00:04:34.639><c> this</c><00:04:34.880><c> is</c><00:04:34.960><c> the</c><00:04:35.120><c> reason</c><00:04:35.840><c> why</c><00:04:36.160><c> 26</c><00:04:36.639><c> cross</c><00:04:36.880><c> 26</c>
+
+00:04:37.670 --> 00:04:37.680 align:start position:0%
+so this is the reason why 26 cross 26
+ 
+
+00:04:37.680 --> 00:04:40.830 align:start position:0%
+so this is the reason why 26 cross 26
+after<00:04:38.000><c> max</c><00:04:38.320><c> pooling</c><00:04:38.639><c> with</c><00:04:38.800><c> 2</c><00:04:38.960><c> cross</c><00:04:39.280><c> 2</c><00:04:40.479><c> max</c>
+
+00:04:40.830 --> 00:04:40.840 align:start position:0%
+after max pooling with 2 cross 2 max
+ 
+
+00:04:40.840 --> 00:04:44.150 align:start position:0%
+after max pooling with 2 cross 2 max
+pooling
+
+00:04:44.150 --> 00:04:44.160 align:start position:0%
+ 
+ 
+
+00:04:44.160 --> 00:04:47.590 align:start position:0%
+ 
+with<00:04:44.400><c> 2</c><00:04:44.560><c> cross</c><00:04:44.880><c> 2</c><00:04:45.840><c> gives</c><00:04:46.160><c> an</c><00:04:46.400><c> output</c><00:04:46.800><c> of</c><00:04:47.120><c> 13</c>
+
+00:04:47.590 --> 00:04:47.600 align:start position:0%
+with 2 cross 2 gives an output of 13
+ 
+
+00:04:47.600 --> 00:04:49.110 align:start position:0%
+with 2 cross 2 gives an output of 13
+cross<00:04:47.840><c> 13</c>
+
+00:04:49.110 --> 00:04:49.120 align:start position:0%
+cross 13
+ 
+
+00:04:49.120 --> 00:04:52.310 align:start position:0%
+cross 13
+so<00:04:49.280><c> this</c><00:04:49.520><c> is</c><00:04:49.680><c> how</c><00:04:50.320><c> size</c><00:04:50.720><c> of</c><00:04:50.880><c> the</c>
+
+00:04:52.310 --> 00:04:52.320 align:start position:0%
+so this is how size of the
+ 
+
+00:04:52.320 --> 00:05:00.070 align:start position:0%
+so this is how size of the
+output<00:04:52.800><c> shape</c><00:04:53.040><c> has</c><00:04:53.199><c> been</c><00:04:54.840><c> changing</c>
+
+00:05:00.070 --> 00:05:00.080 align:start position:0%
+ 
+ 
+
+00:05:00.080 --> 00:05:03.029 align:start position:0%
+ 
+so<00:05:00.240><c> similarly</c><00:05:01.039><c> after</c><00:05:01.840><c> we</c><00:05:02.000><c> get</c><00:05:02.240><c> this</c><00:05:02.400><c> 13</c><00:05:02.720><c> cross</c>
+
+00:05:03.029 --> 00:05:03.039 align:start position:0%
+so similarly after we get this 13 cross
+ 
+
+00:05:03.039 --> 00:05:03.830 align:start position:0%
+so similarly after we get this 13 cross
+13
+
+00:05:03.830 --> 00:05:03.840 align:start position:0%
+13
+ 
+
+00:05:03.840 --> 00:05:06.710 align:start position:0%
+13
+uh<00:05:04.479><c> this</c><00:05:04.720><c> convolution</c><00:05:05.280><c> 2d</c><00:05:05.759><c> will</c><00:05:06.000><c> remove</c><00:05:06.479><c> two</c>
+
+00:05:06.710 --> 00:05:06.720 align:start position:0%
+uh this convolution 2d will remove two
+ 
+
+00:05:06.720 --> 00:05:08.629 align:start position:0%
+uh this convolution 2d will remove two
+rows<00:05:07.039><c> and</c><00:05:07.199><c> two</c><00:05:07.360><c> columns</c><00:05:07.840><c> so</c><00:05:08.000><c> the</c><00:05:08.160><c> size</c><00:05:08.479><c> will</c><00:05:08.560><c> be</c>
+
+00:05:08.629 --> 00:05:08.639 align:start position:0%
+rows and two columns so the size will be
+ 
+
+00:05:08.639 --> 00:05:09.909 align:start position:0%
+rows and two columns so the size will be
+11<00:05:08.960><c> cross</c><00:05:09.199><c> eleven</c>
+
+00:05:09.909 --> 00:05:09.919 align:start position:0%
+11 cross eleven
+ 
+
+00:05:09.919 --> 00:05:11.670 align:start position:0%
+11 cross eleven
+similarly<00:05:10.400><c> after</c><00:05:10.639><c> max</c><00:05:10.960><c> pooling</c><00:05:11.280><c> we</c><00:05:11.360><c> will</c><00:05:11.520><c> get</c>
+
+00:05:11.670 --> 00:05:11.680 align:start position:0%
+similarly after max pooling we will get
+ 
+
+00:05:11.680 --> 00:05:12.950 align:start position:0%
+similarly after max pooling we will get
+five<00:05:11.919><c> cross</c><00:05:12.240><c> five</c>
+
+00:05:12.950 --> 00:05:12.960 align:start position:0%
+five cross five
+ 
+
+00:05:12.960 --> 00:05:16.710 align:start position:0%
+five cross five
+now<00:05:13.680><c> these</c><00:05:14.080><c> five</c><00:05:14.320><c> cross</c><00:05:14.639><c> five</c><00:05:14.880><c> cross</c><00:05:15.199><c> sixteen</c>
+
+00:05:16.710 --> 00:05:16.720 align:start position:0%
+now these five cross five cross sixteen
+ 
+
+00:05:16.720 --> 00:05:19.510 align:start position:0%
+now these five cross five cross sixteen
+all<00:05:16.880><c> these</c><00:05:17.120><c> values</c><00:05:17.600><c> will</c><00:05:17.840><c> be</c><00:05:18.400><c> flattened</c><00:05:19.120><c> and</c>
+
+00:05:19.510 --> 00:05:19.520 align:start position:0%
+all these values will be flattened and
+ 
+
+00:05:19.520 --> 00:05:21.189 align:start position:0%
+all these values will be flattened and
+it<00:05:19.680><c> will</c><00:05:19.840><c> become</c><00:05:20.160><c> four</c><00:05:20.400><c> hundred</c><00:05:20.720><c> five</c><00:05:20.960><c> into</c>
+
+00:05:21.189 --> 00:05:21.199 align:start position:0%
+it will become four hundred five into
+ 
+
+00:05:21.199 --> 00:05:22.710 align:start position:0%
+it will become four hundred five into
+five<00:05:21.440><c> into</c>
+
+00:05:22.710 --> 00:05:22.720 align:start position:0%
+five into
+ 
+
+00:05:22.720 --> 00:05:26.870 align:start position:0%
+five into
+sixteen<00:05:23.199><c> is</c><00:05:23.360><c> 400</c><00:05:25.680><c> then</c><00:05:25.840><c> we</c><00:05:26.160><c> are</c><00:05:26.320><c> passing</c><00:05:26.720><c> the</c>
+
+00:05:26.870 --> 00:05:26.880 align:start position:0%
+sixteen is 400 then we are passing the
+ 
+
+00:05:26.880 --> 00:05:27.510 align:start position:0%
+sixteen is 400 then we are passing the
+value
+
+00:05:27.510 --> 00:05:27.520 align:start position:0%
+value
+ 
+
+00:05:27.520 --> 00:05:30.710 align:start position:0%
+value
+uh<00:05:28.000><c> through</c><00:05:28.240><c> the</c><00:05:28.479><c> dense</c><00:05:28.800><c> layer</c><00:05:29.440><c> with</c><00:05:29.680><c> 32</c><00:05:30.160><c> nodes</c>
+
+00:05:30.710 --> 00:05:30.720 align:start position:0%
+uh through the dense layer with 32 nodes
+ 
+
+00:05:30.720 --> 00:05:33.110 align:start position:0%
+uh through the dense layer with 32 nodes
+and<00:05:30.960><c> the</c><00:05:31.199><c> final</c><00:05:31.600><c> output</c><00:05:32.000><c> is</c><00:05:32.320><c> being</c><00:05:32.560><c> given</c><00:05:32.960><c> by</c>
+
+00:05:33.110 --> 00:05:33.120 align:start position:0%
+and the final output is being given by
+ 
+
+00:05:33.120 --> 00:05:34.150 align:start position:0%
+and the final output is being given by
+the<00:05:33.280><c> 10</c><00:05:33.600><c> nodes</c>
+
+00:05:34.150 --> 00:05:34.160 align:start position:0%
+the 10 nodes
+ 
+
+00:05:34.160 --> 00:05:38.390 align:start position:0%
+the 10 nodes
+for<00:05:34.320><c> giving</c><00:05:34.639><c> the</c><00:05:34.800><c> class</c><00:05:35.199><c> of</c><00:05:35.360><c> the</c><00:05:36.840><c> amnesty</c>
+
+00:05:38.390 --> 00:05:38.400 align:start position:0%
+for giving the class of the amnesty
+ 
+
+00:05:38.400 --> 00:05:41.430 align:start position:0%
+for giving the class of the amnesty
+now<00:05:38.560><c> we</c><00:05:38.720><c> want</c><00:05:39.039><c> to</c><00:05:39.280><c> also</c><00:05:40.560><c> keep</c><00:05:40.880><c> in</c><00:05:41.039><c> check</c>
+
+00:05:41.430 --> 00:05:41.440 align:start position:0%
+now we want to also keep in check
+ 
+
+00:05:41.440 --> 00:05:43.510 align:start position:0%
+now we want to also keep in check
+uh<00:05:41.680><c> if</c><00:05:41.919><c> our</c><00:05:42.080><c> accuracy</c><00:05:42.639><c> is</c><00:05:42.720><c> crossing</c><00:05:43.120><c> 95</c>
+
+00:05:43.510 --> 00:05:43.520 align:start position:0%
+uh if our accuracy is crossing 95
+ 
+
+00:05:43.520 --> 00:05:45.110 align:start position:0%
+uh if our accuracy is crossing 95
+percent<00:05:43.840><c> we</c><00:05:44.000><c> want</c><00:05:44.160><c> to</c><00:05:44.320><c> stop</c><00:05:44.560><c> our</c><00:05:44.639><c> training</c><00:05:44.960><c> to</c>
+
+00:05:45.110 --> 00:05:45.120 align:start position:0%
+percent we want to stop our training to
+ 
+
+00:05:45.120 --> 00:05:46.150 align:start position:0%
+percent we want to stop our training to
+save<00:05:45.360><c> our</c><00:05:45.520><c> time</c>
+
+00:05:46.150 --> 00:05:46.160 align:start position:0%
+save our time
+ 
+
+00:05:46.160 --> 00:05:48.790 align:start position:0%
+save our time
+so<00:05:46.479><c> this</c><00:05:46.639><c> is</c><00:05:46.800><c> how</c><00:05:46.960><c> we</c><00:05:47.120><c> do</c><00:05:47.280><c> it</c><00:05:47.759><c> we</c><00:05:47.919><c> use</c><00:05:48.400><c> on</c><00:05:48.639><c> a</c>
+
+00:05:48.790 --> 00:05:48.800 align:start position:0%
+so this is how we do it we use on a
+ 
+
+00:05:48.800 --> 00:05:50.390 align:start position:0%
+so this is how we do it we use on a
+pocket<00:05:49.280><c> function</c>
+
+00:05:50.390 --> 00:05:50.400 align:start position:0%
+pocket function
+ 
+
+00:05:50.400 --> 00:05:53.430 align:start position:0%
+pocket function
+by<00:05:50.560><c> using</c><00:05:50.880><c> this</c><00:05:51.520><c> class</c><00:05:51.919><c> micro</c><00:05:52.400><c> callback</c><00:05:53.120><c> this</c>
+
+00:05:53.430 --> 00:05:53.440 align:start position:0%
+by using this class micro callback this
+ 
+
+00:05:53.440 --> 00:05:55.670 align:start position:0%
+by using this class micro callback this
+callbacks<00:05:54.160><c> equal</c><00:05:54.400><c> to</c><00:05:54.560><c> my</c><00:05:54.720><c> callback</c><00:05:55.199><c> means</c>
+
+00:05:55.670 --> 00:05:55.680 align:start position:0%
+callbacks equal to my callback means
+ 
+
+00:05:55.680 --> 00:05:59.189 align:start position:0%
+callbacks equal to my callback means
+uh<00:05:56.000><c> callbacks</c><00:05:56.560><c> is</c><00:05:56.960><c> the</c><00:05:57.199><c> object</c><00:05:57.840><c> which</c><00:05:58.080><c> will</c><00:05:58.319><c> be</c>
+
+00:05:59.189 --> 00:05:59.199 align:start position:0%
+uh callbacks is the object which will be
+ 
+
+00:05:59.199 --> 00:06:02.790 align:start position:0%
+uh callbacks is the object which will be
+used<00:05:59.680><c> in</c><00:05:59.919><c> the</c><00:06:00.240><c> training</c><00:06:01.360><c> while</c><00:06:02.000><c> stopping</c><00:06:02.560><c> our</c>
+
+00:06:02.790 --> 00:06:02.800 align:start position:0%
+used in the training while stopping our
+ 
+
+00:06:02.800 --> 00:06:03.749 align:start position:0%
+used in the training while stopping our
+accuracy
+
+00:06:03.749 --> 00:06:03.759 align:start position:0%
+accuracy
+ 
+
+00:06:03.759 --> 00:06:07.350 align:start position:0%
+accuracy
+once<00:06:04.000><c> we</c><00:06:04.160><c> reach</c><00:06:04.400><c> 95</c><00:06:05.199><c> so</c><00:06:05.600><c> if</c><00:06:05.759><c> i</c><00:06:05.840><c> run</c><00:06:06.080><c> this</c>
+
+00:06:07.350 --> 00:06:07.360 align:start position:0%
+once we reach 95 so if i run this
+ 
+
+00:06:07.360 --> 00:06:08.870 align:start position:0%
+once we reach 95 so if i run this
+so<00:06:07.520><c> nothing</c><00:06:07.840><c> will</c><00:06:08.000><c> happen</c><00:06:08.319><c> because</c><00:06:08.560><c> i</c><00:06:08.720><c> have</c>
+
+00:06:08.870 --> 00:06:08.880 align:start position:0%
+so nothing will happen because i have
+ 
+
+00:06:08.880 --> 00:06:10.550 align:start position:0%
+so nothing will happen because i have
+not<00:06:09.680><c> called</c><00:06:10.080><c> it</c>
+
+00:06:10.550 --> 00:06:10.560 align:start position:0%
+not called it
+ 
+
+00:06:10.560 --> 00:06:13.270 align:start position:0%
+not called it
+yet<00:06:11.120><c> so</c><00:06:11.360><c> now</c><00:06:11.680><c> what</c><00:06:12.000><c> we</c><00:06:12.160><c> will</c><00:06:12.319><c> do</c><00:06:12.560><c> is</c><00:06:13.039><c> we</c><00:06:13.199><c> are</c>
+
+00:06:13.270 --> 00:06:13.280 align:start position:0%
+yet so now what we will do is we are
+ 
+
+00:06:13.280 --> 00:06:15.189 align:start position:0%
+yet so now what we will do is we are
+going<00:06:13.440><c> to</c><00:06:13.600><c> compile</c><00:06:14.080><c> the</c><00:06:14.240><c> model</c><00:06:14.720><c> and</c>
+
+00:06:15.189 --> 00:06:15.199 align:start position:0%
+going to compile the model and
+ 
+
+00:06:15.199 --> 00:06:17.430 align:start position:0%
+going to compile the model and
+train<00:06:15.600><c> it</c><00:06:16.160><c> with</c><00:06:16.319><c> the</c><00:06:16.479><c> patch</c><00:06:16.720><c> size</c><00:06:16.960><c> of</c><00:06:17.120><c> 50</c>
+
+00:06:17.430 --> 00:06:17.440 align:start position:0%
+train it with the patch size of 50
+ 
+
+00:06:17.440 --> 00:06:18.469 align:start position:0%
+train it with the patch size of 50
+epochs
+
+00:06:18.469 --> 00:06:18.479 align:start position:0%
+epochs
+ 
+
+00:06:18.479 --> 00:06:20.550 align:start position:0%
+epochs
+5<00:06:18.880><c> and</c><00:06:19.120><c> optimizes</c><00:06:19.680><c> stochastic</c><00:06:20.240><c> gradient</c>
+
+00:06:20.550 --> 00:06:20.560 align:start position:0%
+5 and optimizes stochastic gradient
+ 
+
+00:06:20.560 --> 00:06:22.469 align:start position:0%
+5 and optimizes stochastic gradient
+descent<00:06:21.280><c> so</c><00:06:21.440><c> this</c><00:06:21.680><c> is</c><00:06:21.759><c> how</c><00:06:21.919><c> we</c>
+
+00:06:22.469 --> 00:06:22.479 align:start position:0%
+descent so this is how we
+ 
+
+00:06:22.479 --> 00:06:24.950 align:start position:0%
+descent so this is how we
+do<00:06:22.720><c> the</c><00:06:22.960><c> compiling</c><00:06:23.919><c> so</c><00:06:24.160><c> we</c><00:06:24.319><c> can</c><00:06:24.560><c> define</c><00:06:24.880><c> the</c>
+
+00:06:24.950 --> 00:06:24.960 align:start position:0%
+do the compiling so we can define the
+ 
+
+00:06:24.960 --> 00:06:26.710 align:start position:0%
+do the compiling so we can define the
+optimizer<00:06:25.600><c> as</c><00:06:25.759><c> sgd</c>
+
+00:06:26.710 --> 00:06:26.720 align:start position:0%
+optimizer as sgd
+ 
+
+00:06:26.720 --> 00:06:28.870 align:start position:0%
+optimizer as sgd
+the<00:06:26.880><c> loss</c><00:06:27.199><c> is</c><00:06:27.360><c> sparse</c><00:06:27.759><c> categorical</c><00:06:28.639><c> cross</c>
+
+00:06:28.870 --> 00:06:28.880 align:start position:0%
+the loss is sparse categorical cross
+ 
+
+00:06:28.880 --> 00:06:31.670 align:start position:0%
+the loss is sparse categorical cross
+entropy<00:06:29.440><c> because</c><00:06:29.840><c> i</c><00:06:30.000><c> want</c><00:06:30.240><c> to</c>
+
+00:06:31.670 --> 00:06:31.680 align:start position:0%
+entropy because i want to
+ 
+
+00:06:31.680 --> 00:06:35.590 align:start position:0%
+entropy because i want to
+use<00:06:32.080><c> the</c><00:06:33.520><c> categorical</c>
+
+00:06:35.590 --> 00:06:35.600 align:start position:0%
+use the categorical
+ 
+
+00:06:35.600 --> 00:06:37.909 align:start position:0%
+use the categorical
+prediction<00:06:36.319><c> so</c><00:06:36.479><c> there</c><00:06:36.720><c> are</c><00:06:36.800><c> 10</c><00:06:37.039><c> glasses</c><00:06:37.759><c> and</c>
+
+00:06:37.909 --> 00:06:37.919 align:start position:0%
+prediction so there are 10 glasses and
+ 
+
+00:06:37.919 --> 00:06:39.909 align:start position:0%
+prediction so there are 10 glasses and
+the<00:06:38.080><c> matrix</c><00:06:38.479><c> is</c><00:06:38.639><c> accuracy</c><00:06:39.120><c> we</c><00:06:39.520><c> want</c><00:06:39.680><c> to</c><00:06:39.759><c> check</c>
+
+00:06:39.909 --> 00:06:39.919 align:start position:0%
+the matrix is accuracy we want to check
+ 
+
+00:06:39.919 --> 00:06:41.029 align:start position:0%
+the matrix is accuracy we want to check
+the<00:06:40.000><c> accuracy</c><00:06:40.560><c> only</c>
+
+00:06:41.029 --> 00:06:41.039 align:start position:0%
+the accuracy only
+ 
+
+00:06:41.039 --> 00:06:43.510 align:start position:0%
+the accuracy only
+after<00:06:41.280><c> we</c><00:06:41.440><c> define</c><00:06:41.840><c> this</c><00:06:42.080><c> compile</c><00:06:43.039><c> and</c><00:06:43.199><c> now</c><00:06:43.360><c> we</c>
+
+00:06:43.510 --> 00:06:43.520 align:start position:0%
+after we define this compile and now we
+ 
+
+00:06:43.520 --> 00:06:44.950 align:start position:0%
+after we define this compile and now we
+want<00:06:43.759><c> to</c><00:06:43.919><c> fit</c><00:06:44.160><c> our</c><00:06:44.319><c> model</c>
+
+00:06:44.950 --> 00:06:44.960 align:start position:0%
+want to fit our model
+ 
+
+00:06:44.960 --> 00:06:46.870 align:start position:0%
+want to fit our model
+so<00:06:45.280><c> we</c><00:06:45.440><c> will</c><00:06:45.600><c> be</c><00:06:45.759><c> passing</c><00:06:46.160><c> training</c><00:06:46.479><c> images</c>
+
+00:06:46.870 --> 00:06:46.880 align:start position:0%
+so we will be passing training images
+ 
+
+00:06:46.880 --> 00:06:48.070 align:start position:0%
+so we will be passing training images
+training<00:06:47.199><c> labels</c>
+
+00:06:48.070 --> 00:06:48.080 align:start position:0%
+training labels
+ 
+
+00:06:48.080 --> 00:06:51.110 align:start position:0%
+training labels
+batch<00:06:48.319><c> size</c><00:06:48.560><c> will</c><00:06:48.720><c> be</c><00:06:48.880><c> 50</c><00:06:49.520><c> epochs</c><00:06:50.080><c> will</c><00:06:50.240><c> be</c><00:06:50.479><c> 5</c>
+
+00:06:51.110 --> 00:06:51.120 align:start position:0%
+batch size will be 50 epochs will be 5
+ 
+
+00:06:51.120 --> 00:06:53.430 align:start position:0%
+batch size will be 50 epochs will be 5
+and<00:06:51.440><c> callbacks</c><00:06:52.000><c> equal</c><00:06:52.240><c> to</c><00:06:52.400><c> callback</c><00:06:53.039><c> means</c>
+
+00:06:53.430 --> 00:06:53.440 align:start position:0%
+and callbacks equal to callback means
+ 
+
+00:06:53.440 --> 00:06:54.790 align:start position:0%
+and callbacks equal to callback means
+that<00:06:53.680><c> we</c><00:06:53.840><c> want</c><00:06:54.000><c> to</c><00:06:54.160><c> stop</c><00:06:54.479><c> our</c>
+
+00:06:54.790 --> 00:06:54.800 align:start position:0%
+that we want to stop our
+ 
+
+00:06:54.800 --> 00:06:56.950 align:start position:0%
+that we want to stop our
+training<00:06:55.199><c> once</c><00:06:55.440><c> we</c><00:06:55.599><c> reach</c><00:06:55.840><c> 95</c><00:06:56.479><c> so</c><00:06:56.720><c> i'm</c><00:06:56.800><c> going</c>
+
+00:06:56.950 --> 00:06:56.960 align:start position:0%
+training once we reach 95 so i'm going
+ 
+
+00:06:56.960 --> 00:07:01.110 align:start position:0%
+training once we reach 95 so i'm going
+to<00:06:57.120><c> run</c><00:06:57.360><c> it</c>
+
+00:07:01.110 --> 00:07:01.120 align:start position:0%
+ 
+ 
+
+00:07:01.120 --> 00:07:04.150 align:start position:0%
+ 
+now<00:07:01.280><c> this</c><00:07:01.520><c> 1200</c><00:07:02.160><c> means</c><00:07:02.800><c> uh</c><00:07:03.120><c> that</c><00:07:03.520><c> my</c><00:07:03.759><c> batches</c>
+
+00:07:04.150 --> 00:07:04.160 align:start position:0%
+now this 1200 means uh that my batches
+ 
+
+00:07:04.160 --> 00:07:05.110 align:start position:0%
+now this 1200 means uh that my batches
+is<00:07:04.319><c> 50</c>
+
+00:07:05.110 --> 00:07:05.120 align:start position:0%
+is 50
+ 
+
+00:07:05.120 --> 00:07:08.469 align:start position:0%
+is 50
+and<00:07:05.840><c> my</c><00:07:06.160><c> training</c><00:07:06.479><c> images</c><00:07:06.880><c> were</c><00:07:07.039><c> 60</c><00:07:07.440><c> 000</c><00:07:07.840><c> so</c><00:07:08.080><c> 60</c>
+
+00:07:08.469 --> 00:07:08.479 align:start position:0%
+and my training images were 60 000 so 60
+ 
+
+00:07:08.479 --> 00:07:10.629 align:start position:0%
+and my training images were 60 000 so 60
+000<00:07:08.720><c> divided</c><00:07:08.960><c> by</c><00:07:09.120><c> 50</c><00:07:09.440><c> is</c><00:07:09.599><c> 1200</c><00:07:10.080><c> so</c><00:07:10.240><c> these</c><00:07:10.479><c> are</c>
+
+00:07:10.629 --> 00:07:10.639 align:start position:0%
+000 divided by 50 is 1200 so these are
+ 
+
+00:07:10.639 --> 00:07:11.189 align:start position:0%
+000 divided by 50 is 1200 so these are
+the
+
+00:07:11.189 --> 00:07:11.199 align:start position:0%
+the
+ 
+
+00:07:11.199 --> 00:07:13.909 align:start position:0%
+the
+mini<00:07:11.440><c> batches</c><00:07:12.319><c> uh</c><00:07:12.560><c> 1200</c><00:07:13.039><c> mini</c><00:07:13.280><c> batches</c><00:07:13.680><c> are</c>
+
+00:07:13.909 --> 00:07:13.919 align:start position:0%
+mini batches uh 1200 mini batches are
+ 
+
+00:07:13.919 --> 00:07:14.790 align:start position:0%
+mini batches uh 1200 mini batches are
+being<00:07:14.240><c> trained</c>
+
+00:07:14.790 --> 00:07:14.800 align:start position:0%
+being trained
+ 
+
+00:07:14.800 --> 00:07:17.350 align:start position:0%
+being trained
+in<00:07:14.960><c> every</c><00:07:15.199><c> epoch</c><00:07:16.160><c> all</c><00:07:16.319><c> right</c><00:07:16.720><c> and</c><00:07:16.960><c> within</c>
+
+00:07:17.350 --> 00:07:17.360 align:start position:0%
+in every epoch all right and within
+ 
+
+00:07:17.360 --> 00:07:18.469 align:start position:0%
+in every epoch all right and within
+three<00:07:17.680><c> epochs</c>
+
+00:07:18.469 --> 00:07:18.479 align:start position:0%
+three epochs
+ 
+
+00:07:18.479 --> 00:07:19.990 align:start position:0%
+three epochs
+we<00:07:18.639><c> reach</c><00:07:18.880><c> an</c><00:07:19.039><c> accuracy</c><00:07:19.520><c> of</c><00:07:19.599><c> ninety</c><00:07:19.840><c> five</c>
+
+00:07:19.990 --> 00:07:20.000 align:start position:0%
+we reach an accuracy of ninety five
+ 
+
+00:07:20.000 --> 00:07:21.589 align:start position:0%
+we reach an accuracy of ninety five
+point<00:07:20.240><c> one</c><00:07:20.400><c> two</c><00:07:20.560><c> percent</c><00:07:21.120><c> and</c><00:07:21.360><c> we</c><00:07:21.520><c> are</c>
+
+00:07:21.589 --> 00:07:21.599 align:start position:0%
+point one two percent and we are
+ 
+
+00:07:21.599 --> 00:07:22.870 align:start position:0%
+point one two percent and we are
+cancelling<00:07:22.080><c> our</c><00:07:22.160><c> training</c>
+
+00:07:22.870 --> 00:07:22.880 align:start position:0%
+cancelling our training
+ 
+
+00:07:22.880 --> 00:07:27.029 align:start position:0%
+cancelling our training
+uh<00:07:23.520><c> uh</c><00:07:24.000><c> so</c><00:07:24.240><c> this</c><00:07:24.479><c> is</c><00:07:24.639><c> my</c><00:07:25.440><c> final</c><00:07:25.759><c> accuracy</c>
+
+00:07:27.029 --> 00:07:27.039 align:start position:0%
+uh uh so this is my final accuracy
+ 
+
+00:07:27.039 --> 00:07:29.830 align:start position:0%
+uh uh so this is my final accuracy
+and<00:07:27.199><c> the</c><00:07:27.360><c> final</c><00:07:27.680><c> loss</c><00:07:28.639><c> so</c><00:07:28.880><c> now</c><00:07:29.120><c> i</c><00:07:29.280><c> want</c><00:07:29.440><c> to</c><00:07:29.599><c> do</c>
+
+00:07:29.830 --> 00:07:29.840 align:start position:0%
+and the final loss so now i want to do
+ 
+
+00:07:29.840 --> 00:07:30.390 align:start position:0%
+and the final loss so now i want to do
+that
+
+00:07:30.390 --> 00:07:30.400 align:start position:0%
+that
+ 
+
+00:07:30.400 --> 00:07:33.629 align:start position:0%
+that
+test<00:07:30.720><c> loss</c><00:07:31.360><c> uh</c><00:07:32.160><c> using</c><00:07:32.560><c> the</c><00:07:33.120><c> function</c>
+
+00:07:33.629 --> 00:07:33.639 align:start position:0%
+test loss uh using the function
+ 
+
+00:07:33.639 --> 00:07:34.870 align:start position:0%
+test loss uh using the function
+model.evaluate
+
+00:07:34.870 --> 00:07:34.880 align:start position:0%
+model.evaluate
+ 
+
+00:07:34.880 --> 00:07:38.150 align:start position:0%
+model.evaluate
+we<00:07:35.120><c> can</c><00:07:35.360><c> check</c><00:07:35.599><c> the</c><00:07:36.639><c> test</c><00:07:36.960><c> loss</c><00:07:37.360><c> also</c>
+
+00:07:38.150 --> 00:07:38.160 align:start position:0%
+we can check the test loss also
+ 
+
+00:07:38.160 --> 00:07:40.950 align:start position:0%
+we can check the test loss also
+so<00:07:38.880><c> the</c><00:07:39.360><c> i'm</c><00:07:39.599><c> going</c><00:07:39.759><c> to</c><00:07:39.919><c> pass</c><00:07:40.160><c> the</c><00:07:40.319><c> test</c><00:07:40.639><c> images</c>
+
+00:07:40.950 --> 00:07:40.960 align:start position:0%
+so the i'm going to pass the test images
+ 
+
+00:07:40.960 --> 00:07:43.270 align:start position:0%
+so the i'm going to pass the test images
+and<00:07:41.039><c> test</c><00:07:41.280><c> labels</c><00:07:41.680><c> with</c><00:07:41.919><c> the</c><00:07:42.000><c> batches</c><00:07:42.400><c> of</c><00:07:42.479><c> 50</c>
+
+00:07:43.270 --> 00:07:43.280 align:start position:0%
+and test labels with the batches of 50
+ 
+
+00:07:43.280 --> 00:07:45.510 align:start position:0%
+and test labels with the batches of 50
+now<00:07:43.440><c> because</c><00:07:44.000><c> my</c><00:07:44.560><c> number</c><00:07:44.800><c> of</c><00:07:44.960><c> test</c><00:07:45.199><c> images</c>
+
+00:07:45.510 --> 00:07:45.520 align:start position:0%
+now because my number of test images
+ 
+
+00:07:45.520 --> 00:07:46.550 align:start position:0%
+now because my number of test images
+were<00:07:45.680><c> 10</c><00:07:46.000><c> 000</c>
+
+00:07:46.550 --> 00:07:46.560 align:start position:0%
+were 10 000
+ 
+
+00:07:46.560 --> 00:07:50.950 align:start position:0%
+were 10 000
+so<00:07:46.800><c> my</c><00:07:47.039><c> mini</c><00:07:47.280><c> batches</c><00:07:47.840><c> will</c><00:07:48.080><c> be</c><00:07:48.479><c> 200</c>
+
+00:07:50.950 --> 00:07:50.960 align:start position:0%
+so my mini batches will be 200
+ 
+
+00:07:50.960 --> 00:07:54.469 align:start position:0%
+so my mini batches will be 200
+so<00:07:51.280><c> after</c><00:07:51.680><c> checking</c><00:07:52.080><c> my</c><00:07:53.520><c> accuracy</c><00:07:54.160><c> for</c><00:07:54.319><c> the</c>
+
+00:07:54.469 --> 00:07:54.479 align:start position:0%
+so after checking my accuracy for the
+ 
+
+00:07:54.479 --> 00:07:55.430 align:start position:0%
+so after checking my accuracy for the
+test<00:07:54.879><c> loss</c>
+
+00:07:55.430 --> 00:07:55.440 align:start position:0%
+test loss
+ 
+
+00:07:55.440 --> 00:07:58.869 align:start position:0%
+test loss
+so<00:07:55.840><c> yes</c><00:07:56.560><c> the</c><00:07:56.720><c> accuracy</c><00:07:57.360><c> is</c><00:07:57.440><c> good</c><00:07:58.160><c> and</c>
+
+00:07:58.869 --> 00:07:58.879 align:start position:0%
+so yes the accuracy is good and
+ 
+
+00:07:58.879 --> 00:08:03.030 align:start position:0%
+so yes the accuracy is good and
+this<00:07:59.280><c> cnn</c><00:07:59.599><c> model</c><00:07:59.919><c> has</c><00:08:00.080><c> performed</c><00:08:00.720><c> good</c><00:08:01.120><c> thank</c>
+
+00:08:03.030 --> 00:08:03.040 align:start position:0%
+this cnn model has performed good thank
+ 
+
+00:08:03.040 --> 00:08:10.110 align:start position:0%
+this cnn model has performed good thank
+[Music]
+
+00:08:10.110 --> 00:08:10.120 align:start position:0%
+ 
+ 
+
+00:08:10.120 --> 00:08:13.120 align:start position:0%
+ 
+you
+

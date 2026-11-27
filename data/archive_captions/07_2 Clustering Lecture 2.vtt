@@ -1,0 +1,1838 @@
+WEBVTT
+
+00:00:09.100 --> 00:00:14.100
+In this session, we will be discussing different types of plus string algorithms.
+
+00:00:14.100 --> 00:00:24.900
+So broadly, the plus string algorithms are divided into five categories.
+
+00:00:24.900 --> 00:00:35.970
+It has been divided into five categories.
+
+00:00:35.970 --> 00:00:43.140
+The very first categories partitioning based plus string.
+
+00:00:43.140 --> 00:00:46.740
+Then we have a radical clustering.
+
+00:00:46.740 --> 00:00:59.560
+Then we have a steady-based clustering.
+
+00:00:59.560 --> 00:01:06.470
+We have grid-based clustering algorithms.
+
+00:01:06.470 --> 00:01:13.540
+And we have last model-based clustering algorithms.
+
+00:01:13.540 --> 00:01:17.140
+So these are all different type broad categories
+
+00:01:17.140 --> 00:01:19.140
+of clustering algorithms.
+
+00:01:19.140 --> 00:01:23.220
+So partitioning-based clustering algorithm basically
+
+00:01:23.220 --> 00:01:32.430
+the data set into predefined clusters.
+
+00:01:32.430 --> 00:01:36.430
+So you need to define how many clusters you need.
+
+00:01:36.430 --> 00:01:42.430
+So they define the partition that data set into predefined number of clusters.
+
+00:01:42.430 --> 00:01:52.370
+Such that an objective function is max is optimized.
+
+00:01:52.370 --> 00:02:03.300
+Right. So every partition based clustering algorithm would divide your data set into
+
+00:02:03.300 --> 00:02:07.300
+fixed number of clusters which you need to define.
+
+00:02:07.300 --> 00:02:11.700
+And it provides in such a way that there is some
+
+00:02:11.700 --> 00:02:14.300
+objective function which you are maximum.
+
+00:02:14.300 --> 00:02:19.300
+I should not write maximize, which is being optimized at every step.
+
+00:02:19.300 --> 00:02:26.300
+Right, maybe it is an error function that needs to be minimized at every step.
+
+00:02:26.300 --> 00:02:32.300
+You try to lower down the score or it may be a accuracy, which need to be
+
+00:02:32.300 --> 00:02:41.940
+maximizing every iteration. So in every iteration you basically optimize some object
+
+00:02:41.940 --> 00:02:47.460
+function. So we have a number of algorithms that have been proposed in the scatterory,
+
+00:02:47.460 --> 00:02:57.060
+such as gaming and its variance. And then we have a partitioning around with your
+
+00:02:57.060 --> 00:03:01.060
+which is called as a fan. We have Clara that
+
+00:03:01.060 --> 00:03:05.400
+Clara that is clustering large applications. We have
+
+00:03:06.800 --> 00:03:13.000
+Clarence which is clustering large application based on randomized search and so on. So there these are the major
+
+00:03:13.000 --> 00:03:15.000
+algorithms in this category.
+
+00:03:16.600 --> 00:03:23.000
+Then we have a Rical-based clustering models. So her Rical-based clustering basically has the name suggest.
+
+00:03:23.000 --> 00:03:36.340
+suggest it breaks down a given data set into a real structure.
+
+00:03:36.340 --> 00:03:40.340
+It will have a recall structure.
+
+00:03:40.340 --> 00:03:48.340
+Right. So it may start from like it consider all objects as one cluster and it
+
+00:03:48.340 --> 00:03:53.340
+breaks down. These end to four further cluster. They're sent to further.
+
+00:03:53.340 --> 00:03:57.500
+or it may start like this that it takes every cluster
+
+00:03:57.500 --> 00:04:02.340
+as every element or data object as an individual cluster.
+
+00:04:02.340 --> 00:04:09.020
+And then it combines at every step few clusters together.
+
+00:04:09.020 --> 00:04:14.580
+So this way, it may be a top-down tree formation,
+
+00:04:14.580 --> 00:04:17.580
+which is also called the sub-class spring.
+
+00:04:17.580 --> 00:04:24.580
+Or it may be bottom-up, which is also called agglomerative cluster.
+
+00:04:25.100 --> 00:04:42.100
+So it basically breaks down your data set into a relay structure where it keeps on either breaking a large cluster into smaller or it keeps on grouping small clusters into larger.
+
+00:04:42.100 --> 00:04:55.660
+Right, then we have 10 steam base clusters. So as the mean suggests it discovers clusters based on density.
+
+00:04:55.660 --> 00:05:12.830
+So in other words, it keeps on growing the cluster until the density that is a number of objects in that cluster exceeds some threshold value.
+
+00:05:13.830 --> 00:05:17.830
+So this is a general idea that it would find dense areas.
+
+00:05:19.830 --> 00:05:22.830
+Plants areas in the feature space.
+
+00:05:22.830 --> 00:05:26.030
+Right, let's see, of the speecher space.
+
+00:05:26.030 --> 00:05:31.470
+So it would keep on adding, it would find regions which are dense.
+
+00:05:31.470 --> 00:05:35.910
+And hence, this is a clustering technique
+
+00:05:35.910 --> 00:05:39.470
+that can find any shape of clusters.
+
+00:05:39.470 --> 00:05:42.910
+Specifically, if I talk about, it can also deal
+
+00:05:42.910 --> 00:05:45.390
+with non-convex sets.
+
+00:05:45.390 --> 00:05:48.710
+I tell you when I start with the different algorithms,
+
+00:05:48.710 --> 00:05:51.510
+that water, convex, and non-convex shapes.
+
+00:05:51.510 --> 00:05:55.350
+So these algorithms can find any kind of shapes.
+
+00:05:55.350 --> 00:05:59.070
+And the major algorithms in this density
+
+00:05:59.070 --> 00:06:01.070
+is plus string.
+
+00:06:01.070 --> 00:06:13.110
+plus string R, DB scan, that is, density based spatial clustering of applications with now noise and we have major optics, which is ordering points to identify cluster structure.
+
+00:06:13.110 --> 00:06:19.110
+So these are the two major one in this category. Then we have grid based clustering.
+
+00:06:19.110 --> 00:06:32.860
+So, grid-based clustering model basically divides your feature space into grid-rate-light structure.
+
+00:06:32.860 --> 00:06:35.860
+That is number of cells.
+
+00:06:35.860 --> 00:06:36.860
+Right.
+
+00:06:36.860 --> 00:06:45.620
+Let's say you have your feature space and I'm actually going to divide it into different cells,
+
+00:06:45.620 --> 00:06:55.180
+or grid-light structure, and then it performs operations on these great rather than individual objects.
+
+00:06:56.180 --> 00:07:08.420
+So, the time or complexity of these algorithm depends upon the grid structure.
+
+00:07:08.420 --> 00:07:15.420
+So, complexity depends upon number of cells in grid.
+
+00:07:15.420 --> 00:07:28.420
+Right? Not on number of objects in features space, which is not true in any other category. Right?
+
+00:07:28.420 --> 00:07:34.860
+So, the major algorithm in this category is 10,
+
+00:07:34.860 --> 00:07:38.100
+3, up to grid.
+
+00:07:38.100 --> 00:07:45.700
+So, these are the major algorithms in this category.
+
+00:07:45.700 --> 00:07:50.100
+Then lastly, we have model-based clustering algorithms.
+
+00:07:50.100 --> 00:07:52.700
+So, model-based clustering algorithms,
+
+00:07:52.700 --> 00:07:55.100
+the right-the- mathematical model,
+
+00:07:55.100 --> 00:08:00.700
+As we have created a discuss like discovering boundaries.
+
+00:08:02.100 --> 00:08:09.540
+Okay, so logistic regression or SVM classifier that it finds a linear or non-linear boundary by
+
+00:08:09.540 --> 00:08:17.100
+organizing some mathematical function, which may be a cross entropy function or a hinge loss function as
+
+00:08:17.100 --> 00:08:26.860
+as the case of SVM. So similarly, it used some function that is being maximized and that finds
+
+00:08:26.860 --> 00:08:34.140
+the boundary that these are all all the objects to the left of the boundary are in one cluster
+
+00:08:34.140 --> 00:08:39.900
+or a particular shape of boundary. So we have like expected maximization algorithm which
+
+00:08:39.900 --> 00:08:46.900
+state course and property as a function. We have a algorithm that takes a probability based
+
+00:08:46.900 --> 00:08:55.180
+function like net, bit classifier uses or we have self organizing maps that is a neural
+
+00:08:55.180 --> 00:09:00.900
+network structure that converts a large feature space into a lower.
+
+00:09:00.900 --> 00:09:04.720
+space into a lower dimension to your 3D space.
+
+00:09:04.720 --> 00:09:09.840
+So these are, this is the broad classification
+
+00:09:09.840 --> 00:09:12.080
+of clustering algorithms.
+
+00:09:12.080 --> 00:09:15.120
+So we have partitioning based, halariki based,
+
+00:09:15.120 --> 00:09:21.120
+then Steve is grid based and model based clustering algorithms.
+
+00:09:21.120 --> 00:09:23.920
+I'll start with the first category,
+
+00:09:23.920 --> 00:09:25.600
+which is there in us, labor, which
+
+00:09:25.600 --> 00:09:31.980
+is partitioning based clustering algorithms.
+
+00:09:31.980 --> 00:09:42.950
+So as I have just told that the partition or data set in two key clusters, which is free
+
+00:09:42.950 --> 00:09:53.110
+to find, you need to define the number of clusters in order to maximize or minimize
+
+00:09:53.110 --> 00:09:56.870
+that some of the function.
+
+00:09:56.870 --> 00:10:02.470
+So the matter, most of all these algorithms, to minimize or maximize the object culture.
+
+00:10:02.470 --> 00:10:10.190
+Once it reaches its global value or some of algorithm may lead to local optimal value also.
+
+00:10:10.190 --> 00:10:15.630
+Once it reaches that, it stops for the plus string god data objects.
+
+00:10:15.630 --> 00:10:21.270
+So the major algorithm in this category is K means algorithm.
+
+00:10:21.270 --> 00:10:34.520
+Right. So K means algorithm is the most popular and widely used algorithm.
+
+00:10:34.520 --> 00:10:40.520
+It is dragged by a mapping in 1967.
+
+00:10:40.520 --> 00:10:44.520
+So there is a dispute about its relevant also.
+
+00:10:44.520 --> 00:10:47.520
+That is why this is also one of the reason it is popular.
+
+00:10:47.520 --> 00:10:54.520
+Because there was a person who is called as lawyer who in who told that he published this
+
+00:10:54.520 --> 00:11:06.520
+Alaborism in its enterprise magazine in 1952 and but it was not globally published and so he also
+
+00:11:06.520 --> 00:11:13.480
+claims that he is the major author of this algorithm and he dated on in 1980 he published this algorithm
+
+00:11:13.480 --> 00:11:19.320
+but somehow some of the books write McLean as its publisher and some write L Howard as is the publisher
+
+00:11:19.320 --> 00:11:27.040
+But anyway, so what does the mean feature of the algorithm is that in this algorithm,
+
+00:11:27.040 --> 00:11:38.710
+each cluster is represented by the center of the cluster.
+
+00:11:38.710 --> 00:11:45.710
+So you represent each cluster with its center.
+
+00:11:45.710 --> 00:11:57.970
+So given K, that is number of clusters, what you do is you select.
+
+00:11:57.970 --> 00:11:58.970
+Thank you.
+
+00:12:02.480 --> 00:12:04.480
+randomly,
+
+00:12:05.480 --> 00:12:06.480
+K
+
+00:12:06.980 --> 00:12:08.980
+initial
+
+00:12:08.980 --> 00:12:09.980
+clusters or
+
+00:12:10.480 --> 00:12:14.890
+centers rather and then you repeat
+
+00:12:17.050 --> 00:12:19.890
+two things one is called assignment step
+
+00:12:20.570 --> 00:12:22.570
+Others call update step
+
+00:12:23.250 --> 00:12:32.970
+So assign assignment from eight and you form case enters by assigning
+
+00:12:32.970 --> 00:12:52.010
+each data point to its closest Android. Right. So what you do is, first of all, you randomly
+
+00:12:52.010 --> 00:12:57.450
+choose you define K that how many number of testers you want, maybe two, maybe three,
+
+00:12:57.450 --> 00:13:03.610
+maybe four. So you're initially picked K data points, what's the reason number of clusters you
+
+00:13:03.610 --> 00:13:10.730
+you want as your initial centers or centroid right and then what you do is you repeat these
+
+00:13:10.730 --> 00:13:20.970
+two steps I creatively first as you assign you form k clusters by assigning each data point
+
+00:13:20.970 --> 00:13:28.570
+to its centroid which nearest centroid nearest center and then you update that is your
+
+00:13:28.570 --> 00:13:43.580
+compute the centroid that is mean point of each cluster. So, you keep on doing it until
+
+00:13:45.180 --> 00:13:55.740
+it converges or for fixed number of iterations. So, what do we buy convergence of this?
+
+00:13:55.740 --> 00:14:09.890
+Yes. So what you do is you because the enter you assign objects to that those center,
+
+00:14:09.890 --> 00:14:14.890
+the bending boundaries is the nearest, you make that cluster and then you recompute the
+
+00:14:14.890 --> 00:14:23.890
+center, you have that each cluster by the mean of mean of each cluster. So my question is you
+
+00:14:23.890 --> 00:14:39.660
+up to repeated until convergence. So what do you mean by convergence? Yes, means that until there
+
+00:14:39.660 --> 00:14:50.340
+is no change in the mean point, the clusters you form. So you have to keep on repeatedly doing it until
+
+00:14:51.780 --> 00:14:57.380
+there is no change in the mean point. So for any to work, consecutive migration, if you get the same
+
+00:14:57.380 --> 00:15:01.380
+mean point that is a distorted mean same. Then you have to
+
+00:15:01.380 --> 00:15:03.600
+Then you have to stop doing that.
+
+00:15:03.600 --> 00:15:12.010
+So I share with you a figure.
+
+00:15:12.010 --> 00:15:19.380
+So you see that this is some data point,
+
+00:15:19.380 --> 00:15:21.700
+these are data points with two features,
+
+00:15:21.700 --> 00:15:23.980
+and you have to make two clusters.
+
+00:15:23.980 --> 00:15:24.820
+Right.
+
+00:15:24.820 --> 00:15:27.860
+So what you do is you randomly initialize.
+
+00:15:28.860 --> 00:15:31.780
+So one is one center is marked with red,
+
+00:15:31.780 --> 00:15:35.700
+other is with blue, you randomly initialize these centers.
+
+00:15:35.700 --> 00:15:39.700
+And then you assign these data points
+
+00:15:39.700 --> 00:15:42.340
+either to this red or blue cluster.
+
+00:15:42.340 --> 00:15:45.740
+On the basis of distance between the center,
+
+00:15:45.740 --> 00:15:48.140
+with all the points you would compute,
+
+00:15:48.140 --> 00:15:50.500
+and you would assign a point to that center,
+
+00:15:50.500 --> 00:15:52.300
+which is closest to it.
+
+00:15:52.300 --> 00:15:54.140
+So this is in first iteration,
+
+00:15:54.140 --> 00:15:56.140
+you have made these two clusters,
+
+00:15:56.140 --> 00:15:59.220
+that all objects are group the red center
+
+00:15:59.220 --> 00:16:00.700
+or blue center.
+
+00:16:00.700 --> 00:16:01.540
+Right?
+
+00:16:01.540 --> 00:16:03.460
+So you assign points to cluster,
+
+00:16:03.460 --> 00:16:13.460
+then you recompute the centers of the cluster as the mean of all these points, right, as the mean of all these points.
+
+00:16:13.460 --> 00:16:22.460
+And you keep on doing these two steps, that is assignment and application until the step until the mean converges.
+
+00:16:22.460 --> 00:16:31.460
+That is, for example, you see here after six citrations, you see that your center of the two things have moved here.
+
+00:16:31.460 --> 00:16:38.760
+And now in the next iteration, if you will find the game compute the center of this
+
+00:16:38.760 --> 00:16:44.360
+the center of order may in same. So you keep on doing this until you are
+
+00:16:44.360 --> 00:16:48.560
+convergent and if it doesn't converge, then you have to repeat it for fixed number of
+
+00:16:48.560 --> 00:16:53.080
+iterations. So this is the main idea behind claiming
+
+00:16:53.080 --> 00:17:07.360
+class string algorithm. Any doubt you can please ask. Yes. Try share with you now.
+
+00:17:08.800 --> 00:17:13.600
+The algorithm for this and on numerical examples so that the things get more clear.
+
+00:17:17.040 --> 00:17:22.960
+So you see that this is the algorithm of clustering. So you are as an input, you are given
+
+00:17:22.960 --> 00:17:28.800
+with a dataset containing n points, data point, the number of clusters you want and the
+
+00:17:28.800 --> 00:17:34.560
+the maximum number of iterations that are allowed. And as an output, you want clusters,
+
+00:17:34.560 --> 00:17:41.280
+k clusters in which each cluster contain objects such that they have high in-procustors
+
+00:17:41.280 --> 00:17:47.920
+in the LLO interposter similarity. So you start initialized to you as 0, the number of
+
+00:17:47.920 --> 00:17:55.320
+the vibrations and your partition is null. You randomly choose case centers. Right? You
+
+00:17:55.320 --> 00:18:02.320
+loop and in each loop you assign plus to call that is.
+
+00:18:02.320 --> 00:18:10.000
+You've taken object, find its distance with all the clusters, centers of the cluster and
+
+00:18:10.000 --> 00:18:17.840
+you pick that as the center, you assign that object to that center which has minimum
+
+00:18:17.840 --> 00:18:20.340
+distance among all.
+
+00:18:20.340 --> 00:18:25.340
+And then you update the mean of that cluster by some divided by total number of objects
+
+00:18:25.340 --> 00:18:34.060
+that cluster you get the new partition and you repeat it until you are if your number of
+
+00:18:34.060 --> 00:18:39.900
+iterations are less than the maximum iteration or your partition is not equal to the previous one.
+
+00:18:39.900 --> 00:18:46.220
+If it is then you return that partition and end otherwise you keep on looping in the assignment and
+
+00:18:46.220 --> 00:18:52.860
+the update system. So this is the algorithm for gaming plus screen right and this is one numerical
+
+00:18:52.860 --> 00:19:03.740
+example. So there are four medicines, ABC and B. So these are the two attributes, weight
+
+00:19:03.740 --> 00:19:09.580
+index and pH and you have to make two groups of these medicines, four medicines using
+
+00:19:09.580 --> 00:19:15.980
+camisail growth. So first thing is you would randomly initialize two centers. Let's say we
+
+00:19:15.980 --> 00:19:23.340
+have one one into one, these two objects are centered. So in the first iteration, you would compute
+
+00:19:23.340 --> 00:19:29.980
+distance of one one from each of the object A, B, C, D. So you can use any kind of distance like
+
+00:19:29.980 --> 00:19:37.820
+your gradient distance, man had done for science and clarity or could find distance any kind of distance,
+
+00:19:37.820 --> 00:19:42.220
+but the original algorithm proposed that this distance should be auclidean distance.
+
+00:19:42.220 --> 00:19:49.220
+So, you compute your gradient distance of 1 1 from 1 1 is 0 from 1 1 of 2 1 is 1.
+
+00:19:49.220 --> 00:19:53.220
+Then the third point is 4 3.
+
+00:19:53.220 --> 00:20:00.220
+So, distance of 4 3 from 1 1, your gradient distance is 3 square 9 plus 2 square 4.
+
+00:20:00.220 --> 00:20:02.220
+So, it is under root 13.
+
+00:20:02.220 --> 00:20:06.220
+Similarly, from the 4 point and with the second center also.
+
+00:20:06.220 --> 00:20:15.100
+also. So you see that which distances minimum. So here 0. So you assign this object to
+
+00:20:15.100 --> 00:20:23.020
+group 1 right then here also 0. So you assign this to object group 2 and then from these
+
+00:20:23.020 --> 00:20:28.780
+2 to 0.83 minimum. So it is also assigned group 2 and this is also assigned group 2. So
+
+00:20:28.780 --> 00:20:35.780
+So after first iteration, your object is in one cluster and BCD is another cluster.
+
+00:20:35.780 --> 00:20:38.780
+Right, so you would update the center.
+
+00:20:38.780 --> 00:20:48.780
+So A is the same, where as for BCD, it is mean of 2 plus 4 plus 5 divided by 3 and 1 plus 3 plus 4 divided by 3.
+
+00:20:48.780 --> 00:20:54.780
+So this is the second center and you see that this is not equal to this.
+
+00:20:54.780 --> 00:20:57.780
+So you would move to the next iteration.
+
+00:20:57.780 --> 00:21:01.020
+So next iteration again you would compute distance.
+
+00:21:01.020 --> 00:21:07.000
+distance of each example from each center, you would assign objects according to minimum distance.
+
+00:21:07.000 --> 00:21:16.000
+So here you see minimum is first cluster, first center and from here the minimum is with the second center.
+
+00:21:16.000 --> 00:21:23.000
+So you make a bean one group and see it in another group. You update main of each.
+
+00:21:23.000 --> 00:21:29.000
+And since it is not equal to the previous one, so you move to the third iteration.
+
+00:21:29.000 --> 00:21:36.000
+So in the third iteration, you compute the distance of each cluster to each data point.
+
+00:21:36.000 --> 00:21:44.000
+And again, you see for these two distance with cluster 1 is same, what these two distance with cluster 2 is same.
+
+00:21:44.000 --> 00:21:49.000
+So your sign, then puts the 1 and 2.
+
+00:21:49.000 --> 00:21:54.000
+So the sensor partition does not change in the migration that does it has 10 volts.
+
+00:21:54.000 --> 00:22:01.000
+So it would return these two as clusters and the algorithm would stop.
+
+00:22:01.000 --> 00:22:02.000
+Right.
+
+00:22:02.000 --> 00:22:05.000
+So this is how a gaming algorithm works.
+
+00:22:05.000 --> 00:22:08.000
+If you have any doubt, you can please us.
+
+00:22:08.000 --> 00:22:14.380
+Yes.
+
+00:22:14.380 --> 00:22:23.250
+Okay.
+
+00:22:23.250 --> 00:22:31.250
+So I told you that gaming is a partition-based clustering algorithm.
+
+00:22:31.250 --> 00:22:38.250
+and every clustering algorithm optimizes some objective function,
+
+00:22:38.250 --> 00:22:41.250
+every partitioning based on the string algorithm.
+
+00:22:41.250 --> 00:22:44.250
+So what is the objective function of
+
+00:22:46.250 --> 00:22:53.360
+k means what function we are optimising in k means?
+
+00:22:55.920 --> 00:23:00.920
+Right. So in other word, we are minimizing,
+
+00:23:00.920 --> 00:23:07.920
+we are minimizing some of, since we are taking that distance as a u-clidean distance,
+
+00:23:07.920 --> 00:23:21.920
+which is a square, so we are basically minimizing some of square of deviation of each data point
+
+00:23:21.920 --> 00:23:37.540
+from the center of the cluster to which the data point belongs. Right. This is what we are
+
+00:23:37.540 --> 00:23:45.060
+to do. We are trying to do in each iteration. So for every data point x i we are trying to
+
+00:23:47.220 --> 00:23:55.620
+minimize the deviation, minimize this distance from the center of the cluster.
+
+00:23:56.020 --> 00:24:03.020
+We are x i belong to plus 2.
+
+00:24:03.020 --> 00:24:05.020
+plus ter j and we are doing it for all x i belonging to plus ter j and
+
+00:24:05.820 --> 00:24:16.520
+the length square of length of this and we are adding it for all the clusters we have right
+
+00:24:16.720 --> 00:24:21.380
+That is what first cluster all the points we are having in that cluster
+
+00:24:21.940 --> 00:24:27.180
+we are finding its distance square distance from the center length of this vector
+
+00:24:27.180 --> 00:24:35.420
+right and adding it for all the cluster. So this is what we are trying to minimize. So this
+
+00:24:35.420 --> 00:24:43.740
+is called as some square error and we also call this function as inertia in k. Though it is
+
+00:24:43.740 --> 00:24:50.540
+a simple some square deviation of some square error function between the object and the center
+
+00:24:50.540 --> 00:24:56.060
+of the cluster to which that object belongs. But this function in case of clustering is called as
+
+00:24:56.060 --> 00:25:03.060
+inertia. So what is another you can another you can also take mean of this
+
+00:25:03.060 --> 00:25:09.380
+some square error distance deviation that by dividing to the total number of object
+
+00:25:09.380 --> 00:25:19.500
+and this function is called as distortion in case of the string. So another question from
+
+00:25:19.500 --> 00:25:26.500
+My side is that whether this some square error or objective function of
+
+00:25:26.500 --> 00:25:41.760
+payments, clustering would strictly increase or decrease as we recompute the new
+
+00:25:41.760 --> 00:25:52.150
+centers or it may increase or decrease the reason because it is a kind of variance
+
+00:25:52.150 --> 00:25:59.750
+we are computing about the mean and variance is always minimum amount of the mean. So, it
+
+00:25:59.750 --> 00:26:13.970
+would always keep on decreasing. So, the next thing is how we choose k. Because you see that
+
+00:26:13.970 --> 00:26:23.810
+this algorithm has one hyper parameter that is k that is you need to tell that how your clusters
+
+00:26:23.810 --> 00:26:31.970
+would be you would decide the number of clusters. So, the most popular method for this is
+
+00:26:31.970 --> 00:26:43.040
+elbow method. So, what is the elbow method? So, an elbow method, what you do is you consider
+
+00:26:44.240 --> 00:26:55.380
+different values of k. You consider different values of k and for each value of k.
+
+00:26:55.380 --> 00:26:59.380
+you can be compute.
+
+00:27:00.910 --> 00:27:05.910
+either distortion or inertia.
+
+00:27:05.910 --> 00:27:10.670
+That is, once you are made,
+
+00:27:10.670 --> 00:27:18.670
+the clusters with every value of let's say you take k equal to 1 to 10 or 2 to 10 rather.
+
+00:27:18.670 --> 00:27:24.670
+So you would take 1 equal to 2, you would make 2 plus 2 with this algorithm.
+
+00:27:24.670 --> 00:27:28.670
+And you would see when it converges or when it reaches the fixed number of iterations.
+
+00:27:28.670 --> 00:27:34.350
+You would find those clusters and you would then compute inertia. That is what is the
+
+00:27:34.350 --> 00:27:38.390
+some square deviation of each object from the center of that cluster.
+
+00:27:39.390 --> 00:27:42.390
+And you would plot that
+
+00:27:43.230 --> 00:27:49.190
+inertia to spatial with the number of clusters for different value of k.
+
+00:27:49.990 --> 00:27:57.590
+And to see that let's say for two, it was this for three, it was this for four, it was this.
+
+00:27:57.590 --> 00:28:03.190
+And let's say for five it is this and so on.
+
+00:28:03.190 --> 00:28:10.990
+So you get a this kind of curve and you see that you have to select the value of
+
+00:28:10.990 --> 00:28:12.590
+K that is the elbow.
+
+00:28:12.590 --> 00:28:18.190
+That is a point after which your distortion or inertia start decreasing in a linear
+
+00:28:18.190 --> 00:28:19.190
+pressure.
+
+00:28:19.190 --> 00:28:20.190
+Right.
+
+00:28:20.190 --> 00:28:24.190
+So you would choose K equal to five in this case.
+
+00:28:24.190 --> 00:28:28.590
+So this is an LPO method, which we have done earlier also.
+
+00:28:28.590 --> 00:28:30.990
+You see many of the algorithms.
+
+00:28:30.990 --> 00:28:34.590
+Like we have discussed in a gradient descent.
+
+00:28:35.990 --> 00:28:39.990
+That you plot, I'll follow the number with the cost function.
+
+00:28:39.990 --> 00:28:42.670
+And you see that how the cost decreases,
+
+00:28:42.670 --> 00:28:47.190
+once your cost tableizes, you choose that values of alpha.
+
+00:28:47.190 --> 00:28:48.190
+Right?
+
+00:28:48.190 --> 00:28:52.190
+So any other method you know that we can use for finding a,
+
+00:28:52.190 --> 00:29:02.690
+There are many method. You know that there are at least 12 13 methods that have been proposed.
+
+00:29:02.690 --> 00:29:09.730
+But albomather is more for most popular. Another method is that again you consider number of values of k.
+
+00:29:14.420 --> 00:29:19.540
+You find for each value of k.
+
+00:29:21.060 --> 00:29:28.510
+Seleute coefficient which is an internal method of evaluating a clustering algorithm.
+
+00:29:28.510 --> 00:29:37.670
+Remember, it was BI minus AI divided by a maximum of BI minus BI and AI.
+
+00:29:37.670 --> 00:29:47.190
+Where AI is some of the means of distance of the object within the cluster elements.
+
+00:29:47.190 --> 00:29:52.070
+And this is mean of distance of object within the nearest object,
+
+00:29:52.070 --> 00:29:54.950
+with all the objects in the nearest cluster.
+
+00:29:54.950 --> 00:30:00.950
+and we two weeks are all the number of samples we have and this is a salute.
+
+00:30:00.950 --> 00:30:01.960
+And this is a salute coefficient.
+
+00:30:01.960 --> 00:30:07.000
+So you plot this salute coefficient with number of
+
+00:30:07.000 --> 00:30:11.240
+alus of k and you should see that
+
+00:30:11.240 --> 00:30:15.440
+take that value of k, that what
+
+00:30:15.440 --> 00:30:22.040
+minimizes or maximizes your salute coefficient.
+
+00:30:22.040 --> 00:30:23.200
+Maximizes.
+
+00:30:23.200 --> 00:30:25.520
+So that maximizes the salute coefficient.
+
+00:30:25.520 --> 00:30:28.160
+So you would pick this value because a
+
+00:30:28.160 --> 00:30:35.920
+the load coefficient actually measured it is the difference between the intra-cluster,
+
+00:30:35.920 --> 00:30:42.320
+inter-cluster, inter-cluster, inter-cluster and the array of rays between every sample taken
+
+00:30:42.320 --> 00:30:44.360
+over the Moon.
+
+00:30:44.360 --> 00:30:52.160
+And in case the ground-trocks are available, so which is real rare in case of plus strength,
+
+00:30:52.160 --> 00:30:58.320
+it is unsupervised and you may use some other matrix external evaluation matrix also like
+
+00:30:58.320 --> 00:31:06.000
+random deaths or adjusted random deaths or purity or just simple accuracy to find the best
+
+00:31:06.000 --> 00:31:17.200
+value of K. So these are the two most popular methods to determine K right. So now coming on to
+
+00:31:17.200 --> 00:31:28.540
+to efficient C-R of k means algorithm.
+
+00:31:28.820 --> 00:31:36.040
+So, is this algorithm efficient?
+
+00:31:36.040 --> 00:31:40.720
+Actually the efficiency of k mean clustering algorithm
+
+00:31:40.720 --> 00:31:44.720
+is of the order of t into k into m,
+
+00:31:45.360 --> 00:31:48.000
+where k are number of clusters,
+
+00:31:50.000 --> 00:31:54.280
+m is number of objects, right?
+
+00:31:54.280 --> 00:31:57.360
+NT is the total number of iterations
+
+00:31:57.360 --> 00:32:02.500
+you run for algorithm
+
+00:32:02.500 --> 00:32:06.300
+because for every object you need to find,
+
+00:32:06.300 --> 00:32:09.620
+which is the nearest cluster among the K clusters.
+
+00:32:09.620 --> 00:32:11.380
+So this is of the order of K into N
+
+00:32:11.380 --> 00:32:15.220
+and this you have to repeat for the number of hydration.
+
+00:32:15.220 --> 00:32:19.220
+And usually K and T are quite less than N.
+
+00:32:20.660 --> 00:32:23.300
+Right, your number of features
+
+00:32:23.300 --> 00:32:28.900
+And this number of iterations are quite less than the total number of trainees.
+
+00:32:28.900 --> 00:32:34.540
+So if this condition holds true, it is a efficient algorithm.
+
+00:32:36.060 --> 00:32:39.060
+Because you see it varies linearly with these vectors.
+
+00:32:40.500 --> 00:32:51.060
+There are few algorithms which we will discuss in the coming lectures, which are actually not too efficient.
+
+00:32:51.060 --> 00:32:56.060
+So, which have quadratic time.
+
+00:32:56.060 --> 00:33:01.060
+So, in case this condition is not set by say you have large number of features.
+
+00:33:01.060 --> 00:33:03.340
+We chose let's say you have 1000 feature but 200
+
+00:33:03.340 --> 00:33:10.340
+any examples and your number of iterations are quite large then this would not be an efficient method to use.
+
+00:33:11.340 --> 00:33:15.640
+Right, okay. Now coming on to limitations of gaming plus string.
+
+00:33:16.740 --> 00:33:22.740
+And I side by side discussed what does the solution of these limitations.
+
+00:33:22.740 --> 00:33:35.960
+So, the very first limitation is that the gaming class spring often terminates at local
+
+00:33:35.960 --> 00:33:51.270
+optimal. So, what do you mean by this? That the gaming class spring often terminates at
+
+00:33:51.270 --> 00:33:58.370
+at a local optimal.
+
+00:33:58.370 --> 00:34:06.370
+It means that it may find the mean square error,
+
+00:34:06.370 --> 00:34:15.050
+which is least for a given initialization of clusters.
+
+00:34:15.050 --> 00:34:23.340
+So all this is due to random initialization.
+
+00:34:23.340 --> 00:34:26.140
+Remember, you must have studied
+
+00:34:26.140 --> 00:34:31.140
+in your previous A-course.
+
+00:34:31.140 --> 00:34:36.140
+So what you do is you randomly pick a state,
+
+00:34:36.140 --> 00:34:43.140
+iterative, hlf, and then you keep on choosing on the base of your restricted function,
+
+00:34:43.140 --> 00:34:48.140
+the next state, and it is possible that you must start into local optimal.
+
+00:34:48.140 --> 00:34:51.140
+Remember why it happened?
+
+00:34:51.140 --> 00:34:52.140
+And it's a question.
+
+00:34:52.140 --> 00:34:58.140
+I've found because you were randomly picking a solution from a solution space.
+
+00:34:58.140 --> 00:35:06.140
+So, same as the problem here that you are randomly choosing a centroid.
+
+00:35:06.140 --> 00:35:08.140
+Right?
+
+00:35:08.140 --> 00:35:20.420
+And it is possible that that initialization of centroid may not give you the global minimum value of mean square error,
+
+00:35:20.420 --> 00:35:31.140
+error but it may start in a local minimum value. I show you the same example which I showed
+
+00:35:31.140 --> 00:35:40.630
+you for this a payments that earlier you were taking some different means but let's say we
+
+00:35:40.630 --> 00:35:48.470
+started with this random initialization and then you assign the points then you recompute and
+
+00:35:48.470 --> 00:35:59.870
+after 4 iteration which converges your algorithm, you would get these as clusters, which are not the optimal cluster, as they are not minimizing the total value.
+
+00:36:00.820 --> 00:36:09.380
+So, this is one problem which is it is stacked into local minimum and does not give you
+
+00:36:09.380 --> 00:36:16.380
+global maxima global minimum because it is losing random initialization of clusters.
+
+00:36:16.380 --> 00:36:19.260
+So, what can be the solution of this problem?
+
+00:36:19.260 --> 00:36:26.830
+The solution of random initialization.
+
+00:36:26.830 --> 00:36:34.620
+Yes.
+
+00:36:34.620 --> 00:36:43.850
+What was the solution there?
+
+00:36:43.850 --> 00:36:45.850
+In-health climbing.
+
+00:36:45.850 --> 00:37:08.850
+And since you were using iterator real climate, rather than simple real climate, you were running the same algorithm for number of iteration and each iteration, you were keeping the record of the minimum on maximum value and in each iteration you take a separate initial state solution.
+
+00:37:08.850 --> 00:37:26.480
+So, same as one solution here that run k n e star number of iterations with n m k n
+
+00:37:26.480 --> 00:37:43.920
+is for different set of number of iterations and in each set take any set you take a different
+
+00:37:43.920 --> 00:37:46.640
+initial set.
+
+00:37:46.640 --> 00:37:53.640
+So, one you would take, let's say you have k equal to 2, would take these 2 centers,
+
+00:37:53.640 --> 00:38:00.140
+you would find the clusters, then you would again take some other centers, you would find
+
+00:38:00.140 --> 00:38:06.640
+the cluster and you would repeat the number of iterations of k means for number of times,
+
+00:38:06.640 --> 00:38:13.640
+but difference and plus center at each time. So, this is one solution which is provided
+
+00:38:13.640 --> 00:38:18.640
+I did with the same water met queen who suggested to sell for them.
+
+00:38:18.640 --> 00:38:26.640
+There is another solution is that you use variations of k-mins.
+
+00:38:26.640 --> 00:38:32.640
+You use variations of k-mins that there are many variations of k-mins that
+
+00:38:32.640 --> 00:38:37.800
+And thus the problem of random initialization such that
+
+00:38:37.800 --> 00:38:46.240
+k means plus plus intelligent k means and genetic k means.
+
+00:38:46.240 --> 00:38:51.260
+So these are the variance of k mean algorithm
+
+00:38:51.260 --> 00:38:54.520
+that solves the problem of random initialization.
+
+00:38:54.520 --> 00:38:57.920
+So I cannot discuss all of them, but I'll discuss one,
+
+00:38:57.920 --> 00:39:00.840
+that is k means plus plus plus, and which is most
+
+00:39:00.840 --> 00:39:04.320
+And which is most popular among all these variants.
+
+00:39:04.320 --> 00:39:08.640
+So in gaming plus plus, what you do is,
+
+00:39:09.840 --> 00:39:19.950
+again, you randomly select the first centroid's,
+
+00:39:19.950 --> 00:39:24.950
+a centroid's from eight of points.
+
+00:39:27.550 --> 00:39:34.540
+Again, you repeat until convergence
+
+00:39:34.540 --> 00:39:43.630
+or for fixed number of iterations.
+
+00:39:43.630 --> 00:39:46.550
+What you do is the assignments step is same.
+
+00:39:47.790 --> 00:39:52.790
+You assign the data point
+
+00:39:54.510 --> 00:40:01.560
+to nearest cluster, or for nearest, yes.
+
+00:40:01.720 --> 00:40:04.560
+You assign the data one to nearest cluster
+
+00:40:04.560 --> 00:40:08.160
+according to some distance means,
+
+00:40:08.160 --> 00:40:10.680
+when mostly you play the distance.
+
+00:40:10.680 --> 00:40:13.200
+But the update step is different.
+
+00:40:13.200 --> 00:40:17.680
+In gaming plus plus, you update the centroid
+
+00:40:19.240 --> 00:40:30.860
+as a data coin in a cluster, which is,
+
+00:40:37.800 --> 00:40:39.320
+so you select the next coin,
+
+00:40:39.320 --> 00:40:41.120
+right from the data point,
+
+00:40:41.120 --> 00:40:45.320
+such that property of choosing a coin as centroid
+
+00:40:45.320 --> 00:40:47.560
+is directly proportional, it's just,
+
+00:40:47.560 --> 00:40:55.180
+is to its distance, which is for this form,
+
+00:40:55.180 --> 00:41:07.070
+the centroid of that cluster. And then you repeat these step until you converge.
+
+00:41:08.830 --> 00:41:15.950
+So got my point. Let's say you have various data points. You pick this as an initial
+
+00:41:15.950 --> 00:41:22.590
+centroid. Then you would assign the objects on the bits of the distance from the nearest
+
+00:41:22.590 --> 00:41:31.870
+centroid, let's say this and this, then what you would do, you would find distance of each
+
+00:41:31.870 --> 00:41:42.590
+point, again a Euclidean distance of each point from the centroid of that cluster. And you would
+
+00:41:42.590 --> 00:41:52.590
+to sign that as the new centroid whose distance from the earliest centroid is maximum.
+
+00:41:52.590 --> 00:42:00.590
+So, your selection is proportional to the probability of distance.
+
+00:42:00.590 --> 00:42:07.000
+More is the probability, more is the chance of that data point to become as a center.
+
+00:42:07.000 --> 00:42:11.000
+Similarly, for this, you would compute this,
+
+00:42:11.000 --> 00:42:13.000
+it states with all the data point in that cluster,
+
+00:42:13.000 --> 00:42:18.000
+and one which is farthest, let's say this would be the new cluster.
+
+00:42:18.000 --> 00:42:25.000
+So rather than taking mean, it takes the maximum distance from the cluster,
+
+00:42:25.000 --> 00:42:31.000
+the center. Existing cluster as a new cluster center. Maximum distance on the center
+
+00:42:31.000 --> 00:42:38.200
+as a new center. And since this distance, this initialization is not based upon me, but
+
+00:42:38.200 --> 00:42:45.240
+it is based on the maximum distance. Hence it is, it avoids the problem of random initialization
+
+00:42:45.240 --> 00:42:50.520
+that it starts into local minima. Right? You, there are both in minimal methods available.
+
+00:42:50.520 --> 00:42:59.240
+you try these method you would see that it would not return you the local minimum value.
+
+00:43:00.040 --> 00:43:13.750
+So is it clear? So this is mom problem that it is it is it faces random initialization
+
+00:43:14.390 --> 00:43:21.430
+problem due to which it may stuck into local optimum. Another problem is that it is
+
+00:43:21.430 --> 00:43:36.200
+is affected by the outliers, because k means consider mean to recompute scenter. And you
+
+00:43:36.200 --> 00:43:48.490
+know that mean is affected by outliers. So this is another problem of k mean algorithm
+
+00:43:48.490 --> 00:43:55.130
+that if there are outliers in the data set, then the mean is we will be affected by it and
+
+00:43:55.130 --> 00:43:58.130
+you will not get accurate clusters.
+
+00:43:58.130 --> 00:43:58.970
+Right.
+
+00:43:58.970 --> 00:44:01.290
+So what does the solution do this problem?
+
+00:44:01.290 --> 00:44:08.860
+Any solution?
+
+00:44:08.860 --> 00:44:13.860
+So again, we have different variants of k-means algorithm,
+
+00:44:15.580 --> 00:44:17.660
+such as k-meidoids.
+
+00:44:18.660 --> 00:44:22.340
+It is also called party string around midoids.
+
+00:44:22.340 --> 00:44:25.660
+Pam, we have k-meidian.
+
+00:44:25.660 --> 00:44:28.180
+So it does not, it also suffers from,
+
+00:44:28.180 --> 00:44:32.900
+It lets us does not suffer from outliers and you have K mode.
+
+00:44:32.900 --> 00:44:37.260
+So the Bamaang, this is the most popular method
+
+00:44:37.260 --> 00:44:40.500
+to tackle this problem of outliers.
+
+00:44:40.500 --> 00:44:41.820
+Right?
+
+00:44:41.820 --> 00:44:48.690
+So what happens in K mode, midoid is again,
+
+00:44:48.690 --> 00:44:57.110
+your initial selection of midoid or what you call
+
+00:44:57.110 --> 00:44:59.990
+as center of each cluster is random.
+
+00:45:01.520 --> 00:45:10.460
+right, then you repeat until convergence or number of iterations.
+
+00:45:10.460 --> 00:45:29.990
+So, your assignment step is same as that of a main, you find the instance of each with the center and you assign it to the with each center and you assign it to the nearest center.
+
+00:45:29.990 --> 00:45:38.870
+But the application step is different here. What you do is you I do find
+
+00:45:40.870 --> 00:45:48.630
+one of the midoid or the top check or I should write non-vidoid object.
+
+00:45:50.070 --> 00:46:04.300
+As a replacement, to midoid, if it improves some of square error.
+
+00:46:09.300 --> 00:46:18.590
+So, what it does is, again, let's say a number of data points, it would choose any
+
+00:46:18.590 --> 00:46:26.890
+2.3 center, it randomly would, let's say make clusters, but the addition step is different
+
+00:46:26.890 --> 00:46:34.530
+here also, what it does is it iteratively find any non-midoid object, which is non-midoid
+
+00:46:34.530 --> 00:46:40.210
+at the time being, it makes this as midoids and see what is the sum square error
+
+00:46:40.210 --> 00:46:47.210
+So, if this is a midoid then what is the sum of distance of each point from this
+
+00:46:47.210 --> 00:46:57.210
+samskir distance and it see that which of them minimise and it makes this as midoid and
+
+00:46:57.210 --> 00:47:02.210
+this and this and it see that which of these minimises the samskir error.
+
+00:47:02.210 --> 00:47:04.210
+Right?
+
+00:47:04.210 --> 00:47:09.250
+And one which minimizes the sum spare error is chosen at that non-bedoid
+
+00:47:09.250 --> 00:47:12.610
+is chosen as the medoid for the next plus iteration.
+
+00:47:12.610 --> 00:47:18.130
+And the process is repeated for each cluster you have made in the first step.
+
+00:47:18.130 --> 00:47:19.250
+Right?
+
+00:47:19.250 --> 00:47:23.170
+So you see since it is not considering mean.
+
+00:47:23.170 --> 00:47:29.810
+And if you have any outlier, liar in the cluster, then the sum spare error would not be minimum
+
+00:47:29.810 --> 00:47:31.410
+due to that outlier.
+
+00:47:31.410 --> 00:47:36.410
+So that outlier would not affect the trust-free process.
+
+00:47:36.410 --> 00:47:37.090
+Right?
+
+00:47:37.090 --> 00:47:41.250
+And this is how you handle this problem.
+
+00:47:42.850 --> 00:47:50.200
+Any doubt you can just ask.
+
+00:47:50.200 --> 00:47:51.920
+So it works very well,
+
+00:47:52.920 --> 00:47:55.040
+Pam or partitioning around me,
+
+00:47:55.040 --> 00:47:59.360
+do it works very well for small data set.
+
+00:48:00.210 --> 00:48:03.710
+But for our data set, it does not scale well.
+
+00:48:03.710 --> 00:48:13.280
+Because the computation is actually
+
+00:48:13.280 --> 00:48:17.280
+complexity in each iteration.
+
+00:48:17.280 --> 00:48:31.380
+Is of the order of, let you see that you have to find for each n of jx n minus k square distance
+
+00:48:31.380 --> 00:48:34.380
+in between the cluster.
+
+00:48:34.380 --> 00:48:36.880
+Right? And you would do it for each cluster.
+
+00:48:36.880 --> 00:48:44.160
+and would repeat it in each iteration. So this is of the order of this which is a quadratic
+
+00:48:45.280 --> 00:48:53.840
+and hence it is more computational expensive. So you have variance efficiency improvements of
+
+00:48:53.840 --> 00:49:00.840
+So, as you have Clara, which takes, rent, apply Pam on samples.
+
+00:49:00.840 --> 00:49:09.790
+So, it takes a simple size and it finds clusters.
+
+00:49:09.790 --> 00:49:12.790
+So, your efficiency is improved in this way.
+
+00:49:12.790 --> 00:49:19.230
+So, rather than for the entire n samples,
+
+00:49:19.230 --> 00:49:21.230
+it just to one the sample.
+
+00:49:21.230 --> 00:49:24.230
+So, quadratic part is reduced.
+
+00:49:24.230 --> 00:49:44.230
+This is done for TI patients and you have clearance which combines a Clara that is Pam on sample with randomized sampling method repeated for number of iterations and choose random sample in each iteration.
+
+00:49:44.230 --> 00:49:51.230
+So see these are few variations of spam and this is all about few variations of
+
+00:49:56.030 --> 00:50:05.030
+came in clustering. Another possibility of handling outliers is that you can use
+
+00:50:05.030 --> 00:50:16.620
+instead of came in, you can use chain medium. Right? Because your medium is not much
+
+00:50:16.620 --> 00:50:30.940
+affected by the outliers. So you may use VDN and now your objective function would be
+
+00:50:31.660 --> 00:50:41.980
+you would compute distance of each data point from the median of the cluster to which
+
+00:50:43.180 --> 00:50:50.620
+it belongs right and you would sum for all the clusters. So this is your objective function
+
+00:50:50.620 --> 00:50:56.620
+in this case that rather than finding a distance from mean of the cluster you would find
+
+00:50:56.620 --> 00:51:04.620
+that is still from the median of the cluster. Right. And the
+
+00:51:04.620 --> 00:51:10.140
+And the another difference is that you use L1 normalization in the assignment step.
+
+00:51:10.140 --> 00:51:20.920
+Right? That is you use the man hack and distance in TMED plus plus ring L golden.
+
+00:51:20.920 --> 00:51:34.050
+That is you it first the algorithm is like this. That first you initialize 10throid or medium randomly.
+
+00:51:34.050 --> 00:51:48.360
+And then your feet until convergence or for fixed number of iteration first you assign the data points to the nearest centroid or medium.
+
+00:51:48.360 --> 00:51:54.360
+And here you use L1 normalization rather than nucleotide distance or L2 normalization.
+
+00:51:54.360 --> 00:52:00.360
+And then you update the union of the cluster.
+
+00:52:00.360 --> 00:52:09.360
+right. As you arrange all the points and you find that which one is the central one.
+
+00:52:09.360 --> 00:52:15.360
+So, this is how you apply K-MEDN algorithm and is another way to deal with the problem
+
+00:52:15.360 --> 00:52:27.180
+of outliers. Now, another problem is that K-MEN's algorithm, third problem is that K-MEN's algorithm
+
+00:52:27.180 --> 00:52:39.100
+not deal with numerical values, sorry, categorical values. That is non-memorial values.
+
+00:52:41.100 --> 00:52:45.020
+So how you can think, you think that this problem can be overcome?
+
+00:52:50.450 --> 00:52:56.930
+Sir, mode of the values, get everything. Yes, so you use mode of categorical values.
+
+00:52:59.300 --> 00:53:05.380
+Right? So the cell code is on which uses mode to represent the center of the cluster
+
+00:53:05.380 --> 00:53:20.570
+is called K-Mobile, and again, you select K points randomly, and then you repeat until
+
+00:53:20.570 --> 00:53:32.920
+convergence for fixed number of hydration. You assign the data points to nearest center.
+
+00:53:32.920 --> 00:53:38.920
+So, how you assign this data point to the nearest center, what's distance you use here?
+
+00:53:38.920 --> 00:53:47.560
+So we mostly make use of having distance.
+
+00:53:47.560 --> 00:53:55.560
+That is the value of both the let's say feature, let's say X i and X j were comparing.
+
+00:53:55.560 --> 00:54:00.560
+So if X i and X j are equal to add 0 otherwise if there is.
+
+00:54:00.560 --> 00:54:03.600
+otherwise if they are not equal you add one.
+
+00:54:03.600 --> 00:54:06.000
+Right, so you for every feature value
+
+00:54:06.000 --> 00:54:08.640
+by comparing two examples
+
+00:54:08.640 --> 00:54:11.960
+that is comparing the center with each training example.
+
+00:54:11.960 --> 00:54:14.200
+You would add one if the values are different
+
+00:54:14.200 --> 00:54:16.960
+otherwise you will add zero if they are same.
+
+00:54:16.960 --> 00:54:18.520
+And then you find that the stencils
+
+00:54:18.520 --> 00:54:20.440
+that you assign it to the nearest center
+
+00:54:20.440 --> 00:54:22.280
+on the base of that distance.
+
+00:54:22.280 --> 00:54:34.190
+And then you update the new mode each cluster
+
+00:54:34.190 --> 00:54:36.950
+through the individual points.
+
+00:54:38.190 --> 00:54:40.950
+So you'll find mode of those points
+
+00:54:40.950 --> 00:54:42.950
+and you would assign that as a new
+
+00:54:42.950 --> 00:54:45.230
+mode of the cluster.
+
+00:54:45.230 --> 00:54:48.350
+And this is how you deal with categorical values.
+
+00:54:48.350 --> 00:54:52.190
+And if you have categorical plus numerical values,
+
+00:54:52.190 --> 00:54:58.630
+then you combine k means plus k mode.
+
+00:54:58.630 --> 00:54:59.470
+Right?
+
+00:54:59.470 --> 00:55:04.220
+And this algorithm is called as k prototype.
+
+00:55:04.220 --> 00:55:06.660
+That is where all features which are numerical,
+
+00:55:06.660 --> 00:55:14.340
+compute the mean and for all features which are categorical, you compute the mode and then
+
+00:55:14.340 --> 00:55:20.020
+you make center and then you find the distance with your gradient distance for numerical feature
+
+00:55:20.020 --> 00:55:26.980
+and having distance for the non numerical or categorical feature. So, this is how you deal with
+
+00:55:26.980 --> 00:55:36.820
+with categorical data. Now another major problem in gaming algorithms is that it can handle
+
+00:55:36.820 --> 00:55:53.830
+only convex shape the curves and not non convex shape. In other words, I can say that it can only
+
+00:55:53.830 --> 00:56:06.860
+detect linear these apprable clusters. So one which are linearly
+
+00:56:06.860 --> 00:56:12.460
+separable are called as convex clusters, right? So what do you mean by
+
+00:56:12.460 --> 00:56:18.460
+convex clusters? How will you define whether a cluster is convex or not one
+
+00:56:18.460 --> 00:56:27.980
+thing is? It should be linearly separable, but the main point is that all
+
+00:56:27.980 --> 00:56:47.140
+line segment joining any two points of the cluster should completely lie in the cluster.
+
+00:56:47.140 --> 00:56:54.820
+For example, you see here let's say this is one cluster you have made, this is another
+
+00:56:54.820 --> 00:57:01.820
+So now all the lines say
+
+00:57:01.820 --> 00:57:10.420
+all the line segments that are joining these any two points of the cluster are
+
+00:57:10.420 --> 00:57:14.180
+lying completely inside the cluster, right?
+
+00:57:14.180 --> 00:57:19.890
+So these are convective cluster, which are spherical in nature.
+
+00:57:19.890 --> 00:57:24.770
+But let's see, you have some non-spherical shape. You have made this kind of, this is the,
+
+00:57:24.770 --> 00:57:32.530
+or you can say that this is one cluster and this is another cluster that
+
+00:57:32.530 --> 00:57:36.070
+that is that the data represent.
+
+00:57:36.070 --> 00:57:43.070
+So, k means we're not able to find these kind of clusters.
+
+00:57:43.070 --> 00:57:48.510
+Why? Because you see any two data going to join in this cluster,
+
+00:57:48.510 --> 00:57:51.990
+the line does not completely line this cluster.
+
+00:57:51.990 --> 00:57:53.790
+Similarly, you take these two points,
+
+00:57:53.790 --> 00:57:55.870
+the line does not like completely.
+
+00:57:55.870 --> 00:58:04.720
+And the reason for that is, it uses distance
+
+00:58:04.720 --> 00:58:15.720
+between points and what's where algorithm use distance to compute the cluster, they cannot find non-convect shaped clusters.
+
+00:58:15.720 --> 00:58:21.720
+Right, because this mixed distance would never be minimized with an help of this algorithm.
+
+00:58:21.720 --> 00:58:28.740
+So similarly, we will discuss her article, clustering, those are also non-convex.
+
+00:58:28.740 --> 00:58:33.740
+There can also not find non-convex shapes.
+
+00:58:33.740 --> 00:58:36.740
+So what is the solution to this problem?
+
+00:58:36.740 --> 00:58:46.450
+Convex shapes.
+
+00:58:46.450 --> 00:59:03.200
+Yes. So we make use of algorithm-like kernel came in.
+
+00:59:03.200 --> 00:59:10.610
+That is we make use of kernel functions to convert a load
+
+00:59:10.610 --> 00:59:27.170
+dimensional feature space, some high dimensional feature space. So, have we, has we used it
+
+00:59:27.170 --> 00:59:41.520
+some other concept? Yes. As we use some kernel space, method, and any other topic.
+
+00:59:41.520 --> 00:59:44.120
+Yes, we have. No, not. Yes.
+
+00:59:44.120 --> 00:59:51.040
+Non-linear SVL. That is whenever you don't have a linear boundary that separates it,
+
+00:59:51.040 --> 01:00:00.730
+we make use of kernel functions to transformer data, two dimensional or three dimensional.
+
+01:00:00.730 --> 01:00:07.200
+three dimension space to a higher dimensional space. Can you tell me why we do this?
+
+01:00:07.200 --> 01:00:14.800
+Nobody asked me at their all so when I was teaching a kernel-based practice and I was expecting
+
+01:00:14.800 --> 01:00:26.180
+you must ask let's say you have a data point M into K matrix that is you have K features
+
+01:00:26.180 --> 01:00:32.180
+an N exam data points which you have to cluster in different clusters.
+
+01:00:32.180 --> 01:00:37.180
+So you transform this into an N feature space.
+
+01:00:37.180 --> 01:00:42.180
+That's a U of 1000 example and three feature.
+
+01:00:42.180 --> 01:00:46.180
+You transform in 2000 by 1000 metrics.
+
+01:00:46.180 --> 01:00:56.210
+That is what you do is you find similarity between
+
+01:00:56.210 --> 01:01:06.630
+each ijth example using some kernel function, using some kernel function.
+
+01:01:06.630 --> 01:01:18.630
+Right, for example we discussed version, radial bias function, which is that similarity between
+
+01:01:18.630 --> 01:01:26.190
+or any two LLXI XJ is exponential of minus length of vector of X,
+
+01:01:26.190 --> 01:01:31.460
+minus XJ volts, fell over two sigma square.
+
+01:01:31.460 --> 01:01:34.740
+So, one, two, when you would compute, this would
+
+01:01:34.740 --> 01:01:39.580
+quite be obvious, be one because E raise plus 0 is one.
+
+01:01:39.580 --> 01:01:43.780
+But when you would compute kernel of between, kernel function
+
+01:01:43.780 --> 01:01:48.980
+value between value one and two X1 and X2.
+
+01:01:48.980 --> 01:01:53.540
+that is you would take e raise per minus h 12 minus h 2,
+
+01:01:53.540 --> 01:01:57.860
+modulus means length square divided by 2 sigma square,
+
+01:01:57.860 --> 01:02:01.700
+where this is a parameter we discussed in S,
+
+01:02:01.700 --> 01:02:08.740
+now when I am now I can word my feature space into this feature space
+
+01:02:08.740 --> 01:02:14.100
+and once I do it, I apply it,
+
+01:02:14.100 --> 01:02:17.100
+It can means on that transformed metrics.
+
+01:02:18.100 --> 01:02:22.100
+Now, can anyone of you tell me that what is the fun of doing so?
+
+01:02:23.100 --> 01:02:25.100
+You are adding complexity,
+
+01:02:25.100 --> 01:02:29.100
+or myrion metrics was handled to K who are making a comparison
+
+01:02:29.100 --> 01:02:31.100
+to make it up and so.
+
+01:02:34.280 --> 01:02:37.280
+What is the fun of doing so why we do so?
+
+01:02:38.280 --> 01:02:39.280
+Any idea.
+
+01:02:39.280 --> 01:02:48.920
+And we do so.
+
+01:02:48.920 --> 01:02:52.920
+We are actually like say for school dimensional.
+
+01:02:52.920 --> 01:02:59.800
+There it makes this some let's say these are all one cluster and this is another cluster
+
+01:02:59.800 --> 01:03:01.880
+bear them leaf
+
+01:03:01.880 --> 01:03:08.000
+Where linear boundaries not available, you are transforming these, let's say, 100 example to 100 by 100.
+
+01:03:08.000 --> 01:03:15.000
+Future space such that now all the clusters are linearly separable.
+
+01:03:15.000 --> 01:03:21.000
+This is the main idea behind moving to a large feature space.
+
+01:03:21.000 --> 01:03:26.000
+So it becomes computationally expensive, but it would find the good quality cluster.
+
+01:03:26.000 --> 01:03:33.000
+So this is an ideal way of why to buy the latest of kernel based vector voting as VML per machine.
+
+01:03:33.000 --> 01:03:38.000
+I share a slide with you to illustrate it how it works.
+
+01:03:38.000 --> 01:03:43.000
+These are some of the kernel function which we have already discussed, so I am not discussed them again.
+
+01:03:43.000 --> 01:03:47.000
+Well, she'll have this discussed. Linear is just got product of two vectors.
+
+01:03:47.000 --> 01:03:51.000
+It is add in some constant to the part some degree.
+
+01:03:51.000 --> 01:03:54.000
+This is a sigmoid and this is log with make function.
+
+01:03:54.000 --> 01:04:03.900
+So, for example, let's say you have these four examples, five examples and you transform
+
+01:04:03.900 --> 01:04:06.500
+this into five by five feature space.
+
+01:04:06.500 --> 01:04:14.300
+So, the first column is kernel similarity between the, I hit each of the, I hit example
+
+01:04:14.300 --> 01:04:16.300
+with the first training examples.
+
+01:04:16.300 --> 01:04:19.300
+So, we will only be second with thought with four concepts.
+
+01:04:19.300 --> 01:04:23.900
+And let's say we make use of Gaussian kernel taking sigma is equal to 4.
+
+01:04:25.400 --> 01:04:30.300
+So if you have to compute this, that is similarity of 0, 0 with 4, 4.
+
+01:04:31.300 --> 01:04:35.700
+It would be what 0 minus 4 squared plus 0 minus 4 squared.
+
+01:04:36.200 --> 01:04:38.200
+But it was the length of this vector.
+
+01:04:38.400 --> 01:04:41.900
+So it is e raise for minus 32 equal to sigma square.
+
+01:04:41.900 --> 01:04:43.900
+It comes out to be e raise for minus 1.
+
+01:04:44.200 --> 01:04:47.100
+So now you transform your matrix this.
+
+01:04:47.100 --> 01:04:50.100
+And now you apply the amines.
+
+01:04:50.100 --> 01:04:52.100
+So that's all your problem.
+
+01:04:52.100 --> 01:04:56.100
+Of handling non-decision boundaries.
+
+01:04:56.100 --> 01:05:00.100
+For example, the cells of figure that shows the original data set
+
+01:05:00.100 --> 01:05:03.100
+that the should be one plus direct should be another.
+
+01:05:03.100 --> 01:05:06.100
+Then if you apply the amines on it,
+
+01:05:06.100 --> 01:05:09.100
+it would find this kind of linear boundary.
+
+01:05:09.100 --> 01:05:11.100
+The optimal camines.
+
+01:05:11.100 --> 01:05:16.100
+That is when you're saying the distance means where I reduce minimum.
+
+01:05:16.100 --> 01:05:26.100
+But if you apply a wash and kernel k means with sigma equal to 4, you would correctly find these non-convict shaped clusters.
+
+01:05:28.100 --> 01:05:38.100
+So this is the idea behind kernel k means and this is all about k means or partitioning based algorithms.
+

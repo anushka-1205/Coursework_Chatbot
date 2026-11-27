@@ -1,0 +1,8 @@
+{"id":"route-word2vec-explain","split":"dev","course_id":"nlp","query":"Explain the difference between CBOW and skip-gram.","expected_route":"explain","minimum_parts":1}
+{"id":"route-speech-calculate","split":"holdout","course_id":"speech","query":"Calculate the number of samples in a 25 ms frame at 16 kHz.","expected_route":"numerical","minimum_parts":1}
+{"id":"route-ml-practice","split":"dev","course_id":"machine-learning","query":"Make three MCQs about K-means clustering.","expected_route":"practice","minimum_parts":1}
+{"id":"route-sequence-lab","split":"holdout","course_id":"deep-learning","query":"Help me understand the hidden state in this LSTM notebook cell.","expected_route":"lab","minimum_parts":1}
+{"id":"route-nlp-timestamp","split":"holdout","course_id":"nlp","query":"Find the timestamp for the skip-gram example in the lecture recording.","expected_route":"search","minimum_parts":1}
+{"id":"route-transformer-multipart","split":"holdout","course_id":"generative-ai","query":"How does causal masking work? Why does a KV cache save computation?","expected_route":"explain","minimum_parts":2}
+{"id":"route-attention-followup","split":"dev","course_id":"nlp","query":"How does this change during decoding?","history":[{"role":"user","content":"How does masked self-attention work?"}],"expected_route":"explain","minimum_parts":1,"query_terms":["masked","attention"]}
+{"id":"route-astar-explain","split":"dev","course_id":"artificial-intelligence","query":"Explain admissible A-star heuristics.","expected_route":"explain","minimum_parts":1}

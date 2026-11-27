@@ -1,0 +1,1571 @@
+{
+  "sources": [
+    {
+      "path": "CONTENT/07_1 Clustering Lecture 1.mp4",
+      "course_id": "machine-learning",
+      "role": "other",
+      "topic": "Clustering lecture 1",
+      "duration_seconds": 2313.4,
+      "track_handlers": [
+        "soun",
+        "vide"
+      ]
+    },
+    {
+      "path": "CONTENT/07_2 Clustering Lecture 2.mp4",
+      "course_id": "machine-learning",
+      "role": "other",
+      "topic": "Clustering lecture 2",
+      "duration_seconds": 3946.13,
+      "track_handlers": [
+        "soun",
+        "vide"
+      ]
+    },
+    {
+      "path": "CONTENT/07_3 Clustering Lecture 3.mp4",
+      "course_id": "machine-learning",
+      "role": "other",
+      "topic": "Clustering lecture 3",
+      "duration_seconds": 2427.4,
+      "track_handlers": [
+        "soun",
+        "vide"
+      ]
+    },
+    {
+      "path": "CONTENT/1 Intro to AI.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "slide",
+      "topic": "Introduction to artificial intelligence"
+    },
+    {
+      "path": "CONTENT/10_tfds_PyFunction_CustomTraining.ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "topic": "TensorFlow Datasets and custom training on IMDB reviews"
+    },
+    {
+      "path": "CONTENT/12. Sampling methods in Machine Learning.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Sampling methods for supervised learning"
+    },
+    {
+      "path": "CONTENT/15a_GRU_Backward_propagation (1).mp4",
+      "course_id": "nlp",
+      "role": "other",
+      "topic": "Backpropagation in a gated recurrent unit",
+      "duration_seconds": 1430.57,
+      "track_handlers": [
+        "soun",
+        "vide"
+      ]
+    },
+    {
+      "path": "CONTENT/17_Bidirectional_LSTMs (1).mp4",
+      "course_id": "nlp",
+      "role": "other",
+      "topic": "Bidirectional long short-term memory networks",
+      "duration_seconds": 3020.96,
+      "track_handlers": [
+        "soun",
+        "vide"
+      ]
+    },
+    {
+      "path": "CONTENT/18.1. Introduction to Association Rule Mining (7).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Association rules and market basket analysis"
+    },
+    {
+      "path": "CONTENT/18.2. Apriori For Association Rule Mining (7).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Apriori frequent itemsets and association rules"
+    },
+    {
+      "path": "CONTENT/19.2. Hierarchical Clustering (5).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Hierarchical clustering and dendrograms"
+    },
+    {
+      "path": "CONTENT/1_Implementing_NN_TensorFlow_(Sequential_+_Functional_API) (3).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "topic": "Building MNIST neural networks with the Keras Sequential and Functional APIs"
+    },
+    {
+      "path": "CONTENT/1_Introduction to Machine Learning (8).pptx",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Introduction to machine learning"
+    },
+    {
+      "path": "CONTENT/1_PyTorch_AutoGrad,_Backpropagation,_Gradient_Descent (3).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "topic": "PyTorch automatic differentiation, backpropagation and gradient descent"
+    },
+    {
+      "path": "CONTENT/1_SkipGram_Scratch (3).ipynb",
+      "course_id": "nlp",
+      "role": "lab",
+      "topic": "Building a skip-gram word embedding model in PyTorch"
+    },
+    {
+      "path": "CONTENT/2 Intelligent agents.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "slide",
+      "topic": "Intelligent agents, sensors, actuators and environments"
+    },
+    {
+      "path": "CONTENT/20.1 Support Vector Machines (Introduction Linear Models) (1) (7).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Support vector machines and the linear decision boundary"
+    },
+    {
+      "path": "CONTENT/2_Datasets,_DataLoader,DataTransforms (1).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "topic": "Custom PyTorch datasets, DataLoader and transforms"
+    },
+    {
+      "path": "CONTENT/2_Functional_API+Model_Subclassing (2).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "topic": "Keras Functional API and model subclassing"
+    },
+    {
+      "path": "CONTENT/2_SGNS (2).ipynb",
+      "course_id": "nlp",
+      "role": "lab",
+      "topic": "Training skip-gram with negative sampling"
+    },
+    {
+      "path": "CONTENT/2_Types of Machine Learning - updated (7).pptx",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Supervised, unsupervised and reinforcement learning",
+      "visual_descriptions": {
+        "13": "The Clustering Algorithms tree groups its examples into partitioning-based (K-means, PAM, CLARA, FCM), hierarchical-based (agglomerative/divisive, BIRCH, ROCK, CURE), density-based (DBSCAN, OPTICS, DBCLASD, DENCLUE), grid-based (Wavecluster, STING, CLIQUE, OptiGrid) and model-based (GMM, COBWEB, CLASSIT, SOMs)."
+      }
+    },
+    {
+      "path": "CONTENT/3 Problems Problem spaces and search.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "slide",
+      "topic": "Problem spaces, state spaces and search"
+    },
+    {
+      "path": "CONTENT/3_CNNs_using_SequentialAPI+FunctionalAPI+Regularization_ipynb (3).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "topic": "CIFAR convolutional networks and regularization in Keras"
+    },
+    {
+      "path": "CONTENT/3_Implementing_NN_MNIST_PyTorch (1).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "topic": "Implementing an MNIST neural network in PyTorch"
+    },
+    {
+      "path": "CONTENT/3_Intrinsic_Evaluation (4).ipynb",
+      "course_id": "nlp",
+      "role": "lab",
+      "topic": "Intrinsic evaluation of word vectors with similarity and analogy tasks"
+    },
+    {
+      "path": "CONTENT/3_Introduction to Data.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Data objects, attributes, data quality, similarity and distance"
+    },
+    {
+      "path": "CONTENT/4 Uninformed Searching in AI.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "slide",
+      "topic": "Uninformed state-space search"
+    },
+    {
+      "path": "CONTENT/4_CNNs_using_subclassing (2).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "topic": "Building convolutional networks by subclassing Keras models"
+    },
+    {
+      "path": "CONTENT/4_Extrinsic_Evaluation (2).ipynb",
+      "course_id": "nlp",
+      "role": "lab",
+      "topic": "Extrinsic evaluation of word embeddings for classification"
+    },
+    {
+      "path": "CONTENT/4_Text_Classification_PyTorch_IMDB.ipynb",
+      "course_id": "nlp",
+      "role": "lab",
+      "topic": "Text classification of IMDB reviews with PyTorch"
+    },
+    {
+      "path": "CONTENT/5 Informed Searching 1.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "slide",
+      "topic": "Heuristics, best-first search, hill climbing and beam search"
+    },
+    {
+      "path": "CONTENT/5_Saving_and_Loading_Models (3).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "topic": "Saving and loading Keras models"
+    },
+    {
+      "path": "CONTENT/5_Word_Vectors_Gensim (2).ipynb",
+      "course_id": "nlp",
+      "role": "lab",
+      "topic": "Loading and querying pretrained word vectors with Gensim"
+    },
+    {
+      "path": "CONTENT/6 Informed Searching 2.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "slide",
+      "topic": "A-star search with path cost and heuristic estimates"
+    },
+    {
+      "path": "CONTENT/6_Text_Classification_External_Dataset (1).ipynb",
+      "course_id": "nlp",
+      "role": "lab",
+      "topic": "Text classification on an external review dataset"
+    },
+    {
+      "path": "CONTENT/7 Stochastic Search Algorithms 1.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "slide",
+      "topic": "Stochastic search and simulated annealing"
+    },
+    {
+      "path": "CONTENT/7_Transfer_LearningFine_Tuning (1).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "topic": "Transfer learning and fine-tuning"
+    },
+    {
+      "path": "CONTENT/8 Stochastic Search Algorithms 2.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "slide",
+      "topic": "Genetic algorithms for search"
+    },
+    {
+      "path": "CONTENT/8_Keras_Callbacks (2).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "topic": "Keras training callbacks"
+    },
+    {
+      "path": "CONTENT/9_HyperParameterTuning_KerasTuner.ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "topic": "Hyperparameter search with KerasTuner"
+    },
+    {
+      "path": "CONTENT/Adaboost (Solved example) (1) (6).pdf",
+      "course_id": "machine-learning",
+      "role": "handout",
+      "topic": "AdaBoost sample reweighting worked example"
+    },
+    {
+      "path": "CONTENT/AdaBoost-Algorithm (2) (5).pdf",
+      "course_id": "machine-learning",
+      "role": "handout",
+      "topic": "AdaBoost algorithm with decision stumps"
+    },
+    {
+      "path": "CONTENT/Analogy (1).csv",
+      "course_id": "nlp",
+      "role": "other",
+      "topic": "Word analogy evaluation data"
+    },
+    {
+      "path": "CONTENT/ANN_with_pytorch1.ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "topic": "Tensors and artificial neural networks with PyTorch"
+    },
+    {
+      "path": "CONTENT/at.pdf",
+      "course_id": "generative-ai",
+      "role": "slide",
+      "topic": "Attention, sequence-to-sequence models and transformers"
+    },
+    {
+      "path": "CONTENT/Automatic Speech Recognition (5).pdf",
+      "course_id": "speech",
+      "role": "slide",
+      "topic": "Automatic speech recognition with learned waveform features"
+    },
+    {
+      "path": "CONTENT/backpropagation-examp (1).pdf",
+      "course_id": "deep-learning",
+      "role": "handout",
+      "topic": "Forward and backward propagation worked example"
+    },
+    {
+      "path": "CONTENT/backpropagation-gradient (1) (3).pptx",
+      "course_id": "deep-learning",
+      "role": "slide",
+      "topic": "Backpropagation through a multilayer perceptron",
+      "visual_descriptions": {
+        "3": "The MLP architecture shows one input x connected to two hidden neurons h1 and h2. Both hidden neurons connect to one predicted output. The drawn connections carry weights, and the hidden and output neurons have bias labels."
+      }
+    },
+    {
+      "path": "CONTENT/baum_welch_slides derivation.pdf",
+      "course_id": "speech",
+      "role": "slide",
+      "topic": "Baum-Welch parameter re-estimation by Lagrange optimization"
+    },
+    {
+      "path": "CONTENT/Classification- Introduction , Logistic Regression.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Classification and logistic regression"
+    },
+    {
+      "path": "CONTENT/Classification-KNN Neighbor.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "K-nearest neighbors classification"
+    },
+    {
+      "path": "CONTENT/Classification-Naive Bayes Classifier.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Naive Bayes classification"
+    },
+    {
+      "path": "CONTENT/Clustering (Introduction, Evaluation Metrics).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Cluster analysis and evaluation metrics"
+    },
+    {
+      "path": "CONTENT/Data Pre-Processing I.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Data cleaning"
+    },
+    {
+      "path": "CONTENT/Data Pre-Processing-II.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Data integration and transformation"
+    },
+    {
+      "path": "CONTENT/Data Pre-Processing-III (Data Reduction- Introduction, Feature Selection).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Dimensionality reduction and feature selection"
+    },
+    {
+      "path": "CONTENT/Data Pre-Processing-IV.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Principal component analysis for feature extraction"
+    },
+    {
+      "path": "CONTENT/Data Pre-Processing-V.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Singular value decomposition for feature extraction"
+    },
+    {
+      "path": "CONTENT/Data Pre-Processing-VI (Feature Extraction - LDA).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Linear discriminant analysis for feature extraction"
+    },
+    {
+      "path": "CONTENT/Decision Tree Classifier-C4.5 (4).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "C4.5 decision tree construction"
+    },
+    {
+      "path": "CONTENT/Decision Tree Classifier-Introduction, ID3.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Decision trees and the ID3 algorithm"
+    },
+    {
+      "path": "CONTENT/DEEP LEARNING (1).pdf",
+      "course_id": "deep-learning",
+      "role": "slide",
+      "topic": "Deep learning syllabus and neural network foundations"
+    },
+    {
+      "path": "CONTENT/Deep Learning II.pdf",
+      "course_id": "deep-learning",
+      "role": "slide",
+      "topic": "Shallow neural networks"
+    },
+    {
+      "path": "CONTENT/Deep Learning VI.pdf",
+      "course_id": "deep-learning",
+      "role": "slide",
+      "topic": "Optimization algorithms for neural networks"
+    },
+    {
+      "path": "CONTENT/Deep Learning-I.pdf",
+      "course_id": "deep-learning",
+      "role": "slide",
+      "topic": "Logistic regression as a neural network"
+    },
+    {
+      "path": "CONTENT/Deep Learning-III.pdf",
+      "course_id": "deep-learning",
+      "role": "slide",
+      "topic": "Deep neural networks with multiple hidden layers"
+    },
+    {
+      "path": "CONTENT/Deep Learning-V.pdf",
+      "course_id": "deep-learning",
+      "role": "slide",
+      "topic": "Hyperparameter tuning, underfitting and overfitting"
+    },
+    {
+      "path": "CONTENT/Density-based clustering (4).pptx",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Density-based clustering and DBSCAN",
+      "visual_descriptions": {
+        "9": "In the DBSCAN datapoints diagram, MinPts = 4 and eps = 1 unit. A circle around a core point in the dense left group shows its epsilon neighborhood. An arrow identifies a border point nearer the edge of the group. An isolated green point below the circles is labeled noise."
+      }
+    },
+    {
+      "path": "CONTENT/Ensemble Learning (Part I) (4).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Ensemble learning"
+    },
+    {
+      "path": "CONTENT/Ensemble Learning (Part II) (4).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Decision fusion in ensembles"
+    },
+    {
+      "path": "CONTENT/Feature Extraction (1).pdf",
+      "course_id": "speech",
+      "role": "slide",
+      "topic": "Speech feature extraction and spectral analysis",
+      "visual_descriptions": {
+        "7": "A sagittal vocal tract diagram numbers active and passive places of articulation. Labels include bilabial regions, dental, alveolar, palatal, velar, uvular, pharyngeal and glottal positions; the tongue surface is also subdivided.",
+        "12": "The Hamming window plot has sample index on the horizontal axis. A smooth symmetric curve peaks near one at its midpoint and tapers to small positive values at both edges. The slide relates this taper to reduced discontinuities and spectral leakage in speech STFT windows."
+      }
+    },
+    {
+      "path": "CONTENT/first hmm assignment.pdf",
+      "course_id": "speech",
+      "role": "handout",
+      "topic": "Worked hidden Markov model assignment"
+    },
+    {
+      "path": "CONTENT/Foundations of Data Science.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Foundations of data science"
+    },
+    {
+      "path": "CONTENT/Gradient Boosting Machine and XGBoost (2) (5).pptx",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Gradient boosting machines and XGBoost"
+    },
+    {
+      "path": "CONTENT/GRU_Forward_propagation (1).mp4",
+      "course_id": "nlp",
+      "role": "other",
+      "topic": "Forward propagation in a gated recurrent unit",
+      "duration_seconds": 2368.83,
+      "track_handlers": [
+        "soun",
+        "vide"
+      ]
+    },
+    {
+      "path": "CONTENT/Hierarchical Clustering.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Hierarchical cluster analysis"
+    },
+    {
+      "path": "CONTENT/Intro.pdf",
+      "course_id": "generative-ai",
+      "role": "slide",
+      "topic": "Introduction to generative artificial intelligence"
+    },
+    {
+      "path": "CONTENT/introduction to neural netwok-linear-non-linear sep (1) (1).pdf",
+      "course_id": "deep-learning",
+      "role": "slide",
+      "topic": "Perceptrons and linear separability"
+    },
+    {
+      "path": "CONTENT/JointIntentSlotScratch (1) (1).ipynb",
+      "course_id": "conversational-ai",
+      "role": "lab",
+      "topic": "Joint intent classification and slot filling from scratch on ATIS"
+    },
+    {
+      "path": "CONTENT/Joint_IntentSlot_BiLSTM_InBuilt (2).ipynb",
+      "course_id": "conversational-ai",
+      "role": "lab",
+      "topic": "Joint intent classification and slot filling with a bidirectional LSTM"
+    },
+    {
+      "path": "CONTENT/LAB3_HMM_Modelling_using_Traffic_Congestion_Dataset (1).ipynb",
+      "course_id": "speech",
+      "role": "lab",
+      "topic": "Hidden Markov modeling of traffic congestion"
+    },
+    {
+      "path": "CONTENT/Lab4_Baum_Welch_Algo.ipynb",
+      "course_id": "speech",
+      "role": "lab",
+      "topic": "Baum-Welch training in a hidden Markov model"
+    },
+    {
+      "path": "CONTENT/Lab6_MFCC_from_scratch.ipynb",
+      "course_id": "speech",
+      "role": "lab",
+      "topic": "Computing MFCC features from an audio signal"
+    },
+    {
+      "path": "CONTENT/Lab7_CNN_using_pytorch.ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "topic": "Convolutional image classification in PyTorch"
+    },
+    {
+      "path": "CONTENT/Lab9_Wav2vec2.ipynb",
+      "course_id": "speech",
+      "role": "lab",
+      "topic": "wav2vec 2.0 feature encoder and sequence representations"
+    },
+    {
+      "path": "CONTENT/LAB_1_Speech_Processing_and_Synthesis.ipynb",
+      "course_id": "speech",
+      "role": "lab",
+      "topic": "Speech processing and synthesis with sampled signals"
+    },
+    {
+      "path": "CONTENT/Lab_8_wav2vec1.ipynb",
+      "course_id": "speech",
+      "role": "lab",
+      "topic": "wav2vec 1.0 feature and context networks"
+    },
+    {
+      "path": "CONTENT/ldp (1).pdf",
+      "course_id": "generative-ai",
+      "role": "slide",
+      "topic": "Data preprocessing for large language models"
+    },
+    {
+      "path": "CONTENT/llm (1).pdf",
+      "course_id": "generative-ai",
+      "role": "slide",
+      "topic": "Generative language models"
+    },
+    {
+      "path": "CONTENT/LLMs (3).pptx",
+      "course_id": "generative-ai",
+      "role": "slide",
+      "topic": "LLM training, prompting and language model loss"
+    },
+    {
+      "path": "CONTENT/llmtg (1).pdf",
+      "course_id": "generative-ai",
+      "role": "slide",
+      "topic": "Text generation with large language models"
+    },
+    {
+      "path": "CONTENT/LLM_auto (5).pptx",
+      "course_id": "generative-ai",
+      "role": "slide",
+      "topic": "Transformer architecture, attention and the KV cache"
+    },
+    {
+      "path": "CONTENT/LM (3).pptx",
+      "course_id": "generative-ai",
+      "role": "slide",
+      "topic": "N-gram language modeling"
+    },
+    {
+      "path": "CONTENT/LSTM+GRU_NER_Scratch_Inbuilt (3).ipynb",
+      "course_id": "nlp",
+      "role": "lab",
+      "topic": "Named entity recognition with LSTMs and GRUs"
+    },
+    {
+      "path": "CONTENT/MLP-activation fuction (1) (4).pptx",
+      "course_id": "deep-learning",
+      "role": "slide",
+      "topic": "Multilayer perceptrons and activation functions"
+    },
+    {
+      "path": "CONTENT/MST Solution.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "solution",
+      "topic": "Mid-semester exam solutions on agents and search"
+    },
+    {
+      "path": "CONTENT/MST_Solutions (2).pdf",
+      "course_id": "machine-learning",
+      "role": "solution",
+      "topic": "UCS551 mid-semester exam solutions"
+    },
+    {
+      "path": "CONTENT/NLP Applications-I.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "topic": "BERT for classification, slot filling and extractive question answering"
+    },
+    {
+      "path": "CONTENT/NLP Applications-II.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "topic": "Machine translation and abstractive question answering"
+    },
+    {
+      "path": "CONTENT/Partitioning Based Clustering Methods.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Partitioning-based clustering methods"
+    },
+    {
+      "path": "CONTENT/Random Forest Classifier.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Random forest classification"
+    },
+    {
+      "path": "CONTENT/Regression-III.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Linear regression problems including multicollinearity"
+    },
+    {
+      "path": "CONTENT/Regression-IV (2).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "LASSO regression and L1 regularization"
+    },
+    {
+      "path": "CONTENT/Regression-V.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Regression evaluation metrics"
+    },
+    {
+      "path": "CONTENT/Regresssion-I.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Least-squares linear regression"
+    },
+    {
+      "path": "CONTENT/Regresssion-II.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Gradient descent for linear regression"
+    },
+    {
+      "path": "CONTENT/Sample Questions UCS 749 (2).pdf",
+      "course_id": "speech",
+      "role": "handout",
+      "topic": "UCS749 sample questions for exam practice"
+    },
+    {
+      "path": "CONTENT/Sequence Models-I (4).pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "topic": "Recurrent networks for sequence labeling"
+    },
+    {
+      "path": "CONTENT/Sequence Models-II (2).pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "topic": "Many-to-many recurrent networks and unequal sequence lengths"
+    },
+    {
+      "path": "CONTENT/Sequence Models-III (1).pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "topic": "Gated recurrent units"
+    },
+    {
+      "path": "CONTENT/Sequence Models-IV.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "topic": "Long short-term memory networks"
+    },
+    {
+      "path": "CONTENT/Speech Synthesis (5).pdf",
+      "course_id": "speech",
+      "role": "slide",
+      "topic": "Speech synthesis and text-to-speech"
+    },
+    {
+      "path": "CONTENT/Statistical Speech Processing.pptx",
+      "course_id": "speech",
+      "role": "slide",
+      "topic": "Statistical speech processing and hidden Markov models"
+    },
+    {
+      "path": "CONTENT/Structured and Unstructured Data.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "topic": "Structured and unstructured data"
+    },
+    {
+      "path": "CONTENT/Transformers-I-Introduction, Self-Attention.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "topic": "Transformer networks and self-attention",
+      "visual_descriptions": {
+        "15": "In the self-attention illustration the vertical axis is fruitness and the horizontal axis is tech. Apple starts at (2,2). The orange context places Apple at (1.14,2.43) by mixing 0.43 Orange and 0.57 Apple. The phone context places Apple at (2.86,1.14) by mixing 0.43 Phone and 0.57 Apple.",
+        "19": "A value projection V is drawn between two embedding spaces. The left organizes words for similarity using features such as color, size, fruitness and technology. The right organizes words that can appear in the same context to support next-word prediction."
+      }
+    },
+    {
+      "path": "CONTENT/Transformers-II-Encoders (1).pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "topic": "Transformer encoder blocks"
+    },
+    {
+      "path": "CONTENT/Transformers-III- Decoders (1).pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "topic": "Transformer decoders"
+    },
+    {
+      "path": "CONTENT/Transformers-IV-BERT (1).pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "topic": "BERT pretraining and contextual representations"
+    },
+    {
+      "path": "CONTENT/UCS411_EST_Solution.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "solution",
+      "topic": "UCS411 end-semester exam solution"
+    },
+    {
+      "path": "CONTENT/UCS411_Quiz_2025_Set_A_solution (7).pdf",
+      "course_id": "artificial-intelligence",
+      "role": "solution",
+      "topic": "UCS411 quiz 2025 set A solution"
+    },
+    {
+      "path": "CONTENT/UCS411_Quiz_2025_Set_B_solution (3).pdf",
+      "course_id": "artificial-intelligence",
+      "role": "solution",
+      "topic": "UCS411 quiz 2025 set B solution"
+    },
+    {
+      "path": "CONTENT/UCS749_Lab2_Signal_representation.ipynb",
+      "course_id": "speech",
+      "role": "lab",
+      "topic": "Representing a synthetic signal in time and frequency"
+    },
+    {
+      "path": "CONTENT/UCS749_Lab5_HMM_Speech_Modelling_and_Training.ipynb",
+      "course_id": "speech",
+      "role": "lab",
+      "topic": "Hidden Markov model speech training with MFCCs"
+    },
+    {
+      "path": "CONTENT/WF (5).pptx",
+      "course_id": "nlp",
+      "role": "slide",
+      "topic": "Words, tokens and byte-pair encoding"
+    },
+    {
+      "path": "CONTENT/Word Vectors-I.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "topic": "Word2Vec and skip-gram embeddings"
+    },
+    {
+      "path": "CONTENT/Word Vectors-II.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "topic": "Skip-gram as a neural network"
+    },
+    {
+      "path": "CONTENT/Word Vectors-III.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "topic": "Skip-gram negative sampling"
+    },
+    {
+      "path": "CONTENT/Word Vectors-IV.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "topic": "Implementing the skip-gram negative sampling network"
+    },
+    {
+      "path": "CONTENT/Word Vectors-V.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "topic": "GloVe and word co-occurrence statistics"
+    },
+    {
+      "path": "CONTENT/Word Vectors-VI.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "topic": "GloVe as a neural network"
+    },
+    {
+      "path": "CONTENT/word_embeddings (4).pptx",
+      "course_id": "nlp",
+      "role": "slide",
+      "topic": "Vector semantics and word embeddings"
+    }
+  ],
+  "playlists": [
+    {
+      "url": "https://www.youtube.com/playlist?list=PLoEpIGaZXmw1CL3neAHjCwN2s-zB0d1K0",
+      "course_id": "conversational-ai",
+      "title": "UCS663 - Conversational AI Data Science",
+      "availability": "public_metadata_only",
+      "videos": [
+        {
+          "id": "ilGRoifUsjM",
+          "also_courses": [
+            "nlp"
+          ],
+          "url": "https://www.youtube.com/watch?v=ilGRoifUsjM",
+          "title": "24 - NLP Semantic Processing - CBOW and Skip Gram Architecture, Topic Modelling - NMF | 17 May 2022",
+          "caption_tracks": [
+            {
+              "language": "en",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "geGEzwd-DVE",
+          "also_courses": [
+            "nlp"
+          ],
+          "url": "https://www.youtube.com/watch?v=geGEzwd-DVE",
+          "title": "23 - NLP Semantic Processing - WordNet, Lesk , Cosine Similarity, Skip-Gram, CBOW, OHE | 11 May 2022",
+          "caption_tracks": [
+            {
+              "language": "en",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "0vvW4QStnmA",
+          "also_courses": [
+            "nlp"
+          ],
+          "url": "https://www.youtube.com/watch?v=0vvW4QStnmA",
+          "title": "22 - NLP - Syntactic Processing CRF and Semantic Processing Knowledge Based Graphs | 10 May 2022",
+          "caption_tracks": [
+            {
+              "language": "en",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "BumzWDk9WJY",
+          "also_courses": [
+            "nlp"
+          ],
+          "url": "https://www.youtube.com/watch?v=BumzWDk9WJY",
+          "title": "21 - NLP Syntactic Processing - Parsing and Named Entity Recognition | 04 May 2022",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "LTRIxDoYZFU",
+          "also_courses": [
+            "nlp"
+          ],
+          "url": "https://www.youtube.com/watch?v=LTRIxDoYZFU",
+          "title": "20 - NLP Syntactic Processing - Rule based and Hidden Markov Model - PoS Tagging | 03 May 2022",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "OtetyE4g_Wo",
+          "also_courses": [
+            "nlp"
+          ],
+          "url": "https://www.youtube.com/watch?v=OtetyE4g_Wo",
+          "title": "19 - Stemming, Lemmatization, TF-IDF, Soundex, Edit Distance, Spell Corrector | 27 Apr 2022",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "YPSM74Gyd7k",
+          "also_courses": [
+            "nlp"
+          ],
+          "url": "https://www.youtube.com/watch?v=YPSM74Gyd7k",
+          "title": "18 - NLP - Lexical Processing, Unicode Encoding, Stop words, Tokenization, Bag-of-words |26 Apr 2022",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "9PIq7qKisGY",
+          "also_courses": [
+            "machine-learning"
+          ],
+          "url": "https://www.youtube.com/watch?v=9PIq7qKisGY",
+          "title": "17 - Affinity Propagation, DBSCAN, t-SNE, UMAP, Visualizing Clustering | Dr. Sahil Sharma | 20th Apr",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "9C1aOVL5tag",
+          "also_courses": [
+            "machine-learning"
+          ],
+          "url": "https://www.youtube.com/watch?v=9C1aOVL5tag",
+          "title": "16 - Principal Component Analysis and Singular Valued Decomposition | Dr. Sahil Sharma",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "ctRwI0AQfvg",
+          "also_courses": [
+            "machine-learning"
+          ],
+          "url": "https://www.youtube.com/watch?v=ctRwI0AQfvg",
+          "title": "15 - K-Median, K-Mode, K-Proto, Kernel K-Means, Dendrogram, AGNES, DIANA | Dr. Sahil Sharma",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "sR4hu7ed1fA",
+          "also_courses": [
+            "machine-learning"
+          ],
+          "url": "https://www.youtube.com/watch?v=sR4hu7ed1fA",
+          "title": "14 - Clustering - Introduction, Evaluation Metrics, and K-Means Clustering | Dr. Sahil Sharma",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "XfLJ9r7AxJ4",
+          "also_courses": [
+            "machine-learning"
+          ],
+          "url": "https://www.youtube.com/watch?v=XfLJ9r7AxJ4",
+          "title": "13 - Gradient Boosting Machines (GBM) and eXtreme Gradient Boosting (XGBoost) | Dr. Sahil Sharma",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "CotRpGtq4t8",
+          "also_courses": [
+            "machine-learning"
+          ],
+          "url": "https://www.youtube.com/watch?v=CotRpGtq4t8",
+          "title": "12 - K-Nearest Neighbours, Linear SVM - Hard and Soft SVM Models | Dr. Sahil Sharma | 08 March 2022",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "hRLewOoltHU",
+          "also_courses": [
+            "machine-learning"
+          ],
+          "url": "https://www.youtube.com/watch?v=hRLewOoltHU",
+          "title": "11 - CART Decision Tree and Random Forest Model | Dr. Sahil Sharma | 02 March 2022",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "DL7EsUKfpzk",
+          "also_courses": [
+            "machine-learning"
+          ],
+          "url": "https://www.youtube.com/watch?v=DL7EsUKfpzk",
+          "title": "09 - Logistic Regression and Classification Evaluation Metrics | Dr. Sahil Sharma | 22 February 2022",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "6i8_0diJR_s",
+          "also_courses": [
+            "machine-learning"
+          ],
+          "url": "https://www.youtube.com/watch?v=6i8_0diJR_s",
+          "title": "10 - ID3 and C4.5 Decision Trees | Dr. Sahil Sharma | 23 February 2022",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "WBoVwfdsJFQ",
+          "also_courses": [
+            "machine-learning"
+          ],
+          "url": "https://www.youtube.com/watch?v=WBoVwfdsJFQ",
+          "title": "08 - Gradient Descent, Multicollinearity, Regularization, Regression Evaluation Metrics | 15Feb 2022",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "qbri8OaNqLo",
+          "also_courses": [
+            "machine-learning"
+          ],
+          "url": "https://www.youtube.com/watch?v=qbri8OaNqLo",
+          "title": "07 - Supervised Machine Learning, LSE Linear Regression (SLR and MLR), Intro to Gradient Descent",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "FWt_xr-NAzU",
+          "also_courses": [
+            "nlp"
+          ],
+          "url": "https://www.youtube.com/watch?v=FWt_xr-NAzU",
+          "title": "06 - Word Embeddings, Problems with Softmax, Sentiment Analysis, Addressing Bias | Dr. Sahil Sharma",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "HYXWFqLEt9Q",
+          "also_courses": [
+            "nlp"
+          ],
+          "url": "https://www.youtube.com/watch?v=HYXWFqLEt9Q",
+          "title": "05 - RNNs Continued, GRU, LSTM, Word Embeddings | Dr. Sahil Sharma | 02 February 2022",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "qazDp_smm7M",
+          "also_courses": [
+            "nlp"
+          ],
+          "url": "https://www.youtube.com/watch?v=qazDp_smm7M",
+          "title": "04 - CNN Continued and Introduction to RNN | Dr. Sahil Sharma | 01 February 2022",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "oz1X6NqpGV4",
+          "also_courses": [
+            "nlp"
+          ],
+          "url": "https://www.youtube.com/watch?v=oz1X6NqpGV4",
+          "title": "03 - Neural Networks and Basics of CNN | Dr. Sahil Sharma | 25 January 2022",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "hc-tkWt7p9k",
+          "also_courses": [
+            "nlp"
+          ],
+          "url": "https://www.youtube.com/watch?v=hc-tkWt7p9k",
+          "title": "02 - Challenges in NLP and Introduction to Machine Learning | Dr. Sahil Sharma | 19 January 2022",
+          "caption_tracks": [
+            {
+              "language": "en",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "zqcBNthK7jU",
+          "also_courses": [
+            "nlp"
+          ],
+          "url": "https://www.youtube.com/watch?v=zqcBNthK7jU",
+          "title": "01 - Introduction to NLP and Text Analytics | Dr. Sahil Sharma | 18 January 2022",
+          "caption_tracks": [
+            {
+              "language": "en",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/playlist?list=PLoEpIGaZXmw2cAnCIbQgiGfu6NaQLXFeo",
+      "course_id": "machine-learning",
+      "title": "Machine Learning Practical Series",
+      "availability": "public_metadata_only",
+      "videos": [
+        {
+          "id": "Jlo5ybauswQ",
+          "url": "https://www.youtube.com/watch?v=Jlo5ybauswQ",
+          "title": "01 - Basics of Python - Part 1 | Dr. Sahil Sharma | Machine Learning Practical Series",
+          "caption_tracks": [
+            {
+              "language": "en",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "VPTbwLJaM0g",
+          "url": "https://www.youtube.com/watch?v=VPTbwLJaM0g",
+          "title": "02 - Basics of Python - Part 2 | Dr. Sahil Sharma | Machine Learning Practical Series",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "7Q48ryvS4yE",
+          "url": "https://www.youtube.com/watch?v=7Q48ryvS4yE",
+          "title": "03 - Data Structures in Python | Dr. Sahil Sharma | Machine Learning Practical Series",
+          "caption_tracks": [
+            {
+              "language": "en",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "1iib3rREppU",
+          "url": "https://www.youtube.com/watch?v=1iib3rREppU",
+          "title": "04 - Date Time and Timezones in Python | Dr. Sahil Sharma | Machine Learning Practical Series",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "J-n_k72JJFU",
+          "url": "https://www.youtube.com/watch?v=J-n_k72JJFU",
+          "title": "05 - Regular Expressions in Python | Dr. Sahil Sharma | Machine Learning Practical Series",
+          "caption_tracks": [
+            {
+              "language": "en",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "9kM1FBccaR4",
+          "url": "https://www.youtube.com/watch?v=9kM1FBccaR4",
+          "title": "06 - Numerical Python - NumPy | Dr. Sahil Sharma | Machine Learning Practical Series",
+          "caption_tracks": [
+            {
+              "language": "en",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "o0gkVPcILSg",
+          "url": "https://www.youtube.com/watch?v=o0gkVPcILSg",
+          "title": "07 - Introduction to Pandas | Dr. Sahil Sharma | Machine Learning Practical Series",
+          "caption_tracks": [
+            {
+              "language": "en",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "9LtPgnBizGE",
+          "url": "https://www.youtube.com/watch?v=9LtPgnBizGE",
+          "title": "08 - Pandas - Conditional Filtering, Method Calls, and Description Sorting | Dr. Sahil Sharma",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "CuJdxXCuQ6c",
+          "url": "https://www.youtube.com/watch?v=CuJdxXCuQ6c",
+          "title": "09 - Pandas - Missing Data | Dr. Sahil Sharma | Machine Learning Practical Series",
+          "caption_tracks": [
+            {
+              "language": "en",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "3rxErCyzSjQ",
+          "url": "https://www.youtube.com/watch?v=3rxErCyzSjQ",
+          "title": "10 - Pandas - GroupBy Operations | Dr. Sahil Sharma | Machine Learning Practical Series",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "dusxsrr2mfw",
+          "url": "https://www.youtube.com/watch?v=dusxsrr2mfw",
+          "title": "11 - Pandas - Combining DataFrames | Dr. Sahil Sharma | Machine Learning Practical Series",
+          "caption_tracks": [
+            {
+              "language": "en",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "r21wKB-nzdQ",
+          "url": "https://www.youtube.com/watch?v=r21wKB-nzdQ",
+          "title": "12 - Pandas - Text Methods | Dr. Sahil Sharma | Machine Learning Practical Series",
+          "caption_tracks": [
+            {
+              "language": "en",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "l52W3PPBxNM",
+          "url": "https://www.youtube.com/watch?v=l52W3PPBxNM",
+          "title": "13 - Principal Component Analysis on IRIS | Dr. Sahil Sharma | Machine Learning Practical Series",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "x95Yu9QLsms",
+          "url": "https://www.youtube.com/watch?v=x95Yu9QLsms",
+          "title": "14 - Logistic Regression using scikit-learn | Dr. Sahil Sharma | Machine Learning Practical Series",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "masg-BQJmNc",
+          "url": "https://www.youtube.com/watch?v=masg-BQJmNc",
+          "title": "15 - K - Nearest Neighbours Implementation | Dr. Sahil Sharma | Machine Learning Practical Series",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "tc3d2uAUBlE",
+          "url": "https://www.youtube.com/watch?v=tc3d2uAUBlE",
+          "title": "16 - Naive Bayes Implementation | Dr. Sahil Sharma | Machine Learning Practical Series",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "YG_nOa6-6Q8",
+          "url": "https://www.youtube.com/watch?v=YG_nOa6-6Q8",
+          "title": "17 - ID3 and CART Decision Tree Implementation| Dr. Sahil Sharma | Machine Learning Practical Series",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "QVY5O4Lh-yA",
+          "url": "https://www.youtube.com/watch?v=QVY5O4Lh-yA",
+          "title": "18 - Soft Linear SVM Implementation for Breast Cancer Detection | Dr. Sahil Sharma | ML Practical",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "lFvFDDI6lZY",
+          "url": "https://www.youtube.com/watch?v=lFvFDDI6lZY",
+          "title": "19 - K Means Clustering | Dr. Sahil Sharma | Machine Learning Practical Series",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/playlist?list=PLoEpIGaZXmw0RFsbxFY1NJ4nCQRbkv7KA",
+      "course_id": "deep-learning",
+      "title": "Deep Learning Practical Series",
+      "availability": "public_metadata_only",
+      "videos": [
+        {
+          "id": "dTY_HqLGmxU",
+          "url": "https://www.youtube.com/watch?v=dTY_HqLGmxU",
+          "title": "Deep Learning Basics - Vectorization and Broadcasting",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "35ffqobSn_8",
+          "url": "https://www.youtube.com/watch?v=35ffqobSn_8",
+          "title": "TensorFlow Basics",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "Q-A99DhAyvw",
+          "url": "https://www.youtube.com/watch?v=Q-A99DhAyvw",
+          "title": "Linear Regression in Deep Learning",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "YUINk_28O2w",
+          "url": "https://www.youtube.com/watch?v=YUINk_28O2w",
+          "title": "Binary Classification using Logistic Regression",
+          "caption_tracks": [
+            {
+              "language": "en",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "tvgr23Eh8CQ",
+          "url": "https://www.youtube.com/watch?v=tvgr23Eh8CQ",
+          "title": "MNIST Digit Multiperceptron in Keras",
+          "caption_tracks": [
+            {
+              "language": "en",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "xbYgmLOBBbE",
+          "url": "https://www.youtube.com/watch?v=xbYgmLOBBbE",
+          "title": "MNIST Digit Classification using CNN in Keras",
+          "caption_tracks": [
+            {
+              "language": "en",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "sTVgH-R_Q5o",
+          "url": "https://www.youtube.com/watch?v=sTVgH-R_Q5o",
+          "title": "Transfer Learning Using Inception Model in Keras",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "eKxae-Zrmg0",
+          "url": "https://www.youtube.com/watch?v=eKxae-Zrmg0",
+          "title": "LSTM using CIFAR-10 Dataset",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "oZHOSPVDP2s",
+          "url": "https://www.youtube.com/watch?v=oZHOSPVDP2s",
+          "title": "Digit Recognizer Kaggle Challenge (Test Accuracy: 99.275%)",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        },
+        {
+          "id": "cFMRFS_Cc7E",
+          "url": "https://www.youtube.com/watch?v=cFMRFS_Cc7E",
+          "title": "BiLSTM based Next 100 Words Prediction on Shakespeare Text | Dr. Sahil Sharma",
+          "caption_tracks": [
+            {
+              "language": "hi",
+              "kind": "asr"
+            }
+          ],
+          "transcript_status": "pending"
+        }
+      ]
+    }
+  ]
+}

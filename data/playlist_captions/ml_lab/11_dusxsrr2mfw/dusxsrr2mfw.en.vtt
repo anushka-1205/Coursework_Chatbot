@@ -1,0 +1,4128 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.240 --> 00:00:02.790 align:start position:0%
+ 
+combining<00:00:00.719><c> of</c><00:00:00.880><c> data</c><00:00:01.199><c> frames</c><00:00:01.599><c> in</c><00:00:01.760><c> pandas</c><00:00:02.639><c> and</c>
+
+00:00:02.790 --> 00:00:02.800 align:start position:0%
+combining of data frames in pandas and
+ 
+
+00:00:02.800 --> 00:00:04.309 align:start position:0%
+combining of data frames in pandas and
+we<00:00:02.960><c> will</c><00:00:03.199><c> be</c><00:00:03.520><c> mainly</c><00:00:03.919><c> talking</c><00:00:04.160><c> about</c>
+
+00:00:04.309 --> 00:00:04.319 align:start position:0%
+we will be mainly talking about
+ 
+
+00:00:04.319 --> 00:00:06.710 align:start position:0%
+we will be mainly talking about
+concatenation<00:00:05.040><c> and</c><00:00:05.120><c> the</c><00:00:05.279><c> merging</c>
+
+00:00:06.710 --> 00:00:06.720 align:start position:0%
+concatenation and the merging
+ 
+
+00:00:06.720 --> 00:00:08.549 align:start position:0%
+concatenation and the merging
+now<00:00:06.960><c> let's</c><00:00:07.120><c> say</c><00:00:07.279><c> that</c><00:00:07.440><c> you</c><00:00:07.520><c> are</c><00:00:07.600><c> new</c><00:00:07.839><c> to</c><00:00:08.320><c> this</c>
+
+00:00:08.549 --> 00:00:08.559 align:start position:0%
+now let's say that you are new to this
+ 
+
+00:00:08.559 --> 00:00:10.070 align:start position:0%
+now let's say that you are new to this
+channel<00:00:09.280><c> and</c>
+
+00:00:10.070 --> 00:00:10.080 align:start position:0%
+channel and
+ 
+
+00:00:10.080 --> 00:00:12.629 align:start position:0%
+channel and
+you<00:00:10.240><c> don't</c><00:00:10.400><c> know</c><00:00:10.639><c> that</c><00:00:11.200><c> how</c><00:00:11.440><c> to</c><00:00:12.080><c> assess</c><00:00:12.480><c> the</c>
+
+00:00:12.629 --> 00:00:12.639 align:start position:0%
+you don't know that how to assess the
+ 
+
+00:00:12.639 --> 00:00:15.430 align:start position:0%
+you don't know that how to assess the
+code<00:00:13.200><c> so</c><00:00:13.440><c> there</c><00:00:13.599><c> is</c><00:00:13.759><c> a</c><00:00:13.840><c> good</c><00:00:14.000><c> news</c><00:00:14.240><c> for</c><00:00:14.400><c> you</c><00:00:15.040><c> i</c>
+
+00:00:15.430 --> 00:00:15.440 align:start position:0%
+code so there is a good news for you i
+ 
+
+00:00:15.440 --> 00:00:19.029 align:start position:0%
+code so there is a good news for you i
+always<00:00:15.839><c> put</c><00:00:16.080><c> the</c><00:00:16.560><c> link</c><00:00:16.960><c> of</c><00:00:17.199><c> my</c><00:00:17.440><c> github</c><00:00:17.920><c> page</c><00:00:18.560><c> uh</c>
+
+00:00:19.029 --> 00:00:19.039 align:start position:0%
+always put the link of my github page uh
+ 
+
+00:00:19.039 --> 00:00:20.710 align:start position:0%
+always put the link of my github page uh
+so<00:00:19.279><c> i</c><00:00:19.359><c> will</c><00:00:19.520><c> be</c><00:00:19.680><c> putting</c>
+
+00:00:20.710 --> 00:00:20.720 align:start position:0%
+so i will be putting
+ 
+
+00:00:20.720 --> 00:00:23.509 align:start position:0%
+so i will be putting
+this<00:00:21.039><c> github</c><00:00:21.439><c> page</c><00:00:22.080><c> link</c><00:00:22.400><c> to</c><00:00:22.560><c> the</c><00:00:22.720><c> code</c><00:00:23.279><c> which</c>
+
+00:00:23.509 --> 00:00:23.519 align:start position:0%
+this github page link to the code which
+ 
+
+00:00:23.519 --> 00:00:25.589 align:start position:0%
+this github page link to the code which
+i<00:00:23.600><c> am</c><00:00:23.760><c> discussing</c><00:00:24.320><c> in</c><00:00:24.400><c> this</c><00:00:24.640><c> video</c>
+
+00:00:25.589 --> 00:00:25.599 align:start position:0%
+i am discussing in this video
+ 
+
+00:00:25.599 --> 00:00:27.750 align:start position:0%
+i am discussing in this video
+in<00:00:25.680><c> the</c><00:00:25.840><c> description</c><00:00:26.320><c> of</c><00:00:26.400><c> this</c><00:00:26.640><c> video</c><00:00:27.279><c> right</c>
+
+00:00:27.750 --> 00:00:27.760 align:start position:0%
+in the description of this video right
+ 
+
+00:00:27.760 --> 00:00:29.269 align:start position:0%
+in the description of this video right
+so<00:00:28.000><c> when</c><00:00:28.160><c> you</c><00:00:28.320><c> are</c><00:00:28.400><c> watching</c><00:00:28.720><c> the</c><00:00:28.800><c> video</c><00:00:29.119><c> you</c>
+
+00:00:29.269 --> 00:00:29.279 align:start position:0%
+so when you are watching the video you
+ 
+
+00:00:29.279 --> 00:00:32.069 align:start position:0%
+so when you are watching the video you
+can<00:00:29.599><c> actually</c><00:00:30.160><c> click</c><00:00:30.480><c> on</c><00:00:30.640><c> that</c><00:00:31.359><c> link</c><00:00:31.760><c> and</c><00:00:31.920><c> you</c>
+
+00:00:32.069 --> 00:00:32.079 align:start position:0%
+can actually click on that link and you
+ 
+
+00:00:32.079 --> 00:00:34.229 align:start position:0%
+can actually click on that link and you
+can<00:00:32.239><c> come</c><00:00:32.399><c> to</c><00:00:32.559><c> this</c><00:00:32.880><c> code</c><00:00:33.200><c> page</c><00:00:33.760><c> and</c><00:00:33.920><c> you</c><00:00:34.079><c> can</c>
+
+00:00:34.229 --> 00:00:34.239 align:start position:0%
+can come to this code page and you can
+ 
+
+00:00:34.239 --> 00:00:35.350 align:start position:0%
+can come to this code page and you can
+click<00:00:34.480><c> on</c>
+
+00:00:35.350 --> 00:00:35.360 align:start position:0%
+click on
+ 
+
+00:00:35.360 --> 00:00:37.830 align:start position:0%
+click on
+open<00:00:35.680><c> in</c><00:00:35.760><c> collab</c><00:00:36.399><c> and</c><00:00:36.640><c> it</c><00:00:36.800><c> will</c><00:00:36.960><c> be</c><00:00:37.200><c> opened</c><00:00:37.600><c> in</c>
+
+00:00:37.830 --> 00:00:37.840 align:start position:0%
+open in collab and it will be opened in
+ 
+
+00:00:37.840 --> 00:00:39.910 align:start position:0%
+open in collab and it will be opened in
+google<00:00:38.160><c> collaboratory</c><00:00:39.040><c> and</c><00:00:39.280><c> eventually</c><00:00:39.760><c> you</c>
+
+00:00:39.910 --> 00:00:39.920 align:start position:0%
+google collaboratory and eventually you
+ 
+
+00:00:39.920 --> 00:00:42.310 align:start position:0%
+google collaboratory and eventually you
+can<00:00:40.399><c> run</c><00:00:40.640><c> all</c><00:00:40.800><c> the</c><00:00:40.879><c> commands</c><00:00:41.280><c> alongside</c><00:00:41.760><c> me</c>
+
+00:00:42.310 --> 00:00:42.320 align:start position:0%
+can run all the commands alongside me
+ 
+
+00:00:42.320 --> 00:00:45.350 align:start position:0%
+can run all the commands alongside me
+right<00:00:42.879><c> so</c><00:00:43.200><c> let's</c><00:00:43.440><c> start</c>
+
+00:00:45.350 --> 00:00:45.360 align:start position:0%
+right so let's start
+ 
+
+00:00:45.360 --> 00:00:47.990 align:start position:0%
+right so let's start
+so<00:00:45.920><c> why</c><00:00:46.320><c> do</c><00:00:46.480><c> we</c><00:00:46.719><c> need</c><00:00:46.960><c> to</c><00:00:47.200><c> combine</c><00:00:47.520><c> the</c><00:00:47.680><c> data</c>
+
+00:00:47.990 --> 00:00:48.000 align:start position:0%
+so why do we need to combine the data
+ 
+
+00:00:48.000 --> 00:00:49.910 align:start position:0%
+so why do we need to combine the data
+frames<00:00:48.559><c> now</c><00:00:48.800><c> there</c><00:00:49.039><c> might</c><00:00:49.280><c> be</c><00:00:49.440><c> a</c><00:00:49.520><c> case</c><00:00:49.760><c> that</c>
+
+00:00:49.910 --> 00:00:49.920 align:start position:0%
+frames now there might be a case that
+ 
+
+00:00:49.920 --> 00:00:51.510 align:start position:0%
+frames now there might be a case that
+you<00:00:50.160><c> are</c><00:00:50.480><c> collecting</c><00:00:50.879><c> the</c><00:00:51.039><c> data</c><00:00:51.280><c> from</c>
+
+00:00:51.510 --> 00:00:51.520 align:start position:0%
+you are collecting the data from
+ 
+
+00:00:51.520 --> 00:00:54.470 align:start position:0%
+you are collecting the data from
+multiple<00:00:52.000><c> areas</c><00:00:52.879><c> uh</c><00:00:53.600><c> let's</c><00:00:53.760><c> say</c><00:00:53.920><c> that</c><00:00:54.079><c> you</c><00:00:54.239><c> are</c>
+
+00:00:54.470 --> 00:00:54.480 align:start position:0%
+multiple areas uh let's say that you are
+ 
+
+00:00:54.480 --> 00:00:55.830 align:start position:0%
+multiple areas uh let's say that you are
+collecting<00:00:54.879><c> the</c><00:00:54.960><c> data</c><00:00:55.280><c> from</c><00:00:55.440><c> multiple</c>
+
+00:00:55.830 --> 00:00:55.840 align:start position:0%
+collecting the data from multiple
+ 
+
+00:00:55.840 --> 00:00:57.189 align:start position:0%
+collecting the data from multiple
+websites<00:00:56.399><c> and</c>
+
+00:00:57.189 --> 00:00:57.199 align:start position:0%
+websites and
+ 
+
+00:00:57.199 --> 00:00:59.590 align:start position:0%
+websites and
+it<00:00:57.360><c> is</c><00:00:57.520><c> having</c><00:00:57.840><c> few</c><00:00:58.079><c> and</c><00:00:58.399><c> a</c><00:00:58.719><c> few</c><00:00:59.039><c> columns</c><00:00:59.440><c> of</c>
+
+00:00:59.590 --> 00:00:59.600 align:start position:0%
+it is having few and a few columns of
+ 
+
+00:00:59.600 --> 00:01:02.069 align:start position:0%
+it is having few and a few columns of
+information<00:01:00.239><c> in</c><00:01:00.399><c> one</c><00:01:00.640><c> website</c><00:01:01.359><c> and</c><00:01:01.600><c> few</c><00:01:01.840><c> other</c>
+
+00:01:02.069 --> 00:01:02.079 align:start position:0%
+information in one website and few other
+ 
+
+00:01:02.079 --> 00:01:04.869 align:start position:0%
+information in one website and few other
+columns<00:01:02.719><c> on</c><00:01:02.800><c> the</c><00:01:02.960><c> other</c><00:01:03.120><c> website</c><00:01:04.000><c> or</c><00:01:04.320><c> maybe</c>
+
+00:01:04.869 --> 00:01:04.879 align:start position:0%
+columns on the other website or maybe
+ 
+
+00:01:04.879 --> 00:01:06.630 align:start position:0%
+columns on the other website or maybe
+you<00:01:05.119><c> are</c><00:01:05.680><c> let's</c><00:01:05.840><c> say</c><00:01:06.000><c> that</c><00:01:06.159><c> you</c><00:01:06.240><c> are</c><00:01:06.320><c> planning</c>
+
+00:01:06.630 --> 00:01:06.640 align:start position:0%
+you are let's say that you are planning
+ 
+
+00:01:06.640 --> 00:01:09.190 align:start position:0%
+you are let's say that you are planning
+to<00:01:06.799><c> watch</c><00:01:07.040><c> a</c><00:01:07.119><c> webinar</c><00:01:07.840><c> you</c><00:01:08.000><c> register</c><00:01:08.479><c> for</c><00:01:08.720><c> it</c>
+
+00:01:09.190 --> 00:01:09.200 align:start position:0%
+to watch a webinar you register for it
+ 
+
+00:01:09.200 --> 00:01:10.390 align:start position:0%
+to watch a webinar you register for it
+but<00:01:09.600><c> uh</c>
+
+00:01:10.390 --> 00:01:10.400 align:start position:0%
+but uh
+ 
+
+00:01:10.400 --> 00:01:12.630 align:start position:0%
+but uh
+there<00:01:10.640><c> might</c><00:01:10.880><c> be</c><00:01:10.960><c> a</c><00:01:11.119><c> case</c><00:01:11.360><c> that</c><00:01:11.760><c> you</c><00:01:12.080><c> forget</c><00:01:12.479><c> to</c>
+
+00:01:12.630 --> 00:01:12.640 align:start position:0%
+there might be a case that you forget to
+ 
+
+00:01:12.640 --> 00:01:14.149 align:start position:0%
+there might be a case that you forget to
+log<00:01:12.880><c> in</c><00:01:13.040><c> on</c><00:01:13.280><c> the</c>
+
+00:01:14.149 --> 00:01:14.159 align:start position:0%
+log in on the
+ 
+
+00:01:14.159 --> 00:01:17.109 align:start position:0%
+log in on the
+uh<00:01:14.720><c> in</c><00:01:14.799><c> the</c><00:01:14.960><c> live</c><00:01:15.200><c> session</c><00:01:15.600><c> of</c><00:01:15.680><c> that</c><00:01:16.159><c> webinar</c>
+
+00:01:17.109 --> 00:01:17.119 align:start position:0%
+uh in the live session of that webinar
+ 
+
+00:01:17.119 --> 00:01:18.789 align:start position:0%
+uh in the live session of that webinar
+so<00:01:17.439><c> you</c><00:01:17.600><c> will</c><00:01:17.840><c> not</c><00:01:18.000><c> be</c><00:01:18.080><c> logging</c><00:01:18.400><c> in</c><00:01:18.479><c> but</c><00:01:18.640><c> you</c>
+
+00:01:18.789 --> 00:01:18.799 align:start position:0%
+so you will not be logging in but you
+ 
+
+00:01:18.799 --> 00:01:20.630 align:start position:0%
+so you will not be logging in but you
+had<00:01:18.960><c> registered</c><00:01:19.439><c> but</c><00:01:19.680><c> on</c><00:01:19.840><c> the</c><00:01:19.920><c> other</c><00:01:20.159><c> hand</c>
+
+00:01:20.630 --> 00:01:20.640 align:start position:0%
+had registered but on the other hand
+ 
+
+00:01:20.640 --> 00:01:22.469 align:start position:0%
+had registered but on the other hand
+let's<00:01:20.960><c> say</c><00:01:21.360><c> you</c><00:01:21.520><c> did</c><00:01:21.759><c> not</c><00:01:21.920><c> register</c><00:01:22.320><c> it</c>
+
+00:01:22.469 --> 00:01:22.479 align:start position:0%
+let's say you did not register it
+ 
+
+00:01:22.479 --> 00:01:25.270 align:start position:0%
+let's say you did not register it
+earlier<00:01:23.200><c> but</c><00:01:23.520><c> on</c><00:01:23.759><c> the</c><00:01:24.000><c> day</c><00:01:24.320><c> of</c><00:01:24.479><c> the</c><00:01:24.720><c> webinar</c>
+
+00:01:25.270 --> 00:01:25.280 align:start position:0%
+earlier but on the day of the webinar
+ 
+
+00:01:25.280 --> 00:01:26.870 align:start position:0%
+earlier but on the day of the webinar
+you<00:01:25.360><c> are</c><00:01:25.520><c> attending</c><00:01:25.920><c> it</c><00:01:26.080><c> so</c><00:01:26.240><c> you</c><00:01:26.400><c> have</c><00:01:26.560><c> logged</c>
+
+00:01:26.870 --> 00:01:26.880 align:start position:0%
+you are attending it so you have logged
+ 
+
+00:01:26.880 --> 00:01:29.109 align:start position:0%
+you are attending it so you have logged
+in<00:01:27.119><c> you</c><00:01:27.280><c> have</c><00:01:27.439><c> done</c><00:01:27.759><c> everything</c><00:01:28.320><c> uh</c><00:01:28.640><c> on</c><00:01:28.880><c> that</c>
+
+00:01:29.109 --> 00:01:29.119 align:start position:0%
+in you have done everything uh on that
+ 
+
+00:01:29.119 --> 00:01:31.270 align:start position:0%
+in you have done everything uh on that
+present<00:01:29.439><c> day</c><00:01:29.840><c> but</c><00:01:30.079><c> you</c><00:01:30.320><c> have</c><00:01:30.560><c> not</c><00:01:30.799><c> registered</c>
+
+00:01:31.270 --> 00:01:31.280 align:start position:0%
+present day but you have not registered
+ 
+
+00:01:31.280 --> 00:01:33.749 align:start position:0%
+present day but you have not registered
+prior<00:01:31.600><c> to</c><00:01:31.759><c> it</c><00:01:32.240><c> so</c><00:01:32.560><c> these</c><00:01:32.880><c> kind</c><00:01:33.040><c> of</c><00:01:33.280><c> information</c>
+
+00:01:33.749 --> 00:01:33.759 align:start position:0%
+prior to it so these kind of information
+ 
+
+00:01:33.759 --> 00:01:35.510 align:start position:0%
+prior to it so these kind of information
+where<00:01:34.000><c> your</c><00:01:34.240><c> match</c><00:01:34.640><c> your</c><00:01:34.960><c> name</c><00:01:35.200><c> will</c><00:01:35.360><c> be</c>
+
+00:01:35.510 --> 00:01:35.520 align:start position:0%
+where your match your name will be
+ 
+
+00:01:35.520 --> 00:01:38.149 align:start position:0%
+where your match your name will be
+matched<00:01:35.840><c> in</c><00:01:36.079><c> two</c><00:01:36.560><c> tables</c><00:01:37.520><c> let's</c><00:01:37.759><c> say</c><00:01:38.000><c> that</c>
+
+00:01:38.149 --> 00:01:38.159 align:start position:0%
+matched in two tables let's say that
+ 
+
+00:01:38.159 --> 00:01:40.230 align:start position:0%
+matched in two tables let's say that
+there<00:01:38.400><c> are</c><00:01:38.479><c> two</c><00:01:38.640><c> tables</c><00:01:39.040><c> now</c><00:01:39.920><c> one</c><00:01:40.159><c> the</c>
+
+00:01:40.230 --> 00:01:40.240 align:start position:0%
+there are two tables now one the
+ 
+
+00:01:40.240 --> 00:01:41.749 align:start position:0%
+there are two tables now one the
+registration<00:01:40.720><c> table</c><00:01:41.040><c> and</c><00:01:41.119><c> the</c><00:01:41.200><c> other</c><00:01:41.439><c> login</c>
+
+00:01:41.749 --> 00:01:41.759 align:start position:0%
+registration table and the other login
+ 
+
+00:01:41.759 --> 00:01:43.590 align:start position:0%
+registration table and the other login
+table<00:01:42.479><c> now</c><00:01:42.720><c> if</c><00:01:42.960><c> you</c><00:01:43.119><c> have</c><00:01:43.360><c> done</c><00:01:43.520><c> the</c>
+
+00:01:43.590 --> 00:01:43.600 align:start position:0%
+table now if you have done the
+ 
+
+00:01:43.600 --> 00:01:45.510 align:start position:0%
+table now if you have done the
+registration<00:01:44.240><c> and</c><00:01:44.320><c> you</c><00:01:44.479><c> are</c><00:01:44.560><c> doing</c><00:01:44.720><c> the</c><00:01:44.880><c> login</c>
+
+00:01:45.510 --> 00:01:45.520 align:start position:0%
+registration and you are doing the login
+ 
+
+00:01:45.520 --> 00:01:47.510 align:start position:0%
+registration and you are doing the login
+your<00:01:45.759><c> name</c><00:01:46.000><c> will</c><00:01:46.159><c> be</c><00:01:46.320><c> in</c><00:01:46.479><c> the</c><00:01:46.640><c> both</c><00:01:46.880><c> the</c><00:01:47.040><c> tables</c>
+
+00:01:47.510 --> 00:01:47.520 align:start position:0%
+your name will be in the both the tables
+ 
+
+00:01:47.520 --> 00:01:49.350 align:start position:0%
+your name will be in the both the tables
+otherwise<00:01:48.079><c> there</c><00:01:48.320><c> might</c><00:01:48.560><c> be</c><00:01:48.799><c> that</c><00:01:49.119><c> there</c>
+
+00:01:49.350 --> 00:01:49.360 align:start position:0%
+otherwise there might be that there
+ 
+
+00:01:49.360 --> 00:01:50.469 align:start position:0%
+otherwise there might be that there
+might<00:01:49.520><c> be</c><00:01:49.600><c> a</c><00:01:49.680><c> case</c><00:01:49.920><c> that</c><00:01:50.000><c> your</c><00:01:50.159><c> name</c><00:01:50.399><c> is</c>
+
+00:01:50.469 --> 00:01:50.479 align:start position:0%
+might be a case that your name is
+ 
+
+00:01:50.479 --> 00:01:52.550 align:start position:0%
+might be a case that your name is
+missing<00:01:50.799><c> in</c><00:01:50.880><c> one</c><00:01:51.119><c> of</c><00:01:51.200><c> the</c><00:01:51.600><c> tables</c>
+
+00:01:52.550 --> 00:01:52.560 align:start position:0%
+missing in one of the tables
+ 
+
+00:01:52.560 --> 00:01:54.230 align:start position:0%
+missing in one of the tables
+let's<00:01:52.799><c> talk</c><00:01:53.040><c> about</c><00:01:53.280><c> these</c><00:01:53.520><c> things</c><00:01:53.759><c> in</c><00:01:53.840><c> detail</c>
+
+00:01:54.230 --> 00:01:54.240 align:start position:0%
+let's talk about these things in detail
+ 
+
+00:01:54.240 --> 00:01:56.630 align:start position:0%
+let's talk about these things in detail
+now<00:01:54.880><c> so</c><00:01:55.040><c> if</c><00:01:55.200><c> you</c><00:01:55.360><c> click</c><00:01:55.600><c> on</c><00:01:55.680><c> this</c><00:01:55.920><c> link</c><00:01:56.479><c> you</c>
+
+00:01:56.630 --> 00:01:56.640 align:start position:0%
+now so if you click on this link you
+ 
+
+00:01:56.640 --> 00:01:59.030 align:start position:0%
+now so if you click on this link you
+will<00:01:56.799><c> be</c><00:01:56.960><c> taken</c><00:01:57.200><c> to</c><00:01:57.360><c> this</c><00:01:57.600><c> page</c><00:01:58.159><c> and</c><00:01:58.399><c> you</c><00:01:58.560><c> can</c>
+
+00:01:59.030 --> 00:01:59.040 align:start position:0%
+will be taken to this page and you can
+ 
+
+00:01:59.040 --> 00:02:01.670 align:start position:0%
+will be taken to this page and you can
+learn<00:01:59.280><c> more</c><00:01:59.520><c> about</c><00:01:59.840><c> merge</c><00:02:00.159><c> join</c><00:02:00.880><c> concatenate</c>
+
+00:02:01.670 --> 00:02:01.680 align:start position:0%
+learn more about merge join concatenate
+ 
+
+00:02:01.680 --> 00:02:02.870 align:start position:0%
+learn more about merge join concatenate
+and<00:02:01.759><c> compare</c>
+
+00:02:02.870 --> 00:02:02.880 align:start position:0%
+and compare
+ 
+
+00:02:02.880 --> 00:02:04.149 align:start position:0%
+and compare
+so<00:02:03.119><c> a</c><00:02:03.280><c> good</c>
+
+00:02:04.149 --> 00:02:04.159 align:start position:0%
+so a good
+ 
+
+00:02:04.159 --> 00:02:06.310 align:start position:0%
+so a good
+documentation<00:02:04.880><c> has</c><00:02:05.119><c> been</c><00:02:05.280><c> done</c><00:02:06.000><c> in</c><00:02:06.159><c> the</c>
+
+00:02:06.310 --> 00:02:06.320 align:start position:0%
+documentation has been done in the
+ 
+
+00:02:06.320 --> 00:02:08.869 align:start position:0%
+documentation has been done in the
+official<00:02:06.719><c> pandas</c><00:02:07.520><c> documentation</c><00:02:08.239><c> page</c><00:02:08.720><c> you</c>
+
+00:02:08.869 --> 00:02:08.879 align:start position:0%
+official pandas documentation page you
+ 
+
+00:02:08.879 --> 00:02:10.790 align:start position:0%
+official pandas documentation page you
+can<00:02:08.959><c> look</c><00:02:09.200><c> into</c><00:02:09.360><c> it</c><00:02:09.520><c> later</c><00:02:09.840><c> on</c><00:02:10.000><c> but</c><00:02:10.319><c> uh</c><00:02:10.560><c> yeah</c><00:02:10.800><c> i</c>
+
+00:02:10.790 --> 00:02:10.800 align:start position:0%
+can look into it later on but uh yeah i
+ 
+
+00:02:10.800 --> 00:02:12.949 align:start position:0%
+can look into it later on but uh yeah i
+mean<00:02:11.280><c> i</c><00:02:11.520><c> i</c><00:02:11.680><c> just</c><00:02:11.840><c> want</c><00:02:12.000><c> to</c><00:02:12.160><c> give</c><00:02:12.319><c> you</c><00:02:12.480><c> an</c><00:02:12.720><c> idea</c>
+
+00:02:12.949 --> 00:02:12.959 align:start position:0%
+mean i i just want to give you an idea
+ 
+
+00:02:12.959 --> 00:02:14.869 align:start position:0%
+mean i i just want to give you an idea
+that<00:02:13.200><c> how</c><00:02:13.440><c> these</c><00:02:13.599><c> things</c><00:02:13.920><c> work</c><00:02:14.400><c> and</c><00:02:14.560><c> if</c><00:02:14.720><c> you</c>
+
+00:02:14.869 --> 00:02:14.879 align:start position:0%
+that how these things work and if you
+ 
+
+00:02:14.879 --> 00:02:17.589 align:start position:0%
+that how these things work and if you
+learn<00:02:15.360><c> the</c><00:02:15.520><c> basics</c><00:02:16.000><c> right</c><00:02:16.400><c> in</c><00:02:16.480><c> this</c><00:02:16.720><c> video</c><00:02:17.360><c> i'm</c>
+
+00:02:17.589 --> 00:02:17.599 align:start position:0%
+learn the basics right in this video i'm
+ 
+
+00:02:17.599 --> 00:02:19.270 align:start position:0%
+learn the basics right in this video i'm
+sure<00:02:17.840><c> that</c><00:02:18.000><c> you</c><00:02:18.160><c> can</c><00:02:18.319><c> work</c><00:02:18.560><c> on</c><00:02:18.800><c> other</c><00:02:18.959><c> things</c>
+
+00:02:19.270 --> 00:02:19.280 align:start position:0%
+sure that you can work on other things
+ 
+
+00:02:19.280 --> 00:02:21.750 align:start position:0%
+sure that you can work on other things
+also<00:02:20.000><c> so</c><00:02:20.160><c> let's</c><00:02:20.400><c> import</c><00:02:20.720><c> the</c><00:02:20.879><c> pandas</c><00:02:21.599><c> now</c>
+
+00:02:21.750 --> 00:02:21.760 align:start position:0%
+also so let's import the pandas now
+ 
+
+00:02:21.760 --> 00:02:23.430 align:start position:0%
+also so let's import the pandas now
+before<00:02:22.160><c> that</c><00:02:22.400><c> i</c><00:02:22.480><c> want</c><00:02:22.640><c> to</c><00:02:22.800><c> connect</c><00:02:23.200><c> my</c>
+
+00:02:23.430 --> 00:02:23.440 align:start position:0%
+before that i want to connect my
+ 
+
+00:02:23.440 --> 00:02:25.910 align:start position:0%
+before that i want to connect my
+platform<00:02:24.239><c> so</c><00:02:24.400><c> let's</c><00:02:24.720><c> click</c><00:02:24.959><c> on</c><00:02:25.120><c> connect</c><00:02:25.680><c> and</c>
+
+00:02:25.910 --> 00:02:25.920 align:start position:0%
+platform so let's click on connect and
+ 
+
+00:02:25.920 --> 00:02:26.630 align:start position:0%
+platform so let's click on connect and
+uh
+
+00:02:26.630 --> 00:02:26.640 align:start position:0%
+uh
+ 
+
+00:02:26.640 --> 00:02:29.110 align:start position:0%
+uh
+let<00:02:26.879><c> me</c><00:02:27.599><c> be</c><00:02:27.840><c> assigned</c><00:02:28.239><c> with</c><00:02:28.400><c> the</c><00:02:28.560><c> ram</c><00:02:28.879><c> and</c><00:02:29.040><c> the</c>
+
+00:02:29.110 --> 00:02:29.120 align:start position:0%
+let me be assigned with the ram and the
+ 
+
+00:02:29.120 --> 00:02:31.670 align:start position:0%
+let me be assigned with the ram and the
+gpu<00:02:29.599><c> and</c><00:02:29.760><c> everything</c><00:02:30.640><c> so</c><00:02:30.800><c> once</c><00:02:31.040><c> the</c><00:02:31.200><c> system</c><00:02:31.519><c> is</c>
+
+00:02:31.670 --> 00:02:31.680 align:start position:0%
+gpu and everything so once the system is
+ 
+
+00:02:31.680 --> 00:02:34.150 align:start position:0%
+gpu and everything so once the system is
+assigned<00:02:32.080><c> to</c><00:02:32.239><c> us</c><00:02:32.480><c> by</c><00:02:32.720><c> the</c><00:02:32.879><c> google</c><00:02:33.360><c> app</c>
+
+00:02:34.150 --> 00:02:34.160 align:start position:0%
+assigned to us by the google app
+ 
+
+00:02:34.160 --> 00:02:36.309 align:start position:0%
+assigned to us by the google app
+we<00:02:34.319><c> will</c><00:02:34.480><c> be</c><00:02:34.720><c> doing</c><00:02:34.959><c> the</c><00:02:35.200><c> import</c><00:02:35.599><c> of</c><00:02:35.760><c> pandas</c><00:02:36.160><c> as</c>
+
+00:02:36.309 --> 00:02:36.319 align:start position:0%
+we will be doing the import of pandas as
+ 
+
+00:02:36.319 --> 00:02:39.110 align:start position:0%
+we will be doing the import of pandas as
+pd<00:02:37.040><c> so</c><00:02:37.200><c> now</c><00:02:37.440><c> we</c><00:02:37.519><c> are</c><00:02:37.680><c> connected</c><00:02:38.160><c> we</c><00:02:38.319><c> have</c><00:02:38.720><c> ram</c>
+
+00:02:39.110 --> 00:02:39.120 align:start position:0%
+pd so now we are connected we have ram
+ 
+
+00:02:39.120 --> 00:02:40.710 align:start position:0%
+pd so now we are connected we have ram
+and<00:02:39.200><c> the</c><00:02:39.360><c> disk</c><00:02:39.680><c> space</c>
+
+00:02:40.710 --> 00:02:40.720 align:start position:0%
+and the disk space
+ 
+
+00:02:40.720 --> 00:02:44.869 align:start position:0%
+and the disk space
+so<00:02:41.280><c> import</c><00:02:41.599><c> pandas</c><00:02:42.160><c> pd</c><00:02:42.959><c> now</c><00:02:43.680><c> uh</c><00:02:44.160><c> i</c><00:02:44.319><c> have</c><00:02:44.480><c> taken</c>
+
+00:02:44.869 --> 00:02:44.879 align:start position:0%
+so import pandas pd now uh i have taken
+ 
+
+00:02:44.879 --> 00:02:48.070 align:start position:0%
+so import pandas pd now uh i have taken
+these<00:02:45.680><c> two</c><00:02:46.160><c> dictionaries</c>
+
+00:02:48.070 --> 00:02:48.080 align:start position:0%
+these two dictionaries
+ 
+
+00:02:48.080 --> 00:02:50.070 align:start position:0%
+these two dictionaries
+data<00:02:48.400><c> one</c><00:02:48.640><c> and</c><00:02:48.720><c> data</c><00:02:49.040><c> two</c><00:02:49.200><c> and</c><00:02:49.360><c> i'm</c><00:02:49.519><c> converting</c>
+
+00:02:50.070 --> 00:02:50.080 align:start position:0%
+data one and data two and i'm converting
+ 
+
+00:02:50.080 --> 00:02:51.030 align:start position:0%
+data one and data two and i'm converting
+it<00:02:50.239><c> into</c>
+
+00:02:51.030 --> 00:02:51.040 align:start position:0%
+it into
+ 
+
+00:02:51.040 --> 00:02:53.430 align:start position:0%
+it into
+two<00:02:51.360><c> data</c><00:02:51.680><c> frames</c><00:02:52.319><c> so</c><00:02:52.480><c> one</c><00:02:52.720><c> and</c><00:02:52.879><c> two</c><00:02:53.120><c> i</c><00:02:53.200><c> want</c><00:02:53.360><c> to</c>
+
+00:02:53.430 --> 00:02:53.440 align:start position:0%
+two data frames so one and two i want to
+ 
+
+00:02:53.440 --> 00:02:56.309 align:start position:0%
+two data frames so one and two i want to
+visualize<00:02:53.920><c> them</c><00:02:54.319><c> so</c><00:02:54.560><c> one</c><00:02:54.800><c> is</c><00:02:55.200><c> looking</c><00:02:56.080><c> like</c>
+
+00:02:56.309 --> 00:02:56.319 align:start position:0%
+visualize them so one is looking like
+ 
+
+00:02:56.319 --> 00:02:58.869 align:start position:0%
+visualize them so one is looking like
+this<00:02:56.720><c> in</c><00:02:56.879><c> which</c><00:02:57.200><c> uh</c><00:02:57.440><c> there</c><00:02:57.680><c> are</c><00:02:57.840><c> a</c><00:02:58.080><c> and</c><00:02:58.239><c> b</c><00:02:58.640><c> two</c>
+
+00:02:58.869 --> 00:02:58.879 align:start position:0%
+this in which uh there are a and b two
+ 
+
+00:02:58.879 --> 00:03:01.589 align:start position:0%
+this in which uh there are a and b two
+columns<00:02:59.760><c> uh</c><00:03:00.159><c> and</c><00:03:00.560><c> multiple</c>
+
+00:03:01.589 --> 00:03:01.599 align:start position:0%
+columns uh and multiple
+ 
+
+00:03:01.599 --> 00:03:03.110 align:start position:0%
+columns uh and multiple
+rows<00:03:01.920><c> are</c><00:03:02.000><c> there</c><00:03:02.239><c> zero</c><00:03:02.480><c> one</c><00:03:02.560><c> two</c><00:03:02.720><c> three</c><00:03:02.959><c> and</c>
+
+00:03:03.110 --> 00:03:03.120 align:start position:0%
+rows are there zero one two three and
+ 
+
+00:03:03.120 --> 00:03:06.550 align:start position:0%
+rows are there zero one two three and
+names<00:03:03.519><c> in</c><00:03:03.599><c> the</c><00:03:03.760><c> data</c><00:03:04.480><c> are</c><00:03:04.640><c> also</c><00:03:04.879><c> a</c><00:03:05.040><c> 0</c><00:03:05.360><c> b</c><00:03:05.519><c> 0</c><00:03:06.159><c> it</c><00:03:06.319><c> is</c>
+
+00:03:06.550 --> 00:03:06.560 align:start position:0%
+names in the data are also a 0 b 0 it is
+ 
+
+00:03:06.560 --> 00:03:08.390 align:start position:0%
+names in the data are also a 0 b 0 it is
+it<00:03:06.640><c> is</c><00:03:06.800><c> easy</c><00:03:07.040><c> to</c><00:03:07.200><c> remember</c><00:03:07.599><c> right</c><00:03:08.080><c> is</c><00:03:08.239><c> the</c>
+
+00:03:08.390 --> 00:03:08.400 align:start position:0%
+it is easy to remember right is the
+ 
+
+00:03:08.400 --> 00:03:11.430 align:start position:0%
+it is easy to remember right is the
+column<00:03:08.800><c> 0</c><00:03:09.040><c> is</c><00:03:09.120><c> the</c><00:03:09.280><c> row</c><00:03:09.519><c> so</c><00:03:09.760><c> a</c><00:03:09.920><c> 0</c><00:03:10.159><c> b</c><00:03:10.319><c> 0</c><00:03:10.560><c> a</c><00:03:10.640><c> 1</c><00:03:10.879><c> b</c><00:03:11.040><c> 1</c>
+
+00:03:11.430 --> 00:03:11.440 align:start position:0%
+column 0 is the row so a 0 b 0 a 1 b 1
+ 
+
+00:03:11.440 --> 00:03:13.750 align:start position:0%
+column 0 is the row so a 0 b 0 a 1 b 1
+similarly<00:03:12.080><c> in</c><00:03:12.159><c> the</c><00:03:12.319><c> data</c><00:03:12.640><c> frame</c><00:03:12.879><c> 2</c><00:03:13.120><c> it</c><00:03:13.280><c> is</c><00:03:13.360><c> c</c><00:03:13.519><c> 0</c>
+
+00:03:13.750 --> 00:03:13.760 align:start position:0%
+similarly in the data frame 2 it is c 0
+ 
+
+00:03:13.760 --> 00:03:16.070 align:start position:0%
+similarly in the data frame 2 it is c 0
+d<00:03:14.000><c> 0</c><00:03:14.239><c> c</c><00:03:14.400><c> 1</c><00:03:14.560><c> d</c><00:03:14.720><c> 1</c><00:03:15.280><c> so</c>
+
+00:03:16.070 --> 00:03:16.080 align:start position:0%
+d 0 c 1 d 1 so
+ 
+
+00:03:16.080 --> 00:03:18.550 align:start position:0%
+d 0 c 1 d 1 so
+simple<00:03:16.480><c> right</c><00:03:17.040><c> now</c><00:03:17.200><c> i</c><00:03:17.360><c> want</c><00:03:17.519><c> to</c><00:03:17.680><c> concatenate</c>
+
+00:03:18.550 --> 00:03:18.560 align:start position:0%
+simple right now i want to concatenate
+ 
+
+00:03:18.560 --> 00:03:19.990 align:start position:0%
+simple right now i want to concatenate
+the<00:03:18.720><c> data</c><00:03:19.120><c> set</c>
+
+00:03:19.990 --> 00:03:20.000 align:start position:0%
+the data set
+ 
+
+00:03:20.000 --> 00:03:22.470 align:start position:0%
+the data set
+along<00:03:20.239><c> the</c><00:03:20.400><c> rows</c><00:03:21.200><c> i</c><00:03:21.360><c> have</c><00:03:21.440><c> to</c><00:03:21.599><c> simply</c><00:03:22.159><c> use</c><00:03:22.400><c> a</c>
+
+00:03:22.470 --> 00:03:22.480 align:start position:0%
+along the rows i have to simply use a
+ 
+
+00:03:22.480 --> 00:03:25.350 align:start position:0%
+along the rows i have to simply use a
+command<00:03:22.800><c> pd.concat</c><00:03:24.159><c> one</c><00:03:24.400><c> comma</c><00:03:24.799><c> two</c><00:03:25.120><c> are</c><00:03:25.200><c> the</c>
+
+00:03:25.350 --> 00:03:25.360 align:start position:0%
+command pd.concat one comma two are the
+ 
+
+00:03:25.360 --> 00:03:26.710 align:start position:0%
+command pd.concat one comma two are the
+two<00:03:25.599><c> data</c><00:03:25.840><c> frames</c><00:03:26.080><c> which</c><00:03:26.319><c> i</c><00:03:26.400><c> want</c><00:03:26.560><c> to</c>
+
+00:03:26.710 --> 00:03:26.720 align:start position:0%
+two data frames which i want to
+ 
+
+00:03:26.720 --> 00:03:28.630 align:start position:0%
+two data frames which i want to
+concatenate<00:03:27.440><c> and</c><00:03:27.680><c> x</c><00:03:27.840><c> is</c><00:03:28.000><c> equal</c><00:03:28.159><c> to</c><00:03:28.319><c> zero</c>
+
+00:03:28.630 --> 00:03:28.640 align:start position:0%
+concatenate and x is equal to zero
+ 
+
+00:03:28.640 --> 00:03:31.030 align:start position:0%
+concatenate and x is equal to zero
+because<00:03:28.959><c> i</c><00:03:29.040><c> want</c><00:03:29.200><c> to</c><00:03:29.280><c> do</c><00:03:29.440><c> it</c><00:03:29.599><c> over</c><00:03:29.840><c> the</c><00:03:29.920><c> rows</c>
+
+00:03:31.030 --> 00:03:31.040 align:start position:0%
+because i want to do it over the rows
+ 
+
+00:03:31.040 --> 00:03:33.910 align:start position:0%
+because i want to do it over the rows
+now<00:03:31.280><c> if</c><00:03:31.360><c> i</c><00:03:31.440><c> concatenate</c><00:03:32.080><c> these</c><00:03:32.239><c> two</c><00:03:32.959><c> i</c><00:03:33.120><c> will</c><00:03:33.760><c> i</c>
+
+00:03:33.910 --> 00:03:33.920 align:start position:0%
+now if i concatenate these two i will i
+ 
+
+00:03:33.920 --> 00:03:35.670 align:start position:0%
+now if i concatenate these two i will i
+will<00:03:34.239><c> have</c><00:03:34.480><c> the</c><00:03:34.720><c> data</c>
+
+00:03:35.670 --> 00:03:35.680 align:start position:0%
+will have the data
+ 
+
+00:03:35.680 --> 00:03:39.670 align:start position:0%
+will have the data
+a0<00:03:36.080><c> b0</c><00:03:36.480><c> a1</c><00:03:36.799><c> b1</c><00:03:37.519><c> everything</c><00:03:38.080><c> has</c><00:03:38.319><c> been</c><00:03:38.560><c> combined</c>
+
+00:03:39.670 --> 00:03:39.680 align:start position:0%
+a0 b0 a1 b1 everything has been combined
+ 
+
+00:03:39.680 --> 00:03:41.990 align:start position:0%
+a0 b0 a1 b1 everything has been combined
+uh<00:03:40.319><c> but</c><00:03:40.480><c> there</c><00:03:40.720><c> are</c><00:03:40.879><c> nan</c><00:03:41.120><c> values</c><00:03:41.519><c> also</c><00:03:41.840><c> right</c>
+
+00:03:41.990 --> 00:03:42.000 align:start position:0%
+uh but there are nan values also right
+ 
+
+00:03:42.000 --> 00:03:44.789 align:start position:0%
+uh but there are nan values also right
+there<00:03:42.239><c> are</c><00:03:42.319><c> not</c><00:03:42.480><c> a</c><00:03:42.560><c> number</c><00:03:42.879><c> values</c><00:03:43.760><c> uh</c><00:03:44.400><c> i</c><00:03:44.480><c> mean</c>
+
+00:03:44.789 --> 00:03:44.799 align:start position:0%
+there are not a number values uh i mean
+ 
+
+00:03:44.799 --> 00:03:48.309 align:start position:0%
+there are not a number values uh i mean
+it<00:03:45.040><c> is</c><00:03:45.440><c> actually</c><00:03:46.159><c> concatenating</c><00:03:47.360><c> both</c><00:03:47.680><c> the</c>
+
+00:03:48.309 --> 00:03:48.319 align:start position:0%
+it is actually concatenating both the
+ 
+
+00:03:48.319 --> 00:03:52.070 align:start position:0%
+it is actually concatenating both the
+data<00:03:48.640><c> sets</c><00:03:49.440><c> uh</c><00:03:50.080><c> but</c><00:03:50.560><c> also</c><00:03:51.120><c> combining</c><00:03:51.760><c> the</c>
+
+00:03:52.070 --> 00:03:52.080 align:start position:0%
+data sets uh but also combining the
+ 
+
+00:03:52.080 --> 00:03:54.710 align:start position:0%
+data sets uh but also combining the
+columns<00:03:52.799><c> right</c><00:03:53.360><c> a</c><00:03:53.680><c> and</c><00:03:53.760><c> b</c><00:03:54.000><c> column</c><00:03:54.319><c> is</c><00:03:54.480><c> also</c>
+
+00:03:54.710 --> 00:03:54.720 align:start position:0%
+columns right a and b column is also
+ 
+
+00:03:54.720 --> 00:03:56.869 align:start position:0%
+columns right a and b column is also
+there<00:03:54.879><c> c</c><00:03:55.120><c> and</c><00:03:55.200><c> d</c><00:03:55.360><c> column</c><00:03:55.760><c> is</c><00:03:55.920><c> also</c><00:03:56.159><c> there</c><00:03:56.720><c> so</c>
+
+00:03:56.869 --> 00:03:56.879 align:start position:0%
+there c and d column is also there so
+ 
+
+00:03:56.879 --> 00:03:59.190 align:start position:0%
+there c and d column is also there so
+there<00:03:57.040><c> are</c><00:03:57.120><c> lots</c><00:03:57.439><c> of</c><00:03:57.599><c> nand</c><00:03:57.840><c> values</c><00:03:58.720><c> it</c><00:03:58.959><c> can</c><00:03:59.120><c> be</c>
+
+00:03:59.190 --> 00:03:59.200 align:start position:0%
+there are lots of nand values it can be
+ 
+
+00:03:59.200 --> 00:04:01.429 align:start position:0%
+there are lots of nand values it can be
+a<00:03:59.280><c> good</c><00:03:59.519><c> thing</c><00:03:59.920><c> but</c><00:04:00.319><c> let's</c><00:04:00.720><c> try</c><00:04:00.959><c> to</c><00:04:01.120><c> improve</c>
+
+00:04:01.429 --> 00:04:01.439 align:start position:0%
+a good thing but let's try to improve
+ 
+
+00:04:01.439 --> 00:04:03.990 align:start position:0%
+a good thing but let's try to improve
+this<00:04:02.080><c> now</c><00:04:02.319><c> if</c><00:04:02.480><c> you</c><00:04:02.640><c> want</c><00:04:02.879><c> to</c><00:04:03.040><c> concatenate</c>
+
+00:04:03.990 --> 00:04:04.000 align:start position:0%
+this now if you want to concatenate
+ 
+
+00:04:04.000 --> 00:04:06.229 align:start position:0%
+this now if you want to concatenate
+along<00:04:04.239><c> the</c><00:04:04.400><c> columns</c><00:04:05.200><c> if</c><00:04:05.360><c> you</c><00:04:05.519><c> do</c><00:04:05.680><c> it</c><00:04:05.920><c> x</c><00:04:06.159><c> is</c>
+
+00:04:06.229 --> 00:04:06.239 align:start position:0%
+along the columns if you do it x is
+ 
+
+00:04:06.239 --> 00:04:08.789 align:start position:0%
+along the columns if you do it x is
+equal<00:04:06.480><c> to</c><00:04:06.560><c> 1</c><00:04:06.799><c> pd</c><00:04:07.040><c> dot</c><00:04:07.200><c> concatenate</c><00:04:08.319><c> so</c><00:04:08.640><c> let's</c>
+
+00:04:08.789 --> 00:04:08.799 align:start position:0%
+equal to 1 pd dot concatenate so let's
+ 
+
+00:04:08.799 --> 00:04:10.550 align:start position:0%
+equal to 1 pd dot concatenate so let's
+see<00:04:09.040><c> how</c><00:04:09.120><c> it</c><00:04:09.280><c> looks</c><00:04:09.519><c> like</c><00:04:09.760><c> so</c><00:04:09.920><c> it</c><00:04:10.080><c> looks</c><00:04:10.319><c> like</c>
+
+00:04:10.550 --> 00:04:10.560 align:start position:0%
+see how it looks like so it looks like
+ 
+
+00:04:10.560 --> 00:04:13.270 align:start position:0%
+see how it looks like so it looks like
+this<00:04:11.040><c> abc</c><00:04:11.519><c> 8</c><00:04:11.840><c> quite</c><00:04:12.080><c> clean</c><00:04:12.400><c> right</c><00:04:12.959><c> cleaner</c>
+
+00:04:13.270 --> 00:04:13.280 align:start position:0%
+this abc 8 quite clean right cleaner
+ 
+
+00:04:13.280 --> 00:04:15.910 align:start position:0%
+this abc 8 quite clean right cleaner
+than<00:04:13.519><c> the</c><00:04:13.599><c> previous</c><00:04:14.000><c> version</c><00:04:14.640><c> now</c><00:04:14.879><c> we</c><00:04:15.040><c> have</c><00:04:15.360><c> c0</c>
+
+00:04:15.910 --> 00:04:15.920 align:start position:0%
+than the previous version now we have c0
+ 
+
+00:04:15.920 --> 00:04:20.550 align:start position:0%
+than the previous version now we have c0
+c1<00:04:16.320><c> c2</c><00:04:16.639><c> c3</c><00:04:17.440><c> and</c><00:04:17.759><c> uh</c><00:04:18.400><c> indexes</c><00:04:19.040><c> are</c><00:04:19.199><c> also</c><00:04:19.440><c> 0</c><00:04:19.680><c> 1</c><00:04:19.840><c> 2</c><00:04:20.000><c> 3</c>
+
+00:04:20.550 --> 00:04:20.560 align:start position:0%
+c1 c2 c3 and uh indexes are also 0 1 2 3
+ 
+
+00:04:20.560 --> 00:04:22.469 align:start position:0%
+c1 c2 c3 and uh indexes are also 0 1 2 3
+in<00:04:20.639><c> the</c><00:04:20.799><c> previous</c><00:04:21.440><c> version</c><00:04:21.759><c> there</c><00:04:22.000><c> was</c><00:04:22.240><c> this</c>
+
+00:04:22.469 --> 00:04:22.479 align:start position:0%
+in the previous version there was this
+ 
+
+00:04:22.479 --> 00:04:24.950 align:start position:0%
+in the previous version there was this
+problem<00:04:22.800><c> of</c><00:04:23.040><c> 0</c><00:04:23.199><c> 1</c><00:04:23.360><c> 2</c><00:04:23.520><c> 3</c><00:04:23.759><c> and</c><00:04:23.919><c> after</c><00:04:24.160><c> again</c><00:04:24.880><c> i</c>
+
+00:04:24.950 --> 00:04:24.960 align:start position:0%
+problem of 0 1 2 3 and after again i
+ 
+
+00:04:24.960 --> 00:04:27.510 align:start position:0%
+problem of 0 1 2 3 and after again i
+mean<00:04:25.199><c> 0</c><00:04:25.440><c> 1</c><00:04:25.600><c> 2</c><00:04:25.759><c> 3</c><00:04:26.000><c> again</c><00:04:26.560><c> right</c><00:04:26.880><c> so</c><00:04:27.199><c> there</c><00:04:27.360><c> was</c>
+
+00:04:27.510 --> 00:04:27.520 align:start position:0%
+mean 0 1 2 3 again right so there was
+ 
+
+00:04:27.520 --> 00:04:29.909 align:start position:0%
+mean 0 1 2 3 again right so there was
+this<00:04:27.759><c> duplicacy</c><00:04:28.800><c> so</c><00:04:28.960><c> that</c><00:04:29.199><c> has</c><00:04:29.360><c> been</c><00:04:29.520><c> handled</c>
+
+00:04:29.909 --> 00:04:29.919 align:start position:0%
+this duplicacy so that has been handled
+ 
+
+00:04:29.919 --> 00:04:32.310 align:start position:0%
+this duplicacy so that has been handled
+well<00:04:30.080><c> by</c><00:04:30.320><c> by</c><00:04:30.479><c> using</c><00:04:30.720><c> this</c><00:04:30.880><c> concatenation</c>
+
+00:04:32.310 --> 00:04:32.320 align:start position:0%
+well by by using this concatenation
+ 
+
+00:04:32.320 --> 00:04:33.749 align:start position:0%
+well by by using this concatenation
+over<00:04:32.639><c> x</c><00:04:32.800><c> is</c><00:04:32.960><c> one</c>
+
+00:04:33.749 --> 00:04:33.759 align:start position:0%
+over x is one
+ 
+
+00:04:33.759 --> 00:04:37.270 align:start position:0%
+over x is one
+now<00:04:34.080><c> if</c><00:04:34.240><c> i</c><00:04:34.479><c> do</c><00:04:34.720><c> it</c><00:04:35.280><c> as</c><00:04:35.680><c> two</c><00:04:36.160><c> comma</c><00:04:36.479><c> one</c>
+
+00:04:37.270 --> 00:04:37.280 align:start position:0%
+now if i do it as two comma one
+ 
+
+00:04:37.280 --> 00:04:39.909 align:start position:0%
+now if i do it as two comma one
+now<00:04:37.440><c> i'm</c><00:04:37.600><c> changing</c><00:04:37.840><c> the</c><00:04:38.000><c> order</c><00:04:38.400><c> right</c><00:04:38.960><c> so</c>
+
+00:04:39.909 --> 00:04:39.919 align:start position:0%
+now i'm changing the order right so
+ 
+
+00:04:39.919 --> 00:04:42.070 align:start position:0%
+now i'm changing the order right so
+obviously<00:04:40.479><c> cd</c><00:04:40.880><c> will</c><00:04:41.040><c> come</c><00:04:41.280><c> first</c><00:04:41.600><c> and</c><00:04:41.680><c> then</c><00:04:41.919><c> a</c>
+
+00:04:42.070 --> 00:04:42.080 align:start position:0%
+obviously cd will come first and then a
+ 
+
+00:04:42.080 --> 00:04:43.189 align:start position:0%
+obviously cd will come first and then a
+b<00:04:42.240><c> will</c><00:04:42.479><c> come</c>
+
+00:04:43.189 --> 00:04:43.199 align:start position:0%
+b will come
+ 
+
+00:04:43.199 --> 00:04:45.590 align:start position:0%
+b will come
+so<00:04:43.600><c> quite</c><00:04:44.160><c> simple</c><00:04:44.560><c> to</c><00:04:44.639><c> remember</c>
+
+00:04:45.590 --> 00:04:45.600 align:start position:0%
+so quite simple to remember
+ 
+
+00:04:45.600 --> 00:04:47.749 align:start position:0%
+so quite simple to remember
+but<00:04:45.919><c> now</c><00:04:46.479><c> uh</c>
+
+00:04:47.749 --> 00:04:47.759 align:start position:0%
+but now uh
+ 
+
+00:04:47.759 --> 00:04:50.150 align:start position:0%
+but now uh
+for<00:04:48.000><c> x</c><00:04:48.160><c> is</c><00:04:48.320><c> equal</c><00:04:48.479><c> to</c><00:04:48.639><c> zero</c>
+
+00:04:50.150 --> 00:04:50.160 align:start position:0%
+for x is equal to zero
+ 
+
+00:04:50.160 --> 00:04:52.710 align:start position:0%
+for x is equal to zero
+let's<00:04:50.320><c> say</c><00:04:50.560><c> that</c><00:04:51.120><c> my</c><00:04:51.840><c> columns</c><00:04:52.240><c> should</c><00:04:52.479><c> match</c>
+
+00:04:52.710 --> 00:04:52.720 align:start position:0%
+let's say that my columns should match
+ 
+
+00:04:52.720 --> 00:04:53.590 align:start position:0%
+let's say that my columns should match
+up
+
+00:04:53.590 --> 00:04:53.600 align:start position:0%
+up
+ 
+
+00:04:53.600 --> 00:04:58.150 align:start position:0%
+up
+why<00:04:54.240><c> because</c><00:04:54.560><c> i</c><00:04:54.800><c> want</c><00:04:55.120><c> that</c><00:04:55.440><c> uh</c><00:04:56.080><c> um</c><00:04:56.560><c> for</c><00:04:56.800><c> this</c>
+
+00:04:58.150 --> 00:04:58.160 align:start position:0%
+why because i want that uh um for this
+ 
+
+00:04:58.160 --> 00:05:01.189 align:start position:0%
+why because i want that uh um for this
+0<00:04:58.400><c> 1</c><00:04:58.560><c> 2</c><00:04:58.800><c> 3</c><00:04:59.440><c> i</c><00:04:59.520><c> mean</c><00:05:00.000><c> the</c><00:05:00.160><c> second</c><00:05:00.479><c> time</c><00:05:00.639><c> when</c><00:05:00.880><c> 0</c><00:05:01.039><c> 1</c>
+
+00:05:01.189 --> 00:05:01.199 align:start position:0%
+0 1 2 3 i mean the second time when 0 1
+ 
+
+00:05:01.199 --> 00:05:03.350 align:start position:0%
+0 1 2 3 i mean the second time when 0 1
+2<00:05:01.360><c> 3</c><00:05:01.520><c> comes</c><00:05:01.840><c> up</c><00:05:02.400><c> i</c><00:05:02.560><c> don't</c><00:05:02.720><c> want</c><00:05:02.960><c> it</c><00:05:03.120><c> should</c><00:05:03.280><c> be</c>
+
+00:05:03.350 --> 00:05:03.360 align:start position:0%
+2 3 comes up i don't want it should be
+ 
+
+00:05:03.360 --> 00:05:06.790 align:start position:0%
+2 3 comes up i don't want it should be
+repeated<00:05:04.320><c> now</c><00:05:04.560><c> after</c><00:05:04.880><c> doing</c><00:05:05.120><c> this</c><00:05:05.520><c> now</c><00:05:05.840><c> cdab</c>
+
+00:05:06.790 --> 00:05:06.800 align:start position:0%
+repeated now after doing this now cdab
+ 
+
+00:05:06.800 --> 00:05:09.270 align:start position:0%
+repeated now after doing this now cdab
+is<00:05:06.960><c> there</c><00:05:07.680><c> but</c><00:05:07.919><c> now</c><00:05:08.240><c> let's</c><00:05:08.479><c> say</c><00:05:08.639><c> that</c><00:05:08.880><c> i</c><00:05:09.039><c> want</c>
+
+00:05:09.270 --> 00:05:09.280 align:start position:0%
+is there but now let's say that i want
+ 
+
+00:05:09.280 --> 00:05:11.110 align:start position:0%
+is there but now let's say that i want
+to<00:05:09.759><c> work</c><00:05:10.240><c> on</c>
+
+00:05:11.110 --> 00:05:11.120 align:start position:0%
+to work on
+ 
+
+00:05:11.120 --> 00:05:13.909 align:start position:0%
+to work on
+concatenation<00:05:12.080><c> over</c><00:05:12.320><c> the</c><00:05:12.639><c> rows</c><00:05:13.039><c> only</c><00:05:13.680><c> but</c>
+
+00:05:13.909 --> 00:05:13.919 align:start position:0%
+concatenation over the rows only but
+ 
+
+00:05:13.919 --> 00:05:15.749 align:start position:0%
+concatenation over the rows only but
+over<00:05:14.080><c> the</c><00:05:14.240><c> rows</c><00:05:14.479><c> there</c><00:05:14.639><c> was</c><00:05:14.800><c> an</c><00:05:14.960><c> issue</c><00:05:15.520><c> while</c>
+
+00:05:15.749 --> 00:05:15.759 align:start position:0%
+over the rows there was an issue while
+ 
+
+00:05:15.759 --> 00:05:18.390 align:start position:0%
+over the rows there was an issue while
+doing<00:05:16.080><c> x</c><00:05:16.240><c> is</c><00:05:16.320><c> equal</c><00:05:16.560><c> to</c><00:05:16.639><c> zero</c><00:05:17.280><c> i</c><00:05:17.360><c> mean</c><00:05:17.919><c> a</c><00:05:18.160><c> and</c><00:05:18.240><c> b</c>
+
+00:05:18.390 --> 00:05:18.400 align:start position:0%
+doing x is equal to zero i mean a and b
+ 
+
+00:05:18.400 --> 00:05:20.150 align:start position:0%
+doing x is equal to zero i mean a and b
+was<00:05:18.639><c> there</c><00:05:18.800><c> c</c><00:05:18.960><c> and</c><00:05:19.039><c> d</c><00:05:19.280><c> was</c>
+
+00:05:20.150 --> 00:05:20.160 align:start position:0%
+was there c and d was
+ 
+
+00:05:20.160 --> 00:05:23.189 align:start position:0%
+was there c and d was
+a<00:05:20.320><c> c</c><00:05:20.479><c> and</c><00:05:20.560><c> d</c><00:05:20.720><c> was</c><00:05:21.039><c> also</c><00:05:21.280><c> there</c><00:05:21.919><c> so</c><00:05:22.160><c> what</c><00:05:22.400><c> if</c><00:05:22.800><c> i</c>
+
+00:05:23.189 --> 00:05:23.199 align:start position:0%
+a c and d was also there so what if i
+ 
+
+00:05:23.199 --> 00:05:26.469 align:start position:0%
+a c and d was also there so what if i
+convert<00:05:23.759><c> the</c><00:05:24.000><c> c</c><00:05:24.320><c> and</c><00:05:24.479><c> d</c><00:05:25.039><c> as</c><00:05:25.360><c> a</c><00:05:25.520><c> b</c><00:05:25.759><c> only</c><00:05:26.080><c> and</c><00:05:26.240><c> then</c>
+
+00:05:26.469 --> 00:05:26.479 align:start position:0%
+convert the c and d as a b only and then
+ 
+
+00:05:26.479 --> 00:05:27.749 align:start position:0%
+convert the c and d as a b only and then
+concatenate
+
+00:05:27.749 --> 00:05:27.759 align:start position:0%
+concatenate
+ 
+
+00:05:27.759 --> 00:05:29.990 align:start position:0%
+concatenate
+right<00:05:28.080><c> so</c><00:05:28.400><c> let's</c><00:05:28.560><c> say</c><00:05:28.800><c> that</c><00:05:29.039><c> two</c><00:05:29.360><c> dot</c><00:05:29.680><c> columns</c>
+
+00:05:29.990 --> 00:05:30.000 align:start position:0%
+right so let's say that two dot columns
+ 
+
+00:05:30.000 --> 00:05:31.909 align:start position:0%
+right so let's say that two dot columns
+equal<00:05:30.240><c> to</c><00:05:30.320><c> one</c><00:05:30.479><c> dot</c><00:05:30.639><c> columns</c><00:05:31.039><c> which</c><00:05:31.360><c> will</c><00:05:31.680><c> in</c>
+
+00:05:31.909 --> 00:05:31.919 align:start position:0%
+equal to one dot columns which will in
+ 
+
+00:05:31.919 --> 00:05:33.430 align:start position:0%
+equal to one dot columns which will in
+turn<00:05:32.320><c> convert</c>
+
+00:05:33.430 --> 00:05:33.440 align:start position:0%
+turn convert
+ 
+
+00:05:33.440 --> 00:05:34.150 align:start position:0%
+turn convert
+uh
+
+00:05:34.150 --> 00:05:34.160 align:start position:0%
+uh
+ 
+
+00:05:34.160 --> 00:05:36.870 align:start position:0%
+uh
+c<00:05:34.479><c> and</c><00:05:34.639><c> d</c><00:05:35.039><c> as</c><00:05:35.440><c> uh</c><00:05:35.759><c> a</c><00:05:36.000><c> b</c>
+
+00:05:36.870 --> 00:05:36.880 align:start position:0%
+c and d as uh a b
+ 
+
+00:05:36.880 --> 00:05:38.469 align:start position:0%
+c and d as uh a b
+right<00:05:37.520><c> and</c><00:05:37.680><c> then</c><00:05:37.919><c> let's</c><00:05:38.160><c> do</c><00:05:38.320><c> the</c>
+
+00:05:38.469 --> 00:05:38.479 align:start position:0%
+right and then let's do the
+ 
+
+00:05:38.479 --> 00:05:41.510 align:start position:0%
+right and then let's do the
+concatenation<00:05:39.120><c> over</c><00:05:39.360><c> the</c><00:05:39.440><c> rows</c>
+
+00:05:41.510 --> 00:05:41.520 align:start position:0%
+concatenation over the rows
+ 
+
+00:05:41.520 --> 00:05:43.830 align:start position:0%
+concatenation over the rows
+so<00:05:41.919><c> it</c><00:05:42.080><c> looks</c><00:05:42.320><c> like</c><00:05:42.560><c> this</c><00:05:42.880><c> over</c><00:05:43.120><c> the</c><00:05:43.280><c> rows</c><00:05:43.680><c> i</c>
+
+00:05:43.830 --> 00:05:43.840 align:start position:0%
+so it looks like this over the rows i
+ 
+
+00:05:43.840 --> 00:05:47.749 align:start position:0%
+so it looks like this over the rows i
+mean<00:05:44.240><c> a</c><00:05:44.479><c> and</c><00:05:44.639><c> b</c><00:05:44.880><c> is</c><00:05:45.039><c> there</c><00:05:45.360><c> now</c><00:05:46.000><c> but</c><00:05:46.400><c> a</c><00:05:46.560><c> 0</c><00:05:46.880><c> b</c><00:05:47.280><c> b</c><00:05:47.440><c> 0</c>
+
+00:05:47.749 --> 00:05:47.759 align:start position:0%
+mean a and b is there now but a 0 b b 0
+ 
+
+00:05:47.759 --> 00:05:52.870 align:start position:0%
+mean a and b is there now but a 0 b b 0
+a<00:05:47.919><c> 1</c><00:05:48.160><c> b</c><00:05:48.320><c> 1</c><00:05:48.880><c> up</c><00:05:49.120><c> to</c><00:05:49.680><c> c</c><00:05:49.919><c> 0</c><00:05:50.240><c> d</c><00:05:50.400><c> 0</c><00:05:50.720><c> c</c><00:05:50.880><c> 1</c><00:05:51.039><c> d</c><00:05:51.199><c> 1</c><00:05:51.440><c> c</c><00:05:51.680><c> 3</c><00:05:51.919><c> d</c><00:05:52.080><c> 3</c>
+
+00:05:52.870 --> 00:05:52.880 align:start position:0%
+a 1 b 1 up to c 0 d 0 c 1 d 1 c 3 d 3
+ 
+
+00:05:52.880 --> 00:05:55.510 align:start position:0%
+a 1 b 1 up to c 0 d 0 c 1 d 1 c 3 d 3
+but<00:05:53.120><c> again</c><00:05:53.520><c> now</c><00:05:53.759><c> this</c><00:05:54.000><c> 0</c><00:05:54.240><c> 1</c><00:05:54.400><c> 2</c><00:05:54.560><c> 3</c><00:05:54.720><c> 0</c><00:05:54.880><c> 1</c><00:05:55.039><c> 2</c><00:05:55.199><c> 3</c><00:05:55.360><c> is</c>
+
+00:05:55.510 --> 00:05:55.520 align:start position:0%
+but again now this 0 1 2 3 0 1 2 3 is
+ 
+
+00:05:55.520 --> 00:05:56.230 align:start position:0%
+but again now this 0 1 2 3 0 1 2 3 is
+there
+
+00:05:56.230 --> 00:05:56.240 align:start position:0%
+there
+ 
+
+00:05:56.240 --> 00:05:59.830 align:start position:0%
+there
+and<00:05:56.639><c> we</c><00:05:56.800><c> can</c><00:05:57.520><c> actually</c><00:05:58.080><c> convert</c><00:05:58.639><c> this</c>
+
+00:05:59.830 --> 00:05:59.840 align:start position:0%
+and we can actually convert this
+ 
+
+00:05:59.840 --> 00:06:02.950 align:start position:0%
+and we can actually convert this
+into<00:06:00.319><c> 0</c><00:06:00.560><c> to</c><00:06:00.720><c> 7</c><00:06:01.520><c> by</c><00:06:01.840><c> simply</c><00:06:02.240><c> writing</c><00:06:02.560><c> these</c><00:06:02.720><c> two</c>
+
+00:06:02.950 --> 00:06:02.960 align:start position:0%
+into 0 to 7 by simply writing these two
+ 
+
+00:06:02.960 --> 00:06:05.590 align:start position:0%
+into 0 to 7 by simply writing these two
+statements<00:06:03.919><c> i</c><00:06:04.080><c> can</c><00:06:04.479><c> do</c><00:06:04.720><c> a</c><00:06:04.800><c> concatenation</c>
+
+00:06:05.590 --> 00:06:05.600 align:start position:0%
+statements i can do a concatenation
+ 
+
+00:06:05.600 --> 00:06:08.309 align:start position:0%
+statements i can do a concatenation
+right<00:06:05.840><c> concatenation</c><00:06:06.560><c> is</c><00:06:06.639><c> done</c><00:06:07.199><c> and</c><00:06:07.440><c> then</c><00:06:08.000><c> uh</c>
+
+00:06:08.309 --> 00:06:08.319 align:start position:0%
+right concatenation is done and then uh
+ 
+
+00:06:08.319 --> 00:06:11.110 align:start position:0%
+right concatenation is done and then uh
+to<00:06:08.479><c> get</c><00:06:08.720><c> the</c><00:06:08.880><c> index</c><00:06:09.280><c> values</c><00:06:09.840><c> i</c><00:06:10.000><c> can</c><00:06:10.400><c> do</c><00:06:10.639><c> a</c><00:06:10.800><c> range</c>
+
+00:06:11.110 --> 00:06:11.120 align:start position:0%
+to get the index values i can do a range
+ 
+
+00:06:11.120 --> 00:06:12.870 align:start position:0%
+to get the index values i can do a range
+of<00:06:11.520><c> length</c><00:06:11.919><c> my</c>
+
+00:06:12.870 --> 00:06:12.880 align:start position:0%
+of length my
+ 
+
+00:06:12.880 --> 00:06:15.830 align:start position:0%
+of length my
+my<00:06:13.120><c> df</c><00:06:13.919><c> so</c><00:06:14.319><c> if</c><00:06:14.479><c> i</c><00:06:14.639><c> do</c><00:06:14.880><c> these</c><00:06:15.039><c> two</c><00:06:15.280><c> three</c><00:06:15.440><c> things</c>
+
+00:06:15.830 --> 00:06:15.840 align:start position:0%
+my df so if i do these two three things
+ 
+
+00:06:15.840 --> 00:06:19.270 align:start position:0%
+my df so if i do these two three things
+i<00:06:16.000><c> will</c><00:06:16.400><c> find</c><00:06:16.800><c> 0</c><00:06:17.120><c> to</c><00:06:17.440><c> 7</c><00:06:18.160><c> in</c><00:06:18.319><c> this</c><00:06:18.800><c> let's</c><00:06:19.039><c> talk</c>
+
+00:06:19.270 --> 00:06:19.280 align:start position:0%
+i will find 0 to 7 in this let's talk
+ 
+
+00:06:19.280 --> 00:06:21.430 align:start position:0%
+i will find 0 to 7 in this let's talk
+about<00:06:19.680><c> inner</c><00:06:20.000><c> merge</c><00:06:20.319><c> outer</c><00:06:20.639><c> merge</c><00:06:21.039><c> left</c><00:06:21.280><c> and</c>
+
+00:06:21.430 --> 00:06:21.440 align:start position:0%
+about inner merge outer merge left and
+ 
+
+00:06:21.440 --> 00:06:25.029 align:start position:0%
+about inner merge outer merge left and
+right<00:06:21.759><c> merge</c><00:06:22.560><c> so</c><00:06:22.720><c> when</c><00:06:22.880><c> the</c><00:06:23.039><c> data</c><00:06:23.360><c> frame</c><00:06:24.000><c> is</c><00:06:24.479><c> uh</c>
+
+00:06:25.029 --> 00:06:25.039 align:start position:0%
+right merge so when the data frame is uh
+ 
+
+00:06:25.039 --> 00:06:27.029 align:start position:0%
+right merge so when the data frame is uh
+not<00:06:25.199><c> in</c><00:06:25.360><c> the</c><00:06:25.440><c> exact</c><00:06:25.680><c> same</c><00:06:25.919><c> order</c><00:06:26.240><c> when</c><00:06:26.560><c> and</c><00:06:26.880><c> and</c>
+
+00:06:27.029 --> 00:06:27.039 align:start position:0%
+not in the exact same order when and and
+ 
+
+00:06:27.039 --> 00:06:29.670 align:start position:0%
+not in the exact same order when and and
+we<00:06:27.199><c> cannot</c><00:06:27.520><c> concatenate</c><00:06:28.400><c> right</c><00:06:29.120><c> then</c><00:06:29.360><c> we</c><00:06:29.520><c> need</c>
+
+00:06:29.670 --> 00:06:29.680 align:start position:0%
+we cannot concatenate right then we need
+ 
+
+00:06:29.680 --> 00:06:31.749 align:start position:0%
+we cannot concatenate right then we need
+to<00:06:29.919><c> merge</c><00:06:30.240><c> the</c><00:06:30.319><c> two</c><00:06:30.479><c> data</c><00:06:30.800><c> frames</c>
+
+00:06:31.749 --> 00:06:31.759 align:start position:0%
+to merge the two data frames
+ 
+
+00:06:31.759 --> 00:06:35.590 align:start position:0%
+to merge the two data frames
+this<00:06:32.319><c> uh</c><00:06:32.720><c> merging</c><00:06:33.520><c> is</c><00:06:34.160><c> actually</c><00:06:35.039><c> similar</c><00:06:35.440><c> to</c>
+
+00:06:35.590 --> 00:06:35.600 align:start position:0%
+this uh merging is actually similar to
+ 
+
+00:06:35.600 --> 00:06:38.469 align:start position:0%
+this uh merging is actually similar to
+the<00:06:35.840><c> join</c><00:06:36.160><c> function</c><00:06:37.039><c> of</c><00:06:37.280><c> sql</c><00:06:37.840><c> and</c><00:06:38.000><c> if</c><00:06:38.160><c> you</c><00:06:38.240><c> want</c>
+
+00:06:38.469 --> 00:06:38.479 align:start position:0%
+the join function of sql and if you want
+ 
+
+00:06:38.479 --> 00:06:39.909 align:start position:0%
+the join function of sql and if you want
+to<00:06:38.560><c> learn</c><00:06:38.800><c> more</c><00:06:39.039><c> about</c>
+
+00:06:39.909 --> 00:06:39.919 align:start position:0%
+to learn more about
+ 
+
+00:06:39.919 --> 00:06:41.670 align:start position:0%
+to learn more about
+merge<00:06:40.319><c> you</c><00:06:40.479><c> can</c><00:06:40.639><c> go</c><00:06:40.880><c> to</c><00:06:40.960><c> this</c><00:06:41.199><c> link</c><00:06:41.440><c> it</c><00:06:41.520><c> will</c>
+
+00:06:41.670 --> 00:06:41.680 align:start position:0%
+merge you can go to this link it will
+ 
+
+00:06:41.680 --> 00:06:43.189 align:start position:0%
+merge you can go to this link it will
+look<00:06:41.919><c> something</c><00:06:42.240><c> like</c><00:06:42.400><c> this</c><00:06:42.639><c> in</c><00:06:42.720><c> which</c><00:06:42.960><c> there</c>
+
+00:06:43.189 --> 00:06:43.199 align:start position:0%
+look something like this in which there
+ 
+
+00:06:43.199 --> 00:06:44.950 align:start position:0%
+look something like this in which there
+are<00:06:43.280><c> lots</c><00:06:43.600><c> of</c><00:06:44.160><c> things</c><00:06:44.400><c> that</c><00:06:44.639><c> have</c><00:06:44.720><c> been</c>
+
+00:06:44.950 --> 00:06:44.960 align:start position:0%
+are lots of things that have been
+ 
+
+00:06:44.960 --> 00:06:46.230 align:start position:0%
+are lots of things that have been
+covered
+
+00:06:46.230 --> 00:06:46.240 align:start position:0%
+covered
+ 
+
+00:06:46.240 --> 00:06:48.390 align:start position:0%
+covered
+so<00:06:46.400><c> there</c><00:06:46.560><c> are</c><00:06:46.639><c> lots</c><00:06:46.960><c> of</c><00:06:47.120><c> examples</c><00:06:47.600><c> also</c><00:06:48.240><c> you</c>
+
+00:06:48.390 --> 00:06:48.400 align:start position:0%
+so there are lots of examples also you
+ 
+
+00:06:48.400 --> 00:06:50.790 align:start position:0%
+so there are lots of examples also you
+can<00:06:48.560><c> look</c><00:06:48.800><c> into</c><00:06:49.039><c> it</c><00:06:49.120><c> later</c><00:06:49.520><c> on</c><00:06:49.680><c> but</c><00:06:50.240><c> let's</c><00:06:50.639><c> let</c>
+
+00:06:50.790 --> 00:06:50.800 align:start position:0%
+can look into it later on but let's let
+ 
+
+00:06:50.800 --> 00:06:52.550 align:start position:0%
+can look into it later on but let's let
+me<00:06:50.880><c> give</c><00:06:51.039><c> you</c><00:06:51.199><c> a</c><00:06:51.280><c> basic</c><00:06:51.599><c> idea</c><00:06:51.919><c> that</c><00:06:52.160><c> when</c><00:06:52.319><c> i'm</c>
+
+00:06:52.550 --> 00:06:52.560 align:start position:0%
+me give you a basic idea that when i'm
+ 
+
+00:06:52.560 --> 00:06:55.110 align:start position:0%
+me give you a basic idea that when i'm
+doing<00:06:52.720><c> this</c><00:06:52.880><c> pd</c><00:06:53.280><c> dot</c><00:06:53.520><c> merge</c><00:06:53.840><c> i'm</c><00:06:54.160><c> actually</c>
+
+00:06:55.110 --> 00:06:55.120 align:start position:0%
+doing this pd dot merge i'm actually
+ 
+
+00:06:55.120 --> 00:06:56.309 align:start position:0%
+doing this pd dot merge i'm actually
+uh
+
+00:06:56.309 --> 00:06:56.319 align:start position:0%
+uh
+ 
+
+00:06:56.319 --> 00:06:58.870 align:start position:0%
+uh
+doing<00:06:56.720><c> the</c><00:06:57.039><c> merging</c><00:06:57.599><c> in</c><00:06:57.680><c> the</c><00:06:57.759><c> data</c><00:06:58.080><c> frame</c>
+
+00:06:58.870 --> 00:06:58.880 align:start position:0%
+doing the merging in the data frame
+ 
+
+00:06:58.880 --> 00:07:00.710 align:start position:0%
+doing the merging in the data frame
+based<00:06:59.280><c> on</c>
+
+00:07:00.710 --> 00:07:00.720 align:start position:0%
+based on
+ 
+
+00:07:00.720 --> 00:07:02.710 align:start position:0%
+based on
+some<00:07:01.039><c> predefined</c><00:07:01.599><c> condition</c><00:07:02.080><c> let's</c><00:07:02.319><c> say</c>
+
+00:07:02.710 --> 00:07:02.720 align:start position:0%
+some predefined condition let's say
+ 
+
+00:07:02.720 --> 00:07:05.990 align:start position:0%
+some predefined condition let's say
+inner<00:07:03.199><c> outer</c><00:07:04.000><c> left</c><00:07:04.319><c> or</c><00:07:04.479><c> right</c><00:07:05.199><c> and</c><00:07:05.520><c> also</c><00:07:05.919><c> i</c>
+
+00:07:05.990 --> 00:07:06.000 align:start position:0%
+inner outer left or right and also i
+ 
+
+00:07:06.000 --> 00:07:07.909 align:start position:0%
+inner outer left or right and also i
+will<00:07:06.160><c> be</c><00:07:06.319><c> defining</c><00:07:06.800><c> that</c><00:07:07.360><c> uh</c><00:07:07.680><c> with</c><00:07:07.840><c> the</c>
+
+00:07:07.909 --> 00:07:07.919 align:start position:0%
+will be defining that uh with the
+ 
+
+00:07:07.919 --> 00:07:09.749 align:start position:0%
+will be defining that uh with the
+argument<00:07:08.400><c> of</c><00:07:08.560><c> how</c><00:07:08.800><c> i</c><00:07:08.880><c> will</c><00:07:09.120><c> be</c><00:07:09.280><c> giving</c><00:07:09.599><c> the</c>
+
+00:07:09.749 --> 00:07:09.759 align:start position:0%
+argument of how i will be giving the
+ 
+
+00:07:09.759 --> 00:07:11.670 align:start position:0%
+argument of how i will be giving the
+value<00:07:10.080><c> as</c><00:07:10.240><c> how</c><00:07:10.479><c> equal</c><00:07:10.720><c> to</c><00:07:10.880><c> inner</c><00:07:11.120><c> how</c><00:07:11.360><c> equal</c><00:07:11.599><c> to</c>
+
+00:07:11.670 --> 00:07:11.680 align:start position:0%
+value as how equal to inner how equal to
+ 
+
+00:07:11.680 --> 00:07:14.070 align:start position:0%
+value as how equal to inner how equal to
+outer<00:07:12.000><c> everything</c><00:07:12.319><c> will</c><00:07:12.479><c> be</c><00:07:12.960><c> given</c>
+
+00:07:14.070 --> 00:07:14.080 align:start position:0%
+outer everything will be given
+ 
+
+00:07:14.080 --> 00:07:15.990 align:start position:0%
+outer everything will be given
+so<00:07:14.479><c> let's</c><00:07:14.639><c> say</c><00:07:14.800><c> that</c><00:07:15.039><c> i</c><00:07:15.120><c> am</c><00:07:15.199><c> working</c><00:07:15.599><c> on</c><00:07:15.759><c> how</c>
+
+00:07:15.990 --> 00:07:16.000 align:start position:0%
+so let's say that i am working on how
+ 
+
+00:07:16.000 --> 00:07:18.550 align:start position:0%
+so let's say that i am working on how
+equal<00:07:16.240><c> to</c><00:07:16.400><c> inner</c><00:07:17.199><c> the</c><00:07:17.440><c> output</c><00:07:17.840><c> will</c><00:07:18.000><c> be</c><00:07:18.160><c> the</c>
+
+00:07:18.550 --> 00:07:18.560 align:start position:0%
+equal to inner the output will be the
+ 
+
+00:07:18.560 --> 00:07:19.510 align:start position:0%
+equal to inner the output will be the
+actually
+
+00:07:19.510 --> 00:07:19.520 align:start position:0%
+actually
+ 
+
+00:07:19.520 --> 00:07:22.390 align:start position:0%
+actually
+intersection<00:07:20.560><c> of</c><00:07:20.720><c> the</c><00:07:20.880><c> two</c><00:07:21.039><c> tables</c><00:07:21.759><c> right</c><00:07:22.240><c> so</c>
+
+00:07:22.390 --> 00:07:22.400 align:start position:0%
+intersection of the two tables right so
+ 
+
+00:07:22.400 --> 00:07:24.550 align:start position:0%
+intersection of the two tables right so
+let's<00:07:22.639><c> say</c><00:07:22.880><c> that</c><00:07:23.120><c> i</c><00:07:23.199><c> have</c><00:07:23.440><c> two</c>
+
+00:07:24.550 --> 00:07:24.560 align:start position:0%
+let's say that i have two
+ 
+
+00:07:24.560 --> 00:07:26.629 align:start position:0%
+let's say that i have two
+data<00:07:24.880><c> frames</c>
+
+00:07:26.629 --> 00:07:26.639 align:start position:0%
+data frames
+ 
+
+00:07:26.639 --> 00:07:28.550 align:start position:0%
+data frames
+registrations<00:07:27.440><c> is</c><00:07:27.599><c> a</c><00:07:27.680><c> data</c><00:07:27.919><c> frame</c><00:07:28.160><c> in</c><00:07:28.240><c> which</c><00:07:28.479><c> i</c>
+
+00:07:28.550 --> 00:07:28.560 align:start position:0%
+registrations is a data frame in which i
+ 
+
+00:07:28.560 --> 00:07:30.790 align:start position:0%
+registrations is a data frame in which i
+have<00:07:28.800><c> registration</c><00:07:29.440><c> id</c><00:07:29.680><c> one</c><00:07:29.840><c> two</c><00:07:30.000><c> three</c><00:07:30.240><c> four</c>
+
+00:07:30.790 --> 00:07:30.800 align:start position:0%
+have registration id one two three four
+ 
+
+00:07:30.800 --> 00:07:33.350 align:start position:0%
+have registration id one two three four
+names<00:07:31.199><c> are</c><00:07:31.360><c> dhoni</c><00:07:31.759><c> rohit</c><00:07:32.160><c> kohli</c><00:07:32.479><c> and</c><00:07:32.639><c> sachin</c>
+
+00:07:33.350 --> 00:07:33.360 align:start position:0%
+names are dhoni rohit kohli and sachin
+ 
+
+00:07:33.360 --> 00:07:36.550 align:start position:0%
+names are dhoni rohit kohli and sachin
+and<00:07:33.520><c> similarly</c><00:07:34.639><c> in</c><00:07:34.800><c> the</c><00:07:35.039><c> logins</c><00:07:35.599><c> i</c><00:07:35.759><c> have</c><00:07:36.000><c> the</c>
+
+00:07:36.550 --> 00:07:36.560 align:start position:0%
+and similarly in the logins i have the
+ 
+
+00:07:36.560 --> 00:07:39.430 align:start position:0%
+and similarly in the logins i have the
+names<00:07:36.880><c> as</c><00:07:37.280><c> yuvraj</c><00:07:38.000><c> rohit</c><00:07:38.319><c> boomer</c><00:07:38.720><c> and</c><00:07:38.800><c> kohli</c>
+
+00:07:39.430 --> 00:07:39.440 align:start position:0%
+names as yuvraj rohit boomer and kohli
+ 
+
+00:07:39.440 --> 00:07:41.589 align:start position:0%
+names as yuvraj rohit boomer and kohli
+now<00:07:39.680><c> obviously</c><00:07:40.160><c> rohit</c><00:07:40.560><c> and</c><00:07:40.639><c> kohli</c><00:07:41.120><c> are</c><00:07:41.280><c> in</c>
+
+00:07:41.589 --> 00:07:41.599 align:start position:0%
+now obviously rohit and kohli are in
+ 
+
+00:07:41.599 --> 00:07:44.070 align:start position:0%
+now obviously rohit and kohli are in
+both<00:07:41.919><c> the</c><00:07:42.080><c> data</c><00:07:42.400><c> frames</c><00:07:43.120><c> right</c><00:07:43.440><c> so</c><00:07:43.680><c> let's</c><00:07:43.919><c> see</c>
+
+00:07:44.070 --> 00:07:44.080 align:start position:0%
+both the data frames right so let's see
+ 
+
+00:07:44.080 --> 00:07:45.510 align:start position:0%
+both the data frames right so let's see
+that<00:07:44.319><c> how</c><00:07:44.560><c> it</c><00:07:44.720><c> works</c>
+
+00:07:45.510 --> 00:07:45.520 align:start position:0%
+that how it works
+ 
+
+00:07:45.520 --> 00:07:48.150 align:start position:0%
+that how it works
+so<00:07:45.919><c> if</c><00:07:46.160><c> i</c><00:07:46.560><c> look</c><00:07:46.800><c> into</c><00:07:47.120><c> these</c><00:07:47.360><c> two</c><00:07:47.520><c> data</c><00:07:47.840><c> frames</c>
+
+00:07:48.150 --> 00:07:48.160 align:start position:0%
+so if i look into these two data frames
+ 
+
+00:07:48.160 --> 00:07:50.469 align:start position:0%
+so if i look into these two data frames
+it<00:07:48.400><c> they</c><00:07:48.639><c> look</c><00:07:48.800><c> like</c><00:07:49.039><c> this</c><00:07:49.680><c> for</c><00:07:49.840><c> the</c><00:07:50.000><c> first</c>
+
+00:07:50.469 --> 00:07:50.479 align:start position:0%
+it they look like this for the first
+ 
+
+00:07:50.479 --> 00:07:52.390 align:start position:0%
+it they look like this for the first
+data<00:07:50.800><c> frame</c><00:07:51.199><c> registration</c><00:07:51.759><c> ids</c><00:07:52.080><c> one</c><00:07:52.240><c> two</c>
+
+00:07:52.390 --> 00:07:52.400 align:start position:0%
+data frame registration ids one two
+ 
+
+00:07:52.400 --> 00:07:54.629 align:start position:0%
+data frame registration ids one two
+three<00:07:52.560><c> four</c><00:07:52.800><c> names</c><00:07:53.120><c> are</c><00:07:53.680><c> done</c><00:07:54.160><c> with</c><00:07:54.240><c> kohli</c><00:07:54.560><c> and</c>
+
+00:07:54.629 --> 00:07:54.639 align:start position:0%
+three four names are done with kohli and
+ 
+
+00:07:54.639 --> 00:07:57.110 align:start position:0%
+three four names are done with kohli and
+sachin<00:07:55.039><c> let's</c><00:07:55.280><c> say</c><00:07:55.440><c> that</c><00:07:55.759><c> we</c><00:07:55.919><c> had</c><00:07:56.160><c> some</c>
+
+00:07:57.110 --> 00:07:57.120 align:start position:0%
+sachin let's say that we had some
+ 
+
+00:07:57.120 --> 00:07:59.270 align:start position:0%
+sachin let's say that we had some
+webinar<00:07:57.520><c> coming</c><00:07:57.840><c> up</c><00:07:58.000><c> and</c><00:07:58.080><c> these</c><00:07:58.400><c> four</c><00:07:58.639><c> people</c>
+
+00:07:59.270 --> 00:07:59.280 align:start position:0%
+webinar coming up and these four people
+ 
+
+00:07:59.280 --> 00:08:03.029 align:start position:0%
+webinar coming up and these four people
+restored<00:08:00.240><c> and</c><00:08:00.319><c> then</c><00:08:00.879><c> logins</c><00:08:01.840><c> login</c><00:08:02.240><c> id</c><00:08:02.720><c> means</c>
+
+00:08:03.029 --> 00:08:03.039 align:start position:0%
+restored and then logins login id means
+ 
+
+00:08:03.039 --> 00:08:06.469 align:start position:0%
+restored and then logins login id means
+that<00:08:03.759><c> on</c><00:08:03.840><c> the</c><00:08:04.000><c> day</c><00:08:04.240><c> of</c><00:08:04.720><c> webinar</c><00:08:05.680><c> the</c>
+
+00:08:06.469 --> 00:08:06.479 align:start position:0%
+that on the day of webinar the
+ 
+
+00:08:06.479 --> 00:08:08.070 align:start position:0%
+that on the day of webinar the
+these<00:08:06.800><c> four</c><00:08:07.039><c> people</c>
+
+00:08:08.070 --> 00:08:08.080 align:start position:0%
+these four people
+ 
+
+00:08:08.080 --> 00:08:11.430 align:start position:0%
+these four people
+came<00:08:08.400><c> up</c><00:08:08.879><c> and</c><00:08:09.520><c> logged</c><00:08:09.840><c> into</c><00:08:10.160><c> the</c><00:08:10.720><c> webinar</c><00:08:11.199><c> so</c>
+
+00:08:11.430 --> 00:08:11.440 align:start position:0%
+came up and logged into the webinar so
+ 
+
+00:08:11.440 --> 00:08:13.510 align:start position:0%
+came up and logged into the webinar so
+you<00:08:11.599><c> raj</c><00:08:11.840><c> rohit</c><00:08:12.160><c> boomerang</c>
+
+00:08:13.510 --> 00:08:13.520 align:start position:0%
+you raj rohit boomerang
+ 
+
+00:08:13.520 --> 00:08:14.309 align:start position:0%
+you raj rohit boomerang
+so
+
+00:08:14.309 --> 00:08:14.319 align:start position:0%
+so
+ 
+
+00:08:14.319 --> 00:08:15.670 align:start position:0%
+so
+if<00:08:14.560><c> i</c><00:08:14.800><c> do</c>
+
+00:08:15.670 --> 00:08:15.680 align:start position:0%
+if i do
+ 
+
+00:08:15.680 --> 00:08:16.550 align:start position:0%
+if i do
+some
+
+00:08:16.550 --> 00:08:16.560 align:start position:0%
+some
+ 
+
+00:08:16.560 --> 00:08:17.510 align:start position:0%
+some
+function
+
+00:08:17.510 --> 00:08:17.520 align:start position:0%
+function
+ 
+
+00:08:17.520 --> 00:08:19.670 align:start position:0%
+function
+now<00:08:17.759><c> if</c><00:08:17.919><c> i</c><00:08:18.080><c> want</c><00:08:18.240><c> to</c><00:08:18.400><c> see</c><00:08:18.639><c> help</c><00:08:18.960><c> on</c><00:08:19.120><c> pd</c><00:08:19.440><c> dot</c>
+
+00:08:19.670 --> 00:08:19.680 align:start position:0%
+now if i want to see help on pd dot
+ 
+
+00:08:19.680 --> 00:08:21.749 align:start position:0%
+now if i want to see help on pd dot
+merge<00:08:20.400><c> i</c><00:08:20.639><c> can</c>
+
+00:08:21.749 --> 00:08:21.759 align:start position:0%
+merge i can
+ 
+
+00:08:21.759 --> 00:08:24.150 align:start position:0%
+merge i can
+run<00:08:22.000><c> a</c><00:08:22.080><c> command</c><00:08:22.479><c> of</c><00:08:22.560><c> pdot</c><00:08:23.120><c> merge</c><00:08:23.360><c> with</c><00:08:23.599><c> help</c>
+
+00:08:24.150 --> 00:08:24.160 align:start position:0%
+run a command of pdot merge with help
+ 
+
+00:08:24.160 --> 00:08:26.790 align:start position:0%
+run a command of pdot merge with help
+and<00:08:24.400><c> i</c><00:08:24.560><c> can</c><00:08:24.800><c> look</c><00:08:25.039><c> into</c><00:08:25.680><c> what</c><00:08:26.080><c> are</c><00:08:26.240><c> the</c><00:08:26.400><c> options</c>
+
+00:08:26.790 --> 00:08:26.800 align:start position:0%
+and i can look into what are the options
+ 
+
+00:08:26.800 --> 00:08:27.990 align:start position:0%
+and i can look into what are the options
+for<00:08:27.039><c> me</c><00:08:27.280><c> and</c>
+
+00:08:27.990 --> 00:08:28.000 align:start position:0%
+for me and
+ 
+
+00:08:28.000 --> 00:08:29.830 align:start position:0%
+for me and
+what<00:08:28.240><c> are</c><00:08:28.319><c> the</c><00:08:28.400><c> things</c><00:08:28.639><c> that</c><00:08:28.879><c> i</c><00:08:28.960><c> need</c><00:08:29.120><c> to</c><00:08:29.280><c> cover</c>
+
+00:08:29.830 --> 00:08:29.840 align:start position:0%
+what are the things that i need to cover
+ 
+
+00:08:29.840 --> 00:08:32.469 align:start position:0%
+what are the things that i need to cover
+so<00:08:30.080><c> how</c><00:08:30.400><c> will</c><00:08:30.560><c> be</c><00:08:30.720><c> covered</c><00:08:31.199><c> i</c><00:08:31.360><c> mean</c><00:08:31.759><c> left</c><00:08:32.159><c> right</c>
+
+00:08:32.469 --> 00:08:32.479 align:start position:0%
+so how will be covered i mean left right
+ 
+
+00:08:32.479 --> 00:08:34.310 align:start position:0%
+so how will be covered i mean left right
+outer<00:08:32.880><c> inner</c><00:08:33.120><c> everything</c><00:08:33.519><c> will</c><00:08:33.680><c> be</c><00:08:33.839><c> taught</c><00:08:34.159><c> to</c>
+
+00:08:34.310 --> 00:08:34.320 align:start position:0%
+outer inner everything will be taught to
+ 
+
+00:08:34.320 --> 00:08:35.029 align:start position:0%
+outer inner everything will be taught to
+you
+
+00:08:35.029 --> 00:08:35.039 align:start position:0%
+you
+ 
+
+00:08:35.039 --> 00:08:38.070 align:start position:0%
+you
+and<00:08:35.519><c> on</c><00:08:35.919><c> which</c><00:08:36.240><c> label</c><00:08:36.959><c> you</c><00:08:37.200><c> have</c><00:08:37.360><c> to</c><00:08:37.440><c> do</c><00:08:37.599><c> it</c>
+
+00:08:38.070 --> 00:08:38.080 align:start position:0%
+and on which label you have to do it
+ 
+
+00:08:38.080 --> 00:08:40.550 align:start position:0%
+and on which label you have to do it
+left<00:08:38.399><c> on</c><00:08:38.640><c> right</c><00:08:39.039><c> on</c><00:08:39.200><c> left</c><00:08:39.519><c> index</c><00:08:39.839><c> right</c><00:08:40.159><c> index</c>
+
+00:08:40.550 --> 00:08:40.560 align:start position:0%
+left on right on left index right index
+ 
+
+00:08:40.560 --> 00:08:43.029 align:start position:0%
+left on right on left index right index
+so<00:08:40.880><c> everything</c><00:08:41.519><c> will</c><00:08:41.680><c> be</c><00:08:41.839><c> covered</c><00:08:42.560><c> or</c><00:08:42.800><c> these</c>
+
+00:08:43.029 --> 00:08:43.039 align:start position:0%
+so everything will be covered or these
+ 
+
+00:08:43.039 --> 00:08:45.110 align:start position:0%
+so everything will be covered or these
+five<00:08:43.279><c> things</c><00:08:43.519><c> will</c><00:08:43.680><c> be</c><00:08:43.839><c> covered</c><00:08:44.159><c> for</c><00:08:44.320><c> sure</c><00:08:44.880><c> and</c>
+
+00:08:45.110 --> 00:08:45.120 align:start position:0%
+five things will be covered for sure and
+ 
+
+00:08:45.120 --> 00:08:47.829 align:start position:0%
+five things will be covered for sure and
+how<00:08:45.360><c> will</c><00:08:45.600><c> also</c><00:08:45.839><c> be</c><00:08:46.000><c> covered</c><00:08:46.640><c> suffixes</c><00:08:47.600><c> will</c>
+
+00:08:47.829 --> 00:08:47.839 align:start position:0%
+how will also be covered suffixes will
+ 
+
+00:08:47.839 --> 00:08:50.710 align:start position:0%
+how will also be covered suffixes will
+also<00:08:48.160><c> be</c><00:08:48.320><c> covered</c><00:08:48.959><c> uh</c><00:08:49.279><c> in</c><00:08:49.440><c> this</c><00:08:49.600><c> video</c><00:08:50.320><c> so</c><00:08:50.480><c> most</c>
+
+00:08:50.710 --> 00:08:50.720 align:start position:0%
+also be covered uh in this video so most
+ 
+
+00:08:50.720 --> 00:08:53.190 align:start position:0%
+also be covered uh in this video so most
+of<00:08:50.880><c> the</c><00:08:50.959><c> things</c><00:08:51.200><c> i</c><00:08:51.279><c> will</c><00:08:51.440><c> be</c><00:08:51.600><c> covering</c>
+
+00:08:53.190 --> 00:08:53.200 align:start position:0%
+of the things i will be covering
+ 
+
+00:08:53.200 --> 00:08:54.949 align:start position:0%
+of the things i will be covering
+let's<00:08:53.360><c> see</c><00:08:53.519><c> that</c><00:08:53.760><c> how</c><00:08:54.240><c> to</c><00:08:54.399><c> get</c><00:08:54.560><c> the</c><00:08:54.720><c> things</c>
+
+00:08:54.949 --> 00:08:54.959 align:start position:0%
+let's see that how to get the things
+ 
+
+00:08:54.959 --> 00:08:55.750 align:start position:0%
+let's see that how to get the things
+done
+
+00:08:55.750 --> 00:08:55.760 align:start position:0%
+done
+ 
+
+00:08:55.760 --> 00:08:58.470 align:start position:0%
+done
+so<00:08:56.080><c> if</c><00:08:56.320><c> i</c><00:08:56.720><c> do</c><00:08:56.880><c> a</c><00:08:57.040><c> pd</c><00:08:57.360><c> dot</c><00:08:57.680><c> merge</c><00:08:58.240><c> with</c>
+
+00:08:58.470 --> 00:08:58.480 align:start position:0%
+so if i do a pd dot merge with
+ 
+
+00:08:58.480 --> 00:09:00.949 align:start position:0%
+so if i do a pd dot merge with
+registrations<00:08:59.279><c> comma</c><00:08:59.600><c> logins</c><00:09:00.080><c> uh</c><00:09:00.480><c> so</c><00:09:00.720><c> these</c>
+
+00:09:00.949 --> 00:09:00.959 align:start position:0%
+registrations comma logins uh so these
+ 
+
+00:09:00.959 --> 00:09:03.190 align:start position:0%
+registrations comma logins uh so these
+are<00:09:01.040><c> the</c><00:09:01.279><c> two</c><00:09:02.000><c> data</c><00:09:02.320><c> frames</c><00:09:02.640><c> on</c><00:09:02.720><c> which</c><00:09:02.959><c> i</c><00:09:03.040><c> want</c>
+
+00:09:03.190 --> 00:09:03.200 align:start position:0%
+are the two data frames on which i want
+ 
+
+00:09:03.200 --> 00:09:05.030 align:start position:0%
+are the two data frames on which i want
+to<00:09:03.360><c> work</c><00:09:03.600><c> on</c><00:09:04.000><c> right</c>
+
+00:09:05.030 --> 00:09:05.040 align:start position:0%
+to work on right
+ 
+
+00:09:05.040 --> 00:09:07.750 align:start position:0%
+to work on right
+so<00:09:05.519><c> the</c><00:09:05.760><c> order</c><00:09:06.160><c> matters</c>
+
+00:09:07.750 --> 00:09:07.760 align:start position:0%
+so the order matters
+ 
+
+00:09:07.760 --> 00:09:10.710 align:start position:0%
+so the order matters
+not<00:09:08.000><c> much</c><00:09:08.320><c> but</c><00:09:08.720><c> still</c><00:09:09.120><c> it</c><00:09:09.279><c> does</c><00:09:09.760><c> a</c><00:09:09.920><c> bit</c>
+
+00:09:10.710 --> 00:09:10.720 align:start position:0%
+not much but still it does a bit
+ 
+
+00:09:10.720 --> 00:09:14.150 align:start position:0%
+not much but still it does a bit
+so<00:09:10.959><c> when</c><00:09:11.200><c> i'm</c><00:09:11.360><c> doing</c><00:09:12.240><c> inner</c><00:09:12.560><c> join</c><00:09:13.200><c> when</c><00:09:13.440><c> i</c><00:09:13.920><c> when</c>
+
+00:09:14.150 --> 00:09:14.160 align:start position:0%
+so when i'm doing inner join when i when
+ 
+
+00:09:14.160 --> 00:09:17.430 align:start position:0%
+so when i'm doing inner join when i when
+i'm<00:09:14.480><c> doing</c><00:09:14.800><c> the</c><00:09:14.959><c> merging</c><00:09:15.440><c> using</c><00:09:15.760><c> the</c><00:09:16.080><c> inner</c>
+
+00:09:17.430 --> 00:09:17.440 align:start position:0%
+i'm doing the merging using the inner
+ 
+
+00:09:17.440 --> 00:09:19.990 align:start position:0%
+i'm doing the merging using the inner
+i'm<00:09:17.760><c> and</c><00:09:18.000><c> i'm</c><00:09:18.160><c> doing</c><00:09:18.480><c> it</c><00:09:18.720><c> on</c><00:09:18.880><c> the</c><00:09:19.040><c> column</c><00:09:19.440><c> name</c>
+
+00:09:19.990 --> 00:09:20.000 align:start position:0%
+i'm and i'm doing it on the column name
+ 
+
+00:09:20.000 --> 00:09:22.949 align:start position:0%
+i'm and i'm doing it on the column name
+so<00:09:20.320><c> name</c><00:09:20.800><c> right</c><00:09:21.519><c> so</c><00:09:22.080><c> you</c><00:09:22.240><c> can</c><00:09:22.399><c> see</c><00:09:22.720><c> there</c><00:09:22.880><c> are</c>
+
+00:09:22.949 --> 00:09:22.959 align:start position:0%
+so name right so you can see there are
+ 
+
+00:09:22.959 --> 00:09:25.590 align:start position:0%
+so name right so you can see there are
+rohit<00:09:23.360><c> and</c><00:09:23.440><c> kohli</c><00:09:23.839><c> who</c><00:09:24.080><c> are</c><00:09:24.240><c> in</c><00:09:24.560><c> both</c><00:09:24.880><c> the</c>
+
+00:09:25.590 --> 00:09:25.600 align:start position:0%
+rohit and kohli who are in both the
+ 
+
+00:09:25.600 --> 00:09:28.150 align:start position:0%
+rohit and kohli who are in both the
+data<00:09:25.920><c> frames</c><00:09:26.640><c> now</c><00:09:26.800><c> if</c><00:09:26.959><c> you</c><00:09:27.279><c> do</c>
+
+00:09:28.150 --> 00:09:28.160 align:start position:0%
+data frames now if you do
+ 
+
+00:09:28.160 --> 00:09:30.550 align:start position:0%
+data frames now if you do
+pd<00:09:28.480><c> dot</c><00:09:28.720><c> merge</c><00:09:29.040><c> with</c><00:09:29.519><c> how</c><00:09:29.760><c> equal</c><00:09:30.000><c> to</c><00:09:30.080><c> inert</c><00:09:30.399><c> you</c>
+
+00:09:30.550 --> 00:09:30.560 align:start position:0%
+pd dot merge with how equal to inert you
+ 
+
+00:09:30.560 --> 00:09:32.870 align:start position:0%
+pd dot merge with how equal to inert you
+will<00:09:30.640><c> get</c><00:09:30.800><c> the</c><00:09:30.959><c> output</c><00:09:31.279><c> as</c><00:09:31.440><c> this</c>
+
+00:09:32.870 --> 00:09:32.880 align:start position:0%
+will get the output as this
+ 
+
+00:09:32.880 --> 00:09:35.590 align:start position:0%
+will get the output as this
+because<00:09:33.360><c> registrations</c><00:09:34.320><c> were</c><00:09:34.560><c> the</c><00:09:34.800><c> first</c><00:09:35.440><c> i</c>
+
+00:09:35.590 --> 00:09:35.600 align:start position:0%
+because registrations were the first i
+ 
+
+00:09:35.600 --> 00:09:37.190 align:start position:0%
+because registrations were the first i
+mean<00:09:35.839><c> because</c><00:09:36.160><c> restrictions</c><00:09:36.640><c> was</c><00:09:36.959><c> on</c><00:09:37.040><c> the</c>
+
+00:09:37.190 --> 00:09:37.200 align:start position:0%
+mean because restrictions was on the
+ 
+
+00:09:37.200 --> 00:09:39.509 align:start position:0%
+mean because restrictions was on the
+left<00:09:37.440><c> and</c><00:09:37.600><c> logins</c><00:09:37.920><c> was</c><00:09:38.160><c> on</c><00:09:38.320><c> the</c><00:09:38.640><c> right</c><00:09:39.200><c> so</c><00:09:39.440><c> you</c>
+
+00:09:39.509 --> 00:09:39.519 align:start position:0%
+left and logins was on the right so you
+ 
+
+00:09:39.519 --> 00:09:42.389 align:start position:0%
+left and logins was on the right so you
+can<00:09:39.680><c> see</c><00:09:39.839><c> that</c><00:09:40.000><c> registration</c><00:09:40.560><c> id</c>
+
+00:09:42.389 --> 00:09:42.399 align:start position:0%
+can see that registration id
+ 
+
+00:09:42.399 --> 00:09:44.790 align:start position:0%
+can see that registration id
+is<00:09:42.560><c> on</c><00:09:42.720><c> the</c><00:09:42.800><c> left</c><00:09:43.040><c> of</c><00:09:43.120><c> the</c><00:09:43.279><c> name</c><00:09:43.920><c> and</c><00:09:44.160><c> login</c><00:09:44.560><c> id</c>
+
+00:09:44.790 --> 00:09:44.800 align:start position:0%
+is on the left of the name and login id
+ 
+
+00:09:44.800 --> 00:09:46.550 align:start position:0%
+is on the left of the name and login id
+is<00:09:44.959><c> on</c><00:09:45.040><c> the</c><00:09:45.279><c> right</c><00:09:45.519><c> of</c><00:09:45.600><c> the</c><00:09:45.760><c> name</c>
+
+00:09:46.550 --> 00:09:46.560 align:start position:0%
+is on the right of the name
+ 
+
+00:09:46.560 --> 00:09:47.430 align:start position:0%
+is on the right of the name
+and
+
+00:09:47.430 --> 00:09:47.440 align:start position:0%
+and
+ 
+
+00:09:47.440 --> 00:09:49.590 align:start position:0%
+and
+i<00:09:47.519><c> mean</c><00:09:47.680><c> the</c><00:09:47.839><c> indexes</c><00:09:48.320><c> are</c><00:09:48.399><c> also</c><00:09:48.640><c> there</c><00:09:49.120><c> for</c>
+
+00:09:49.590 --> 00:09:49.600 align:start position:0%
+i mean the indexes are also there for
+ 
+
+00:09:49.600 --> 00:09:51.110 align:start position:0%
+i mean the indexes are also there for
+rohit<00:09:50.000><c> and</c><00:09:50.160><c> kali</c>
+
+00:09:51.110 --> 00:09:51.120 align:start position:0%
+rohit and kali
+ 
+
+00:09:51.120 --> 00:09:53.910 align:start position:0%
+rohit and kali
+2<00:09:51.440><c> 3</c><00:09:51.680><c> was</c><00:09:51.920><c> there</c><00:09:52.160><c> for</c><00:09:52.480><c> registration</c><00:09:53.360><c> it</c><00:09:53.600><c> is</c><00:09:53.680><c> 2</c>
+
+00:09:53.910 --> 00:09:53.920 align:start position:0%
+2 3 was there for registration it is 2
+ 
+
+00:09:53.920 --> 00:09:57.670 align:start position:0%
+2 3 was there for registration it is 2
+and<00:09:54.080><c> 3</c><00:09:54.480><c> right</c><00:09:55.040><c> and</c><00:09:55.519><c> 2</c><00:09:55.760><c> and</c><00:09:55.920><c> 4</c><00:09:56.480><c> for</c><00:09:56.800><c> login</c><00:09:57.279><c> 2</c><00:09:57.519><c> and</c>
+
+00:09:57.670 --> 00:09:57.680 align:start position:0%
+and 3 right and 2 and 4 for login 2 and
+ 
+
+00:09:57.680 --> 00:09:59.110 align:start position:0%
+and 3 right and 2 and 4 for login 2 and
+4<00:09:58.240><c> here</c>
+
+00:09:59.110 --> 00:09:59.120 align:start position:0%
+4 here
+ 
+
+00:09:59.120 --> 00:10:01.350 align:start position:0%
+4 here
+so<00:09:59.680><c> obviously</c><00:10:00.080><c> you</c><00:10:00.240><c> can</c><00:10:00.480><c> see</c><00:10:00.720><c> it</c><00:10:00.880><c> is</c><00:10:01.040><c> pretty</c>
+
+00:10:01.350 --> 00:10:01.360 align:start position:0%
+so obviously you can see it is pretty
+ 
+
+00:10:01.360 --> 00:10:04.069 align:start position:0%
+so obviously you can see it is pretty
+simple<00:10:01.760><c> to</c><00:10:02.240><c> understand</c><00:10:02.720><c> that</c><00:10:02.959><c> it</c><00:10:03.120><c> is</c><00:10:03.760><c> actually</c>
+
+00:10:04.069 --> 00:10:04.079 align:start position:0%
+simple to understand that it is actually
+ 
+
+00:10:04.079 --> 00:10:06.389 align:start position:0%
+simple to understand that it is actually
+doing<00:10:04.399><c> the</c><00:10:04.560><c> intersection</c><00:10:05.600><c> of</c><00:10:05.760><c> the</c><00:10:05.920><c> two</c><00:10:06.079><c> data</c>
+
+00:10:06.389 --> 00:10:06.399 align:start position:0%
+doing the intersection of the two data
+ 
+
+00:10:06.399 --> 00:10:09.269 align:start position:0%
+doing the intersection of the two data
+frames<00:10:07.120><c> now</c><00:10:07.440><c> again</c><00:10:07.760><c> if</c><00:10:07.920><c> you</c><00:10:08.079><c> do</c><00:10:08.240><c> it</c><00:10:08.640><c> with</c><00:10:08.880><c> the</c>
+
+00:10:09.269 --> 00:10:09.279 align:start position:0%
+frames now again if you do it with the
+ 
+
+00:10:09.279 --> 00:10:12.150 align:start position:0%
+frames now again if you do it with the
+reverse<00:10:09.839><c> numbers</c><00:10:10.320><c> i</c><00:10:10.480><c> mean</c><00:10:11.040><c> with</c><00:10:11.200><c> the</c><00:10:11.279><c> reverse</c>
+
+00:10:12.150 --> 00:10:12.160 align:start position:0%
+reverse numbers i mean with the reverse
+ 
+
+00:10:12.160 --> 00:10:15.509 align:start position:0%
+reverse numbers i mean with the reverse
+sequence<00:10:12.720><c> of</c><00:10:12.800><c> the</c><00:10:13.440><c> data</c><00:10:13.760><c> frames</c><00:10:14.480><c> now</c><00:10:14.720><c> login</c><00:10:15.120><c> id</c>
+
+00:10:15.509 --> 00:10:15.519 align:start position:0%
+sequence of the data frames now login id
+ 
+
+00:10:15.519 --> 00:10:16.710 align:start position:0%
+sequence of the data frames now login id
+will<00:10:15.760><c> come</c><00:10:16.000><c> first</c><00:10:16.320><c> and</c><00:10:16.399><c> then</c><00:10:16.560><c> the</c>
+
+00:10:16.710 --> 00:10:16.720 align:start position:0%
+will come first and then the
+ 
+
+00:10:16.720 --> 00:10:18.949 align:start position:0%
+will come first and then the
+registration<00:10:17.120><c> id</c><00:10:17.360><c> will</c><00:10:17.760><c> come</c><00:10:18.160><c> right</c><00:10:18.640><c> but</c><00:10:18.800><c> the</c>
+
+00:10:18.949 --> 00:10:18.959 align:start position:0%
+registration id will come right but the
+ 
+
+00:10:18.959 --> 00:10:21.670 align:start position:0%
+registration id will come right but the
+names<00:10:19.360><c> are</c><00:10:19.600><c> consistent</c><00:10:20.160><c> rohit</c><00:10:20.560><c> and</c><00:10:20.640><c> kohli</c>
+
+00:10:21.670 --> 00:10:21.680 align:start position:0%
+names are consistent rohit and kohli
+ 
+
+00:10:21.680 --> 00:10:22.790 align:start position:0%
+names are consistent rohit and kohli
+but<00:10:22.000><c> i</c><00:10:22.079><c> mean</c>
+
+00:10:22.790 --> 00:10:22.800 align:start position:0%
+but i mean
+ 
+
+00:10:22.800 --> 00:10:25.269 align:start position:0%
+but i mean
+if<00:10:22.959><c> you</c><00:10:23.120><c> are</c><00:10:23.360><c> only</c><00:10:23.760><c> focused</c><00:10:24.320><c> about</c><00:10:24.640><c> the</c><00:10:24.800><c> values</c>
+
+00:10:25.269 --> 00:10:25.279 align:start position:0%
+if you are only focused about the values
+ 
+
+00:10:25.279 --> 00:10:27.829 align:start position:0%
+if you are only focused about the values
+which<00:10:25.519><c> are</c><00:10:25.600><c> coming</c><00:10:25.920><c> up</c><00:10:26.480><c> so</c><00:10:26.800><c> rohit</c><00:10:27.200><c> and</c><00:10:27.279><c> kohli</c>
+
+00:10:27.829 --> 00:10:27.839 align:start position:0%
+which are coming up so rohit and kohli
+ 
+
+00:10:27.839 --> 00:10:30.470 align:start position:0%
+which are coming up so rohit and kohli
+is<00:10:28.000><c> in</c><00:10:28.160><c> the</c><00:10:28.240><c> same</c><00:10:28.480><c> order</c><00:10:29.279><c> but</c><00:10:29.680><c> the</c><00:10:29.920><c> login</c><00:10:30.320><c> id</c>
+
+00:10:30.470 --> 00:10:30.480 align:start position:0%
+is in the same order but the login id
+ 
+
+00:10:30.480 --> 00:10:32.389 align:start position:0%
+is in the same order but the login id
+and<00:10:30.560><c> restriction</c><00:10:31.040><c> id</c><00:10:31.600><c> locations</c><00:10:32.079><c> have</c><00:10:32.240><c> been</c>
+
+00:10:32.389 --> 00:10:32.399 align:start position:0%
+and restriction id locations have been
+ 
+
+00:10:32.399 --> 00:10:34.870 align:start position:0%
+and restriction id locations have been
+swapped<00:10:32.800><c> in</c><00:10:32.880><c> the</c><00:10:32.959><c> data</c><00:10:33.279><c> frame</c>
+
+00:10:34.870 --> 00:10:34.880 align:start position:0%
+swapped in the data frame
+ 
+
+00:10:34.880 --> 00:10:37.910 align:start position:0%
+swapped in the data frame
+now<00:10:35.200><c> if</c><00:10:35.360><c> i</c><00:10:35.519><c> talk</c><00:10:35.760><c> about</c><00:10:36.320><c> left</c><00:10:36.560><c> and</c><00:10:36.720><c> right</c><00:10:37.120><c> merge</c>
+
+00:10:37.910 --> 00:10:37.920 align:start position:0%
+now if i talk about left and right merge
+ 
+
+00:10:37.920 --> 00:10:40.949 align:start position:0%
+now if i talk about left and right merge
+in<00:10:38.079><c> this</c><00:10:38.560><c> the</c><00:10:38.720><c> order</c><00:10:39.040><c> matters</c><00:10:39.440><c> a</c><00:10:39.519><c> lot</c><00:10:40.079><c> right</c>
+
+00:10:40.949 --> 00:10:40.959 align:start position:0%
+in this the order matters a lot right
+ 
+
+00:10:40.959 --> 00:10:44.069 align:start position:0%
+in this the order matters a lot right
+by<00:10:41.680><c> now</c><00:10:42.079><c> simply</c><00:10:42.560><c> because</c><00:10:43.200><c> i</c><00:10:43.360><c> have</c><00:10:43.519><c> to</c><00:10:43.600><c> define</c>
+
+00:10:44.069 --> 00:10:44.079 align:start position:0%
+by now simply because i have to define
+ 
+
+00:10:44.079 --> 00:10:46.150 align:start position:0%
+by now simply because i have to define
+that<00:10:44.399><c> which</c><00:10:44.800><c> data</c><00:10:45.120><c> frame</c><00:10:45.360><c> is</c><00:10:45.519><c> the</c><00:10:45.680><c> left</c><00:10:45.920><c> one</c>
+
+00:10:46.150 --> 00:10:46.160 align:start position:0%
+that which data frame is the left one
+ 
+
+00:10:46.160 --> 00:10:48.949 align:start position:0%
+that which data frame is the left one
+which<00:10:46.399><c> one</c><00:10:46.640><c> is</c><00:10:46.720><c> the</c><00:10:46.880><c> right</c><00:10:47.120><c> one</c><00:10:47.760><c> so</c><00:10:48.079><c> if</c><00:10:48.240><c> i</c><00:10:48.720><c> do</c>
+
+00:10:48.949 --> 00:10:48.959 align:start position:0%
+which one is the right one so if i do
+ 
+
+00:10:48.959 --> 00:10:51.269 align:start position:0%
+which one is the right one so if i do
+this<00:10:49.120><c> command</c><00:10:49.600><c> of</c><00:10:49.760><c> pd</c><00:10:50.079><c> dot</c><00:10:50.399><c> merge</c><00:10:50.800><c> left</c><00:10:51.120><c> equal</c>
+
+00:10:51.269 --> 00:10:51.279 align:start position:0%
+this command of pd dot merge left equal
+ 
+
+00:10:51.279 --> 00:10:53.750 align:start position:0%
+this command of pd dot merge left equal
+to<00:10:51.440><c> registration</c><00:10:51.839><c> right</c><00:10:52.079><c> equal</c><00:10:52.320><c> to</c><00:10:52.399><c> login</c>
+
+00:10:53.750 --> 00:10:53.760 align:start position:0%
+to registration right equal to login
+ 
+
+00:10:53.760 --> 00:10:55.990 align:start position:0%
+to registration right equal to login
+and<00:10:54.000><c> how</c><00:10:54.240><c> equal</c><00:10:54.480><c> to</c><00:10:54.560><c> left</c><00:10:55.200><c> how</c><00:10:55.360><c> equal</c><00:10:55.600><c> to</c><00:10:55.760><c> left</c>
+
+00:10:55.990 --> 00:10:56.000 align:start position:0%
+and how equal to left how equal to left
+ 
+
+00:10:56.000 --> 00:10:58.470 align:start position:0%
+and how equal to left how equal to left
+means<00:10:56.320><c> that</c><00:10:56.560><c> i</c><00:10:56.640><c> am</c><00:10:56.800><c> doing</c><00:10:57.200><c> a</c><00:10:57.440><c> left</c><00:10:57.760><c> join</c><00:10:58.160><c> right</c>
+
+00:10:58.470 --> 00:10:58.480 align:start position:0%
+means that i am doing a left join right
+ 
+
+00:10:58.480 --> 00:11:01.190 align:start position:0%
+means that i am doing a left join right
+i<00:10:58.560><c> am</c><00:10:58.640><c> doing</c><00:10:58.880><c> a</c><00:10:58.959><c> left</c><00:10:59.279><c> merge</c><00:11:00.079><c> now</c><00:11:00.560><c> now</c><00:11:00.720><c> because</c>
+
+00:11:01.190 --> 00:11:01.200 align:start position:0%
+i am doing a left merge now now because
+ 
+
+00:11:01.200 --> 00:11:03.509 align:start position:0%
+i am doing a left merge now now because
+there<00:11:01.440><c> is</c><00:11:01.519><c> this</c><00:11:02.160><c> uh</c>
+
+00:11:03.509 --> 00:11:03.519 align:start position:0%
+there is this uh
+ 
+
+00:11:03.519 --> 00:11:06.389 align:start position:0%
+there is this uh
+registration<00:11:04.160><c> data</c><00:11:04.480><c> frame</c><00:11:05.200><c> which</c><00:11:05.519><c> is</c><00:11:05.920><c> being</c>
+
+00:11:06.389 --> 00:11:06.399 align:start position:0%
+registration data frame which is being
+ 
+
+00:11:06.399 --> 00:11:09.030 align:start position:0%
+registration data frame which is being
+covered<00:11:06.800><c> by</c><00:11:07.040><c> how</c><00:11:07.200><c> equal</c><00:11:07.440><c> to</c><00:11:07.600><c> left</c><00:11:08.000><c> so</c><00:11:08.480><c> left</c>
+
+00:11:09.030 --> 00:11:09.040 align:start position:0%
+covered by how equal to left so left
+ 
+
+00:11:09.040 --> 00:11:11.350 align:start position:0%
+covered by how equal to left so left
+merge<00:11:09.680><c> will</c><00:11:09.920><c> be</c><00:11:10.079><c> done</c><00:11:10.320><c> in</c><00:11:10.480><c> this</c>
+
+00:11:11.350 --> 00:11:11.360 align:start position:0%
+merge will be done in this
+ 
+
+00:11:11.360 --> 00:11:13.030 align:start position:0%
+merge will be done in this
+i<00:11:11.519><c> mean</c><00:11:11.760><c> all</c><00:11:11.920><c> the</c><00:11:12.079><c> names</c><00:11:12.399><c> in</c><00:11:12.480><c> the</c><00:11:12.640><c> registration</c>
+
+00:11:13.030 --> 00:11:13.040 align:start position:0%
+i mean all the names in the registration
+ 
+
+00:11:13.040 --> 00:11:15.190 align:start position:0%
+i mean all the names in the registration
+data<00:11:13.360><c> frame</c><00:11:13.600><c> will</c><00:11:13.760><c> come</c><00:11:14.000><c> up</c><00:11:14.399><c> dhoni</c><00:11:14.800><c> rohit</c>
+
+00:11:15.190 --> 00:11:15.200 align:start position:0%
+data frame will come up dhoni rohit
+ 
+
+00:11:15.200 --> 00:11:17.350 align:start position:0%
+data frame will come up dhoni rohit
+kohli<00:11:15.519><c> and</c><00:11:15.680><c> sachin</c><00:11:16.320><c> and</c><00:11:16.560><c> all</c><00:11:16.800><c> these</c><00:11:17.120><c> four</c>
+
+00:11:17.350 --> 00:11:17.360 align:start position:0%
+kohli and sachin and all these four
+ 
+
+00:11:17.360 --> 00:11:19.910 align:start position:0%
+kohli and sachin and all these four
+names<00:11:17.600><c> will</c><00:11:17.760><c> be</c><00:11:17.920><c> tested</c><00:11:18.399><c> if</c><00:11:18.640><c> they</c><00:11:18.880><c> are</c><00:11:19.200><c> also</c><00:11:19.760><c> in</c>
+
+00:11:19.910 --> 00:11:19.920 align:start position:0%
+names will be tested if they are also in
+ 
+
+00:11:19.920 --> 00:11:20.630 align:start position:0%
+names will be tested if they are also in
+the
+
+00:11:20.630 --> 00:11:20.640 align:start position:0%
+the
+ 
+
+00:11:20.640 --> 00:11:23.110 align:start position:0%
+the
+uh<00:11:21.200><c> right</c><00:11:21.440><c> data</c><00:11:21.760><c> frame</c><00:11:22.240><c> but</c><00:11:22.480><c> only</c><00:11:22.640><c> rohit</c><00:11:23.040><c> and</c>
+
+00:11:23.110 --> 00:11:23.120 align:start position:0%
+uh right data frame but only rohit and
+ 
+
+00:11:23.120 --> 00:11:24.630 align:start position:0%
+uh right data frame but only rohit and
+kohli<00:11:23.440><c> was</c><00:11:23.680><c> there</c><00:11:23.920><c> so</c>
+
+00:11:24.630 --> 00:11:24.640 align:start position:0%
+kohli was there so
+ 
+
+00:11:24.640 --> 00:11:26.870 align:start position:0%
+kohli was there so
+rohit<00:11:24.959><c> and</c><00:11:25.040><c> kohli</c><00:11:25.440><c> have</c><00:11:25.680><c> their</c><00:11:26.399><c> numbers</c><00:11:26.800><c> in</c>
+
+00:11:26.870 --> 00:11:26.880 align:start position:0%
+rohit and kohli have their numbers in
+ 
+
+00:11:26.880 --> 00:11:29.590 align:start position:0%
+rohit and kohli have their numbers in
+the<00:11:27.040><c> login</c><00:11:27.440><c> ids</c><00:11:28.160><c> but</c><00:11:28.640><c> dhoni</c><00:11:29.040><c> and</c><00:11:29.120><c> sachin</c><00:11:29.519><c> are</c>
+
+00:11:29.590 --> 00:11:29.600 align:start position:0%
+the login ids but dhoni and sachin are
+ 
+
+00:11:29.600 --> 00:11:32.230 align:start position:0%
+the login ids but dhoni and sachin are
+not<00:11:29.839><c> having</c><00:11:30.160><c> it</c><00:11:30.560><c> so</c><00:11:30.800><c> n</c><00:11:31.120><c> values</c><00:11:31.519><c> have</c><00:11:31.680><c> been</c><00:11:31.920><c> put</c>
+
+00:11:32.230 --> 00:11:32.240 align:start position:0%
+not having it so n values have been put
+ 
+
+00:11:32.240 --> 00:11:34.230 align:start position:0%
+not having it so n values have been put
+at<00:11:32.399><c> this</c><00:11:32.640><c> place</c><00:11:33.279><c> i</c><00:11:33.360><c> mean</c>
+
+00:11:34.230 --> 00:11:34.240 align:start position:0%
+at this place i mean
+ 
+
+00:11:34.240 --> 00:11:36.470 align:start position:0%
+at this place i mean
+left<00:11:34.560><c> merge</c><00:11:34.959><c> means</c><00:11:35.279><c> that</c><00:11:35.519><c> we</c><00:11:35.760><c> have</c><00:11:35.920><c> to</c><00:11:36.000><c> cover</c>
+
+00:11:36.470 --> 00:11:36.480 align:start position:0%
+left merge means that we have to cover
+ 
+
+00:11:36.480 --> 00:11:38.230 align:start position:0%
+left merge means that we have to cover
+all<00:11:36.640><c> the</c><00:11:36.880><c> rows</c><00:11:37.279><c> of</c><00:11:37.440><c> the</c>
+
+00:11:38.230 --> 00:11:38.240 align:start position:0%
+all the rows of the
+ 
+
+00:11:38.240 --> 00:11:40.790 align:start position:0%
+all the rows of the
+left<00:11:38.720><c> data</c><00:11:39.120><c> frame</c><00:11:39.839><c> and</c><00:11:40.000><c> if</c><00:11:40.160><c> the</c><00:11:40.320><c> value</c><00:11:40.560><c> is</c><00:11:40.640><c> not</c>
+
+00:11:40.790 --> 00:11:40.800 align:start position:0%
+left data frame and if the value is not
+ 
+
+00:11:40.800 --> 00:11:42.389 align:start position:0%
+left data frame and if the value is not
+there<00:11:41.040><c> on</c><00:11:41.120><c> the</c><00:11:41.200><c> right</c><00:11:41.440><c> data</c><00:11:41.680><c> frame</c>
+
+00:11:42.389 --> 00:11:42.399 align:start position:0%
+there on the right data frame
+ 
+
+00:11:42.399 --> 00:11:45.190 align:start position:0%
+there on the right data frame
+then<00:11:42.720><c> you</c><00:11:42.880><c> can</c><00:11:43.040><c> give</c><00:11:43.279><c> a</c><00:11:43.519><c> any</c><00:11:44.000><c> value</c><00:11:44.640><c> inside</c><00:11:45.040><c> it</c>
+
+00:11:45.190 --> 00:11:45.200 align:start position:0%
+then you can give a any value inside it
+ 
+
+00:11:45.200 --> 00:11:47.670 align:start position:0%
+then you can give a any value inside it
+otherwise<00:11:46.079><c> uh</c><00:11:46.320><c> the</c><00:11:46.480><c> values</c><00:11:46.800><c> will</c><00:11:46.959><c> be</c><00:11:47.200><c> given</c><00:11:47.519><c> as</c>
+
+00:11:47.670 --> 00:11:47.680 align:start position:0%
+otherwise uh the values will be given as
+ 
+
+00:11:47.680 --> 00:11:48.790 align:start position:0%
+otherwise uh the values will be given as
+the<00:11:47.839><c> output</c>
+
+00:11:48.790 --> 00:11:48.800 align:start position:0%
+the output
+ 
+
+00:11:48.800 --> 00:11:50.550 align:start position:0%
+the output
+again<00:11:49.040><c> for</c><00:11:49.279><c> the</c><00:11:49.360><c> right</c><00:11:49.600><c> merge</c><00:11:50.079><c> you</c><00:11:50.320><c> have</c><00:11:50.480><c> to</c>
+
+00:11:50.550 --> 00:11:50.560 align:start position:0%
+again for the right merge you have to
+ 
+
+00:11:50.560 --> 00:11:53.269 align:start position:0%
+again for the right merge you have to
+consider<00:11:51.200><c> all</c><00:11:51.360><c> the</c><00:11:51.440><c> values</c><00:11:51.760><c> in</c><00:11:51.839><c> the</c><00:11:52.000><c> logins</c><00:11:52.880><c> uh</c>
+
+00:11:53.269 --> 00:11:53.279 align:start position:0%
+consider all the values in the logins uh
+ 
+
+00:11:53.279 --> 00:11:55.430 align:start position:0%
+consider all the values in the logins uh
+data<00:11:53.600><c> frame</c><00:11:53.920><c> here</c><00:11:54.480><c> so</c><00:11:54.720><c> all</c><00:11:54.880><c> the</c><00:11:54.959><c> values</c><00:11:55.279><c> of</c>
+
+00:11:55.430 --> 00:11:55.440 align:start position:0%
+data frame here so all the values of
+ 
+
+00:11:55.440 --> 00:11:57.910 align:start position:0%
+data frame here so all the values of
+logging<00:11:55.680><c> data</c><00:11:55.920><c> frame</c><00:11:56.079><c> will</c><00:11:56.240><c> be</c><00:11:56.399><c> given</c><00:11:57.120><c> uh</c><00:11:57.680><c> you</c>
+
+00:11:57.910 --> 00:11:57.920 align:start position:0%
+logging data frame will be given uh you
+ 
+
+00:11:57.920 --> 00:12:00.790 align:start position:0%
+logging data frame will be given uh you
+raj<00:11:58.480><c> rohit</c><00:11:58.880><c> boomerang</c><00:11:59.279><c> kohli</c><00:12:00.000><c> and</c><00:12:00.320><c> if</c><00:12:00.560><c> there</c>
+
+00:12:00.790 --> 00:12:00.800 align:start position:0%
+raj rohit boomerang kohli and if there
+ 
+
+00:12:00.800 --> 00:12:03.350 align:start position:0%
+raj rohit boomerang kohli and if there
+was<00:12:01.040><c> a</c><00:12:01.279><c> value</c><00:12:01.680><c> available</c><00:12:02.160><c> in</c><00:12:02.240><c> registrations</c>
+
+00:12:03.350 --> 00:12:03.360 align:start position:0%
+was a value available in registrations
+ 
+
+00:12:03.360 --> 00:12:05.190 align:start position:0%
+was a value available in registrations
+data<00:12:03.680><c> frame</c><00:12:04.160><c> the</c><00:12:04.320><c> value</c><00:12:04.639><c> will</c><00:12:04.720><c> be</c><00:12:04.880><c> returned</c>
+
+00:12:05.190 --> 00:12:05.200 align:start position:0%
+data frame the value will be returned
+ 
+
+00:12:05.200 --> 00:12:06.870 align:start position:0%
+data frame the value will be returned
+otherwise<00:12:05.760><c> and</c><00:12:05.839><c> then</c><00:12:06.079><c> value</c><00:12:06.560><c> will</c><00:12:06.800><c> be</c>
+
+00:12:06.870 --> 00:12:06.880 align:start position:0%
+otherwise and then value will be
+ 
+
+00:12:06.880 --> 00:12:09.269 align:start position:0%
+otherwise and then value will be
+returned<00:12:07.360><c> for</c><00:12:07.600><c> that</c><00:12:07.760><c> particular</c><00:12:08.320><c> name</c>
+
+00:12:09.269 --> 00:12:09.279 align:start position:0%
+returned for that particular name
+ 
+
+00:12:09.279 --> 00:12:11.350 align:start position:0%
+returned for that particular name
+now<00:12:09.519><c> outer</c><00:12:09.920><c> merge</c>
+
+00:12:11.350 --> 00:12:11.360 align:start position:0%
+now outer merge
+ 
+
+00:12:11.360 --> 00:12:13.750 align:start position:0%
+now outer merge
+now<00:12:11.519><c> if</c><00:12:11.680><c> i</c><00:12:11.839><c> talk</c><00:12:12.000><c> about</c><00:12:12.160><c> the</c><00:12:12.480><c> outer</c><00:12:12.880><c> merge</c><00:12:13.519><c> it</c>
+
+00:12:13.750 --> 00:12:13.760 align:start position:0%
+now if i talk about the outer merge it
+ 
+
+00:12:13.760 --> 00:12:15.670 align:start position:0%
+now if i talk about the outer merge it
+means<00:12:14.079><c> that</c><00:12:14.399><c> it</c><00:12:14.560><c> will</c><00:12:14.800><c> grab</c><00:12:15.120><c> all</c><00:12:15.279><c> the</c><00:12:15.440><c> names</c>
+
+00:12:15.670 --> 00:12:15.680 align:start position:0%
+means that it will grab all the names
+ 
+
+00:12:15.680 --> 00:12:18.710 align:start position:0%
+means that it will grab all the names
+from<00:12:15.920><c> both</c><00:12:16.160><c> the</c><00:12:16.240><c> tables</c><00:12:17.040><c> so</c><00:12:17.360><c> all</c><00:12:17.680><c> the</c>
+
+00:12:18.710 --> 00:12:18.720 align:start position:0%
+from both the tables so all the
+ 
+
+00:12:18.720 --> 00:12:20.069 align:start position:0%
+from both the tables so all the
+names<00:12:19.040><c> will</c><00:12:19.200><c> be</c>
+
+00:12:20.069 --> 00:12:20.079 align:start position:0%
+names will be
+ 
+
+00:12:20.079 --> 00:12:23.350 align:start position:0%
+names will be
+uh<00:12:20.560><c> grabbed</c><00:12:21.360><c> and</c><00:12:21.920><c> it</c><00:12:22.079><c> will</c><00:12:22.240><c> be</c><00:12:22.560><c> done</c><00:12:22.959><c> on</c><00:12:23.200><c> the</c>
+
+00:12:23.350 --> 00:12:23.360 align:start position:0%
+uh grabbed and it will be done on the
+ 
+
+00:12:23.360 --> 00:12:26.550 align:start position:0%
+uh grabbed and it will be done on the
+name<00:12:24.240><c> so</c><00:12:24.720><c> let's</c><00:12:24.959><c> say</c><00:12:25.200><c> that</c><00:12:25.519><c> dhoni</c><00:12:25.920><c> rohit</c><00:12:26.240><c> kohli</c>
+
+00:12:26.550 --> 00:12:26.560 align:start position:0%
+name so let's say that dhoni rohit kohli
+ 
+
+00:12:26.560 --> 00:12:28.310 align:start position:0%
+name so let's say that dhoni rohit kohli
+sachin<00:12:26.959><c> i</c><00:12:27.040><c> mean</c><00:12:27.279><c> these</c><00:12:27.519><c> were</c><00:12:27.680><c> the</c><00:12:27.839><c> four</c><00:12:28.079><c> names</c>
+
+00:12:28.310 --> 00:12:28.320 align:start position:0%
+sachin i mean these were the four names
+ 
+
+00:12:28.320 --> 00:12:30.230 align:start position:0%
+sachin i mean these were the four names
+in<00:12:28.399><c> the</c><00:12:28.560><c> registration</c><00:12:29.040><c> and</c><00:12:29.120><c> then</c><00:12:29.279><c> the</c><00:12:29.440><c> login</c>
+
+00:12:30.230 --> 00:12:30.240 align:start position:0%
+in the registration and then the login
+ 
+
+00:12:30.240 --> 00:12:32.470 align:start position:0%
+in the registration and then the login
+had<00:12:30.480><c> the</c><00:12:30.639><c> other</c><00:12:30.880><c> names</c><00:12:31.200><c> i</c><00:12:31.279><c> mean</c><00:12:31.519><c> including</c>
+
+00:12:32.470 --> 00:12:32.480 align:start position:0%
+had the other names i mean including
+ 
+
+00:12:32.480 --> 00:12:33.590 align:start position:0%
+had the other names i mean including
+boomerang
+
+00:12:33.590 --> 00:12:33.600 align:start position:0%
+boomerang
+ 
+
+00:12:33.600 --> 00:12:34.389 align:start position:0%
+boomerang
+so
+
+00:12:34.389 --> 00:12:34.399 align:start position:0%
+so
+ 
+
+00:12:34.399 --> 00:12:35.990 align:start position:0%
+so
+a<00:12:34.800><c> overall</c>
+
+00:12:35.990 --> 00:12:36.000 align:start position:0%
+a overall
+ 
+
+00:12:36.000 --> 00:12:38.230 align:start position:0%
+a overall
+merging<00:12:36.399><c> has</c><00:12:36.560><c> been</c><00:12:36.720><c> done</c><00:12:36.959><c> here</c><00:12:37.600><c> so</c><00:12:37.760><c> whatever</c>
+
+00:12:38.230 --> 00:12:38.240 align:start position:0%
+merging has been done here so whatever
+ 
+
+00:12:38.240 --> 00:12:39.509 align:start position:0%
+merging has been done here so whatever
+is<00:12:38.399><c> there</c><00:12:38.800><c> in</c><00:12:38.959><c> the</c><00:12:39.120><c> registration</c>
+
+00:12:39.509 --> 00:12:39.519 align:start position:0%
+is there in the registration
+ 
+
+00:12:39.519 --> 00:12:41.910 align:start position:0%
+is there in the registration
+registration<00:12:40.079><c> id</c><00:12:40.480><c> is</c><00:12:40.639><c> there</c><00:12:40.959><c> and</c><00:12:41.440><c> if</c><00:12:41.600><c> it</c><00:12:41.760><c> is</c>
+
+00:12:41.910 --> 00:12:41.920 align:start position:0%
+registration id is there and if it is
+ 
+
+00:12:41.920 --> 00:12:44.629 align:start position:0%
+registration id is there and if it is
+not<00:12:42.160><c> in</c><00:12:42.240><c> the</c><00:12:42.480><c> login</c><00:12:42.959><c> login</c><00:12:43.360><c> id</c><00:12:43.600><c> is</c><00:12:43.760><c> nan</c><00:12:44.480><c> and</c>
+
+00:12:44.629 --> 00:12:44.639 align:start position:0%
+not in the login login id is nan and
+ 
+
+00:12:44.639 --> 00:12:47.750 align:start position:0%
+not in the login login id is nan and
+similarly<00:12:45.279><c> vice</c><00:12:45.519><c> versa</c><00:12:46.399><c> so</c>
+
+00:12:47.750 --> 00:12:47.760 align:start position:0%
+similarly vice versa so
+ 
+
+00:12:47.760 --> 00:12:49.910 align:start position:0%
+similarly vice versa so
+that<00:12:48.000><c> is</c><00:12:48.240><c> how</c><00:12:48.720><c> the</c>
+
+00:12:49.910 --> 00:12:49.920 align:start position:0%
+that is how the
+ 
+
+00:12:49.920 --> 00:12:52.069 align:start position:0%
+that is how the
+inner<00:12:50.320><c> merge</c><00:12:50.800><c> left</c><00:12:51.040><c> and</c><00:12:51.120><c> right</c><00:12:51.440><c> merge</c><00:12:51.839><c> and</c><00:12:51.920><c> the</c>
+
+00:12:52.069 --> 00:12:52.079 align:start position:0%
+inner merge left and right merge and the
+ 
+
+00:12:52.079 --> 00:12:53.590 align:start position:0%
+inner merge left and right merge and the
+outer<00:12:52.399><c> merge</c><00:12:52.720><c> works</c>
+
+00:12:53.590 --> 00:12:53.600 align:start position:0%
+outer merge works
+ 
+
+00:12:53.600 --> 00:12:55.829 align:start position:0%
+outer merge works
+right<00:12:54.160><c> now</c><00:12:54.399><c> let's</c><00:12:54.720><c> cover</c>
+
+00:12:55.829 --> 00:12:55.839 align:start position:0%
+right now let's cover
+ 
+
+00:12:55.839 --> 00:12:58.310 align:start position:0%
+right now let's cover
+if<00:12:56.079><c> we</c><00:12:56.320><c> want</c><00:12:56.560><c> to</c><00:12:56.800><c> join</c><00:12:57.120><c> on</c><00:12:57.279><c> an</c><00:12:57.440><c> index</c>
+
+00:12:58.310 --> 00:12:58.320 align:start position:0%
+if we want to join on an index
+ 
+
+00:12:58.320 --> 00:13:00.310 align:start position:0%
+if we want to join on an index
+instead<00:12:58.560><c> of</c><00:12:58.720><c> a</c><00:12:58.800><c> column</c><00:12:59.200><c> now</c><00:12:59.360><c> till</c><00:12:59.680><c> now</c><00:12:59.920><c> we</c><00:13:00.079><c> were</c>
+
+00:13:00.310 --> 00:13:00.320 align:start position:0%
+instead of a column now till now we were
+ 
+
+00:13:00.320 --> 00:13:02.389 align:start position:0%
+instead of a column now till now we were
+joining<00:13:00.800><c> through</c><00:13:00.959><c> the</c><00:13:01.200><c> column</c><00:13:01.519><c> names</c><00:13:02.240><c> the</c>
+
+00:13:02.389 --> 00:13:02.399 align:start position:0%
+joining through the column names the
+ 
+
+00:13:02.399 --> 00:13:05.190 align:start position:0%
+joining through the column names the
+column<00:13:02.720><c> name</c><00:13:02.959><c> was</c><00:13:03.279><c> name</c><00:13:04.079><c> uh</c>
+
+00:13:05.190 --> 00:13:05.200 align:start position:0%
+column name was name uh
+ 
+
+00:13:05.200 --> 00:13:07.590 align:start position:0%
+column name was name uh
+and<00:13:05.440><c> uh</c><00:13:05.680><c> we</c><00:13:06.000><c> we</c><00:13:06.399><c> were</c><00:13:06.720><c> working</c><00:13:07.040><c> on</c><00:13:07.200><c> the</c><00:13:07.360><c> two</c>
+
+00:13:07.590 --> 00:13:07.600 align:start position:0%
+and uh we we were working on the two
+ 
+
+00:13:07.600 --> 00:13:09.990 align:start position:0%
+and uh we we were working on the two
+data<00:13:07.839><c> frames</c><00:13:08.079><c> using</c><00:13:08.399><c> the</c><00:13:08.720><c> name</c><00:13:09.040><c> column</c><00:13:09.760><c> but</c>
+
+00:13:09.990 --> 00:13:10.000 align:start position:0%
+data frames using the name column but
+ 
+
+00:13:10.000 --> 00:13:12.150 align:start position:0%
+data frames using the name column but
+now<00:13:10.240><c> if</c><00:13:10.399><c> i</c><00:13:10.800><c> let's</c><00:13:11.040><c> say</c><00:13:11.279><c> work</c>
+
+00:13:12.150 --> 00:13:12.160 align:start position:0%
+now if i let's say work
+ 
+
+00:13:12.160 --> 00:13:14.389 align:start position:0%
+now if i let's say work
+now<00:13:12.320><c> if</c><00:13:12.880><c> let's</c><00:13:13.120><c> say</c><00:13:13.279><c> that</c><00:13:13.519><c> i</c><00:13:13.600><c> want</c><00:13:13.839><c> to</c><00:13:13.920><c> work</c><00:13:14.240><c> on</c>
+
+00:13:14.389 --> 00:13:14.399 align:start position:0%
+now if let's say that i want to work on
+ 
+
+00:13:14.399 --> 00:13:15.750 align:start position:0%
+now if let's say that i want to work on
+the<00:13:14.639><c> indices</c>
+
+00:13:15.750 --> 00:13:15.760 align:start position:0%
+the indices
+ 
+
+00:13:15.760 --> 00:13:18.150 align:start position:0%
+the indices
+so<00:13:16.480><c> let's</c><00:13:16.720><c> say</c><00:13:16.880><c> that</c><00:13:17.120><c> i</c><00:13:17.200><c> want</c><00:13:17.440><c> to</c><00:13:17.760><c> work</c><00:13:18.000><c> on</c><00:13:18.079><c> the</c>
+
+00:13:18.150 --> 00:13:18.160 align:start position:0%
+so let's say that i want to work on the
+ 
+
+00:13:18.160 --> 00:13:19.829 align:start position:0%
+so let's say that i want to work on the
+indices<00:13:18.639><c> so</c><00:13:19.040><c> i</c><00:13:19.120><c> have</c><00:13:19.279><c> converted</c><00:13:19.680><c> the</c>
+
+00:13:19.829 --> 00:13:19.839 align:start position:0%
+indices so i have converted the
+ 
+
+00:13:19.839 --> 00:13:22.150 align:start position:0%
+indices so i have converted the
+registrations<00:13:20.720><c> uh</c><00:13:20.959><c> data</c><00:13:21.440><c> data</c><00:13:21.760><c> frame</c><00:13:22.000><c> as</c>
+
+00:13:22.150 --> 00:13:22.160 align:start position:0%
+registrations uh data data frame as
+ 
+
+00:13:22.160 --> 00:13:24.470 align:start position:0%
+registrations uh data data frame as
+restriction<00:13:22.560><c> dot</c><00:13:22.800><c> set</c><00:13:23.120><c> index</c><00:13:23.519><c> name</c>
+
+00:13:24.470 --> 00:13:24.480 align:start position:0%
+restriction dot set index name
+ 
+
+00:13:24.480 --> 00:13:26.870 align:start position:0%
+restriction dot set index name
+right<00:13:24.800><c> so</c><00:13:25.440><c> initially</c><00:13:26.000><c> registration</c><00:13:26.480><c> id</c><00:13:26.639><c> was</c>
+
+00:13:26.870 --> 00:13:26.880 align:start position:0%
+right so initially registration id was
+ 
+
+00:13:26.880 --> 00:13:29.509 align:start position:0%
+right so initially registration id was
+on<00:13:26.959><c> the</c><00:13:27.040><c> left</c><00:13:27.360><c> name</c><00:13:27.600><c> was</c><00:13:27.920><c> the</c><00:13:28.320><c> second</c><00:13:28.720><c> column</c>
+
+00:13:29.509 --> 00:13:29.519 align:start position:0%
+on the left name was the second column
+ 
+
+00:13:29.519 --> 00:13:32.629 align:start position:0%
+on the left name was the second column
+but<00:13:30.079><c> in</c><00:13:30.240><c> this</c><00:13:30.720><c> now</c><00:13:31.120><c> we</c><00:13:31.360><c> have</c><00:13:31.600><c> this</c><00:13:31.920><c> name</c><00:13:32.320><c> dhoni</c>
+
+00:13:32.629 --> 00:13:32.639 align:start position:0%
+but in this now we have this name dhoni
+ 
+
+00:13:32.639 --> 00:13:35.190 align:start position:0%
+but in this now we have this name dhoni
+rohitkolian<00:13:33.200><c> searching</c><00:13:33.680><c> as</c><00:13:34.000><c> the</c><00:13:34.240><c> indices</c><00:13:34.959><c> and</c>
+
+00:13:35.190 --> 00:13:35.200 align:start position:0%
+rohitkolian searching as the indices and
+ 
+
+00:13:35.200 --> 00:13:36.710 align:start position:0%
+rohitkolian searching as the indices and
+decision<00:13:35.600><c> ids</c><00:13:35.920><c> are</c><00:13:36.000><c> there</c><00:13:36.160><c> one</c><00:13:36.320><c> two</c><00:13:36.480><c> three</c>
+
+00:13:36.710 --> 00:13:36.720 align:start position:0%
+decision ids are there one two three
+ 
+
+00:13:36.720 --> 00:13:40.069 align:start position:0%
+decision ids are there one two three
+four<00:13:37.200><c> and</c><00:13:37.519><c> login</c><00:13:37.920><c> is</c><00:13:38.079><c> as</c><00:13:38.240><c> it</c><00:13:38.399><c> is</c><00:13:39.040><c> so</c>
+
+00:13:40.069 --> 00:13:40.079 align:start position:0%
+four and login is as it is so
+ 
+
+00:13:40.079 --> 00:13:42.069 align:start position:0%
+four and login is as it is so
+earlier<00:13:40.560><c> we</c><00:13:40.800><c> had</c><00:13:40.959><c> this</c><00:13:41.279><c> name</c><00:13:41.519><c> which</c><00:13:41.760><c> was</c><00:13:42.000><c> a</c>
+
+00:13:42.069 --> 00:13:42.079 align:start position:0%
+earlier we had this name which was a
+ 
+
+00:13:42.079 --> 00:13:44.870 align:start position:0%
+earlier we had this name which was a
+column<00:13:42.800><c> in</c><00:13:43.040><c> both</c><00:13:43.279><c> the</c><00:13:43.519><c> data</c><00:13:43.839><c> frames</c><00:13:44.160><c> but</c><00:13:44.720><c> in</c>
+
+00:13:44.870 --> 00:13:44.880 align:start position:0%
+column in both the data frames but in
+ 
+
+00:13:44.880 --> 00:13:46.949 align:start position:0%
+column in both the data frames but in
+the<00:13:45.040><c> logins</c><00:13:45.519><c> now</c><00:13:45.839><c> name</c><00:13:46.079><c> is</c><00:13:46.240><c> that</c>
+
+00:13:46.949 --> 00:13:46.959 align:start position:0%
+the logins now name is that
+ 
+
+00:13:46.959 --> 00:13:48.389 align:start position:0%
+the logins now name is that
+name<00:13:47.279><c> is</c><00:13:47.360><c> the</c><00:13:47.519><c> column</c>
+
+00:13:48.389 --> 00:13:48.399 align:start position:0%
+name is the column
+ 
+
+00:13:48.399 --> 00:13:51.189 align:start position:0%
+name is the column
+but<00:13:48.639><c> for</c><00:13:49.360><c> restorations</c><00:13:50.079><c> data</c><00:13:50.399><c> frame</c><00:13:50.800><c> the</c><00:13:50.959><c> name</c>
+
+00:13:51.189 --> 00:13:51.199 align:start position:0%
+but for restorations data frame the name
+ 
+
+00:13:51.199 --> 00:13:53.910 align:start position:0%
+but for restorations data frame the name
+is<00:13:51.440><c> index</c><00:13:52.079><c> right</c><00:13:52.720><c> now</c><00:13:52.959><c> i</c><00:13:53.120><c> want</c><00:13:53.360><c> to</c><00:13:53.440><c> use</c><00:13:53.600><c> this</c>
+
+00:13:53.910 --> 00:13:53.920 align:start position:0%
+is index right now i want to use this
+ 
+
+00:13:53.920 --> 00:13:55.110 align:start position:0%
+is index right now i want to use this
+index
+
+00:13:55.110 --> 00:13:55.120 align:start position:0%
+index
+ 
+
+00:13:55.120 --> 00:13:58.710 align:start position:0%
+index
+let's<00:13:55.440><c> work</c><00:13:55.680><c> on</c><00:13:55.920><c> it</c><00:13:56.480><c> now</c><00:13:56.720><c> if</c><00:13:56.880><c> i</c><00:13:56.959><c> want</c><00:13:57.199><c> to</c>
+
+00:13:58.710 --> 00:13:58.720 align:start position:0%
+let's work on it now if i want to
+ 
+
+00:13:58.720 --> 00:14:01.509 align:start position:0%
+let's work on it now if i want to
+join<00:13:59.120><c> on</c><00:13:59.760><c> registrations</c><00:14:00.560><c> index</c><00:14:00.959><c> and</c><00:14:01.120><c> logins</c>
+
+00:14:01.509 --> 00:14:01.519 align:start position:0%
+join on registrations index and logins
+ 
+
+00:14:01.519 --> 00:14:05.350 align:start position:0%
+join on registrations index and logins
+name<00:14:01.839><c> column</c><00:14:02.639><c> i</c><00:14:02.800><c> have</c><00:14:02.959><c> to</c><00:14:03.040><c> work</c><00:14:03.279><c> it</c><00:14:03.440><c> like</c><00:14:03.680><c> this</c>
+
+00:14:05.350 --> 00:14:05.360 align:start position:0%
+name column i have to work it like this
+ 
+
+00:14:05.360 --> 00:14:07.750 align:start position:0%
+name column i have to work it like this
+p<00:14:05.680><c> dot</c><00:14:05.920><c> merge</c><00:14:06.160><c> registration</c><00:14:06.720><c> and</c><00:14:06.800><c> logins</c>
+
+00:14:07.750 --> 00:14:07.760 align:start position:0%
+p dot merge registration and logins
+ 
+
+00:14:07.760 --> 00:14:09.829 align:start position:0%
+p dot merge registration and logins
+left<00:14:08.079><c> index</c><00:14:08.399><c> should</c><00:14:08.639><c> be</c><00:14:08.800><c> true</c><00:14:09.279><c> left</c><00:14:09.519><c> index</c>
+
+00:14:09.829 --> 00:14:09.839 align:start position:0%
+left index should be true left index
+ 
+
+00:14:09.839 --> 00:14:10.870 align:start position:0%
+left index should be true left index
+true<00:14:10.079><c> means</c>
+
+00:14:10.870 --> 00:14:10.880 align:start position:0%
+true means
+ 
+
+00:14:10.880 --> 00:14:11.910 align:start position:0%
+true means
+that
+
+00:14:11.910 --> 00:14:11.920 align:start position:0%
+that
+ 
+
+00:14:11.920 --> 00:14:14.710 align:start position:0%
+that
+for<00:14:12.160><c> this</c><00:14:12.399><c> left</c><00:14:12.800><c> name</c><00:14:13.360><c> registrations</c>
+
+00:14:14.710 --> 00:14:14.720 align:start position:0%
+for this left name registrations
+ 
+
+00:14:14.720 --> 00:14:17.030 align:start position:0%
+for this left name registrations
+index<00:14:15.279><c> true</c><00:14:15.600><c> means</c><00:14:15.839><c> that</c><00:14:16.079><c> i</c><00:14:16.240><c> will</c><00:14:16.480><c> be</c><00:14:16.639><c> working</c>
+
+00:14:17.030 --> 00:14:17.040 align:start position:0%
+index true means that i will be working
+ 
+
+00:14:17.040 --> 00:14:20.470 align:start position:0%
+index true means that i will be working
+on<00:14:17.279><c> the</c><00:14:17.680><c> index</c><00:14:18.560><c> so</c><00:14:18.880><c> index</c><00:14:19.360><c> is</c><00:14:19.519><c> name</c><00:14:20.079><c> dhoni</c>
+
+00:14:20.470 --> 00:14:20.480 align:start position:0%
+on the index so index is name dhoni
+ 
+
+00:14:20.480 --> 00:14:22.069 align:start position:0%
+on the index so index is name dhoni
+rohit<00:14:20.800><c> and</c><00:14:20.959><c> kodian</c>
+
+00:14:22.069 --> 00:14:22.079 align:start position:0%
+rohit and kodian
+ 
+
+00:14:22.079 --> 00:14:23.590 align:start position:0%
+rohit and kodian
+and<00:14:22.399><c> for</c><00:14:22.560><c> the</c><00:14:22.720><c> right</c>
+
+00:14:23.590 --> 00:14:23.600 align:start position:0%
+and for the right
+ 
+
+00:14:23.600 --> 00:14:25.829 align:start position:0%
+and for the right
+column<00:14:24.079><c> i</c><00:14:24.240><c> mean</c><00:14:24.560><c> in</c><00:14:24.639><c> the</c><00:14:24.880><c> right</c><00:14:25.199><c> side</c><00:14:25.680><c> of</c>
+
+00:14:25.829 --> 00:14:25.839 align:start position:0%
+column i mean in the right side of
+ 
+
+00:14:25.839 --> 00:14:28.790 align:start position:0%
+column i mean in the right side of
+logins<00:14:26.560><c> i</c><00:14:26.720><c> want</c><00:14:26.959><c> to</c><00:14:27.120><c> work</c><00:14:27.360><c> on</c><00:14:27.519><c> the</c><00:14:27.600><c> column</c>
+
+00:14:28.790 --> 00:14:28.800 align:start position:0%
+logins i want to work on the column
+ 
+
+00:14:28.800 --> 00:14:29.750 align:start position:0%
+logins i want to work on the column
+so
+
+00:14:29.750 --> 00:14:29.760 align:start position:0%
+so
+ 
+
+00:14:29.760 --> 00:14:32.629 align:start position:0%
+so
+earlier<00:14:30.160><c> i</c><00:14:30.320><c> was</c><00:14:30.560><c> using</c><00:14:31.360><c> on</c><00:14:31.680><c> equal</c><00:14:32.000><c> to</c><00:14:32.160><c> name</c>
+
+00:14:32.629 --> 00:14:32.639 align:start position:0%
+earlier i was using on equal to name
+ 
+
+00:14:32.639 --> 00:14:35.350 align:start position:0%
+earlier i was using on equal to name
+right<00:14:33.199><c> so</c><00:14:33.440><c> earlier</c><00:14:33.839><c> i</c><00:14:33.920><c> was</c><00:14:34.160><c> using</c><00:14:34.560><c> on</c><00:14:34.880><c> on</c><00:14:35.120><c> equal</c>
+
+00:14:35.350 --> 00:14:35.360 align:start position:0%
+right so earlier i was using on on equal
+ 
+
+00:14:35.360 --> 00:14:37.590 align:start position:0%
+right so earlier i was using on on equal
+to<00:14:35.519><c> name</c><00:14:36.160><c> now</c><00:14:36.399><c> in</c><00:14:36.639><c> this</c><00:14:36.880><c> i</c><00:14:36.959><c> am</c><00:14:37.120><c> giving</c><00:14:37.519><c> the</c>
+
+00:14:37.590 --> 00:14:37.600 align:start position:0%
+to name now in this i am giving the
+ 
+
+00:14:37.600 --> 00:14:40.550 align:start position:0%
+to name now in this i am giving the
+value<00:14:38.000><c> as</c><00:14:38.160><c> right</c><00:14:38.560><c> on</c><00:14:39.040><c> it</c><00:14:39.199><c> means</c><00:14:39.519><c> that</c><00:14:40.079><c> for</c><00:14:40.320><c> the</c>
+
+00:14:40.550 --> 00:14:40.560 align:start position:0%
+value as right on it means that for the
+ 
+
+00:14:40.560 --> 00:14:42.389 align:start position:0%
+value as right on it means that for the
+right<00:14:40.880><c> name</c><00:14:41.360><c> for</c><00:14:41.519><c> the</c><00:14:41.600><c> right</c><00:14:41.760><c> data</c><00:14:42.079><c> frame</c><00:14:42.320><c> i</c>
+
+00:14:42.389 --> 00:14:42.399 align:start position:0%
+right name for the right data frame i
+ 
+
+00:14:42.399 --> 00:14:44.470 align:start position:0%
+right name for the right data frame i
+want<00:14:42.639><c> to</c><00:14:42.720><c> work</c><00:14:42.959><c> on</c><00:14:43.040><c> the</c><00:14:43.199><c> column</c><00:14:43.600><c> so</c><00:14:43.839><c> write</c><00:14:44.160><c> on</c>
+
+00:14:44.470 --> 00:14:44.480 align:start position:0%
+want to work on the column so write on
+ 
+
+00:14:44.480 --> 00:14:46.790 align:start position:0%
+want to work on the column so write on
+equal<00:14:44.800><c> to</c><00:14:44.959><c> name</c><00:14:45.680><c> but</c><00:14:45.920><c> for</c><00:14:46.079><c> the</c><00:14:46.240><c> left</c><00:14:46.399><c> hand</c><00:14:46.560><c> side</c>
+
+00:14:46.790 --> 00:14:46.800 align:start position:0%
+equal to name but for the left hand side
+ 
+
+00:14:46.800 --> 00:14:48.310 align:start position:0%
+equal to name but for the left hand side
+i<00:14:46.880><c> want</c><00:14:47.040><c> to</c><00:14:47.120><c> work</c><00:14:47.360><c> on</c><00:14:47.440><c> the</c><00:14:47.600><c> index</c><00:14:47.920><c> for</c><00:14:48.079><c> left</c>
+
+00:14:48.310 --> 00:14:48.320 align:start position:0%
+i want to work on the index for left
+ 
+
+00:14:48.320 --> 00:14:50.629 align:start position:0%
+i want to work on the index for left
+index<00:14:48.639><c> equal</c><00:14:48.880><c> to</c><00:14:49.040><c> true</c><00:14:49.760><c> so</c>
+
+00:14:50.629 --> 00:14:50.639 align:start position:0%
+index equal to true so
+ 
+
+00:14:50.639 --> 00:14:52.550 align:start position:0%
+index equal to true so
+for<00:14:50.800><c> the</c><00:14:50.959><c> column</c><00:14:51.279><c> i'm</c><00:14:51.440><c> giving</c><00:14:51.680><c> the</c><00:14:51.839><c> name</c><00:14:52.399><c> but</c>
+
+00:14:52.550 --> 00:14:52.560 align:start position:0%
+for the column i'm giving the name but
+ 
+
+00:14:52.560 --> 00:14:54.310 align:start position:0%
+for the column i'm giving the name but
+for<00:14:52.720><c> the</c><00:14:52.880><c> index</c><00:14:53.199><c> i'm</c><00:14:53.360><c> giving</c><00:14:53.680><c> the</c><00:14:53.839><c> value</c><00:14:54.160><c> as</c>
+
+00:14:54.310 --> 00:14:54.320 align:start position:0%
+for the index i'm giving the value as
+ 
+
+00:14:54.320 --> 00:14:55.910 align:start position:0%
+for the index i'm giving the value as
+true<00:14:54.560><c> or</c><00:14:54.639><c> false</c>
+
+00:14:55.910 --> 00:14:55.920 align:start position:0%
+true or false
+ 
+
+00:14:55.920 --> 00:14:58.949 align:start position:0%
+true or false
+how<00:14:56.240><c> equal</c><00:14:56.480><c> to</c><00:14:56.639><c> enough</c><00:14:57.040><c> i</c><00:14:57.199><c> want</c><00:14:57.360><c> to</c><00:14:57.519><c> use</c>
+
+00:14:58.949 --> 00:14:58.959 align:start position:0%
+how equal to enough i want to use
+ 
+
+00:14:58.959 --> 00:15:01.590 align:start position:0%
+how equal to enough i want to use
+inner<00:14:59.279><c> merge</c><00:14:59.920><c> so</c><00:15:00.079><c> this</c><00:15:00.320><c> is</c><00:15:00.399><c> how</c><00:15:00.560><c> it</c><00:15:00.720><c> looks</c><00:15:00.959><c> like</c>
+
+00:15:01.590 --> 00:15:01.600 align:start position:0%
+inner merge so this is how it looks like
+ 
+
+00:15:01.600 --> 00:15:05.189 align:start position:0%
+inner merge so this is how it looks like
+so<00:15:02.320><c> uh</c><00:15:02.480><c> restriction</c><00:15:03.040><c> id</c><00:15:03.279><c> 2</c><00:15:03.519><c> 3</c><00:15:03.920><c> login</c><00:15:04.240><c> id</c><00:15:04.480><c> 2</c><00:15:04.720><c> for</c>
+
+00:15:05.189 --> 00:15:05.199 align:start position:0%
+so uh restriction id 2 3 login id 2 for
+ 
+
+00:15:05.199 --> 00:15:08.230 align:start position:0%
+so uh restriction id 2 3 login id 2 for
+names<00:15:05.519><c> and</c><00:15:06.079><c> names</c><00:15:06.320><c> are</c><00:15:06.399><c> rohit</c><00:15:06.800><c> kohli</c><00:15:07.519><c> now</c><00:15:07.920><c> let</c>
+
+00:15:08.230 --> 00:15:08.240 align:start position:0%
+names and names are rohit kohli now let
+ 
+
+00:15:08.240 --> 00:15:11.110 align:start position:0%
+names and names are rohit kohli now let
+me<00:15:08.560><c> reset</c><00:15:08.959><c> the</c><00:15:09.120><c> index</c><00:15:09.519><c> and</c><00:15:09.760><c> bring</c><00:15:10.079><c> back</c><00:15:10.320><c> the</c>
+
+00:15:11.110 --> 00:15:11.120 align:start position:0%
+me reset the index and bring back the
+ 
+
+00:15:11.120 --> 00:15:13.670 align:start position:0%
+me reset the index and bring back the
+registrations<00:15:12.079><c> data</c><00:15:12.399><c> frame</c><00:15:12.800><c> as</c><00:15:12.959><c> normal</c><00:15:13.360><c> where</c>
+
+00:15:13.670 --> 00:15:13.680 align:start position:0%
+registrations data frame as normal where
+ 
+
+00:15:13.680 --> 00:15:16.150 align:start position:0%
+registrations data frame as normal where
+name<00:15:14.000><c> is</c><00:15:14.160><c> it</c><00:15:14.560><c> column</c><00:15:15.120><c> again</c>
+
+00:15:16.150 --> 00:15:16.160 align:start position:0%
+name is it column again
+ 
+
+00:15:16.160 --> 00:15:18.389 align:start position:0%
+name is it column again
+so<00:15:16.480><c> if</c><00:15:16.639><c> i</c><00:15:16.880><c> do</c><00:15:17.120><c> it</c><00:15:17.440><c> now</c>
+
+00:15:18.389 --> 00:15:18.399 align:start position:0%
+so if i do it now
+ 
+
+00:15:18.399 --> 00:15:21.030 align:start position:0%
+so if i do it now
+let's<00:15:18.639><c> say</c><00:15:18.800><c> that</c><00:15:18.959><c> i</c><00:15:19.040><c> am</c><00:15:19.279><c> renaming</c><00:15:19.839><c> my</c><00:15:20.399><c> columns</c>
+
+00:15:21.030 --> 00:15:21.040 align:start position:0%
+let's say that i am renaming my columns
+ 
+
+00:15:21.040 --> 00:15:23.110 align:start position:0%
+let's say that i am renaming my columns
+in<00:15:21.120><c> the</c><00:15:21.600><c> registrations</c><00:15:22.240><c> data</c><00:15:22.560><c> frame</c><00:15:22.800><c> as</c>
+
+00:15:23.110 --> 00:15:23.120 align:start position:0%
+in the registrations data frame as
+ 
+
+00:15:23.120 --> 00:15:25.910 align:start position:0%
+in the registrations data frame as
+registration<00:15:23.920><c> name</c><00:15:24.160><c> and</c><00:15:24.320><c> restriction</c><00:15:24.800><c> id</c><00:15:25.440><c> reg</c>
+
+00:15:25.910 --> 00:15:25.920 align:start position:0%
+registration name and restriction id reg
+ 
+
+00:15:25.920 --> 00:15:27.350 align:start position:0%
+registration name and restriction id reg
+name<00:15:26.160><c> rag</c><00:15:26.560><c> id</c>
+
+00:15:27.350 --> 00:15:27.360 align:start position:0%
+name rag id
+ 
+
+00:15:27.360 --> 00:15:29.430 align:start position:0%
+name rag id
+and<00:15:27.519><c> for</c><00:15:27.760><c> logins</c><00:15:28.160><c> it</c><00:15:28.399><c> is</c><00:15:28.639><c> a</c>
+
+00:15:29.430 --> 00:15:29.440 align:start position:0%
+and for logins it is a
+ 
+
+00:15:29.440 --> 00:15:31.509 align:start position:0%
+and for logins it is a
+login<00:15:29.839><c> id</c><00:15:30.320><c> and</c><00:15:30.720><c> name</c>
+
+00:15:31.509 --> 00:15:31.519 align:start position:0%
+login id and name
+ 
+
+00:15:31.519 --> 00:15:34.550 align:start position:0%
+login id and name
+now<00:15:31.839><c> obviously</c><00:15:32.880><c> both</c><00:15:33.199><c> the</c><00:15:33.600><c> columns</c><00:15:34.079><c> are</c><00:15:34.240><c> not</c>
+
+00:15:34.550 --> 00:15:34.560 align:start position:0%
+now obviously both the columns are not
+ 
+
+00:15:34.560 --> 00:15:37.749 align:start position:0%
+now obviously both the columns are not
+name<00:15:35.040><c> so</c><00:15:35.360><c> one</c><00:15:35.600><c> is</c><00:15:35.839><c> name</c><00:15:36.160><c> what</c><00:15:36.399><c> is</c><00:15:36.639><c> reg</c><00:15:37.120><c> name</c>
+
+00:15:37.749 --> 00:15:37.759 align:start position:0%
+name so one is name what is reg name
+ 
+
+00:15:37.759 --> 00:15:39.509 align:start position:0%
+name so one is name what is reg name
+right<00:15:38.480><c> now</c>
+
+00:15:39.509 --> 00:15:39.519 align:start position:0%
+right now
+ 
+
+00:15:39.519 --> 00:15:43.030 align:start position:0%
+right now
+if<00:15:39.759><c> i</c><00:15:39.839><c> want</c><00:15:40.079><c> to</c><00:15:40.240><c> work</c><00:15:40.480><c> on</c><00:15:40.639><c> it</c><00:15:41.040><c> i</c><00:15:41.279><c> have</c><00:15:41.519><c> to</c><00:15:41.920><c> again</c>
+
+00:15:43.030 --> 00:15:43.040 align:start position:0%
+if i want to work on it i have to again
+ 
+
+00:15:43.040 --> 00:15:45.910 align:start position:0%
+if i want to work on it i have to again
+give<00:15:43.440><c> these</c><00:15:43.759><c> values</c><00:15:44.480><c> left</c><00:15:44.800><c> on</c><00:15:44.959><c> his</c><00:15:45.199><c> reg</c><00:15:45.600><c> name</c>
+
+00:15:45.910 --> 00:15:45.920 align:start position:0%
+give these values left on his reg name
+ 
+
+00:15:45.920 --> 00:15:48.310 align:start position:0%
+give these values left on his reg name
+write<00:15:46.240><c> on</c><00:15:46.399><c> his</c><00:15:46.560><c> name</c><00:15:46.880><c> and</c><00:15:47.199><c> work</c><00:15:47.519><c> on</c><00:15:47.680><c> it</c><00:15:47.920><c> as</c><00:15:48.079><c> a</c>
+
+00:15:48.310 --> 00:15:48.320 align:start position:0%
+write on his name and work on it as a
+ 
+
+00:15:48.320 --> 00:15:49.749 align:start position:0%
+write on his name and work on it as a
+inner<00:15:48.880><c> merge</c>
+
+00:15:49.749 --> 00:15:49.759 align:start position:0%
+inner merge
+ 
+
+00:15:49.759 --> 00:15:52.829 align:start position:0%
+inner merge
+so<00:15:50.399><c> i</c><00:15:50.480><c> mean</c><00:15:50.720><c> you</c><00:15:50.880><c> have</c><00:15:51.120><c> to</c><00:15:51.759><c> actually</c><00:15:52.240><c> give</c><00:15:52.480><c> the</c>
+
+00:15:52.829 --> 00:15:52.839 align:start position:0%
+so i mean you have to actually give the
+ 
+
+00:15:52.839 --> 00:15:56.710 align:start position:0%
+so i mean you have to actually give the
+names<00:15:53.920><c> of</c><00:15:54.160><c> the</c><00:15:54.399><c> columns</c><00:15:55.279><c> and</c><00:15:55.680><c> using</c><00:15:56.079><c> the</c><00:15:56.399><c> left</c>
+
+00:15:56.710 --> 00:15:56.720 align:start position:0%
+names of the columns and using the left
+ 
+
+00:15:56.720 --> 00:15:59.509 align:start position:0%
+names of the columns and using the left
+on<00:15:56.880><c> right</c><00:15:57.199><c> on</c><00:15:57.759><c> you</c><00:15:57.920><c> can</c><00:15:58.160><c> easily</c><00:15:58.959><c> give</c><00:15:59.199><c> the</c>
+
+00:15:59.509 --> 00:15:59.519 align:start position:0%
+on right on you can easily give the
+ 
+
+00:15:59.519 --> 00:16:01.829 align:start position:0%
+on right on you can easily give the
+names<00:16:00.000><c> of</c><00:16:00.639><c> the</c><00:16:00.800><c> columns</c><00:16:01.199><c> whichever</c><00:16:01.600><c> you</c><00:16:01.680><c> want</c>
+
+00:16:01.829 --> 00:16:01.839 align:start position:0%
+names of the columns whichever you want
+ 
+
+00:16:01.839 --> 00:16:03.110 align:start position:0%
+names of the columns whichever you want
+to<00:16:02.320><c> use</c>
+
+00:16:03.110 --> 00:16:03.120 align:start position:0%
+to use
+ 
+
+00:16:03.120 --> 00:16:06.150 align:start position:0%
+to use
+now<00:16:03.440><c> because</c><00:16:04.320><c> names</c><00:16:04.720><c> are</c><00:16:05.199><c> duplicate</c><00:16:05.920><c> right</c>
+
+00:16:06.150 --> 00:16:06.160 align:start position:0%
+now because names are duplicate right
+ 
+
+00:16:06.160 --> 00:16:08.550 align:start position:0%
+now because names are duplicate right
+rohit<00:16:06.560><c> kohli</c><00:16:07.040><c> with</c><00:16:07.199><c> the</c><00:16:07.360><c> reg</c><00:16:07.839><c> name</c><00:16:08.079><c> and</c><00:16:08.240><c> rohit</c>
+
+00:16:08.550 --> 00:16:08.560 align:start position:0%
+rohit kohli with the reg name and rohit
+ 
+
+00:16:08.560 --> 00:16:10.389 align:start position:0%
+rohit kohli with the reg name and rohit
+kohli<00:16:08.880><c> with</c><00:16:09.040><c> the</c><00:16:09.120><c> name</c><00:16:09.440><c> we</c><00:16:09.600><c> can</c><00:16:09.759><c> drop</c><00:16:10.079><c> one</c><00:16:10.320><c> of</c>
+
+00:16:10.389 --> 00:16:10.399 align:start position:0%
+kohli with the name we can drop one of
+ 
+
+00:16:10.399 --> 00:16:12.550 align:start position:0%
+kohli with the name we can drop one of
+the<00:16:10.560><c> columns</c><00:16:11.360><c> and</c><00:16:11.600><c> in</c><00:16:11.680><c> this</c><00:16:11.920><c> i</c><00:16:12.000><c> am</c><00:16:12.160><c> dropping</c>
+
+00:16:12.550 --> 00:16:12.560 align:start position:0%
+the columns and in this i am dropping
+ 
+
+00:16:12.560 --> 00:16:14.550 align:start position:0%
+the columns and in this i am dropping
+reg<00:16:12.959><c> name</c><00:16:13.279><c> and</c><00:16:13.440><c> x</c><00:16:13.600><c> is</c><00:16:13.759><c> equal</c><00:16:13.920><c> to</c><00:16:14.000><c> one</c><00:16:14.160><c> means</c><00:16:14.399><c> i</c>
+
+00:16:14.550 --> 00:16:14.560 align:start position:0%
+reg name and x is equal to one means i
+ 
+
+00:16:14.560 --> 00:16:17.509 align:start position:0%
+reg name and x is equal to one means i
+am<00:16:14.639><c> dropping</c><00:16:14.959><c> the</c><00:16:15.120><c> column</c><00:16:15.920><c> so</c><00:16:16.480><c> if</c><00:16:16.959><c> we</c><00:16:17.199><c> if</c><00:16:17.360><c> we</c>
+
+00:16:17.509 --> 00:16:17.519 align:start position:0%
+am dropping the column so if we if we
+ 
+
+00:16:17.519 --> 00:16:20.150 align:start position:0%
+am dropping the column so if we if we
+drop<00:16:17.839><c> the</c><00:16:18.079><c> reg</c><00:16:18.480><c> name</c><00:16:18.720><c> column</c><00:16:19.279><c> the</c><00:16:19.600><c> answer</c><00:16:20.000><c> is</c>
+
+00:16:20.150 --> 00:16:20.160 align:start position:0%
+drop the reg name column the answer is
+ 
+
+00:16:20.160 --> 00:16:20.949 align:start position:0%
+drop the reg name column the answer is
+this
+
+00:16:20.949 --> 00:16:20.959 align:start position:0%
+this
+ 
+
+00:16:20.959 --> 00:16:23.990 align:start position:0%
+this
+right<00:16:21.519><c> now</c><00:16:22.079><c> let's</c><00:16:22.320><c> say</c><00:16:22.480><c> i</c><00:16:22.560><c> want</c><00:16:22.800><c> to</c><00:16:23.040><c> rename</c><00:16:23.839><c> the</c>
+
+00:16:23.990 --> 00:16:24.000 align:start position:0%
+right now let's say i want to rename the
+ 
+
+00:16:24.000 --> 00:16:27.350 align:start position:0%
+right now let's say i want to rename the
+columns<00:16:24.480><c> as</c><00:16:24.720><c> name</c><00:16:25.040><c> id</c><00:16:25.839><c> and</c><00:16:26.320><c> for</c><00:16:26.480><c> the</c>
+
+00:16:27.350 --> 00:16:27.360 align:start position:0%
+columns as name id and for the
+ 
+
+00:16:27.360 --> 00:16:29.430 align:start position:0%
+columns as name id and for the
+logins<00:16:28.000><c> i</c><00:16:28.079><c> want</c><00:16:28.240><c> to</c><00:16:28.399><c> rename</c><00:16:28.720><c> the</c><00:16:28.880><c> columns</c><00:16:29.279><c> as</c>
+
+00:16:29.430 --> 00:16:29.440 align:start position:0%
+logins i want to rename the columns as
+ 
+
+00:16:29.440 --> 00:16:31.030 align:start position:0%
+logins i want to rename the columns as
+id<00:16:29.839><c> comma</c><00:16:30.160><c> name</c>
+
+00:16:31.030 --> 00:16:31.040 align:start position:0%
+id comma name
+ 
+
+00:16:31.040 --> 00:16:33.749 align:start position:0%
+id comma name
+so<00:16:31.600><c> if</c><00:16:31.839><c> i</c><00:16:32.000><c> look</c><00:16:32.240><c> into</c><00:16:32.480><c> the</c><00:16:32.639><c> data</c><00:16:33.120><c> it</c><00:16:33.279><c> looks</c><00:16:33.519><c> like</c>
+
+00:16:33.749 --> 00:16:33.759 align:start position:0%
+so if i look into the data it looks like
+ 
+
+00:16:33.759 --> 00:16:37.110 align:start position:0%
+so if i look into the data it looks like
+this<00:16:34.000><c> now</c><00:16:34.560><c> so</c><00:16:34.959><c> name</c><00:16:35.279><c> ideas</c><00:16:36.240><c> name</c><00:16:36.560><c> and</c><00:16:36.800><c> uh</c><00:16:37.040><c> i</c>
+
+00:16:37.110 --> 00:16:37.120 align:start position:0%
+this now so name ideas name and uh i
+ 
+
+00:16:37.120 --> 00:16:40.629 align:start position:0%
+this now so name ideas name and uh i
+mean<00:16:37.680><c> name</c><00:16:37.920><c> ideas</c><00:16:38.240><c> dhoni</c><00:16:38.880><c> one</c><00:16:39.440><c> rohit2</c>
+
+00:16:40.629 --> 00:16:40.639 align:start position:0%
+mean name ideas dhoni one rohit2
+ 
+
+00:16:40.639 --> 00:16:43.430 align:start position:0%
+mean name ideas dhoni one rohit2
+and<00:16:41.120><c> in</c><00:16:41.279><c> this</c><00:16:41.759><c> login</c><00:16:42.320><c> i</c><00:16:42.480><c> have</c><00:16:42.639><c> this</c><00:16:42.880><c> id</c><00:16:43.279><c> and</c>
+
+00:16:43.430 --> 00:16:43.440 align:start position:0%
+and in this login i have this id and
+ 
+
+00:16:43.440 --> 00:16:45.990 align:start position:0%
+and in this login i have this id and
+name<00:16:43.680><c> one</c><00:16:44.000><c> two</c><00:16:44.240><c> three</c><00:16:44.399><c> four</c><00:16:44.720><c> and</c><00:16:44.959><c> a</c><00:16:45.120><c> name</c><00:16:45.440><c> is</c>
+
+00:16:45.990 --> 00:16:46.000 align:start position:0%
+name one two three four and a name is
+ 
+
+00:16:46.000 --> 00:16:50.230 align:start position:0%
+name one two three four and a name is
+yuraj<00:16:46.639><c> rohit</c><00:16:47.360><c> bhumrakuli</c><00:16:48.560><c> now</c><00:16:48.720><c> if</c><00:16:48.959><c> i</c><00:16:49.199><c> do</c><00:16:49.440><c> this</c>
+
+00:16:50.230 --> 00:16:50.240 align:start position:0%
+yuraj rohit bhumrakuli now if i do this
+ 
+
+00:16:50.240 --> 00:16:53.189 align:start position:0%
+yuraj rohit bhumrakuli now if i do this
+registrations<00:16:51.279><c> and</c><00:16:51.440><c> comma</c><00:16:51.759><c> logins</c><00:16:52.720><c> how</c><00:16:52.959><c> equal</c>
+
+00:16:53.189 --> 00:16:53.199 align:start position:0%
+registrations and comma logins how equal
+ 
+
+00:16:53.199 --> 00:16:55.269 align:start position:0%
+registrations and comma logins how equal
+to<00:16:53.440><c> enter</c><00:16:53.839><c> on</c><00:16:54.079><c> equal</c><00:16:54.320><c> to</c><00:16:54.480><c> name</c><00:16:54.720><c> so</c><00:16:54.959><c> i</c><00:16:55.040><c> want</c><00:16:55.199><c> to</c>
+
+00:16:55.269 --> 00:16:55.279 align:start position:0%
+to enter on equal to name so i want to
+ 
+
+00:16:55.279 --> 00:16:59.110 align:start position:0%
+to enter on equal to name so i want to
+do<00:16:55.440><c> a</c><00:16:55.600><c> inner</c><00:16:55.920><c> merge</c><00:16:56.639><c> on</c><00:16:56.800><c> the</c><00:16:56.959><c> column</c><00:16:57.360><c> name</c><00:16:57.759><c> name</c>
+
+00:16:59.110 --> 00:16:59.120 align:start position:0%
+do a inner merge on the column name name
+ 
+
+00:16:59.120 --> 00:17:01.350 align:start position:0%
+do a inner merge on the column name name
+if<00:16:59.279><c> i</c><00:16:59.600><c> run</c><00:16:59.839><c> this</c><00:17:00.160><c> you</c><00:17:00.320><c> will</c><00:17:00.480><c> see</c><00:17:00.720><c> that</c>
+
+00:17:01.350 --> 00:17:01.360 align:start position:0%
+if i run this you will see that
+ 
+
+00:17:01.360 --> 00:17:04.710 align:start position:0%
+if i run this you will see that
+automatically<00:17:02.240><c> idx</c><00:17:02.800><c> and</c><00:17:02.959><c> idy</c><00:17:03.600><c> has</c><00:17:03.759><c> been</c><00:17:03.920><c> given</c>
+
+00:17:04.710 --> 00:17:04.720 align:start position:0%
+automatically idx and idy has been given
+ 
+
+00:17:04.720 --> 00:17:06.710 align:start position:0%
+automatically idx and idy has been given
+it<00:17:04.959><c> means</c><00:17:05.280><c> that</c><00:17:05.679><c> uh</c>
+
+00:17:06.710 --> 00:17:06.720 align:start position:0%
+it means that uh
+ 
+
+00:17:06.720 --> 00:17:09.110 align:start position:0%
+it means that uh
+i<00:17:06.880><c> mean</c><00:17:07.439><c> obviously</c><00:17:07.839><c> there</c><00:17:08.000><c> was</c><00:17:08.240><c> this</c><00:17:08.480><c> id</c><00:17:08.880><c> of</c>
+
+00:17:09.110 --> 00:17:09.120 align:start position:0%
+i mean obviously there was this id of
+ 
+
+00:17:09.120 --> 00:17:10.870 align:start position:0%
+i mean obviously there was this id of
+for<00:17:09.280><c> registrations</c><00:17:09.919><c> there</c><00:17:10.079><c> was</c><00:17:10.240><c> this</c><00:17:10.480><c> idea</c><00:17:10.720><c> of</c>
+
+00:17:10.870 --> 00:17:10.880 align:start position:0%
+for registrations there was this idea of
+ 
+
+00:17:10.880 --> 00:17:13.990 align:start position:0%
+for registrations there was this idea of
+logins<00:17:11.679><c> but</c><00:17:11.919><c> they</c><00:17:12.160><c> have</c><00:17:12.400><c> taken</c><00:17:13.199><c> the</c><00:17:13.360><c> values</c><00:17:13.760><c> as</c>
+
+00:17:13.990 --> 00:17:14.000 align:start position:0%
+logins but they have taken the values as
+ 
+
+00:17:14.000 --> 00:17:16.069 align:start position:0%
+logins but they have taken the values as
+x<00:17:14.319><c> and</c><00:17:14.480><c> y</c><00:17:14.720><c> so</c><00:17:14.959><c> x</c><00:17:15.280><c> is</c>
+
+00:17:16.069 --> 00:17:16.079 align:start position:0%
+x and y so x is
+ 
+
+00:17:16.079 --> 00:17:17.590 align:start position:0%
+x and y so x is
+my<00:17:16.319><c> registrations</c>
+
+00:17:17.590 --> 00:17:17.600 align:start position:0%
+my registrations
+ 
+
+00:17:17.600 --> 00:17:20.309 align:start position:0%
+my registrations
+y<00:17:18.000><c> is</c><00:17:18.160><c> my</c><00:17:18.400><c> logins</c><00:17:19.039><c> so</c><00:17:19.280><c> automatically</c>
+
+00:17:20.309 --> 00:17:20.319 align:start position:0%
+y is my logins so automatically
+ 
+
+00:17:20.319 --> 00:17:22.309 align:start position:0%
+y is my logins so automatically
+underscore<00:17:20.880><c> x</c><00:17:21.039><c> and</c><00:17:21.120><c> underscore</c><00:17:21.600><c> y</c><00:17:21.919><c> has</c><00:17:22.079><c> been</c>
+
+00:17:22.309 --> 00:17:22.319 align:start position:0%
+underscore x and underscore y has been
+ 
+
+00:17:22.319 --> 00:17:23.429 align:start position:0%
+underscore x and underscore y has been
+appended
+
+00:17:23.429 --> 00:17:23.439 align:start position:0%
+appended
+ 
+
+00:17:23.439 --> 00:17:25.510 align:start position:0%
+appended
+if<00:17:23.600><c> you</c><00:17:23.760><c> want</c><00:17:24.000><c> to</c><00:17:24.240><c> update</c><00:17:24.799><c> this</c><00:17:25.039><c> thing</c><00:17:25.280><c> there</c>
+
+00:17:25.510 --> 00:17:25.520 align:start position:0%
+if you want to update this thing there
+ 
+
+00:17:25.520 --> 00:17:26.390 align:start position:0%
+if you want to update this thing there
+is
+
+00:17:26.390 --> 00:17:26.400 align:start position:0%
+is
+ 
+
+00:17:26.400 --> 00:17:29.830 align:start position:0%
+is
+this<00:17:26.880><c> thing</c><00:17:27.199><c> called</c><00:17:27.520><c> suffix</c><00:17:28.559><c> so</c><00:17:28.799><c> by</c><00:17:29.039><c> default</c>
+
+00:17:29.830 --> 00:17:29.840 align:start position:0%
+this thing called suffix so by default
+ 
+
+00:17:29.840 --> 00:17:31.830 align:start position:0%
+this thing called suffix so by default
+the<00:17:30.000><c> suffix</c><00:17:30.559><c> value</c><00:17:30.880><c> is</c><00:17:31.039><c> underscore</c><00:17:31.520><c> x</c><00:17:31.679><c> and</c>
+
+00:17:31.830 --> 00:17:31.840 align:start position:0%
+the suffix value is underscore x and
+ 
+
+00:17:31.840 --> 00:17:34.230 align:start position:0%
+the suffix value is underscore x and
+underscore<00:17:32.320><c> y</c><00:17:32.559><c> but</c><00:17:33.120><c> we</c><00:17:33.280><c> can</c><00:17:33.520><c> do</c><00:17:33.679><c> it</c><00:17:33.919><c> for</c>
+
+00:17:34.230 --> 00:17:34.240 align:start position:0%
+underscore y but we can do it for
+ 
+
+00:17:34.240 --> 00:17:36.870 align:start position:0%
+underscore y but we can do it for
+ourselves<00:17:34.880><c> that</c><00:17:35.520><c> i</c><00:17:35.679><c> want</c><00:17:35.919><c> to</c><00:17:36.080><c> do</c><00:17:36.240><c> this</c><00:17:36.480><c> thing</c>
+
+00:17:36.870 --> 00:17:36.880 align:start position:0%
+ourselves that i want to do this thing
+ 
+
+00:17:36.880 --> 00:17:39.590 align:start position:0%
+ourselves that i want to do this thing
+but<00:17:37.200><c> i</c><00:17:37.440><c> also</c><00:17:37.840><c> want</c><00:17:38.080><c> to</c><00:17:38.480><c> rename</c>
+
+00:17:39.590 --> 00:17:39.600 align:start position:0%
+but i also want to rename
+ 
+
+00:17:39.600 --> 00:17:41.590 align:start position:0%
+but i also want to rename
+my<00:17:39.840><c> columns</c><00:17:40.400><c> with</c><00:17:40.640><c> underscore</c><00:17:41.200><c> left</c><00:17:41.440><c> and</c>
+
+00:17:41.590 --> 00:17:41.600 align:start position:0%
+my columns with underscore left and
+ 
+
+00:17:41.600 --> 00:17:44.470 align:start position:0%
+my columns with underscore left and
+underscore<00:17:42.080><c> right</c><00:17:42.720><c> right</c><00:17:43.200><c> so</c><00:17:43.679><c> if</c><00:17:43.919><c> i</c><00:17:44.000><c> run</c><00:17:44.240><c> this</c>
+
+00:17:44.470 --> 00:17:44.480 align:start position:0%
+underscore right right so if i run this
+ 
+
+00:17:44.480 --> 00:17:46.470 align:start position:0%
+underscore right right so if i run this
+now<00:17:45.039><c> you</c><00:17:45.200><c> will</c><00:17:45.440><c> see</c><00:17:45.679><c> that</c>
+
+00:17:46.470 --> 00:17:46.480 align:start position:0%
+now you will see that
+ 
+
+00:17:46.480 --> 00:17:49.590 align:start position:0%
+now you will see that
+id<00:17:47.280><c> left</c><00:17:47.600><c> and</c><00:17:47.760><c> id</c><00:17:48.080><c> right</c><00:17:48.640><c> has</c><00:17:48.880><c> been</c><00:17:49.120><c> given</c><00:17:49.440><c> as</c>
+
+00:17:49.590 --> 00:17:49.600 align:start position:0%
+id left and id right has been given as
+ 
+
+00:17:49.600 --> 00:17:52.950 align:start position:0%
+id left and id right has been given as
+the<00:17:49.760><c> column</c><00:17:50.080><c> headings</c><00:17:50.960><c> and</c><00:17:51.120><c> this</c><00:17:51.360><c> is</c><00:17:51.520><c> how</c><00:17:52.320><c> you</c>
+
+00:17:52.950 --> 00:17:52.960 align:start position:0%
+the column headings and this is how you
+ 
+
+00:17:52.960 --> 00:17:55.990 align:start position:0%
+the column headings and this is how you
+work<00:17:53.360><c> on</c><00:17:53.600><c> the</c><00:17:54.320><c> inner</c><00:17:54.720><c> merge</c>
+
+00:17:55.990 --> 00:17:56.000 align:start position:0%
+work on the inner merge
+ 
+
+00:17:56.000 --> 00:17:56.870 align:start position:0%
+work on the inner merge
+by
+
+00:17:56.870 --> 00:17:56.880 align:start position:0%
+by
+ 
+
+00:17:56.880 --> 00:17:59.029 align:start position:0%
+by
+handling<00:17:57.440><c> these</c><00:17:57.840><c> kind</c><00:17:58.080><c> of</c><00:17:58.240><c> variations</c><00:17:58.799><c> in</c><00:17:58.960><c> the</c>
+
+00:17:59.029 --> 00:17:59.039 align:start position:0%
+handling these kind of variations in the
+ 
+
+00:17:59.039 --> 00:18:01.110 align:start position:0%
+handling these kind of variations in the
+data<00:17:59.520><c> even</c><00:17:59.760><c> if</c><00:17:59.919><c> there</c><00:18:00.080><c> was</c><00:18:00.320><c> duplicate</c><00:18:00.799><c> names</c>
+
+00:18:01.110 --> 00:18:01.120 align:start position:0%
+data even if there was duplicate names
+ 
+
+00:18:01.120 --> 00:18:04.310 align:start position:0%
+data even if there was duplicate names
+of<00:18:01.200><c> the</c><00:18:01.360><c> columns</c><00:18:01.840><c> even</c><00:18:02.160><c> if</c><00:18:02.720><c> there</c><00:18:02.960><c> was</c><00:18:03.360><c> uh</c><00:18:03.919><c> this</c>
+
+00:18:04.310 --> 00:18:04.320 align:start position:0%
+of the columns even if there was uh this
+ 
+
+00:18:04.320 --> 00:18:08.230 align:start position:0%
+of the columns even if there was uh this
+names<00:18:04.720><c> as</c><00:18:05.039><c> the</c><00:18:05.760><c> indexes</c><00:18:06.640><c> right</c><00:18:07.200><c> and</c><00:18:07.760><c> and</c><00:18:08.160><c> and</c>
+
+00:18:08.230 --> 00:18:08.240 align:start position:0%
+names as the indexes right and and and
+ 
+
+00:18:08.240 --> 00:18:10.950 align:start position:0%
+names as the indexes right and and and
+we<00:18:08.480><c> still</c><00:18:08.960><c> managed</c><00:18:09.280><c> to</c><00:18:09.440><c> do</c><00:18:09.600><c> some</c><00:18:09.840><c> merging</c><00:18:10.799><c> by</c>
+
+00:18:10.950 --> 00:18:10.960 align:start position:0%
+we still managed to do some merging by
+ 
+
+00:18:10.960 --> 00:18:13.510 align:start position:0%
+we still managed to do some merging by
+using<00:18:11.600><c> different</c><00:18:11.919><c> commands</c>
+
+00:18:13.510 --> 00:18:13.520 align:start position:0%
+using different commands
+ 
+
+00:18:13.520 --> 00:18:16.870 align:start position:0%
+using different commands
+on<00:18:13.840><c> is</c><00:18:14.000><c> for</c><00:18:14.240><c> column</c><00:18:15.039><c> and</c><00:18:15.280><c> then</c>
+
+00:18:16.870 --> 00:18:16.880 align:start position:0%
+on is for column and then
+ 
+
+00:18:16.880 --> 00:18:18.549 align:start position:0%
+on is for column and then
+this
+
+00:18:18.549 --> 00:18:18.559 align:start position:0%
+this
+ 
+
+00:18:18.559 --> 00:18:21.270 align:start position:0%
+this
+left<00:18:18.960><c> on</c><00:18:19.200><c> right</c><00:18:19.520><c> on</c><00:18:19.679><c> is</c><00:18:19.840><c> for</c><00:18:20.080><c> the</c><00:18:20.240><c> columns</c><00:18:20.799><c> and</c>
+
+00:18:21.270 --> 00:18:21.280 align:start position:0%
+left on right on is for the columns and
+ 
+
+00:18:21.280 --> 00:18:23.270 align:start position:0%
+left on right on is for the columns and
+for<00:18:21.520><c> the</c><00:18:21.679><c> rows</c><00:18:22.000><c> you</c><00:18:22.160><c> can</c><00:18:22.480><c> work</c><00:18:22.720><c> on</c><00:18:22.880><c> the</c><00:18:23.039><c> left</c>
+
+00:18:23.270 --> 00:18:23.280 align:start position:0%
+for the rows you can work on the left
+ 
+
+00:18:23.280 --> 00:18:25.909 align:start position:0%
+for the rows you can work on the left
+index<00:18:23.679><c> and</c><00:18:24.000><c> write</c><00:18:24.320><c> index</c><00:18:24.640><c> so</c><00:18:25.120><c> if</c><00:18:25.280><c> you</c><00:18:25.440><c> go</c><00:18:25.600><c> into</c>
+
+00:18:25.909 --> 00:18:25.919 align:start position:0%
+index and write index so if you go into
+ 
+
+00:18:25.919 --> 00:18:28.150 align:start position:0%
+index and write index so if you go into
+the<00:18:26.080><c> help</c><00:18:26.320><c> of</c><00:18:26.559><c> pd</c><00:18:26.880><c> dot</c><00:18:27.120><c> merge</c><00:18:27.440><c> you</c><00:18:27.600><c> will</c><00:18:27.760><c> find</c>
+
+00:18:28.150 --> 00:18:28.160 align:start position:0%
+the help of pd dot merge you will find
+ 
+
+00:18:28.160 --> 00:18:31.190 align:start position:0%
+the help of pd dot merge you will find
+that<00:18:28.720><c> left</c><00:18:28.960><c> index</c><00:18:29.440><c> right</c><00:18:29.760><c> index</c><00:18:30.480><c> right</c><00:18:30.960><c> on</c>
+
+00:18:31.190 --> 00:18:31.200 align:start position:0%
+that left index right index right on
+ 
+
+00:18:31.200 --> 00:18:32.789 align:start position:0%
+that left index right index right on
+left<00:18:31.600><c> on</c><00:18:31.840><c> all</c><00:18:32.080><c> of</c><00:18:32.160><c> these</c><00:18:32.400><c> things</c><00:18:32.640><c> are</c>
+
+00:18:32.789 --> 00:18:32.799 align:start position:0%
+left on all of these things are
+ 
+
+00:18:32.799 --> 00:18:35.270 align:start position:0%
+left on all of these things are
+available<00:18:33.280><c> to</c><00:18:33.440><c> us</c><00:18:33.679><c> and</c><00:18:33.840><c> even</c><00:18:34.080><c> the</c><00:18:34.160><c> suffix</c>
+
+00:18:35.270 --> 00:18:35.280 align:start position:0%
+available to us and even the suffix
+ 
+
+00:18:35.280 --> 00:18:37.669 align:start position:0%
+available to us and even the suffix
+so<00:18:35.440><c> i'll</c><00:18:35.679><c> show</c><00:18:35.840><c> you</c><00:18:36.400><c> again</c><00:18:36.799><c> when</c><00:18:37.039><c> i</c><00:18:37.120><c> was</c><00:18:37.440><c> trying</c>
+
+00:18:37.669 --> 00:18:37.679 align:start position:0%
+so i'll show you again when i was trying
+ 
+
+00:18:37.679 --> 00:18:38.470 align:start position:0%
+so i'll show you again when i was trying
+to
+
+00:18:38.470 --> 00:18:38.480 align:start position:0%
+to
+ 
+
+00:18:38.480 --> 00:18:41.190 align:start position:0%
+to
+show<00:18:38.720><c> you</c><00:18:38.960><c> the</c><00:18:39.120><c> help</c><00:18:39.760><c> so</c><00:18:39.919><c> if</c><00:18:40.080><c> you</c><00:18:40.240><c> go</c><00:18:40.480><c> to</c><00:18:40.640><c> the</c>
+
+00:18:41.190 --> 00:18:41.200 align:start position:0%
+show you the help so if you go to the
+ 
+
+00:18:41.200 --> 00:18:43.830 align:start position:0%
+show you the help so if you go to the
+merge<00:18:41.919><c> help</c><00:18:42.559><c> if</c><00:18:42.720><c> you</c><00:18:42.799><c> go</c><00:18:42.960><c> to</c><00:18:43.120><c> the</c><00:18:43.200><c> speedy</c><00:18:43.600><c> dot</c>
+
+00:18:43.830 --> 00:18:43.840 align:start position:0%
+merge help if you go to the speedy dot
+ 
+
+00:18:43.840 --> 00:18:46.150 align:start position:0%
+merge help if you go to the speedy dot
+merge<00:18:44.160><c> i</c><00:18:44.480><c> told</c><00:18:44.720><c> you</c><00:18:44.880><c> that</c><00:18:45.039><c> i</c><00:18:45.120><c> will</c><00:18:45.280><c> be</c><00:18:45.440><c> covering</c>
+
+00:18:46.150 --> 00:18:46.160 align:start position:0%
+merge i told you that i will be covering
+ 
+
+00:18:46.160 --> 00:18:49.270 align:start position:0%
+merge i told you that i will be covering
+most<00:18:46.400><c> of</c><00:18:46.559><c> the</c><00:18:46.640><c> things</c><00:18:47.039><c> so</c><00:18:47.520><c> we</c><00:18:47.760><c> have</c><00:18:48.400><c> covered</c>
+
+00:18:49.270 --> 00:18:49.280 align:start position:0%
+most of the things so we have covered
+ 
+
+00:18:49.280 --> 00:18:51.430 align:start position:0%
+most of the things so we have covered
+how<00:18:49.679><c> we</c><00:18:49.840><c> have</c><00:18:50.000><c> covered</c><00:18:50.400><c> on</c><00:18:50.720><c> we</c><00:18:50.880><c> have</c><00:18:51.039><c> covered</c>
+
+00:18:51.430 --> 00:18:51.440 align:start position:0%
+how we have covered on we have covered
+ 
+
+00:18:51.440 --> 00:18:53.110 align:start position:0%
+how we have covered on we have covered
+left<00:18:51.760><c> on</c><00:18:52.000><c> right</c><00:18:52.320><c> on</c>
+
+00:18:53.110 --> 00:18:53.120 align:start position:0%
+left on right on
+ 
+
+00:18:53.120 --> 00:18:55.590 align:start position:0%
+left on right on
+uh<00:18:53.760><c> left</c><00:18:54.000><c> index</c><00:18:54.320><c> right</c><00:18:54.480><c> index</c><00:18:54.880><c> and</c><00:18:55.039><c> also</c><00:18:55.440><c> we</c>
+
+00:18:55.590 --> 00:18:55.600 align:start position:0%
+uh left index right index and also we
+ 
+
+00:18:55.600 --> 00:18:58.070 align:start position:0%
+uh left index right index and also we
+have<00:18:55.760><c> covered</c><00:18:56.400><c> the</c><00:18:56.559><c> suffix</c><00:18:57.280><c> suffix</c><00:18:57.679><c> was</c><00:18:57.919><c> by</c>
+
+00:18:58.070 --> 00:18:58.080 align:start position:0%
+have covered the suffix suffix was by
+ 
+
+00:18:58.080 --> 00:19:00.630 align:start position:0%
+have covered the suffix suffix was by
+default<00:18:58.480><c> underscore</c><00:18:58.960><c> x</c><00:18:59.280><c> and</c><00:18:59.440><c> underscore</c><00:19:00.000><c> y</c><00:19:00.480><c> so</c>
+
+00:19:00.630 --> 00:19:00.640 align:start position:0%
+default underscore x and underscore y so
+ 
+
+00:19:00.640 --> 00:19:03.190 align:start position:0%
+default underscore x and underscore y so
+this<00:19:00.880><c> was</c><00:19:01.200><c> by</c><00:19:01.360><c> default</c><00:19:01.840><c> but</c><00:19:02.240><c> then</c><00:19:02.480><c> we</c>
+
+00:19:03.190 --> 00:19:03.200 align:start position:0%
+this was by default but then we
+ 
+
+00:19:03.200 --> 00:19:04.789 align:start position:0%
+this was by default but then we
+converted<00:19:03.679><c> into</c><00:19:04.000><c> underscore</c><00:19:04.480><c> left</c><00:19:04.640><c> and</c>
+
+00:19:04.789 --> 00:19:04.799 align:start position:0%
+converted into underscore left and
+ 
+
+00:19:04.799 --> 00:19:07.270 align:start position:0%
+converted into underscore left and
+underscore<00:19:05.280><c> right</c><00:19:05.919><c> right</c><00:19:06.400><c> and</c><00:19:06.720><c> we</c><00:19:06.880><c> got</c><00:19:07.120><c> the</c>
+
+00:19:07.270 --> 00:19:07.280 align:start position:0%
+underscore right right and we got the
+ 
+
+00:19:07.280 --> 00:19:10.070 align:start position:0%
+underscore right right and we got the
+answers<00:19:07.679><c> based</c><00:19:08.000><c> on</c><00:19:08.160><c> that</c><00:19:08.799><c> so</c><00:19:08.960><c> you</c><00:19:09.120><c> can</c><00:19:09.360><c> also</c>
+
+00:19:10.070 --> 00:19:10.080 align:start position:0%
+answers based on that so you can also
+ 
+
+00:19:10.080 --> 00:19:13.430 align:start position:0%
+answers based on that so you can also
+name<00:19:10.400><c> it</c><00:19:10.880><c> in</c><00:19:11.120><c> any</c><00:19:11.440><c> form</c><00:19:12.000><c> you</c><00:19:12.160><c> can</c><00:19:12.880><c> name</c><00:19:13.120><c> it</c><00:19:13.280><c> as</c>
+
+00:19:13.430 --> 00:19:13.440 align:start position:0%
+name it in any form you can name it as
+ 
+
+00:19:13.440 --> 00:19:15.270 align:start position:0%
+name it in any form you can name it as
+your<00:19:13.679><c> name</c><00:19:14.000><c> or</c><00:19:14.160><c> maybe</c><00:19:14.400><c> underscore</c>
+
+00:19:15.270 --> 00:19:15.280 align:start position:0%
+your name or maybe underscore
+ 
+
+00:19:15.280 --> 00:19:17.909 align:start position:0%
+your name or maybe underscore
+registrations<00:19:16.000><c> underscore</c><00:19:16.880><c> logins</c><00:19:17.440><c> so</c><00:19:17.679><c> any</c>
+
+00:19:17.909 --> 00:19:17.919 align:start position:0%
+registrations underscore logins so any
+ 
+
+00:19:17.919 --> 00:19:20.150 align:start position:0%
+registrations underscore logins so any
+name<00:19:18.160><c> can</c><00:19:18.400><c> be</c><00:19:18.480><c> written</c><00:19:18.880><c> here</c><00:19:19.360><c> so</c><00:19:19.520><c> that's</c><00:19:19.840><c> how</c>
+
+00:19:20.150 --> 00:19:20.160 align:start position:0%
+name can be written here so that's how
+ 
+
+00:19:20.160 --> 00:19:21.830 align:start position:0%
+name can be written here so that's how
+we<00:19:20.799><c> uh</c>
+
+00:19:21.830 --> 00:19:21.840 align:start position:0%
+we uh
+ 
+
+00:19:21.840 --> 00:19:24.950 align:start position:0%
+we uh
+do<00:19:22.080><c> the</c><00:19:22.240><c> job</c><00:19:22.720><c> whatever</c><00:19:23.440><c> was</c><00:19:23.760><c> given</c><00:19:24.080><c> to</c><00:19:24.240><c> us</c><00:19:24.640><c> so</c>
+
+00:19:24.950 --> 00:19:24.960 align:start position:0%
+do the job whatever was given to us so
+ 
+
+00:19:24.960 --> 00:19:26.549 align:start position:0%
+do the job whatever was given to us so
+it<00:19:25.120><c> has</c><00:19:25.280><c> been</c><00:19:25.520><c> covered</c>
+
+00:19:26.549 --> 00:19:26.559 align:start position:0%
+it has been covered
+ 
+
+00:19:26.559 --> 00:19:28.950 align:start position:0%
+it has been covered
+so<00:19:26.720><c> that's</c><00:19:27.120><c> it</c><00:19:27.440><c> that's</c><00:19:27.679><c> the</c><00:19:27.840><c> end</c><00:19:28.000><c> of</c><00:19:28.080><c> the</c><00:19:28.320><c> code</c>
+
+00:19:28.950 --> 00:19:28.960 align:start position:0%
+so that's it that's the end of the code
+ 
+
+00:19:28.960 --> 00:19:31.029 align:start position:0%
+so that's it that's the end of the code
+and<00:19:29.520><c> we</c><00:19:29.679><c> have</c><00:19:29.840><c> covered</c><00:19:30.160><c> lot</c><00:19:30.400><c> of</c><00:19:30.480><c> things</c><00:19:30.799><c> and</c><00:19:30.880><c> i</c>
+
+00:19:31.029 --> 00:19:31.039 align:start position:0%
+and we have covered lot of things and i
+ 
+
+00:19:31.039 --> 00:19:33.430 align:start position:0%
+and we have covered lot of things and i
+hope<00:19:31.200><c> that</c><00:19:31.360><c> you</c><00:19:31.520><c> learned</c><00:19:31.840><c> a</c><00:19:31.919><c> lot</c><00:19:32.080><c> of</c><00:19:32.240><c> it</c><00:19:32.880><c> so</c><00:19:33.200><c> i</c>
+
+00:19:33.430 --> 00:19:33.440 align:start position:0%
+hope that you learned a lot of it so i
+ 
+
+00:19:33.440 --> 00:19:35.510 align:start position:0%
+hope that you learned a lot of it so i
+recommend<00:19:33.919><c> you</c><00:19:34.160><c> that</c><00:19:34.480><c> you</c><00:19:34.720><c> should</c><00:19:35.039><c> work</c><00:19:35.280><c> on</c><00:19:35.440><c> a</c>
+
+00:19:35.510 --> 00:19:35.520 align:start position:0%
+recommend you that you should work on a
+ 
+
+00:19:35.520 --> 00:19:37.029 align:start position:0%
+recommend you that you should work on a
+different<00:19:35.760><c> data</c><00:19:36.080><c> set</c><00:19:36.320><c> to</c>
+
+00:19:37.029 --> 00:19:37.039 align:start position:0%
+different data set to
+ 
+
+00:19:37.039 --> 00:19:39.430 align:start position:0%
+different data set to
+learn<00:19:37.280><c> more</c><00:19:37.520><c> about</c><00:19:37.760><c> this</c><00:19:38.000><c> problem</c><00:19:38.880><c> right</c><00:19:39.200><c> and</c>
+
+00:19:39.430 --> 00:19:39.440 align:start position:0%
+learn more about this problem right and
+ 
+
+00:19:39.440 --> 00:19:42.549 align:start position:0%
+learn more about this problem right and
+i<00:19:39.600><c> hope</c><00:19:39.840><c> that</c><00:19:40.000><c> you</c><00:19:40.160><c> will</c><00:19:40.320><c> be</c><00:19:40.799><c> masters</c><00:19:41.440><c> of</c>
+
+00:19:42.549 --> 00:19:42.559 align:start position:0%
+i hope that you will be masters of
+ 
+
+00:19:42.559 --> 00:19:44.549 align:start position:0%
+i hope that you will be masters of
+actually<00:19:42.960><c> working</c><00:19:43.360><c> on</c><00:19:43.520><c> the</c><00:19:43.679><c> combining</c><00:19:44.320><c> of</c>
+
+00:19:44.549 --> 00:19:44.559 align:start position:0%
+actually working on the combining of
+ 
+
+00:19:44.559 --> 00:19:45.909 align:start position:0%
+actually working on the combining of
+data<00:19:44.880><c> frames</c>
+
+00:19:45.909 --> 00:19:45.919 align:start position:0%
+data frames
+ 
+
+00:19:45.919 --> 00:19:48.310 align:start position:0%
+data frames
+let's<00:19:46.160><c> meet</c><00:19:46.400><c> in</c><00:19:46.480><c> the</c><00:19:46.640><c> next</c><00:19:46.880><c> video</c><00:19:47.679><c> till</c><00:19:47.919><c> then</c>
+
+00:19:48.310 --> 00:19:48.320 align:start position:0%
+let's meet in the next video till then
+ 
+
+00:19:48.320 --> 00:19:50.310 align:start position:0%
+let's meet in the next video till then
+practice<00:19:48.799><c> more</c><00:19:49.039><c> and</c><00:19:49.280><c> watch</c><00:19:49.600><c> all</c><00:19:49.760><c> the</c><00:19:49.919><c> videos</c>
+
+00:19:50.310 --> 00:19:50.320 align:start position:0%
+practice more and watch all the videos
+ 
+
+00:19:50.320 --> 00:19:52.549 align:start position:0%
+practice more and watch all the videos
+on<00:19:50.480><c> time</c><00:19:51.039><c> subscribe</c><00:19:51.520><c> to</c><00:19:51.679><c> the</c><00:19:51.760><c> channel</c>
+
+00:19:52.549 --> 00:19:52.559 align:start position:0%
+on time subscribe to the channel
+ 
+
+00:19:52.559 --> 00:19:54.470 align:start position:0%
+on time subscribe to the channel
+and<00:19:52.720><c> press</c><00:19:53.039><c> on</c><00:19:53.120><c> the</c><00:19:53.280><c> bell</c><00:19:53.520><c> icon</c><00:19:53.840><c> to</c><00:19:54.160><c> get</c>
+
+00:19:54.470 --> 00:19:54.480 align:start position:0%
+and press on the bell icon to get
+ 
+
+00:19:54.480 --> 00:19:57.190 align:start position:0%
+and press on the bell icon to get
+notified<00:19:54.960><c> about</c><00:19:55.280><c> the</c><00:19:55.679><c> latest</c><00:19:56.080><c> videos</c><00:19:56.960><c> thank</c>
+
+00:19:57.190 --> 00:19:57.200 align:start position:0%
+notified about the latest videos thank
+ 
+
+00:19:57.200 --> 00:19:59.919 align:start position:0%
+notified about the latest videos thank
+you
+

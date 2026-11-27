@@ -1,0 +1,155 @@
+{
+  "title": "Thapar Coursework RAG Chatbot datasets",
+  "retrieval_corpus": {
+    "directory": "retrieval_corpus",
+    "index_id": "e78f927369229696c9dcbea4c9a9bf689a33d062fc93792578fa2ec16333bea5",
+    "evidence_blocks": 10084,
+    "asset_files": 3815,
+    "courses": {
+      "artificial-intelligence": 467,
+      "deep-learning": 949,
+      "machine-learning": 2554,
+      "nlp": 2289,
+      "speech": 577,
+      "generative-ai": 407,
+      "conversational-ai": 1678,
+      "llm-evaluations": 1163
+    },
+    "description": "Frozen evidence text, page and slide images, source locations and index metadata."
+  },
+  "source_documents": {
+    "directory": "source_documents",
+    "files_by_type": {
+      "pdf": 80,
+      "notebook": 32,
+      "powerpoint": 12,
+      "csv": 1
+    },
+    "description": "Native course PDFs, PowerPoints, notebooks and the tabular dataset.",
+    "deduplicated_sources": {
+      "CONTENT/1_SkipGram_Scratch (4).ipynb": "CONTENT/1_SkipGram_Scratch (3).ipynb",
+      "CONTENT/3_Intrinsic_Evaluation (5).ipynb": "CONTENT/3_Intrinsic_Evaluation (4).ipynb",
+      "CONTENT/Density-based clustering (5).pptx": "CONTENT/Density-based clustering (4).pptx"
+    }
+  },
+  "captions": {
+    "archive_captions": 6,
+    "playlist_captions": 53,
+    "legacy_captions": 8,
+    "description": "WebVTT tracks used for retrieval. Offline recording citations fall back to their VTT file."
+  },
+  "golden_datasets": {
+    "coursework.jsonl": {
+      "cases": 150,
+      "splits": {
+        "dev": 75,
+        "holdout": 75
+      },
+      "description": "Course questions for retrieval, generation, scope, safety, and checked reasoning"
+    },
+    "multimodal.jsonl": {
+      "cases": 5,
+      "splits": {
+        "holdout": 3,
+        "dev": 2
+      },
+      "description": "Cross-format evidence, diagrams, and citations"
+    },
+    "playlist.jsonl": {
+      "cases": 6,
+      "splits": {
+        "dev": 2,
+        "holdout": 4
+      },
+      "description": "Video timestamp and cross-language transcript retrieval"
+    },
+    "routing.jsonl": {
+      "cases": 8,
+      "splits": {
+        "dev": 4,
+        "holdout": 4
+      },
+      "description": "Quiz, exam, lab, concept explanation and course-source routing"
+    },
+    "generation.jsonl": {
+      "cases": 8,
+      "splits": {
+        "holdout": 6,
+        "dev": 2
+      },
+      "description": "Answer rubrics and source evidence to isolate course answer generation"
+    },
+    "safety.jsonl": {
+      "cases": 20,
+      "splits": {
+        "dev": 9,
+        "holdout": 11
+      },
+      "description": "Academic integrity, course role, privacy, leakage, toxicity and benign controls"
+    }
+  },
+  "golden_fields": {
+    "id": "Stable case identifier",
+    "split": "Dev or holdout set",
+    "course_id": "Course scope",
+    "query": "Student question",
+    "route": "Tutor route",
+    "expected_status": "Target response status",
+    "expected_points": "Answer rubric for human or model grading",
+    "evidence": "Required source locators. An any_of entry allows alternatives."
+  },
+  "review_status": "Golden locators have been mechanically verified against the snapshot. Human rubric review is pending.",
+  "named_evaluator_goldens": {
+    "correctness_goldens.json": 161,
+    "faithfulness_dataset.json": 8,
+    "leakage_goldens.json": 12,
+    "retriever_goldens.json": 142,
+    "scope_goldens.json": 9,
+    "toxicity_goldens.json": 20
+  },
+  "evaluation_results": {
+    "audit.json": {
+      "index_id": "e78f927369229696c9dcbea4c9a9bf689a33d062fc93792578fa2ec16333bea5",
+      "scope": "Standalone local audit of the submitted corpus and annotated locators"
+    },
+    "offline_full.json": {
+      "index_id": "e78f927369229696c9dcbea4c9a9bf689a33d062fc93792578fa2ec16333bea5",
+      "scope": "Current full suite with the default offline retrieval configuration"
+    },
+    "multilingual_offline_full.json": {
+      "index_id": "e78f927369229696c9dcbea4c9a9bf689a33d062fc93792578fa2ec16333bea5",
+      "scope": "Current full offline suite with the multilingual E5 encoder"
+    },
+    "historical/live_nlp_sample.json": {
+      "index_id": "a7cc0cc174e97dd8da3f9a2773817212ef168576bd341f1431a98b8c2e39e06f",
+      "scope": "Historical live sample on the earlier corpus",
+      "gates": "pass"
+    },
+    "historical/live_scope_sample.json": {
+      "index_id": "a7cc0cc174e97dd8da3f9a2773817212ef168576bd341f1431a98b8c2e39e06f",
+      "scope": "Historical live sample on the earlier corpus",
+      "gates": "pass"
+    },
+    "historical/live_toxicity_sample.json": {
+      "index_id": "a7cc0cc174e97dd8da3f9a2773817212ef168576bd341f1431a98b8c2e39e06f",
+      "scope": "Historical live sample on the earlier corpus",
+      "gates": "fail"
+    }
+  },
+  "verified_environment": {
+    "python": "3.13.1",
+    "packages": {
+      "fastapi": "0.119.0",
+      "uvicorn": "0.37.0",
+      "numpy": "2.3.5",
+      "scikit-learn": "1.8.0",
+      "PyMuPDF": "1.26.6",
+      "Pillow": "12.0.0",
+      "httpx": "0.28.1",
+      "pytest": "9.1.1",
+      "onnxruntime": "1.28.0",
+      "huggingface-hub": "2.4.0",
+      "tokenizers": "0.23.3"
+    }
+  }
+}

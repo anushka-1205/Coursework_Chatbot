@@ -1,0 +1,560 @@
+WEBVTT
+
+00:00:02.420 --> 00:00:06.000
+Okay, so in the last lecture we were discussing about GRU,
+
+00:00:06.000 --> 00:00:07.800
+related to your current unit.
+
+00:00:07.800 --> 00:00:15.060
+And we discussed that it is used to handle long term dependencies in sequences by
+
+00:00:15.060 --> 00:00:17.700
+handling vanishing gradient problem.
+
+00:00:17.700 --> 00:00:23.300
+And we discussed that for in forward propagation each GRU cell,
+
+00:00:23.300 --> 00:00:27.940
+the consists of a logic which is called as update gate.
+
+00:00:27.940 --> 00:00:49.540
+and this is given by you know, signboard of weight of update gate, which takes X type inputs plus weight of update gate which takes C type input and adds a basket.
+
+00:00:49.540 --> 00:00:57.540
+Similarly, you compute reset gate, which is also rated some of these inputs, but just
+
+00:00:57.540 --> 00:01:06.260
+the weight matrices are different.
+
+00:01:06.260 --> 00:01:11.760
+Then we discussed that once you compute the update and reset gate on the basis of that,
+
+00:01:11.760 --> 00:01:16.260
+you find what should be the candidate update in the cell.
+
+00:01:16.260 --> 00:01:27.080
+So this is basically a hyperbolic tangent function that takes rated some of XT.
+
+00:01:27.080 --> 00:01:38.870
+then weighted some of CC but that is with dot product of reset gate with the previous
+
+00:01:38.870 --> 00:01:45.190
+cell state. So, if the reset gate is closer to 1, then only the previous content of the cell
+
+00:01:45.190 --> 00:01:51.190
+will be added into the memory. And if it is closer to 0, then the previous content will be
+
+00:01:51.190 --> 00:01:58.070
+discarded plus bias of this. Now once you have the candidate update in the cell
+
+00:01:58.070 --> 00:02:06.710
+content you find that next cell state which is update gate element wise product with
+
+00:02:06.710 --> 00:02:15.990
+the candidate update plus 1 minus update gate content into candidate into element wise multiplication
+
+00:02:15.990 --> 00:02:22.550
+of the previous state. So if the update is closer to 1, then only the new candidate update
+
+00:02:22.550 --> 00:02:28.870
+would be added into the memory by making it the new cell state. Else it is the previous
+
+00:02:28.870 --> 00:02:35.190
+content that would be loaded into the memory. And on the basis of that, you predict the
+
+00:02:36.470 --> 00:02:42.550
+output of that time stamp, which is done in many to many problem. For many to 1, it is not done
+
+00:02:42.550 --> 00:02:48.870
+for every time stamp, it is done basically for the last time stamp only right. So, it is
+
+00:02:48.870 --> 00:02:59.910
+soft match of all sigmoid of the blue YC into the cell state plus bias.
+
+00:03:00.000 --> 00:03:07.000
+So, this is the predicted output and I hope it is clear what we discussed in the last lecture.
+
+00:03:07.000 --> 00:03:15.290
+Any doubt up till now you may please ask.
+
+00:03:15.290 --> 00:03:18.290
+So, we discussed backward propagation after that.
+
+00:03:18.290 --> 00:03:24.290
+For a mighty class classification problem, you know the loss at any time stamp is given by
+
+00:03:24.290 --> 00:03:34.330
+minus of the one hot vector of the actual value into log of the predicted value which
+
+00:03:34.330 --> 00:03:43.070
+is the soft max over the final state output this z values right and we if
+
+00:03:43.070 --> 00:03:50.150
+to expect to output parameters although we covered it in the last lecture just
+
+00:03:50.150 --> 00:03:59.510
+that quick review. So in output parameter you have w, i, c and b, y. So if you have to find
+
+00:03:59.510 --> 00:04:04.790
+derivative of loss at any time, stem with respect to these parameters, there it is derivative
+
+00:04:04.790 --> 00:04:14.970
+of loss with respect to predicted value and predicted value with respect to w, i, c. Right.
+
+00:04:14.970 --> 00:04:32.970
+So loss card derivative with respect to predicted yt, predicted yt curve with respect to zt and zt curve with respect to w i c.
+
+00:04:32.970 --> 00:04:45.210
+because if you assume this as softmax of z, where z you know is W i c c t plus b y. So,
+
+00:04:45.210 --> 00:04:51.850
+this is basically we derived it whether it is sigmoid or softmax it is y predicted minus
+
+00:04:51.850 --> 00:05:02.010
+y actual dot derivative of z of t at this time stem with respect to W i c is c of t. We have
+
+00:05:02.010 --> 00:05:11.500
+to take it transpose to make the resultant of order k cross n. Right? Because this is
+
+00:05:11.500 --> 00:05:18.300
+k by 1 and after taking cross suppose this will be 1 by n. So, it is k cross n. Then similarly
+
+00:05:18.300 --> 00:05:25.020
+gradient of loss with respect to b y would be predicted value at that time stem minus actual
+
+00:05:25.020 --> 00:05:32.380
+value dot 1 and the resultant would be of the order of n, k cross 1 which is desirable. Right?
+
+00:05:32.380 --> 00:05:42.120
+So, this is what we have covered in the last lecture also we move forward now derivative
+
+00:05:42.120 --> 00:05:50.590
+of loss with respect to candidate update parameters.
+
+00:05:50.590 --> 00:06:01.010
+So, which you know are there are 3 parameters, 1 is WCX, other is WCC.
+
+00:06:01.010 --> 00:06:08.000
+C, C and last is B of C bias for this. So we have to find derivative of loss with respect to
+
+00:06:08.000 --> 00:06:19.310
+W, C, X. So W, C, X, if you see is of the order of loss is function of predicted value.
+
+00:06:19.310 --> 00:06:28.310
+Now in predicted value also you do not get candidate of a data parameter anywhere. Either it is function of W,
+
+00:06:28.310 --> 00:06:39.510
+or ZTRB Y right. So CT is function of candidate update and candidate is function of WCX.
+
+00:06:40.310 --> 00:06:46.630
+So we have to differentiate this predicted value with respect to the cell state,
+
+00:06:47.750 --> 00:06:54.710
+cell state with respect to the predicted value and predicted value with respect to
+
+00:06:54.710 --> 00:07:01.710
+and so the cell content with respect to candidates, I'll content with respect to WCX.
+
+00:07:01.710 --> 00:07:10.030
+So this is how chain rule will be used to compute the derivative with respect to the candidate
+
+00:07:10.030 --> 00:07:12.030
+of date parameters.
+
+00:07:12.030 --> 00:07:24.830
+Now, this we have done that this can be further written as predicted value, predicted value with respect to Z value
+
+00:07:24.830 --> 00:07:40.560
+and z value with respect to CT. So, this we have many times come through this is y predicted
+
+00:07:40.560 --> 00:07:47.040
+minus y actual, whether it is binary or multi-class classification. Now, coming on to z
+
+00:07:47.040 --> 00:07:56.040
+with respect to CT. So you see derivative of this thing with respect to CT is W i c
+
+00:07:56.040 --> 00:08:07.240
+right. Order of W i c you see is k cross n and order of this is k cross 1. What should be
+
+00:08:07.240 --> 00:08:22.360
+the order of resultant? derivative of loss with respect to CT should be what? Yes.
+
+00:08:22.360 --> 00:08:33.040
+derivative of loss with respect to CT should be of what order.
+
+00:08:33.040 --> 00:08:44.500
+C is of the order n cross 1. All of these are of the order n cross 1 or n cross
+
+00:08:44.500 --> 00:08:52.260
+bath size. So, there loss of derivative with respect to CT should be n cross 1.
+
+00:08:52.260 --> 00:08:57.060
+And if you multiply this first one, they are not going to be multiplied directly.
+
+00:08:57.060 --> 00:09:01.940
+So, you have to take
+
+00:09:01.940 --> 00:09:08.500
+have to take transpose of this and do then do dot product with this right because you
+
+00:09:08.500 --> 00:09:17.520
+now it used now if you see this is n cross t and if you take dot product it will be n cross
+
+00:09:17.520 --> 00:09:23.920
+1 which is desirable. So, remember with this we I am going to use everywhere now that
+
+00:09:23.920 --> 00:09:30.920
+derivative of loss with respect to C t is W i C transpose into predicted minus actual.
+
+00:09:33.760 --> 00:09:40.760
+Clear. Now C t with respect to candidate C t. So, is card derivative with respect to candidate.
+
+00:09:44.360 --> 00:09:51.360
+So, this vector is card derivative z of t or update candidate content and candidate
+
+00:09:51.360 --> 00:09:59.360
+And candidate update curve with respect to candidate update is 1 and this is 0 because there is no candidate update here.
+
+00:10:00.360 --> 00:10:16.760
+Right and this you see is of the order of n cross 1 update gate content. This is also of the order of n cross 1. Right. So we will be doing element wise multiplication here. Is it clear?
+
+00:10:16.760 --> 00:10:23.760
+Now, candidate update card derivative with respect to WCX, this parameter.
+
+00:10:25.840 --> 00:10:35.070
+So candidate update card derivative with respect to WCX is what?
+
+00:10:35.070 --> 00:10:49.330
+So it is hypervolict engine card derivative, 1 minus this, right?
+
+00:10:49.330 --> 00:11:03.250
+And this is again of the order of n cross 1. So dot product with element wise product with this again n cross 1 multiplied by n cross 1 will be element wise product.
+
+00:11:03.250 --> 00:11:22.520
+And then derivative of this thing with respect to WCX is XT. And this is also, this is of the order of V cross 1 or D cross 1.
+
+00:11:22.520 --> 00:11:30.120
+1 watt vector of input or embedding vector. And you want resultant to be order n cross V.
+
+00:11:30.120 --> 00:11:36.600
+So, this whole thing would be dot product with the transpose of this.
+
+00:11:36.600 --> 00:11:42.340
+So, that n cross 1 when multiplied with 1 cross v will get n cross v.
+
+00:11:42.340 --> 00:11:47.900
+I hope it is clear.
+
+00:11:47.900 --> 00:11:54.480
+Then, derivative of loss with respect to wcc.
+
+00:11:54.480 --> 00:11:59.760
+Again, loss with respect to predicted value, predicted value with respect to...
+
+00:12:00.910 --> 00:12:07.910
+cell contains cell contains with respect to candidate update candidate update with respect to WCC.
+
+00:12:07.910 --> 00:12:11.910
+So, this thing remains same.
+
+00:12:11.910 --> 00:12:21.290
+So, Pale with respect to CT is this transpose multiplied by this.
+
+00:12:21.290 --> 00:12:28.290
+Then element wise multiplication with ZT, then 1 minus CT square.
+
+00:12:28.290 --> 00:12:46.200
+And then, is card derivative with respect to WCC is what RT dot CT-1, right?
+
+00:12:46.200 --> 00:12:55.200
+So this is n cross 1 and this is also n cross 1 will take its transpose to get n by n.
+
+00:12:55.200 --> 00:13:07.530
+And similarly, derivative of loss with respect to BC that it bias work can lead it up date is WIC transpose
+
+00:13:07.530 --> 00:13:19.930
+y predict minus y actual dot product of z and 1 minus c t square all this is n cross 1 dot 1.
+
+00:13:19.930 --> 00:13:30.010
+So, the resultant is n cross 1 right. So, this is how you they they find derivative of these parameters
+
+00:13:30.810 --> 00:13:39.190
+with respect to the candidate of date parameters. Laws function with respect to candidate update
+
+00:13:39.830 --> 00:13:50.090
+Now moving on to reset gate parameters. You must remember how many total number of parameters
+
+00:13:50.090 --> 00:13:56.370
+these have. Right, you have W reset gate parameter which are 3 number, way to way to
+
+00:13:56.370 --> 00:14:02.210
+8 meters and 1 bias. Similarly, update gate parameter which are again 3 in number, then
+
+00:14:02.210 --> 00:14:09.570
+candidate update parameter which are also 3 in number and then output gate output layer parameter
+
+00:14:09.570 --> 00:14:15.430
+which is 2 in number 8 and bias. So if you come get an numerical where everything is given
+
+00:14:15.430 --> 00:14:20.910
+how many neurons are taken, what kind of problem is it is how many my late classes it
+
+00:14:20.910 --> 00:14:27.430
+has. So on the basis of it, you if what is the input vocabulary size or he done them
+
+00:14:27.430 --> 00:14:32.390
+dimension embedding dimension size on the basis of which for any problem you have to predict
+
+00:14:32.390 --> 00:14:37.050
+the number of parameters you can easily do so with calculation of these weight and bias
+
+00:14:37.050 --> 00:14:43.610
+right. So, reset gate parameter again loss function can derivative with respect to W
+
+00:14:43.610 --> 00:14:53.210
+RX RC and bias of reset gate. So, there is derivative of loss with respect to predicted value
+
+00:14:53.210 --> 00:14:55.210
+predicted value with respect to
+
+00:14:59.420 --> 00:15:01.420
+CT
+
+00:15:01.420 --> 00:15:11.730
+Then CT with respect to, again CT may be correct, CT may be reset.
+
+00:15:11.730 --> 00:15:14.730
+CT may be reset.
+
+00:15:14.730 --> 00:15:18.730
+CT is function of candidate update which is reset.
+
+00:15:18.730 --> 00:15:24.730
+So CT with respect to candidate update, candidate update with respect to reset gate
+
+00:15:24.730 --> 00:15:28.730
+and reset gate with respect to WRX.
+
+00:15:28.730 --> 00:15:41.650
+So, this we have already computed it is WIC transpose dot product with predicted value minus actual value.
+
+00:15:41.650 --> 00:15:57.980
+So, this remains same. Then CT with respect to candidate CT. Again we computed it is dot ZDT.
+
+00:15:57.980 --> 00:16:05.980
+Because candidate card derivative can read it kisar derivative it is z t, this vector is 0
+
+00:16:05.980 --> 00:16:13.980
+Right and then so it has to be element wise multiplication because this is also n by 1
+
+00:16:13.980 --> 00:16:21.980
+And this is also n by 1. So you get element wise multiplication. Now CT card derivative with respect to RT
+
+00:16:21.980 --> 00:16:26.680
+So, it is first of all hyperbolic tangent function.
+
+00:16:26.680 --> 00:16:28.680
+See it can read update.
+
+00:16:28.680 --> 00:16:38.550
+So, uska square 1 minus candidate of date square.
+
+00:16:38.550 --> 00:16:39.550
+Right?
+
+00:16:39.550 --> 00:16:43.650
+Now, derivative of the base hyperbolic tangent
+
+00:16:43.650 --> 00:16:46.350
+because of base with respect to Rt.
+
+00:16:46.350 --> 00:16:53.950
+So, it is WCC with CT minus 1 dot product in Duroka.
+
+00:16:53.950 --> 00:16:58.950
+WCC is n cross n and this is n cross 1
+
+00:16:58.950 --> 00:17:02.520
+CT-1
+
+00:17:02.520 --> 00:17:08.520
+right to donoga.project for this pooriqa element wise multiplication is ksath
+
+00:17:08.520 --> 00:17:17.330
+right and then RT got derivative with respect to WX
+
+00:17:17.330 --> 00:17:29.000
+so RT is a sigmoid function you know RT is sigmoid of WRXXT plus WRXT
+
+00:17:29.000 --> 00:17:33.260
+WRCCT-1 plus BR.
+
+00:17:34.260 --> 00:17:40.360
+So, sigmoidgar derivative, sigmoid into 1-S sigmoid.
+
+00:17:43.030 --> 00:17:46.970
+Right, and then this is all element-wise.
+
+00:17:46.970 --> 00:17:51.050
+And then derivative of this with respect to WRCXT.
+
+00:17:51.370 --> 00:17:55.690
+And this all after element-wise multiplication is n cross 1.
+
+00:17:56.070 --> 00:17:58.550
+And this is V-cross 1.
+
+00:17:58.550 --> 00:18:00.650
+So, you take its dot product.
+
+00:18:00.650 --> 00:18:08.340
+product with the transpose to make it n cross v which should be the order of WRX.
+
+00:18:08.340 --> 00:18:21.200
+Are you getting my point?
+
+00:18:21.200 --> 00:18:28.200
+So gradient of loss with respect to WRC, this remains same up till air.
+
+00:18:28.200 --> 00:18:35.200
+Only air it will be dot product with CT-1 transpose because
+
+00:18:35.200 --> 00:19:05.820
+is甲 derivative with respect to R c is Ct minus one. Right, so
+
+00:19:05.820 --> 00:19:13.790
+Ct minus 2 is already added to Ct minus one has to be propagated. So
+
+00:19:13.790 --> 00:19:18.950
+So be total, sales state, I will explain update hojuki.
+
+00:19:18.950 --> 00:19:25.020
+So we are not back propagating in that way as we were doing in RNN.
+
+00:19:25.020 --> 00:19:27.420
+Right?
+
+00:19:27.420 --> 00:19:31.380
+And similarly with bias,
+
+00:19:31.380 --> 00:19:37.470
+it will be this vector dot 1, which is of the order n cross 1.
+
+00:19:37.470 --> 00:19:41.750
+So this is with reset gate parameter.
+
+00:19:41.750 --> 00:19:56.900
+Finally with last thing which is update gate parameters, which you know are 3 again,
+
+00:19:56.900 --> 00:20:08.900
+WR's X sorry ux, uc and bias of update gate. So gradient of loss with respect to W ux.
+
+00:20:08.900 --> 00:20:15.200
+It is gradient of loss with respect to predicted value.
+
+00:20:15.200 --> 00:20:25.240
+Reddit value with respect to again CT because there is no directly update gate in that.
+
+00:20:25.240 --> 00:20:29.440
+CT is function of directly update gate now.
+
+00:20:29.440 --> 00:20:32.320
+So, it does not be done with candidate update.
+
+00:20:32.320 --> 00:20:35.320
+So, candidate update may be ZTE.
+
+00:20:35.320 --> 00:20:37.320
+We have reset candidate.
+
+00:20:38.320 --> 00:20:41.320
+This directly CT is functional ZT.
+
+00:20:41.320 --> 00:20:44.320
+So directly, Scott ZT is R.
+
+00:20:44.320 --> 00:20:45.320
+Then,
+
+00:20:46.320 --> 00:20:50.320
+ZT has W.
+
+00:20:50.320 --> 00:20:54.320
+U-X-U-C, which is V-R.
+
+00:20:54.320 --> 00:21:00.320
+So, we have already already done the earlier, which is W-Y-C transpose dot product.
+
+00:21:00.320 --> 00:21:08.000
+dot product with y predicted minus y actual right then CT with respect to z t CT.
+
+00:21:08.000 --> 00:21:15.360
+You know is z t element y is multiplication with candidate update plus 1 minus z t into
+
+00:21:15.360 --> 00:21:26.400
+element y is multiplication with previous state. So, is card derivative with respect to z t
+
+00:21:26.400 --> 00:21:33.280
+is c t minus 1 sorry this is candidate of rate of t so this is candidate of date
+
+00:21:35.200 --> 00:21:43.920
+and is card derivative 1 minus z t with respect to z t is minus 1 into c t minus 1 so it is
+
+00:21:43.920 --> 00:21:51.600
+minus c t minus 1 both are above the order n cross 1 so it has to be element wise multiplication here
+
+00:21:51.600 --> 00:21:56.560
+because this is n cross 1, this is also n cross 1. So, element wise multiplication.
+
+00:21:57.840 --> 00:22:04.000
+Now, z t got derivative with respect to w u x. So, z t is a sigmoid function.
+
+00:22:05.200 --> 00:22:13.280
+So, sigmoid got derivatives z t into 1 minus z t. Sigmaide into 1 minus sigmoid.
+
+00:22:13.280 --> 00:22:24.880
+right and then derivative of base of sigmoid which is with respect to w ux would be x t and
+
+00:22:24.880 --> 00:22:31.760
+of the order 1 cross v, q is as is cut transpose is 4x rth so that you get resultant as
+
+00:22:31.760 --> 00:22:46.320
+n cross v and similarly gradient of loss with respect to w uc would be all this will remain
+
+00:22:46.320 --> 00:22:54.080
+same, there is into dot product of CT minus 1 transpose. Result and we know would be
+
+00:22:54.080 --> 00:23:01.040
+of order n cross n. Similarly, derivative of loss with respect to buyers for update with
+
+00:23:01.040 --> 00:23:11.470
+all this putter in same dot 1. So, this is how G are you backward propagation take place.
+
+00:23:11.470 --> 00:23:18.110
+And this was the case where many to many, many inputs, many output where T x is equal to
+
+00:23:18.110 --> 00:23:21.110
+So this is not encoder decoder model.
+
+00:23:21.110 --> 00:23:28.110
+Right? So after this is your MST slabbers, I'll just upload the slides after this lecture.
+
+00:23:28.110 --> 00:23:35.940
+Yes.
+
+00:23:35.940 --> 00:23:39.940
+So you use the date gate activation gate.
+
+00:23:39.940 --> 00:23:43.940
+Then again it's used for Viapidicted.
+
+00:23:43.940 --> 00:23:46.940
+So there's any relation here.
+
+00:23:46.940 --> 00:23:47.940
+Different.
+
+00:23:47.940 --> 00:23:50.571
+Do you know how to pull it?
+

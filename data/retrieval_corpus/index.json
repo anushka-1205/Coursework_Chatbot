@@ -1,0 +1,1891 @@
+{
+  "index_id": "e78f927369229696c9dcbea4c9a9bf689a33d062fc93792578fa2ec16333bea5",
+  "evidence_file": "evidence.jsonl",
+  "blocks": 10084,
+  "courses": {
+    "artificial-intelligence": 467,
+    "deep-learning": 949,
+    "machine-learning": 2554,
+    "nlp": 2289,
+    "speech": 577,
+    "generative-ai": 407,
+    "conversational-ai": 1678,
+    "llm-evaluations": 1163
+  },
+  "indexed_playlist_video_ids": [
+    "0vvW4QStnmA",
+    "1iib3rREppU",
+    "35ffqobSn_8",
+    "3rxErCyzSjQ",
+    "6i8_0diJR_s",
+    "7Q48ryvS4yE",
+    "9C1aOVL5tag",
+    "9LtPgnBizGE",
+    "9PIq7qKisGY",
+    "9kM1FBccaR4",
+    "BumzWDk9WJY",
+    "CotRpGtq4t8",
+    "CuJdxXCuQ6c",
+    "DL7EsUKfpzk",
+    "FWt_xr-NAzU",
+    "HYXWFqLEt9Q",
+    "J-n_k72JJFU",
+    "Jlo5ybauswQ",
+    "LTRIxDoYZFU",
+    "OtetyE4g_Wo",
+    "Q-A99DhAyvw",
+    "QVY5O4Lh-yA",
+    "VPTbwLJaM0g",
+    "WBoVwfdsJFQ",
+    "XfLJ9r7AxJ4",
+    "YG_nOa6-6Q8",
+    "YPSM74Gyd7k",
+    "YUINk_28O2w",
+    "cFMRFS_Cc7E",
+    "ctRwI0AQfvg",
+    "dTY_HqLGmxU",
+    "dusxsrr2mfw",
+    "eKxae-Zrmg0",
+    "geGEzwd-DVE",
+    "hRLewOoltHU",
+    "hc-tkWt7p9k",
+    "ilGRoifUsjM",
+    "l52W3PPBxNM",
+    "lFvFDDI6lZY",
+    "masg-BQJmNc",
+    "o0gkVPcILSg",
+    "oZHOSPVDP2s",
+    "oz1X6NqpGV4",
+    "qazDp_smm7M",
+    "qbri8OaNqLo",
+    "r21wKB-nzdQ",
+    "sR4hu7ed1fA",
+    "sTVgH-R_Q5o",
+    "tc3d2uAUBlE",
+    "tvgr23Eh8CQ",
+    "x95Yu9QLsms",
+    "xbYgmLOBBbE",
+    "zqcBNthK7jU"
+  ],
+  "diagnostics": [
+    {
+      "source": "CONTENT/07_1 Clustering Lecture 1.mp4",
+      "course_id": "machine-learning",
+      "role": "other",
+      "status": "referenced",
+      "reason": "Timestamped captions indexed",
+      "captions": []
+    },
+    {
+      "source": "CONTENT/07_2 Clustering Lecture 2.mp4",
+      "course_id": "machine-learning",
+      "role": "other",
+      "status": "referenced",
+      "reason": "Timestamped captions indexed",
+      "captions": []
+    },
+    {
+      "source": "CONTENT/07_3 Clustering Lecture 3.mp4",
+      "course_id": "machine-learning",
+      "role": "other",
+      "status": "referenced",
+      "reason": "Timestamped captions indexed",
+      "captions": []
+    },
+    {
+      "source": "CONTENT/1 Intro to AI.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 34,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/10_tfds_PyFunction_CustomTraining.ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 28,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/12. Sampling methods in Machine Learning.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 13,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/15a_GRU_Backward_propagation (1).mp4",
+      "course_id": "nlp",
+      "role": "other",
+      "status": "referenced",
+      "reason": "Timestamped captions indexed",
+      "captions": []
+    },
+    {
+      "source": "CONTENT/17_Bidirectional_LSTMs (1).mp4",
+      "course_id": "nlp",
+      "role": "other",
+      "status": "referenced",
+      "reason": "Timestamped captions indexed",
+      "captions": []
+    },
+    {
+      "source": "CONTENT/18.1. Introduction to Association Rule Mining (7).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 25,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/18.2. Apriori For Association Rule Mining (7).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 24,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/19.2. Hierarchical Clustering (5).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 18,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/1_Implementing_NN_TensorFlow_(Sequential_+_Functional_API) (3).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 26,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/1_Introduction to Machine Learning (8).pptx",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 19,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/1_PyTorch_AutoGrad,_Backpropagation,_Gradient_Descent (3).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 35,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/1_SkipGram_Scratch (3).ipynb",
+      "course_id": "nlp",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 20,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/2 Intelligent agents.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 56,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/20.1 Support Vector Machines (Introduction Linear Models) (1) (7).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 19,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/2_Datasets,_DataLoader,DataTransforms (1).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 10,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/2_Functional_API+Model_Subclassing (2).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 30,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/2_SGNS (2).ipynb",
+      "course_id": "nlp",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 32,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/2_Types of Machine Learning - updated (7).pptx",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 26,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/3 Problems Problem spaces and search.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 54,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/3_CNNs_using_SequentialAPI+FunctionalAPI+Regularization_ipynb (3).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 50,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/3_Implementing_NN_MNIST_PyTorch (1).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 43,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/3_Intrinsic_Evaluation (4).ipynb",
+      "course_id": "nlp",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 21,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/3_Introduction to Data.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 56,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/4 Uninformed Searching in AI.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 63,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/4_CNNs_using_subclassing (2).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 35,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/4_Extrinsic_Evaluation (2).ipynb",
+      "course_id": "nlp",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 38,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/4_Text_Classification_PyTorch_IMDB.ipynb",
+      "course_id": "nlp",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 31,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/5 Informed Searching 1.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 54,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/5_Saving_and_Loading_Models (3).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 27,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/5_Word_Vectors_Gensim (2).ipynb",
+      "course_id": "nlp",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 38,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/6 Informed Searching 2.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 63,
+      "visual_only": 4,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/6_Text_Classification_External_Dataset (1).ipynb",
+      "course_id": "nlp",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 21,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/7 Stochastic Search Algorithms 1.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 19,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/7_Transfer_LearningFine_Tuning (1).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 33,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/8 Stochastic Search Algorithms 2.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 30,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/8_Keras_Callbacks (2).ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 23,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/9_HyperParameterTuning_KerasTuner.ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 17,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/ANN_with_pytorch1.ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 99,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/AdaBoost-Algorithm (2) (5).pdf",
+      "course_id": "machine-learning",
+      "role": "handout",
+      "status": "indexed",
+      "blocks": 7,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Adaboost (Solved example) (1) (6).pdf",
+      "course_id": "machine-learning",
+      "role": "handout",
+      "status": "indexed",
+      "blocks": 21,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Analogy (1).csv",
+      "course_id": "nlp",
+      "role": "other",
+      "status": "indexed",
+      "blocks": 489,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Automatic Speech Recognition (5).pdf",
+      "course_id": "speech",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 131,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Classification- Introduction , Logistic Regression.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 28,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Classification-KNN Neighbor.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 22,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Classification-Naive Bayes Classifier.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 26,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Clustering (Introduction, Evaluation Metrics).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 21,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/DEEP LEARNING (1).pdf",
+      "course_id": "deep-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 88,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Data Pre-Processing I.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 45,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Data Pre-Processing-II.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 26,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Data Pre-Processing-III (Data Reduction- Introduction, Feature Selection).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 34,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Data Pre-Processing-IV.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 23,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Data Pre-Processing-V.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 28,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Data Pre-Processing-VI (Feature Extraction - LDA).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 24,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Decision Tree Classifier-C4.5 (4).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 19,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Decision Tree Classifier-Introduction, ID3.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 30,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Deep Learning II.pdf",
+      "course_id": "deep-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 10,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Deep Learning VI.pdf",
+      "course_id": "deep-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 21,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Deep Learning-I.pdf",
+      "course_id": "deep-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 20,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Deep Learning-III.pdf",
+      "course_id": "deep-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 9,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Deep Learning-V.pdf",
+      "course_id": "deep-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 17,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Density-based clustering (4).pptx",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 32,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Ensemble Learning (Part I) (4).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 25,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Ensemble Learning (Part II) (4).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 16,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Feature Extraction (1).pdf",
+      "course_id": "speech",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 67,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Foundations of Data Science.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 19,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/GRU_Forward_propagation (1).mp4",
+      "course_id": "nlp",
+      "role": "other",
+      "status": "referenced",
+      "reason": "Timestamped captions indexed",
+      "captions": []
+    },
+    {
+      "source": "CONTENT/Gradient Boosting Machine and XGBoost (2) (5).pptx",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 43,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Hierarchical Clustering.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 24,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Intro.pdf",
+      "course_id": "generative-ai",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 37,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/JointIntentSlotScratch (1) (1).ipynb",
+      "course_id": "conversational-ai",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 39,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Joint_IntentSlot_BiLSTM_InBuilt (2).ipynb",
+      "course_id": "conversational-ai",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 42,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/LAB3_HMM_Modelling_using_Traffic_Congestion_Dataset (1).ipynb",
+      "course_id": "speech",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 21,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/LAB_1_Speech_Processing_and_Synthesis.ipynb",
+      "course_id": "speech",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 18,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/LLM_auto (5).pptx",
+      "course_id": "generative-ai",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 68,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/LLMs (3).pptx",
+      "course_id": "generative-ai",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 83,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/LM (3).pptx",
+      "course_id": "generative-ai",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 35,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/LSTM+GRU_NER_Scratch_Inbuilt (3).ipynb",
+      "course_id": "nlp",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 111,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Lab4_Baum_Welch_Algo.ipynb",
+      "course_id": "speech",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 15,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Lab6_MFCC_from_scratch.ipynb",
+      "course_id": "speech",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 34,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Lab7_CNN_using_pytorch.ipynb",
+      "course_id": "deep-learning",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 9,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Lab9_Wav2vec2.ipynb",
+      "course_id": "speech",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 17,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Lab_8_wav2vec1.ipynb",
+      "course_id": "speech",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 13,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/MLP-activation fuction (1) (4).pptx",
+      "course_id": "deep-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 21,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/MST Solution.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "solution",
+      "status": "indexed",
+      "blocks": 16,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/MST_Solutions (2).pdf",
+      "course_id": "machine-learning",
+      "role": "solution",
+      "status": "indexed",
+      "blocks": 16,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/NLP Applications-I.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 24,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/NLP Applications-II.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 20,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Partitioning Based Clustering Methods.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 27,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Random Forest Classifier.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 19,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Regression-III.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 19,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Regression-IV (2).pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 13,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Regression-V.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 14,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Regresssion-I.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 14,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Regresssion-II.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 15,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Sample Questions UCS 749 (2).pdf",
+      "course_id": "speech",
+      "role": "handout",
+      "status": "indexed",
+      "blocks": 22,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Sequence Models-I (4).pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 22,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Sequence Models-II (2).pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 14,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Sequence Models-III (1).pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 21,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Sequence Models-IV.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 14,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Speech Synthesis (5).pdf",
+      "course_id": "speech",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 82,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Statistical Speech Processing.pptx",
+      "course_id": "speech",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 57,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Structured and Unstructured Data.pdf",
+      "course_id": "machine-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 42,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Transformers-I-Introduction, Self-Attention.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 20,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Transformers-II-Encoders (1).pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 19,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Transformers-III- Decoders (1).pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 17,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Transformers-IV-BERT (1).pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 17,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/UCS411_EST_Solution.pdf",
+      "course_id": "artificial-intelligence",
+      "role": "solution",
+      "status": "indexed",
+      "blocks": 29,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/UCS411_Quiz_2025_Set_A_solution (7).pdf",
+      "course_id": "artificial-intelligence",
+      "role": "solution",
+      "status": "indexed",
+      "blocks": 25,
+      "visual_only": 1,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/UCS411_Quiz_2025_Set_B_solution (3).pdf",
+      "course_id": "artificial-intelligence",
+      "role": "solution",
+      "status": "indexed",
+      "blocks": 24,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/UCS749_Lab2_Signal_representation.ipynb",
+      "course_id": "speech",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 33,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/UCS749_Lab5_HMM_Speech_Modelling_and_Training.ipynb",
+      "course_id": "speech",
+      "role": "lab",
+      "status": "indexed",
+      "blocks": 33,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/WF (5).pptx",
+      "course_id": "nlp",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 117,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Word Vectors-I.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 23,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Word Vectors-II.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 16,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Word Vectors-III.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 7,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Word Vectors-IV.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 13,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Word Vectors-V.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 23,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/Word Vectors-VI.pdf",
+      "course_id": "nlp",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 13,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/at.pdf",
+      "course_id": "generative-ai",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 69,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/backpropagation-examp (1).pdf",
+      "course_id": "deep-learning",
+      "role": "handout",
+      "status": "indexed",
+      "blocks": 5,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/backpropagation-gradient (1) (3).pptx",
+      "course_id": "deep-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 34,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/baum_welch_slides derivation.pdf",
+      "course_id": "speech",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 13,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/first hmm assignment.pdf",
+      "course_id": "speech",
+      "role": "handout",
+      "status": "indexed",
+      "blocks": 21,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/introduction to neural netwok-linear-non-linear sep (1) (1).pdf",
+      "course_id": "deep-learning",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 22,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/ldp (1).pdf",
+      "course_id": "generative-ai",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 34,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/llm (1).pdf",
+      "course_id": "generative-ai",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 39,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/llmtg (1).pdf",
+      "course_id": "generative-ai",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 42,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "CONTENT/word_embeddings (4).pptx",
+      "course_id": "nlp",
+      "role": "slide",
+      "status": "indexed",
+      "blocks": 93,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "YT Sandbox   LLM Evals Session 1.vtt",
+      "course_id": "llm-evaluations",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 136,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "YT Sandbox   LLM Evals Session 2.vtt",
+      "course_id": "llm-evaluations",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 161,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "YT Sandbox   LLM Evals Session 3.vtt",
+      "course_id": "llm-evaluations",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 140,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "YT Sandbox   LLM Evals Session 4.vtt",
+      "course_id": "llm-evaluations",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 160,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "YT Sandbox   LLM Evals Session 5.vtt",
+      "course_id": "llm-evaluations",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 113,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "YT Sandbox   LLM Evals Session 6.vtt",
+      "course_id": "llm-evaluations",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 149,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "YT Sandbox   LLM Evals Session 7.vtt",
+      "course_id": "llm-evaluations",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 195,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "YT Sandbox   LLM Evals Session 8.vtt",
+      "course_id": "llm-evaluations",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 109,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "07_1 Clustering Lecture 1.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 56,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "07_2 Clustering Lecture 2.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 97,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "07_3 Clustering Lecture 3.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 61,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "15a_GRU_Backward_propagation (1).vtt",
+      "course_id": "nlp",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 36,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "17_Bidirectional_LSTMs (1).vtt",
+      "course_id": "nlp",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 73,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "GRU_Forward_propagation (1).vtt",
+      "course_id": "nlp",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 56,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "dl_lab/01_dTY_HqLGmxU/dTY_HqLGmxU.hi.vtt",
+      "course_id": "deep-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 19,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "dl_lab/02_35ffqobSn_8/35ffqobSn_8.hi.vtt",
+      "course_id": "deep-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 51,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "dl_lab/03_Q-A99DhAyvw/Q-A99DhAyvw.hi.vtt",
+      "course_id": "deep-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 12,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "dl_lab/04_YUINk_28O2w/YUINk_28O2w.en.vtt",
+      "course_id": "deep-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 19,
+      "visual_only": 0,
+      "messages": {
+        "Empty or reversed subtitle cue": 9
+      }
+    },
+    {
+      "source": "dl_lab/05_tvgr23Eh8CQ/tvgr23Eh8CQ.en.vtt",
+      "course_id": "deep-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 11,
+      "visual_only": 0,
+      "messages": {
+        "Empty or reversed subtitle cue": 7
+      }
+    },
+    {
+      "source": "dl_lab/06_xbYgmLOBBbE/xbYgmLOBBbE.en.vtt",
+      "course_id": "deep-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 11,
+      "visual_only": 0,
+      "messages": {
+        "Empty or reversed subtitle cue": 17
+      }
+    },
+    {
+      "source": "dl_lab/07_sTVgH-R_Q5o/sTVgH-R_Q5o.hi.vtt",
+      "course_id": "deep-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 25,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "dl_lab/08_eKxae-Zrmg0/eKxae-Zrmg0.hi.vtt",
+      "course_id": "deep-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 16,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "dl_lab/09_oZHOSPVDP2s/oZHOSPVDP2s.hi.vtt",
+      "course_id": "deep-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 25,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "dl_lab/10_cFMRFS_Cc7E/cFMRFS_Cc7E.hi.vtt",
+      "course_id": "deep-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 48,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "ml_lab/01_Jlo5ybauswQ/Jlo5ybauswQ.en.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 38,
+      "visual_only": 0,
+      "messages": {
+        "Empty or reversed subtitle cue": 39
+      }
+    },
+    {
+      "source": "ml_lab/02_VPTbwLJaM0g/VPTbwLJaM0g.en.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 43,
+      "visual_only": 0,
+      "messages": {
+        "Empty or reversed subtitle cue": 103
+      }
+    },
+    {
+      "source": "ml_lab/03_7Q48ryvS4yE/7Q48ryvS4yE.en.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 24,
+      "visual_only": 0,
+      "messages": {
+        "Empty or reversed subtitle cue": 21
+      }
+    },
+    {
+      "source": "ml_lab/04_1iib3rREppU/1iib3rREppU.hi.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 31,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "ml_lab/05_J-n_k72JJFU/J-n_k72JJFU.en.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 17,
+      "visual_only": 0,
+      "messages": {
+        "Empty or reversed subtitle cue": 7
+      }
+    },
+    {
+      "source": "ml_lab/06_9kM1FBccaR4/9kM1FBccaR4.en.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 46,
+      "visual_only": 0,
+      "messages": {
+        "Empty or reversed subtitle cue": 15
+      }
+    },
+    {
+      "source": "ml_lab/07_o0gkVPcILSg/o0gkVPcILSg.en.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 45,
+      "visual_only": 0,
+      "messages": {
+        "Empty or reversed subtitle cue": 17
+      }
+    },
+    {
+      "source": "ml_lab/08_9LtPgnBizGE/9LtPgnBizGE.hi.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 57,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "ml_lab/09_CuJdxXCuQ6c/CuJdxXCuQ6c.en.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 26,
+      "visual_only": 0,
+      "messages": {
+        "Empty or reversed subtitle cue": 9
+      }
+    },
+    {
+      "source": "ml_lab/10_3rxErCyzSjQ/3rxErCyzSjQ.hi.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 28,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "ml_lab/11_dusxsrr2mfw/dusxsrr2mfw.en.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 28,
+      "visual_only": 0,
+      "messages": {
+        "Empty or reversed subtitle cue": 1
+      }
+    },
+    {
+      "source": "ml_lab/12_r21wKB-nzdQ/r21wKB-nzdQ.en.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 16,
+      "visual_only": 0,
+      "messages": {
+        "Empty or reversed subtitle cue": 5
+      }
+    },
+    {
+      "source": "ml_lab/13_l52W3PPBxNM/l52W3PPBxNM.hi.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 47,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "ml_lab/14_x95Yu9QLsms/x95Yu9QLsms.hi.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 35,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "ml_lab/15_masg-BQJmNc/masg-BQJmNc.hi.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 33,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "ml_lab/16_tc3d2uAUBlE/tc3d2uAUBlE.hi.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 35,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "ml_lab/17_YG_nOa6-6Q8/YG_nOa6-6Q8.hi.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 40,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "ml_lab/18_QVY5O4Lh-yA/QVY5O4Lh-yA.hi.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 57,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "ml_lab/19_lFvFDDI6lZY/lFvFDDI6lZY.hi.vtt",
+      "course_id": "machine-learning",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 35,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/01_ilGRoifUsjM/ilGRoifUsjM.en.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 118,
+      "visual_only": 0,
+      "messages": {
+        "Empty or reversed subtitle cue": 45
+      }
+    },
+    {
+      "source": "nlp/02_geGEzwd-DVE/geGEzwd-DVE.en.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 100,
+      "visual_only": 0,
+      "messages": {
+        "Empty or reversed subtitle cue": 173
+      }
+    },
+    {
+      "source": "nlp/03_0vvW4QStnmA/0vvW4QStnmA.en.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 122,
+      "visual_only": 0,
+      "messages": {
+        "Empty or reversed subtitle cue": 41
+      }
+    },
+    {
+      "source": "nlp/04_BumzWDk9WJY/BumzWDk9WJY.en.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 124,
+      "visual_only": 0,
+      "messages": {
+        "Empty or reversed subtitle cue": 151
+      }
+    },
+    {
+      "source": "nlp/05_LTRIxDoYZFU/LTRIxDoYZFU.hi.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 138,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/06_OtetyE4g_Wo/OtetyE4g_Wo.hi.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 142,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/07_YPSM74Gyd7k/YPSM74Gyd7k.hi.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 146,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/08_9PIq7qKisGY/9PIq7qKisGY.hi.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 140,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/09_9C1aOVL5tag/9C1aOVL5tag.hi.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 134,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/10_ctRwI0AQfvg/ctRwI0AQfvg.hi.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 218,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/11_sR4hu7ed1fA/sR4hu7ed1fA.hi.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 134,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/12_XfLJ9r7AxJ4/XfLJ9r7AxJ4.hi.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 136,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/13_CotRpGtq4t8/CotRpGtq4t8.hi.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 122,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/14_hRLewOoltHU/hRLewOoltHU.hi.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 122,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/15_DL7EsUKfpzk/DL7EsUKfpzk.hi.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 138,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/16_6i8_0diJR_s/6i8_0diJR_s.hi.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 128,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/17_WBoVwfdsJFQ/WBoVwfdsJFQ.hi.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 128,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/18_qbri8OaNqLo/qbri8OaNqLo.hi.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 134,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/19_FWt_xr-NAzU/FWt_xr-NAzU.hi.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 104,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/20_HYXWFqLEt9Q/HYXWFqLEt9Q.hi.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 130,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/21_qazDp_smm7M/qazDp_smm7M.hi.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 144,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/22_oz1X6NqpGV4/oz1X6NqpGV4.hi.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 144,
+      "visual_only": 0,
+      "messages": {}
+    },
+    {
+      "source": "nlp/23_hc-tkWt7p9k/hc-tkWt7p9k.en.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 120,
+      "visual_only": 0,
+      "messages": {
+        "Empty or reversed subtitle cue": 143
+      }
+    },
+    {
+      "source": "nlp/24_zqcBNthK7jU/zqcBNthK7jU.en.vtt",
+      "course_id": "conversational-ai",
+      "role": "transcript",
+      "status": "indexed",
+      "blocks": 128,
+      "visual_only": 0,
+      "messages": {
+        "Empty or reversed subtitle cue": 163
+      }
+    }
+  ],
+  "inputs": [
+    "../source_documents",
+    "../legacy_captions",
+    "../archive_captions",
+    "../playlist_captions"
+  ],
+  "manifest": "../course_manifest.json"
+}

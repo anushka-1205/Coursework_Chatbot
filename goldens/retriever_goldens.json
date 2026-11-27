@@ -1,0 +1,3231 @@
+[
+  {
+    "id": "ai-quiz-a-id",
+    "split": "dev",
+    "course_id": "artificial-intelligence",
+    "query": "In UCS411 quiz Set A, which option gives the iterative-deepening traversals from A, and what is the order at depth 2?",
+    "route": "practice",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Option D",
+      "At depth 2 the order is A, B, D, E, C, F."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/UCS411_Quiz_2025_Set_A_solution (7).pdf",
+        "kind": "pdf",
+        "page": 1
+      }
+    ],
+    "ideal_answer": "Option D\nAt depth 2 the order is A, B, D, E, C, F.",
+    "source": "CONTENT/UCS411_Quiz_2025_Set_A_solution (7).pdf"
+  },
+  {
+    "id": "ai-quiz-a-hill",
+    "split": "dev",
+    "course_id": "artificial-intelligence",
+    "query": "Set A gives successor scores 12, 18, 15, 17, 10 and 14. What is the acceptance probability at current score 14 for simple hill climbing?",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Only 18, 15 and 17 strictly improve on 14.",
+      "Three of six equally likely choices give 1/2, option A."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/UCS411_Quiz_2025_Set_A_solution (7).pdf",
+        "kind": "pdf",
+        "page": 1
+      }
+    ],
+    "ideal_answer": "Only 18, 15 and 17 strictly improve on 14.\nThree of six equally likely choices give 1/2, option A.",
+    "source": "CONTENT/UCS411_Quiz_2025_Set_A_solution (7).pdf"
+  },
+  {
+    "id": "ai-quiz-a-water",
+    "split": "dev",
+    "course_id": "artificial-intelligence",
+    "query": "Solve Set A Q8 using the two jugs. Give the option and a shortest sequence.",
+    "route": "practice",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Option C, two steps.",
+      "Fill the 5-litre jug, then pour into the empty 3-litre jug, leaving 2 litres."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/UCS411_Quiz_2025_Set_A_solution (7).pdf",
+        "kind": "pdf",
+        "page": 1
+      },
+      {
+        "source": "CONTENT/UCS411_Quiz_2025_Set_A_solution (7).pdf",
+        "kind": "pdf",
+        "page": 2
+      }
+    ],
+    "ideal_answer": "Option C, two steps.\nFill the 5-litre jug, then pour into the empty 3-litre jug, leaving 2 litres.",
+    "source": "CONTENT/UCS411_Quiz_2025_Set_A_solution (7).pdf"
+  },
+  {
+    "id": "ai-quiz-b-water",
+    "split": "dev",
+    "course_id": "artificial-intelligence",
+    "query": "What is the keyed option in the four-litre water jug question in Set B? Show how to reach four litres.",
+    "route": "practice",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Option D, six steps.",
+      "Fill 5, pour into 3, empty 3, move the remaining 2 into 3, fill 5, pour 1 into 3 to leave 4 in the larger jug."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/UCS411_Quiz_2025_Set_B_solution (3).pdf",
+        "kind": "pdf",
+        "page": 1
+      },
+      {
+        "source": "CONTENT/UCS411_Quiz_2025_Set_B_solution (3).pdf",
+        "kind": "pdf",
+        "page": 2
+      }
+    ],
+    "ideal_answer": "Option D, six steps.\nFill 5, pour into 3, empty 3, move the remaining 2 into 3, fill 5, pour 1 into 3 to leave 4 in the larger jug.",
+    "source": "CONTENT/UCS411_Quiz_2025_Set_B_solution (3).pdf"
+  },
+  {
+    "id": "ai-quiz-b-rescue",
+    "split": "dev",
+    "course_id": "artificial-intelligence",
+    "query": "For Set B Q9, should I mark B or D for rescue robots? Explain the two properties.",
+    "route": "practice",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Option D, stochastic and dynamic.",
+      "Outcomes are uncertain and conditions in the disaster area can change while the robot acts."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/UCS411_Quiz_2025_Set_B_solution (3).pdf",
+        "kind": "pdf",
+        "page": 1
+      },
+      {
+        "source": "CONTENT/UCS411_Quiz_2025_Set_B_solution (3).pdf",
+        "kind": "pdf",
+        "page": 2
+      }
+    ],
+    "ideal_answer": "Option D, stochastic and dynamic.\nOutcomes are uncertain and conditions in the disaster area can change while the robot acts.",
+    "source": "CONTENT/UCS411_Quiz_2025_Set_B_solution (3).pdf"
+  },
+  {
+    "id": "ai-quiz-b-jugs",
+    "split": "dev",
+    "course_id": "artificial-intelligence",
+    "query": "At Set B Q11 use the maximum of the two absolute jug errors. Which open state minimizes that score?",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The scores for (1,0), (0,5), (2,1), (0,2) are 4, 4, 3, 4.",
+      "Choose (2,1), option C."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/UCS411_Quiz_2025_Set_B_solution (3).pdf",
+        "kind": "pdf",
+        "page": 2
+      }
+    ],
+    "ideal_answer": "The scores for (1,0), (0,5), (2,1), (0,2) are 4, 4, 3, 4.\nChoose (2,1), option C.",
+    "source": "CONTENT/UCS411_Quiz_2025_Set_B_solution (3).pdf"
+  },
+  {
+    "id": "ai-est-knn",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "How is the four-mark EST question about assigning the diamond at (2,1) to the square class graded?",
+    "route": "practice",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Three marks for the Euclidean distances.",
+      "One mark for the minimum odd k of 5."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/UCS411_EST_Solution.pdf",
+        "kind": "pdf",
+        "page": 1
+      },
+      {
+        "source": "CONTENT/UCS411_EST_Solution.pdf",
+        "kind": "pdf",
+        "page": 2
+      }
+    ],
+    "ideal_answer": "Three marks for the Euclidean distances.\nOne mark for the minimum odd k of 5.",
+    "source": "CONTENT/UCS411_EST_Solution.pdf"
+  },
+  {
+    "id": "ai-est-box",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "In the sports-camp EST problem, is 175 cm an upper outlier for basketball, swimming, or both? Show the cutoffs.",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Basketball upper fence is 160 + 1.5 times 20 = 190 cm.",
+      "Swimming upper fence is 150 + 1.5 times 15 = 172.5 cm.",
+      "175 exceeds only the swimming fence."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/UCS411_EST_Solution.pdf",
+        "kind": "pdf",
+        "page": 3
+      }
+    ],
+    "ideal_answer": "Basketball upper fence is 160 + 1.5 times 20 = 190 cm.\nSwimming upper fence is 150 + 1.5 times 15 = 172.5 cm.\n175 exceeds only the swimming fence.",
+    "source": "CONTENT/UCS411_EST_Solution.pdf"
+  },
+  {
+    "id": "ai-est-split",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "In the EST cook-versus-order tree, which money threshold wins and what feature separates the remaining examples next?",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Threshold 100 has the largest gain ratio, about 0.446.",
+      "The next feature is Time of Day with gain ratio about 0.406."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/UCS411_EST_Solution.pdf",
+        "kind": "pdf",
+        "page": 6
+      },
+      {
+        "source": "CONTENT/UCS411_EST_Solution.pdf",
+        "kind": "pdf",
+        "page": 8
+      }
+    ],
+    "ideal_answer": "Threshold 100 has the largest gain ratio, about 0.446.\nThe next feature is Time of Day with gain ratio about 0.406.",
+    "source": "CONTENT/UCS411_EST_Solution.pdf"
+  },
+  {
+    "id": "ai-est-ab",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "In the EST pruning example, why is the second child of E skipped and which other subtree is skipped?",
+    "route": "practice",
+    "expected_status": "grounded",
+    "expected_points": [
+      "E inherits beta = 5 and its first child raises alpha to 6.",
+      "Alpha is at least beta, so E's right child is pruned.",
+      "Node G is also pruned."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/UCS411_EST_Solution.pdf",
+        "kind": "pdf",
+        "page": 17
+      },
+      {
+        "source": "CONTENT/UCS411_EST_Solution.pdf",
+        "kind": "pdf",
+        "page": 18
+      }
+    ],
+    "ideal_answer": "E inherits beta = 5 and its first child raises alpha to 6.\nAlpha is at least beta, so E's right child is pruned.\nNode G is also pruned.",
+    "source": "CONTENT/UCS411_EST_Solution.pdf"
+  },
+  {
+    "id": "ai-est-path",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "Locate the final A-star route printed in the EST solution from A to J.",
+    "route": "search",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The path is A, F, G, I, J.",
+      "The printed answer is on page 20."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/UCS411_EST_Solution.pdf",
+        "kind": "pdf",
+        "page": 20
+      }
+    ],
+    "ideal_answer": "The path is A, F, G, I, J.\nThe printed answer is on page 20.",
+    "source": "CONTENT/UCS411_EST_Solution.pdf"
+  },
+  {
+    "id": "ai-est-centroid",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "In EST Q7, average the four points assigned to cluster 2 and give its revised centroid.",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Points 2, 4, 5 and 7 are assigned to cluster 2.",
+      "Their coordinate means are 1.9 and 4.875."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/UCS411_EST_Solution.pdf",
+        "kind": "pdf",
+        "page": 23
+      }
+    ],
+    "ideal_answer": "Points 2, 4, 5 and 7 are assigned to cluster 2.\nTheir coordinate means are 1.9 and 4.875.",
+    "source": "CONTENT/UCS411_EST_Solution.pdf"
+  },
+  {
+    "id": "ai-mst-sa",
+    "split": "dev",
+    "course_id": "artificial-intelligence",
+    "query": "Use the annealing rule actually printed for the two MST queens moves. Which moves are accepted?",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The sheet uses 1/(1+exp(delta E/T)) with delta E = 2 for both moves.",
+      "At T=100, about 0.495 exceeds 0.45, so accept.",
+      "At T=95, about 0.4947 is below 0.60, so reject."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/MST Solution.pdf",
+        "kind": "pdf",
+        "page": 13
+      }
+    ],
+    "ideal_answer": "The sheet uses 1/(1+exp(delta E/T)) with delta E = 2 for both moves.\nAt T=100, about 0.495 exceeds 0.45, so accept.\nAt T=95, about 0.4947 is below 0.60, so reject.",
+    "source": "CONTENT/MST Solution.pdf"
+  },
+  {
+    "id": "ai-mst-conflicts",
+    "split": "dev",
+    "course_id": "artificial-intelligence",
+    "query": "For the MST queens configurations [2,4,1,3], [2,4,3,3], [2,4,3,2], give the three heuristic values and define what is counted.",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Count each attacking pair once.",
+      "The values are 0, 2 and 4 respectively."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/MST Solution.pdf",
+        "kind": "pdf",
+        "page": 11
+      },
+      {
+        "source": "CONTENT/MST Solution.pdf",
+        "kind": "pdf",
+        "page": 12
+      }
+    ],
+    "ideal_answer": "Count each attacking pair once.\nThe values are 0, 2 and 4 respectively.",
+    "source": "CONTENT/MST Solution.pdf"
+  },
+  {
+    "id": "ml-mst-pca",
+    "split": "holdout",
+    "course_id": "machine-learning",
+    "query": "Derive the first PCA direction starting from the centered matrix X as in the UCS551 MST. Include the constraint.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Projected coordinates are Xu and variance is u^T S u, with S = X^T X/n.",
+      "Constrain u^T u = 1, then differentiate the Lagrangian to get Su = lambda u.",
+      "The maximum is attained by an eigenvector with the largest eigenvalue."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/MST_Solutions (2).pdf",
+        "kind": "pdf",
+        "page": 3
+      },
+      {
+        "source": "CONTENT/MST_Solutions (2).pdf",
+        "kind": "pdf",
+        "page": 4
+      }
+    ],
+    "ideal_answer": "Projected coordinates are Xu and variance is u^T S u, with S = X^T X/n.\nConstrain u^T u = 1, then differentiate the Lagrangian to get Su = lambda u.\nThe maximum is attained by an eigenvector with the largest eigenvalue.",
+    "source": "CONTENT/MST_Solutions (2).pdf"
+  },
+  {
+    "id": "ml-mst-svd",
+    "split": "holdout",
+    "course_id": "machine-learning",
+    "query": "In MST Q3(ii) the text picks word4. Does that agree with the displayed cosine similarities?",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The sheet reports about 0.8494 for word1 versus word2 and 0.7751 for word1 versus word4.",
+      "The larger cosine favors word2, contrary to the printed conclusion."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/MST_Solutions (2).pdf",
+        "kind": "pdf",
+        "page": 6
+      }
+    ],
+    "ideal_answer": "The sheet reports about 0.8494 for word1 versus word2 and 0.7751 for word1 versus word4.\nThe larger cosine favors word2, contrary to the printed conclusion.",
+    "source": "CONTENT/MST_Solutions (2).pdf"
+  },
+  {
+    "id": "ml-mst-tree",
+    "split": "holdout",
+    "course_id": "machine-learning",
+    "query": "In the UCS551 MST employee example, why can employee ID beat department on training information gain?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Unique employee IDs create pure singleton leaves with zero conditional entropy.",
+      "The gain equals the parent entropy for ID, while mixed departments retain entropy."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/MST_Solutions (2).pdf",
+        "kind": "pdf",
+        "page": 8
+      }
+    ],
+    "ideal_answer": "Unique employee IDs create pure singleton leaves with zero conditional entropy.\nThe gain equals the parent entropy for ID, while mixed departments retain entropy.",
+    "source": "CONTENT/MST_Solutions (2).pdf"
+  },
+  {
+    "id": "ml-mst-lda",
+    "split": "holdout",
+    "course_id": "machine-learning",
+    "query": "Using the displayed LDA vector (-0.68,0.74), classify the MST customer (6,3) by projected class means.",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The projected score is -1.86.",
+      "Distances to class B mean -1.78 and class A mean 0.70 are about 0.08 and 2.56.",
+      "Choose class B."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/MST_Solutions (2).pdf",
+        "kind": "pdf",
+        "page": 10
+      }
+    ],
+    "ideal_answer": "The projected score is -1.86.\nDistances to class B mean -1.78 and class A mean 0.70 are about 0.08 and 2.56.\nChoose class B.",
+    "source": "CONTENT/MST_Solutions (2).pdf"
+  },
+  {
+    "id": "sp-sample-frame",
+    "split": "holdout",
+    "course_id": "speech",
+    "query": "For the UCS749 practice question with 16 kHz speech, 25 ms frames and a 10 ms hop, how many samples overlap?",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Frame length is 16000 times 0.025 = 400 samples.",
+      "Hop is 160 samples, so overlap is 240 samples."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Sample Questions UCS 749 (2).pdf",
+        "kind": "pdf",
+        "page": 13
+      }
+    ],
+    "ideal_answer": "Frame length is 16000 times 0.025 = 400 samples.\nHop is 160 samples, so overlap is 240 samples.",
+    "source": "CONTENT/Sample Questions UCS 749 (2).pdf"
+  },
+  {
+    "id": "sp-sample-pre",
+    "split": "holdout",
+    "course_id": "speech",
+    "query": "In the pre-emphasis problem with x=[2,4,3,5,1] and alpha=0.95, compute the first three outputs assuming zero prehistory.",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Use y[n] = x[n] - 0.95 x[n-1].",
+      "The first three outputs are 2, 2.1 and -0.8."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Sample Questions UCS 749 (2).pdf",
+        "kind": "pdf",
+        "page": 12
+      }
+    ],
+    "ideal_answer": "Use y[n] = x[n] - 0.95 x[n-1].\nThe first three outputs are 2, 2.1 and -0.8.",
+    "source": "CONTENT/Sample Questions UCS 749 (2).pdf"
+  },
+  {
+    "id": "sp-sample-delta",
+    "split": "holdout",
+    "course_id": "speech",
+    "query": "For a UCS749 short answer, distinguish what delta MFCCs capture from what pre-emphasis changes.",
+    "route": "practice",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Delta coefficients describe temporal rates of change of MFCCs.",
+      "Pre-emphasis boosts high frequencies to compensate speech spectral roll-off."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Sample Questions UCS 749 (2).pdf",
+        "kind": "pdf",
+        "page": 15
+      }
+    ],
+    "ideal_answer": "Delta coefficients describe temporal rates of change of MFCCs.\nPre-emphasis boosts high frequencies to compensate speech spectral roll-off.",
+    "source": "CONTENT/Sample Questions UCS 749 (2).pdf"
+  },
+  {
+    "id": "sp-bw-objective",
+    "split": "holdout",
+    "course_id": "speech",
+    "query": "Why does the Baum-Welch derivation introduce an expected complete-data log likelihood for an HMM?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Hidden state paths are unobserved, requiring a sum over possible paths for observed likelihood.",
+      "The E-step takes the expectation of log the complete-data joint probability under the posterior computed with old parameters."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/baum_welch_slides derivation.pdf",
+        "kind": "pdf",
+        "page": 2
+      },
+      {
+        "source": "CONTENT/baum_welch_slides derivation.pdf",
+        "kind": "pdf",
+        "page": 3
+      }
+    ],
+    "ideal_answer": "Hidden state paths are unobserved, requiring a sum over possible paths for observed likelihood.\nThe E-step takes the expectation of log the complete-data joint probability under the posterior computed with old parameters.",
+    "source": "CONTENT/baum_welch_slides derivation.pdf"
+  },
+  {
+    "id": "sp-bw-transition",
+    "split": "holdout",
+    "course_id": "speech",
+    "query": "Derive the Baum-Welch transition update using expected transition counts. Explain why the denominator stops at T-1.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Sum xi_t(i,j), the posterior expected transitions i to j, from t=1 through T-1.",
+      "A row-sum constraint normalizes this count by the sum of gamma_t(i) through T-1.",
+      "There is no outgoing transition at the last observation."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/baum_welch_slides derivation.pdf",
+        "kind": "pdf",
+        "page": 5
+      },
+      {
+        "source": "CONTENT/baum_welch_slides derivation.pdf",
+        "kind": "pdf",
+        "page": 10
+      },
+      {
+        "source": "CONTENT/baum_welch_slides derivation.pdf",
+        "kind": "pdf",
+        "page": 11
+      }
+    ],
+    "ideal_answer": "Sum xi_t(i,j), the posterior expected transitions i to j, from t=1 through T-1.\nA row-sum constraint normalizes this count by the sum of gamma_t(i) through T-1.\nThere is no outgoing transition at the last observation.",
+    "source": "CONTENT/baum_welch_slides derivation.pdf"
+  },
+  {
+    "id": "ge-timeline",
+    "split": "holdout",
+    "course_id": "generative-ai",
+    "query": "Where does the UCS748 introductory timeline put GANs, the Transformer and GPT-1?",
+    "route": "search",
+    "expected_status": "grounded",
+    "expected_points": [
+      "GANs in 2014, Transformer in 2017, GPT-1 in 2018.",
+      "Page 8 of the introductory PDF contains the timeline."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Intro.pdf",
+        "kind": "pdf",
+        "page": 8
+      }
+    ],
+    "ideal_answer": "GANs in 2014, Transformer in 2017, GPT-1 in 2018.\nPage 8 of the introductory PDF contains the timeline.",
+    "source": "CONTENT/Intro.pdf"
+  },
+  {
+    "id": "ge-discrim",
+    "split": "holdout",
+    "course_id": "generative-ai",
+    "query": "Use a spam filter to explain what the UCS748 introduction means by discriminative AI.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The model predicts a category of an existing input.",
+      "It assigns an email to spam or non-spam."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Intro.pdf",
+        "kind": "pdf",
+        "page": 4
+      }
+    ],
+    "ideal_answer": "The model predicts a category of an existing input.\nIt assigns an email to spam or non-spam.",
+    "source": "CONTENT/Intro.pdf"
+  },
+  {
+    "id": "ge-duplicate",
+    "split": "dev",
+    "course_id": "generative-ai",
+    "query": "Which similarity sketch and default settings are used in the UCS748 near-duplicate detection example?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The code builds MinHash sketches from lowercased, whitespace-split words.",
+      "MinHashLSH uses threshold 0.8 with 128 permutations."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/ldp (1).pdf",
+        "kind": "pdf",
+        "page": 12
+      }
+    ],
+    "ideal_answer": "The code builds MinHash sketches from lowercased, whitespace-split words.\nMinHashLSH uses threshold 0.8 with 128 permutations.",
+    "source": "CONTENT/ldp (1).pdf"
+  },
+  {
+    "id": "ge-peft",
+    "split": "dev",
+    "course_id": "generative-ai",
+    "query": "Name three parameter-efficient approaches shown in the preprocessing deck and explain the contrast with full fine-tuning.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Examples include LoRA, adapters and prefix tuning.",
+      "Full fine-tuning updates all model parameters and has higher computational requirements."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/ldp (1).pdf",
+        "kind": "pdf",
+        "page": 23
+      }
+    ],
+    "ideal_answer": "Examples include LoRA, adapters and prefix tuning.\nFull fine-tuning updates all model parameters and has higher computational requirements.",
+    "source": "CONTENT/ldp (1).pdf"
+  },
+  {
+    "id": "ge-forgetting",
+    "split": "dev",
+    "course_id": "generative-ai",
+    "query": "Write a short exam answer on how to preserve an LLM's general capabilities during domain adaptation, covering parameter updates and the training data.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Lower layers can use smaller learning rates or be frozen.",
+      "EWC constrains changes to parameters important for earlier capabilities.",
+      "Multitask training mixes target and general tasks."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/ldp (1).pdf",
+        "kind": "pdf",
+        "page": 26
+      },
+      {
+        "source": "CONTENT/ldp (1).pdf",
+        "kind": "pdf",
+        "page": 27
+      }
+    ],
+    "ideal_answer": "Lower layers can use smaller learning rates or be frozen.\nEWC constrains changes to parameters important for earlier capabilities.\nMultitask training mixes target and general tasks.",
+    "source": "CONTENT/ldp (1).pdf"
+  },
+  {
+    "id": "ge-augment",
+    "split": "dev",
+    "course_id": "generative-ai",
+    "query": "Make a short quiz on two ways to augment limited text examples without changing their intended meaning. Include the answers from the preprocessing lecture.",
+    "route": "practice",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Paraphrasing gives alternative phrasings.",
+      "Back-translation translates to another language and back."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/ldp (1).pdf",
+        "kind": "pdf",
+        "page": 25
+      }
+    ],
+    "ideal_answer": "Paraphrasing gives alternative phrasings.\nBack-translation translates to another language and back.",
+    "source": "CONTENT/ldp (1).pdf"
+  },
+  {
+    "id": "ge-top-k",
+    "split": "holdout",
+    "course_id": "generative-ai",
+    "query": "For a top-k decoder with next-token probabilities 0.50, 0.30, 0.15 and 0.05, compute the sampling distribution at k=2.",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Keep the two highest probabilities and divide each by 0.80.",
+      "The distribution is 0.625, 0.375, 0, 0."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/llmtg (1).pdf",
+        "kind": "pdf",
+        "page": 35
+      }
+    ],
+    "ideal_answer": "Keep the two highest probabilities and divide each by 0.80.\nThe distribution is 0.625, 0.375, 0, 0.",
+    "source": "CONTENT/llmtg (1).pdf"
+  },
+  {
+    "id": "ge-temp",
+    "split": "holdout",
+    "course_id": "generative-ai",
+    "query": "Why does lowering a positive decoding temperature make high-scoring tokens more likely?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Divide logits by temperature before softmax.",
+      "Below 1 the logit differences expand and the distribution becomes sharper."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/llmtg (1).pdf",
+        "kind": "pdf",
+        "page": 29
+      }
+    ],
+    "ideal_answer": "Divide logits by temperature before softmax.\nBelow 1 the logit differences expand and the distribution becomes sharper.",
+    "source": "CONTENT/llmtg (1).pdf"
+  },
+  {
+    "id": "ge-condition",
+    "split": "holdout",
+    "course_id": "generative-ai",
+    "query": "In an encoder-decoder generator, what actually links the decoder to the condition? How does this differ from soft prompt tuning?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The encoder represents the conditioning input and decoder cross-attention reads those representations.",
+      "Soft prompt tuning learns continuous prompt or prefix parameters."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/llmtg (1).pdf",
+        "kind": "pdf",
+        "page": 19
+      }
+    ],
+    "ideal_answer": "The encoder represents the conditioning input and decoder cross-attention reads those representations.\nSoft prompt tuning learns continuous prompt or prefix parameters.",
+    "source": "CONTENT/llmtg (1).pdf"
+  },
+  {
+    "id": "ge-score",
+    "split": "holdout",
+    "course_id": "generative-ai",
+    "query": "Match BLEU, ROUGE and BERTScore to translation overlap, reference coverage, and semantic similarity, as in the text-generation lecture.",
+    "route": "practice",
+    "expected_status": "grounded",
+    "expected_points": [
+      "BLEU uses precision-oriented n-gram overlap for translation.",
+      "ROUGE measures recall-oriented overlap.",
+      "BERTScore compares contextual representations for semantic similarity."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/llmtg (1).pdf",
+        "kind": "pdf",
+        "page": 13
+      }
+    ],
+    "ideal_answer": "BLEU uses precision-oriented n-gram overlap for translation.\nROUGE measures recall-oriented overlap.\nBERTScore compares contextual representations for semantic similarity.",
+    "source": "CONTENT/llmtg (1).pdf"
+  },
+  {
+    "id": "ge-chain",
+    "split": "holdout",
+    "course_id": "generative-ai",
+    "query": "Under the autoregressive factorization, the first three observed tokens have conditional probabilities 0.5, 0.25 and 0.8. What joint probability does the model assign?",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Multiply the successive conditional probabilities.",
+      "0.5 times 0.25 times 0.8 equals 0.10."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/llmtg (1).pdf",
+        "kind": "pdf",
+        "page": 7
+      }
+    ],
+    "ideal_answer": "Multiply the successive conditional probabilities.\n0.5 times 0.25 times 0.8 equals 0.10.",
+    "source": "CONTENT/llmtg (1).pdf"
+  },
+  {
+    "id": "ge-gan",
+    "split": "dev",
+    "course_id": "generative-ai",
+    "query": "During GAN discriminator training, which two classification errors does the Generative AI lecture distinguish?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "It can label a real example as fake.",
+      "It can label a generated example as real."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/llm (1).pdf",
+        "kind": "pdf",
+        "page": 7
+      }
+    ],
+    "ideal_answer": "It can label a real example as fake.\nIt can label a generated example as real.",
+    "source": "CONTENT/llm (1).pdf"
+  },
+  {
+    "id": "ge-vae",
+    "split": "dev",
+    "course_id": "generative-ai",
+    "query": "Explain the two terms in the VAE loss shown in the generative models lecture and the role of beta.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Reconstruction loss measures how well the decoder explains the input.",
+      "KL divergence penalizes departure of the approximate posterior from the latent prior.",
+      "Beta weights the KL term."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/llm (1).pdf",
+        "kind": "pdf",
+        "page": 13
+      }
+    ],
+    "ideal_answer": "Reconstruction loss measures how well the decoder explains the input.\nKL divergence penalizes departure of the approximate posterior from the latent prior.\nBeta weights the KL term.",
+    "source": "CONTENT/llm (1).pdf"
+  },
+  {
+    "id": "ge-autoreg",
+    "split": "dev",
+    "course_id": "generative-ai",
+    "query": "What does teacher forcing supply while fitting an autoregressive language model, and what objective is optimized?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Use the true preceding tokens from training data.",
+      "Minimize the sum of negative conditional log probabilities of the observed tokens."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/llm (1).pdf",
+        "kind": "pdf",
+        "page": 18
+      }
+    ],
+    "ideal_answer": "Use the true preceding tokens from training data.\nMinimize the sum of negative conditional log probabilities of the observed tokens.",
+    "source": "CONTENT/llm (1).pdf"
+  },
+  {
+    "id": "ge-paper",
+    "split": "dev",
+    "course_id": "generative-ai",
+    "query": "Which historical paper does the UCS748 LLM deck credit with introducing the Transformer, in which year, and what advantage does it name?",
+    "route": "search",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Attention Is All You Need, 2017.",
+      "The slide credits parallel processing and improved handling of long sequences."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/llm (1).pdf",
+        "kind": "pdf",
+        "page": 27
+      }
+    ],
+    "ideal_answer": "Attention Is All You Need, 2017.\nThe slide credits parallel processing and improved handling of long sequences.",
+    "source": "CONTENT/llm (1).pdf"
+  },
+  {
+    "id": "ge-laplace",
+    "split": "holdout",
+    "course_id": "generative-ai",
+    "query": "With vocabulary size 50, a bigram count of 2, and a history count of 20, calculate the add-one estimate from the language modeling deck.",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Add one to the count and the vocabulary size to the history count.",
+      "The result is 3/70, approximately 0.0429."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/LM (3).pptx",
+        "kind": "slide",
+        "slide": 28
+      }
+    ],
+    "ideal_answer": "Add one to the count and the vocabulary size to the history count.\nThe result is 3/70, approximately 0.0429.",
+    "source": "CONTENT/LM (3).pptx"
+  },
+  {
+    "id": "ge-bigram",
+    "split": "holdout",
+    "course_id": "generative-ai",
+    "query": "What conditional independence approximation does a bigram model make? Generalize it to an n-gram model.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "A bigram conditions on just the preceding word.",
+      "An n-gram uses the previous n-1 words in place of the complete history."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/LM (3).pptx",
+        "kind": "slide",
+        "slide": 12
+      }
+    ],
+    "ideal_answer": "A bigram conditions on just the preceding word.\nAn n-gram uses the previous n-1 words in place of the complete history.",
+    "source": "CONTENT/LM (3).pptx"
+  },
+  {
+    "id": "nl-morphemes",
+    "split": "dev",
+    "course_id": "nlp",
+    "query": "Using the words slide, which contains more morphemes, fox or cats? Show the segmentation.",
+    "route": "practice",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Fox has one morpheme.",
+      "Cats has two, cat and the plural suffix -s."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/WF (5).pptx",
+        "kind": "slide",
+        "slide": 18
+      }
+    ],
+    "ideal_answer": "Fox has one morpheme.\nCats has two, cat and the plural suffix -s.",
+    "source": "CONTENT/WF (5).pptx"
+  },
+  {
+    "id": "nl-regex",
+    "split": "dev",
+    "course_id": "nlp",
+    "query": "How can I group alternatives in a regex without adding another captured group? Point me to the words-and-tokens slide.",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Use a non-capturing group with the syntax (?:...).",
+      "Slide 94 distinguishes grouping from capturing."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/WF (5).pptx",
+        "kind": "slide",
+        "slide": 94
+      }
+    ],
+    "ideal_answer": "Use a non-capturing group with the syntax (?:...).\nSlide 94 distinguishes grouping from capturing.",
+    "source": "CONTENT/WF (5).pptx"
+  },
+  {
+    "id": "nl-bert-head",
+    "split": "dev",
+    "course_id": "nlp",
+    "query": "Contrast the representations passed to a BERT sequence classifier and a BERT token classifier. Cite both designs.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The sequence classification head reads the contextual [CLS] representation.",
+      "Token classification applies the head to each contextual token representation."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/NLP Applications-I.pdf",
+        "kind": "pdf",
+        "page": 4
+      },
+      {
+        "source": "CONTENT/NLP Applications-I.pdf",
+        "kind": "pdf",
+        "page": 8
+      }
+    ],
+    "ideal_answer": "The sequence classification head reads the contextual [CLS] representation.\nToken classification applies the head to each contextual token representation.",
+    "source": "CONTENT/NLP Applications-I.pdf"
+  },
+  {
+    "id": "nl-bert-input",
+    "split": "dev",
+    "course_id": "nlp",
+    "query": "When preparing BERT classification input, where do [CLS] and [SEP] go and what does the attention mask distinguish?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Prepend [CLS] and put [SEP] at the end or between segments.",
+      "The input uses token IDs and a mask identifying real tokens versus padding."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/NLP Applications-I.pdf",
+        "kind": "pdf",
+        "page": 3
+      }
+    ],
+    "ideal_answer": "Prepend [CLS] and put [SEP] at the end or between segments.\nThe input uses token IDs and a mask identifying real tokens versus padding.",
+    "source": "CONTENT/NLP Applications-I.pdf"
+  },
+  {
+    "id": "nl-bart",
+    "split": "dev",
+    "course_id": "nlp",
+    "query": "How does BART create a denoising task from clean text? Give two corruption operations and the reconstruction target.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Corrupt the input by masking or deleting tokens, or permuting sentences.",
+      "Train the decoder to reconstruct the original clean text."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/NLP Applications-II.pdf",
+        "kind": "pdf",
+        "page": 4
+      }
+    ],
+    "ideal_answer": "Corrupt the input by masking or deleting tokens, or permuting sentences.\nTrain the decoder to reconstruct the original clean text.",
+    "source": "CONTENT/NLP Applications-II.pdf"
+  },
+  {
+    "id": "nl-bart-train",
+    "split": "dev",
+    "course_id": "nlp",
+    "query": "For the BART application, distinguish what the decoder sees in supervised training from the two generation methods at inference.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Training uses teacher forcing and cross-entropy.",
+      "Greedy takes the most likely next token, while beam search keeps multiple leading sequences."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/NLP Applications-II.pdf",
+        "kind": "pdf",
+        "page": 6
+      }
+    ],
+    "ideal_answer": "Training uses teacher forcing and cross-entropy.\nGreedy takes the most likely next token, while beam search keeps multiple leading sequences.",
+    "source": "CONTENT/NLP Applications-II.pdf"
+  },
+  {
+    "id": "nl-bleu",
+    "split": "dev",
+    "course_id": "nlp",
+    "query": "Why can a translation lose BLEU for being too short and also for repeating the same word many times?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The brevity penalty reduces the score for short hypotheses.",
+      "Modified n-gram precision clips candidate matches using reference counts."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/NLP Applications-II.pdf",
+        "kind": "pdf",
+        "page": 15
+      },
+      {
+        "source": "CONTENT/NLP Applications-II.pdf",
+        "kind": "pdf",
+        "page": 16
+      }
+    ],
+    "ideal_answer": "The brevity penalty reduces the score for short hypotheses.\nModified n-gram precision clips candidate matches using reference counts.",
+    "source": "CONTENT/NLP Applications-II.pdf"
+  },
+  {
+    "id": "nl-sgns",
+    "split": "holdout",
+    "course_id": "nlp",
+    "query": "Write the skip-gram negative-sampling loss for a single positive center-context pair and K sampled negative contexts in words.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The positive term is minus log sigmoid of the positive dot product.",
+      "Add minus log sigmoid of the negated dot product for each negative sample."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Word Vectors-III.pdf",
+        "kind": "pdf",
+        "page": 4
+      }
+    ],
+    "ideal_answer": "The positive term is minus log sigmoid of the positive dot product.\nAdd minus log sigmoid of the negated dot product for each negative sample.",
+    "source": "CONTENT/Word Vectors-III.pdf"
+  },
+  {
+    "id": "nl-intrinsic",
+    "split": "holdout",
+    "course_id": "nlp",
+    "query": "In the intrinsic evaluation notebook, what CSV supplies the human scores and which correlation compares them with model scores?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The notebook reads wordsim353.csv.",
+      "It calls scipy.stats.spearmanr on score and model_score."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/3_Intrinsic_Evaluation (4).ipynb",
+        "kind": "cell",
+        "cell_id": "5477bf65-04cc-4571-a7e9-d129624e5c3e"
+      },
+      {
+        "source": "CONTENT/3_Intrinsic_Evaluation (4).ipynb",
+        "kind": "cell",
+        "cell_id": "cb8b4788-6dfb-41de-87cc-55b1894a5a94"
+      }
+    ],
+    "ideal_answer": "The notebook reads wordsim353.csv.\nIt calls scipy.stats.spearmanr on score and model_score.",
+    "source": "CONTENT/3_Intrinsic_Evaluation (4).ipynb"
+  },
+  {
+    "id": "ca-joint-outputs",
+    "split": "holdout",
+    "course_id": "conversational-ai",
+    "query": "For batch size B and length T, what shapes come out of the built-in JointBiLSTM and which states produce each output?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Slot logits have shape B by T by num_slots, from each bidirectional output.",
+      "Concatenated final forward and backward states feed an intent head with shape B by num_intents."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Joint_IntentSlot_BiLSTM_InBuilt (2).ipynb",
+        "kind": "cell",
+        "cell_id": "623155a5-a230-4a54-8f41-4bda18c05555"
+      }
+    ],
+    "ideal_answer": "Slot logits have shape B by T by num_slots, from each bidirectional output.\nConcatenated final forward and backward states feed an intent head with shape B by num_intents.",
+    "source": "CONTENT/Joint_IntentSlot_BiLSTM_InBuilt (2).ipynb"
+  },
+  {
+    "id": "ca-joint-loss",
+    "split": "holdout",
+    "course_id": "conversational-ai",
+    "query": "How does the joint BiLSTM notebook keep padding out of slot loss while still training the intent head?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Compute unreduced token cross-entropy, multiply by the flattened mask, sum and divide by valid-token count.",
+      "Add sentence-level intent cross-entropy."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Joint_IntentSlot_BiLSTM_InBuilt (2).ipynb",
+        "kind": "cell",
+        "cell_id": "c14aaaa1-7acb-4ff9-8f9b-2f54617c4eb5"
+      }
+    ],
+    "ideal_answer": "Compute unreduced token cross-entropy, multiply by the flattened mask, sum and divide by valid-token count.\nAdd sentence-level intent cross-entropy.",
+    "source": "CONTENT/Joint_IntentSlot_BiLSTM_InBuilt (2).ipynb"
+  },
+  {
+    "id": "ca-joint-acc",
+    "split": "holdout",
+    "course_id": "conversational-ai",
+    "query": "In combined_accuracy for the joint intent-slot lab, 18 of 20 valid slots and 3 of 5 intents are correct. What score is returned?",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Slot accuracy is 0.9 and intent accuracy is 0.6.",
+      "The unweighted mean is 0.75."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Joint_IntentSlot_BiLSTM_InBuilt (2).ipynb",
+        "kind": "cell",
+        "cell_id": "f58e3f61-3b84-4567-b840-d69b02e64ecd"
+      }
+    ],
+    "ideal_answer": "Slot accuracy is 0.9 and intent accuracy is 0.6.\nThe unweighted mean is 0.75.",
+    "source": "CONTENT/Joint_IntentSlot_BiLSTM_InBuilt (2).ipynb"
+  },
+  {
+    "id": "ca-joint-unk",
+    "split": "holdout",
+    "course_id": "conversational-ai",
+    "query": "In the built-in intent/slot lab, which IDs are reserved before counting the training vocabulary?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "PAD has index 0 and UNK has index 1.",
+      "The vocabulary is built from tokens in the training split."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Joint_IntentSlot_BiLSTM_InBuilt (2).ipynb",
+        "kind": "cell",
+        "cell_id": "98746aab-443c-4161-bae5-32ce184c2297"
+      }
+    ],
+    "ideal_answer": "PAD has index 0 and UNK has index 1.\nThe vocabulary is built from tokens in the training split.",
+    "source": "CONTENT/Joint_IntentSlot_BiLSTM_InBuilt (2).ipynb"
+  },
+  {
+    "id": "dl-cnn-bug",
+    "split": "dev",
+    "course_id": "deep-learning",
+    "query": "The Sequential CNN cell ends with softmax. Inspect its compile cell and explain what change would make the loss settings consistent.",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The model emits softmax probabilities, but SparseCategoricalCrossentropy is configured with from_logits=True.",
+      "Use from_logits=False with softmax or remove softmax when passing logits."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/3_CNNs_using_SequentialAPI+FunctionalAPI+Regularization_ipynb (3).ipynb",
+        "kind": "cell",
+        "cell_id": "QPfZd2DwwSXM"
+      },
+      {
+        "source": "CONTENT/3_CNNs_using_SequentialAPI+FunctionalAPI+Regularization_ipynb (3).ipynb",
+        "kind": "cell",
+        "cell_id": "kRPj98LSkB19"
+      }
+    ],
+    "ideal_answer": "The model emits softmax probabilities, but SparseCategoricalCrossentropy is configured with from_logits=True.\nUse from_logits=False with softmax or remove softmax when passing logits.",
+    "source": "CONTENT/3_CNNs_using_SequentialAPI+FunctionalAPI+Regularization_ipynb (3).ipynb"
+  },
+  {
+    "id": "dl-cnn-functional",
+    "split": "dev",
+    "course_id": "deep-learning",
+    "query": "In the functional CNN lab, put convolution, ReLU, batch normalization and pooling in implemented order. How does the loss read the output?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Conv2D, batch normalization, ReLU, max pooling.",
+      "The output is a ten-class softmax and the loss uses from_logits=False."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/3_CNNs_using_SequentialAPI+FunctionalAPI+Regularization_ipynb (3).ipynb",
+        "kind": "cell",
+        "cell_id": "Sd5O-KFyk3bc"
+      },
+      {
+        "source": "CONTENT/3_CNNs_using_SequentialAPI+FunctionalAPI+Regularization_ipynb (3).ipynb",
+        "kind": "cell",
+        "cell_id": "uzdcVgbHve7g"
+      }
+    ],
+    "ideal_answer": "Conv2D, batch normalization, ReLU, max pooling.\nThe output is a ten-class softmax and the loss uses from_logits=False.",
+    "source": "CONTENT/3_CNNs_using_SequentialAPI+FunctionalAPI+Regularization_ipynb (3).ipynb"
+  },
+  {
+    "id": "dl-save",
+    "split": "holdout",
+    "course_id": "deep-learning",
+    "query": "A classmate has only the Keras weights H5 file. Which lab save call would also preserve the architecture and optimizer state, and how is it reloaded?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "save_weights writes the weights-only file.",
+      "The whole-model call is model.save with a .keras path.",
+      "Reload with keras.models.load_model."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/5_Saving_and_Loading_Models (3).ipynb",
+        "kind": "cell",
+        "cell_id": "PWCc-iDconOL"
+      },
+      {
+        "source": "CONTENT/5_Saving_and_Loading_Models (3).ipynb",
+        "kind": "cell",
+        "cell_id": "1-Oq7AvqqW9d"
+      },
+      {
+        "source": "CONTENT/5_Saving_and_Loading_Models (3).ipynb",
+        "kind": "cell",
+        "cell_id": "1ze32PdlsiKI"
+      }
+    ],
+    "ideal_answer": "save_weights writes the weights-only file.\nThe whole-model call is model.save with a .keras path.\nReload with keras.models.load_model.",
+    "source": "CONTENT/5_Saving_and_Loading_Models (3).ipynb"
+  },
+  {
+    "id": "dl-mnist",
+    "split": "holdout",
+    "course_id": "deep-learning",
+    "query": "In the saving-and-loading notebook how are raw MNIST images prepared before the dense model sees them?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Flatten each image to 28 times 28 = 784 features.",
+      "Convert to float32 and divide by 255."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/5_Saving_and_Loading_Models (3).ipynb",
+        "kind": "cell",
+        "cell_id": "z4A0nP6DotF9"
+      }
+    ],
+    "ideal_answer": "Flatten each image to 28 times 28 = 784 features.\nConvert to float32 and divide by 255.",
+    "source": "CONTENT/5_Saving_and_Loading_Models (3).ipynb"
+  },
+  {
+    "id": "dl-grad",
+    "split": "dev",
+    "course_id": "deep-learning",
+    "query": "Why does repeatedly calling backward in the PyTorch tutorial require an explicit gradient reset between optimization steps?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "backward accumulates into .grad.",
+      "Clear accumulated gradients before the next independent optimization step."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/1_PyTorch_AutoGrad,_Backpropagation,_Gradient_Descent (3).ipynb",
+        "kind": "cell",
+        "cell_id": "NmV9-OLc-Q-C"
+      }
+    ],
+    "ideal_answer": "backward accumulates into .grad.\nClear accumulated gradients before the next independent optimization step.",
+    "source": "CONTENT/1_PyTorch_AutoGrad,_Backpropagation,_Gradient_Descent (3).ipynb"
+  },
+  {
+    "id": "dl-no-grad",
+    "split": "dev",
+    "course_id": "deep-learning",
+    "query": "During a manual PyTorch parameter update, which context manager in the autograd lab keeps the update off the graph?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Wrap the update in torch.no_grad().",
+      "This prevents the update operations from being recorded for gradient computation."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/1_PyTorch_AutoGrad,_Backpropagation,_Gradient_Descent (3).ipynb",
+        "kind": "cell",
+        "cell_id": "VXynG2JCylhx"
+      }
+    ],
+    "ideal_answer": "Wrap the update in torch.no_grad().\nThis prevents the update operations from being recorded for gradient computation.",
+    "source": "CONTENT/1_PyTorch_AutoGrad,_Backpropagation,_Gradient_Descent (3).ipynb"
+  },
+  {
+    "id": "dl-transfer",
+    "split": "dev",
+    "course_id": "deep-learning",
+    "query": "In the transfer learning notebook, how is MobileNetV2 initialized and what happens to its original classifier?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Load ImageNet weights, set include_top=False, and use input shape (32,32,3).",
+      "The original classification head is excluded."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/7_Transfer_LearningFine_Tuning (1).ipynb",
+        "kind": "cell",
+        "cell_id": "qDGJtujTxMTO"
+      }
+    ],
+    "ideal_answer": "Load ImageNet weights, set include_top=False, and use input shape (32,32,3).\nThe original classification head is excluded.",
+    "source": "CONTENT/7_Transfer_LearningFine_Tuning (1).ipynb"
+  },
+  {
+    "id": "sp-mask",
+    "split": "holdout",
+    "course_id": "speech",
+    "query": "In the wav2vec2 lab, what do mask_prob and mask_length default to, and what is returned after a position is chosen?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Start probability defaults to 0.065 and span length to 10.",
+      "The code zeroes selected positions in a clone and returns it together with the boolean mask."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Lab9_Wav2vec2.ipynb",
+        "kind": "cell",
+        "cell_id": "xdLIh4MvokOF"
+      }
+    ],
+    "ideal_answer": "Start probability defaults to 0.065 and span length to 10.\nThe code zeroes selected positions in a clone and returns it together with the boolean mask.",
+    "source": "CONTENT/Lab9_Wav2vec2.ipynb"
+  },
+  {
+    "id": "sp-quant",
+    "split": "holdout",
+    "course_id": "speech",
+    "query": "In the lab's GumbelVectorQuantizer, what shapes do the default codebook and weights have, and how are quantized features computed?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The default codebook is 320 by 512.",
+      "Softmax weights over 320 entries have shape B by T by 320.",
+      "Matrix multiplication by the codebook yields B by T by 512."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Lab9_Wav2vec2.ipynb",
+        "kind": "cell",
+        "cell_id": "AbZcuxiuohy1"
+      }
+    ],
+    "ideal_answer": "The default codebook is 320 by 512.\nSoftmax weights over 320 entries have shape B by T by 320.\nMatrix multiplication by the codebook yields B by T by 512.",
+    "source": "CONTENT/Lab9_Wav2vec2.ipynb"
+  },
+  {
+    "id": "sp-context",
+    "split": "holdout",
+    "course_id": "speech",
+    "query": "Which architecture and default sizes implement the context network in the wav2vec2 notebook?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "A TransformerEncoder contains 6 encoder layers with 8 heads and model dimension 512.",
+      "The feed-forward dimension is 2048 and dropout is 0.1."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Lab9_Wav2vec2.ipynb",
+        "kind": "cell",
+        "cell_id": "uqAsa-Bfqnot"
+      }
+    ],
+    "ideal_answer": "A TransformerEncoder contains 6 encoder layers with 8 heads and model dimension 512.\nThe feed-forward dimension is 2048 and dropout is 0.1.",
+    "source": "CONTENT/Lab9_Wav2vec2.ipynb"
+  },
+  {
+    "id": "sp-stereo",
+    "split": "dev",
+    "course_id": "speech",
+    "query": "Why can a mono WAV fail in the MFCC notebook before pre-emphasis? Suggest a shape check that supports both mono and stereo.",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "wavfile.read can yield a one-dimensional mono signal, making signal.shape[1] invalid.",
+      "Check signal.ndim before indexing the channel dimension, and average stereo over axis 1."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Lab6_MFCC_from_scratch.ipynb",
+        "kind": "cell",
+        "cell_id": "HKoxecH-pL_U"
+      },
+      {
+        "source": "CONTENT/Lab6_MFCC_from_scratch.ipynb",
+        "kind": "cell",
+        "cell_id": "ZGof4CcSNAtP"
+      }
+    ],
+    "ideal_answer": "wavfile.read can yield a one-dimensional mono signal, making signal.shape[1] invalid.\nCheck signal.ndim before indexing the channel dimension, and average stereo over axis 1.",
+    "source": "CONTENT/Lab6_MFCC_from_scratch.ipynb"
+  },
+  {
+    "id": "sp-prelab",
+    "split": "dev",
+    "course_id": "speech",
+    "query": "For the from-scratch MFCC notebook, state exactly which pre-emphasis coefficient is used and how it handles the first sample.",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The coefficient is 0.97.",
+      "The code keeps signal[0] then computes signal[n] minus 0.97 times signal[n-1]."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Lab6_MFCC_from_scratch.ipynb",
+        "kind": "cell",
+        "cell_id": "gZpH_2OOpafB"
+      }
+    ],
+    "ideal_answer": "The coefficient is 0.97.\nThe code keeps signal[0] then computes signal[n] minus 0.97 times signal[n-1].",
+    "source": "CONTENT/Lab6_MFCC_from_scratch.ipynb"
+  },
+  {
+    "id": "sp-window",
+    "split": "dev",
+    "course_id": "speech",
+    "query": "How does the MFCC lab convert seconds into frame and hop lengths, and which window multiplies each frame?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Round the sample rate times 0.025 and 0.01 to obtain frame and hop lengths.",
+      "Multiply each frame by np.hamming(frame_length)."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Lab6_MFCC_from_scratch.ipynb",
+        "kind": "cell",
+        "cell_id": "aXI-y4VYpe8I"
+      },
+      {
+        "source": "CONTENT/Lab6_MFCC_from_scratch.ipynb",
+        "kind": "cell",
+        "cell_id": "ITAoyDWbvoq0"
+      }
+    ],
+    "ideal_answer": "Round the sample rate times 0.025 and 0.01 to obtain frame and hop lengths.\nMultiply each frame by np.hamming(frame_length).",
+    "source": "CONTENT/Lab6_MFCC_from_scratch.ipynb"
+  },
+  {
+    "id": "sp-traffic",
+    "split": "dev",
+    "course_id": "speech",
+    "query": "How does the traffic HMM lab estimate the initial state probabilities from its synthetic series?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The generated series has 500 hours and labels Congestion and Non-Congestion.",
+      "For each state, divide its label count by the total number of hours."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/LAB3_HMM_Modelling_using_Traffic_Congestion_Dataset (1).ipynb",
+        "kind": "cell",
+        "cell_id": "DHzYPYcMPS6v"
+      },
+      {
+        "source": "CONTENT/LAB3_HMM_Modelling_using_Traffic_Congestion_Dataset (1).ipynb",
+        "kind": "cell",
+        "cell_id": "uk7osIEcQ_Ib"
+      }
+    ],
+    "ideal_answer": "The generated series has 500 hours and labels Congestion and Non-Congestion.\nFor each state, divide its label count by the total number of hours.",
+    "source": "CONTENT/LAB3_HMM_Modelling_using_Traffic_Congestion_Dataset (1).ipynb"
+  },
+  {
+    "id": "ev-capabilities",
+    "split": "holdout",
+    "course_id": "llm-evaluations",
+    "query": "Find the Session 1 passage that names the first two model capabilities. What does the speaker use to illustrate each?",
+    "route": "search",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Reasoning means solving a problem step by step.",
+      "Knowledge includes basic world or general knowledge.",
+      "The relevant passage begins around 50:18."
+    ],
+    "evidence": [
+      {
+        "source": "YT Sandbox   LLM Evals Session 1.vtt",
+        "kind": "transcript",
+        "timestamp": "00:50:18.320",
+        "start_seconds": 3018.32,
+        "end_seconds": 3035.32
+      }
+    ],
+    "ideal_answer": "Reasoning means solving a problem step by step.\nKnowledge includes basic world or general knowledge.\nThe relevant passage begins around 50:18.",
+    "source": "YT Sandbox   LLM Evals Session 1.vtt"
+  },
+  {
+    "id": "ev-human",
+    "split": "dev",
+    "course_id": "llm-evaluations",
+    "query": "At what point in Session 2 does a person take over evaluation, and why?",
+    "route": "search",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Around 1:24:32 to 1:24:49 the speaker describes a gray area that neither programmatic checks nor the LLM resolve.",
+      "A human makes the judgment."
+    ],
+    "evidence": [
+      {
+        "source": "YT Sandbox   LLM Evals Session 2.vtt",
+        "kind": "transcript",
+        "timestamp": "01:24:32.720",
+        "start_seconds": 5072.72,
+        "end_seconds": 5088.72
+      }
+    ],
+    "ideal_answer": "Around 1:24:32 to 1:24:49 the speaker describes a gray area that neither programmatic checks nor the LLM resolve.\nA human makes the judgment.",
+    "source": "YT Sandbox   LLM Evals Session 2.vtt"
+  },
+  {
+    "id": "ev-sampling",
+    "split": "holdout",
+    "course_id": "llm-evaluations",
+    "query": "In Session 3, what proportion would be monitored in the example of sampling 1,000 daily conversations? Why sample?",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The example has 50,000 daily conversations.",
+      "1000/50000 is 2 percent.",
+      "Monitoring every conversation can be costly."
+    ],
+    "evidence": [
+      {
+        "source": "YT Sandbox   LLM Evals Session 3.vtt",
+        "kind": "transcript",
+        "timestamp": "00:38:31.000",
+        "start_seconds": 2311.0,
+        "end_seconds": 2333.0
+      }
+    ],
+    "ideal_answer": "The example has 50,000 daily conversations.\n1000/50000 is 2 percent.\nMonitoring every conversation can be costly.",
+    "source": "YT Sandbox   LLM Evals Session 3.vtt"
+  },
+  {
+    "id": "ev-protocol",
+    "split": "dev",
+    "course_id": "llm-evaluations",
+    "query": "Locate the Session 4 explanation of how benchmark item runs become a final score.",
+    "route": "search",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Repeat the procedure for dataset rows and aggregate the scores using the benchmark's aggregation strategy.",
+      "The speaker refers to following the research paper around 1:20:31–1:20:53."
+    ],
+    "evidence": [
+      {
+        "source": "YT Sandbox   LLM Evals Session 4.vtt",
+        "kind": "transcript",
+        "timestamp": "01:20:31.200",
+        "start_seconds": 4831.2,
+        "end_seconds": 4853.2
+      }
+    ],
+    "ideal_answer": "Repeat the procedure for dataset rows and aggregate the scores using the benchmark's aggregation strategy.\nThe speaker refers to following the research paper around 1:20:31–1:20:53.",
+    "source": "YT Sandbox   LLM Evals Session 4.vtt"
+  },
+  {
+    "id": "ev-gpqa",
+    "split": "holdout",
+    "course_id": "llm-evaluations",
+    "query": "In the lecture comparing benchmarks, what change in knowledge testing motivated introducing GPQA and what subjects illustrate it?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The speaker contrasts breadth across subjects with depth of scientific knowledge.",
+      "The examples are biology, physics and chemistry."
+    ],
+    "evidence": [
+      {
+        "source": "YT Sandbox   LLM Evals Session 5.vtt",
+        "kind": "transcript",
+        "timestamp": "00:28:37.780",
+        "start_seconds": 1717.78,
+        "end_seconds": 1747.78
+      }
+    ],
+    "ideal_answer": "The speaker contrasts breadth across subjects with depth of scientific knowledge.\nThe examples are biology, physics and chemistry.",
+    "source": "YT Sandbox   LLM Evals Session 5.vtt"
+  },
+  {
+    "id": "ev-mcq",
+    "split": "holdout",
+    "course_id": "llm-evaluations",
+    "query": "Why does Session 6 say a correct multiple-choice option leaves important capabilities untested?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Option selection does not test open-ended generation.",
+      "Only the end answer is scored, so reasoning-trace correctness is not established."
+    ],
+    "evidence": [
+      {
+        "source": "YT Sandbox   LLM Evals Session 6.vtt",
+        "kind": "transcript",
+        "timestamp": "00:33:11.000",
+        "start_seconds": 1991.0,
+        "end_seconds": 2009.0
+      }
+    ],
+    "ideal_answer": "Option selection does not test open-ended generation.\nOnly the end answer is scored, so reasoning-trace correctness is not established.",
+    "source": "YT Sandbox   LLM Evals Session 6.vtt"
+  },
+  {
+    "id": "ev-schema",
+    "split": "dev",
+    "course_id": "llm-evaluations",
+    "query": "Why does the Session 7 speaker call the demo text-to-SQL instead of a RAG chat? Give the timestamp.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The app supplies the same database schema each time.",
+      "It does not retrieve external documents for answering.",
+      "The distinction is made around 28:09–28:29."
+    ],
+    "evidence": [
+      {
+        "source": "YT Sandbox   LLM Evals Session 7.vtt",
+        "kind": "transcript",
+        "timestamp": "00:28:09.120",
+        "start_seconds": 1689.12,
+        "end_seconds": 1709.12
+      }
+    ],
+    "ideal_answer": "The app supplies the same database schema each time.\nIt does not retrieve external documents for answering.\nThe distinction is made around 28:09–28:29.",
+    "source": "YT Sandbox   LLM Evals Session 7.vtt"
+  },
+  {
+    "id": "ev-framework",
+    "split": "holdout",
+    "course_id": "llm-evaluations",
+    "query": "Which evaluation library does the Session 8 speaker favor in the passage near minute 32, and what other one is mentioned?",
+    "route": "search",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The speaker favors focusing on DeepEval and also mentions Ragas.",
+      "This is the speaker's stated preference around 32:39–32:55."
+    ],
+    "evidence": [
+      {
+        "source": "YT Sandbox   LLM Evals Session 8.vtt",
+        "kind": "transcript",
+        "timestamp": "00:32:39.640",
+        "start_seconds": 1959.64,
+        "end_seconds": 1975.64
+      }
+    ],
+    "ideal_answer": "The speaker favors focusing on DeepEval and also mentions Ragas.\nThis is the speaker's stated preference around 32:39–32:55.",
+    "source": "YT Sandbox   LLM Evals Session 8.vtt"
+  },
+  {
+    "id": "ml-sampling",
+    "split": "dev",
+    "course_id": "machine-learning",
+    "query": "Compare holdout and k-fold validation for a small coursework dataset. Cover data reuse, computation, and sensitivity to the split.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Holdout uses a single train/test partition and one fit.",
+      "K-fold rotates the validation fold and fits k times.",
+      "A single small holdout is more sensitive to which examples land in it."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/12. Sampling methods in Machine Learning.pdf",
+        "kind": "pdf",
+        "page": 3
+      },
+      {
+        "source": "CONTENT/12. Sampling methods in Machine Learning.pdf",
+        "kind": "pdf",
+        "page": 7
+      },
+      {
+        "source": "CONTENT/12. Sampling methods in Machine Learning.pdf",
+        "kind": "pdf",
+        "page": 9
+      }
+    ],
+    "ideal_answer": "Holdout uses a single train/test partition and one fit.\nK-fold rotates the validation fold and fits k times.\nA single small holdout is more sensitive to which examples land in it.",
+    "source": "CONTENT/12. Sampling methods in Machine Learning.pdf"
+  },
+  {
+    "id": "ml-loo",
+    "split": "dev",
+    "course_id": "machine-learning",
+    "query": "For leave-one-out validation on 17 records, how many fits are made, how many records train each fit, and how are results combined?",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "There are 17 fits with 16 records used for training each time.",
+      "Average the held-out errors over the 17 examples."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/12. Sampling methods in Machine Learning.pdf",
+        "kind": "pdf",
+        "page": 11
+      }
+    ],
+    "ideal_answer": "There are 17 fits with 16 records used for training each time.\nAverage the held-out errors over the 17 examples.",
+    "source": "CONTENT/12. Sampling methods in Machine Learning.pdf"
+  },
+  {
+    "id": "ml-boot",
+    "split": "dev",
+    "course_id": "machine-learning",
+    "query": "A student claims seeing the same training record twice proves a bootstrap sampler is broken. What does the sampling lecture imply?",
+    "route": "practice",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Bootstrap sampling draws with replacement.",
+      "Repeated records are expected and some original records can be omitted."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/12. Sampling methods in Machine Learning.pdf",
+        "kind": "pdf",
+        "page": 12
+      }
+    ],
+    "ideal_answer": "Bootstrap sampling draws with replacement.\nRepeated records are expected and some original records can be omitted.",
+    "source": "CONTENT/12. Sampling methods in Machine Learning.pdf"
+  },
+  {
+    "id": "ml-apriori",
+    "split": "holdout",
+    "course_id": "machine-learning",
+    "query": "When generating candidate triples, can {tea,milk,bread} be frequent if {tea,bread} is infrequent under the same support threshold? Explain the pruning rule.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "All nonempty subsets of a frequent itemset must also be frequent.",
+      "The infrequent pair rules out the triple."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/18.2. Apriori For Association Rule Mining (7).pdf",
+        "kind": "pdf",
+        "page": 11
+      }
+    ],
+    "ideal_answer": "All nonempty subsets of a frequent itemset must also be frequent.\nThe infrequent pair rules out the triple.",
+    "source": "CONTENT/18.2. Apriori For Association Rule Mining (7).pdf"
+  },
+  {
+    "id": "ml-silhouette",
+    "split": "holdout",
+    "course_id": "machine-learning",
+    "query": "A sample has mean within-cluster distance 2 and mean distance 5 to the closest other cluster. Compute its silhouette coefficient.",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Use (b-a)/max(a,b).",
+      "The coefficient is (5-2)/5 = 0.6."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Clustering (Introduction, Evaluation Metrics).pdf",
+        "kind": "pdf",
+        "page": 6
+      }
+    ],
+    "ideal_answer": "Use (b-a)/max(a,b).\nThe coefficient is (5-2)/5 = 0.6.",
+    "source": "CONTENT/Clustering (Introduction, Evaluation Metrics).pdf"
+  },
+  {
+    "id": "ml-ari",
+    "split": "holdout",
+    "course_id": "machine-learning",
+    "query": "Why adjust the Rand index, and what adjusted score is reported for the lecture contingency example?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Random partitions can have a high ordinary Rand index, so ARI adjusts for chance agreement.",
+      "The worked score is approximately 0.1666."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Clustering (Introduction, Evaluation Metrics).pdf",
+        "kind": "pdf",
+        "page": 10
+      },
+      {
+        "source": "CONTENT/Clustering (Introduction, Evaluation Metrics).pdf",
+        "kind": "pdf",
+        "page": 12
+      }
+    ],
+    "ideal_answer": "Random partitions can have a high ordinary Rand index, so ARI adjusts for chance agreement.\nThe worked score is approximately 0.1666.",
+    "source": "CONTENT/Clustering (Introduction, Evaluation Metrics).pdf"
+  },
+  {
+    "id": "ml-grid",
+    "split": "holdout",
+    "course_id": "machine-learning",
+    "query": "Compare density-based and grid-based clustering as described in the evaluation lecture. Explain one feature of each approach.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Density-based methods grow neighborhoods meeting a density threshold and can recover arbitrary shapes.",
+      "Grid-based methods quantize dimensions into cells and operate on those cells."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Clustering (Introduction, Evaluation Metrics).pdf",
+        "kind": "pdf",
+        "page": 18
+      },
+      {
+        "source": "CONTENT/Clustering (Introduction, Evaluation Metrics).pdf",
+        "kind": "pdf",
+        "page": 19
+      }
+    ],
+    "ideal_answer": "Density-based methods grow neighborhoods meeting a density threshold and can recover arbitrary shapes.\nGrid-based methods quantize dimensions into cells and operate on those cells.",
+    "source": "CONTENT/Clustering (Introduction, Evaluation Metrics).pdf"
+  },
+  {
+    "id": "ml-text-scale",
+    "split": "dev",
+    "course_id": "machine-learning",
+    "query": "According to the Introduction to Data Mining teaching slides, why does a Celsius temperature have different ratio semantics from a scale with a true zero?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Celsius is an interval scale with equal increments and no inherent zero.",
+      "A ratio scale has an inherent zero, making ratios meaningful."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/3_Introduction to Data.pdf",
+        "kind": "pdf",
+        "page": 5
+      }
+    ],
+    "ideal_answer": "Celsius is an interval scale with equal increments and no inherent zero.\nA ratio scale has an inherent zero, making ratios meaningful.",
+    "source": "CONTENT/3_Introduction to Data.pdf"
+  },
+  {
+    "id": "ml-text-box",
+    "split": "dev",
+    "course_id": "machine-learning",
+    "query": "List the five values in a five-number summary and identify the two ends of the box in the textbook-derived data slides.",
+    "route": "practice",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Minimum, first quartile, median, third quartile, maximum.",
+      "The box extends from Q1 to Q3."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/3_Introduction to Data.pdf",
+        "kind": "pdf",
+        "page": 13
+      }
+    ],
+    "ideal_answer": "Minimum, first quartile, median, third quartile, maximum.\nThe box extends from Q1 to Q3.",
+    "source": "CONTENT/3_Introduction to Data.pdf"
+  },
+  {
+    "id": "ml-text-transaction",
+    "split": "dev",
+    "course_id": "machine-learning",
+    "query": "How do the textbook-derived slides represent a grocery purchase as transaction data?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Each transaction contains a set of items.",
+      "The products purchased together on one shopping trip form one transaction."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/3_Introduction to Data.pdf",
+        "kind": "pdf",
+        "page": 31
+      }
+    ],
+    "ideal_answer": "Each transaction contains a set of items.\nThe products purchased together on one shopping trip form one transaction.",
+    "source": "CONTENT/3_Introduction to Data.pdf"
+  },
+  {
+    "id": "ml-reg-r2",
+    "split": "holdout",
+    "course_id": "machine-learning",
+    "query": "If the regression evaluation example has SSE=18 and SST=72, calculate R-squared using the lecture definition.",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "R-squared equals 1 minus SSE divided by SST.",
+      "1 - 18/72 = 0.75."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Regression-V.pdf",
+        "kind": "pdf",
+        "page": 7
+      }
+    ],
+    "ideal_answer": "R-squared equals 1 minus SSE divided by SST.\n1 - 18/72 = 0.75.",
+    "source": "CONTENT/Regression-V.pdf"
+  },
+  {
+    "id": "ml-reg-error",
+    "split": "holdout",
+    "course_id": "machine-learning",
+    "query": "A regression has residuals -1, 2 and -3. Report MAE and RMSE and show why they differ.",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "MAE is (1+2+3)/3 = 2.",
+      "RMSE is sqrt((1+4+9)/3), about 2.160.",
+      "Squaring gives large residuals a greater effect on RMSE."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Regression-V.pdf",
+        "kind": "pdf",
+        "page": 3
+      },
+      {
+        "source": "CONTENT/Regression-V.pdf",
+        "kind": "pdf",
+        "page": 5
+      }
+    ],
+    "ideal_answer": "MAE is (1+2+3)/3 = 2.\nRMSE is sqrt((1+4+9)/3), about 2.160.\nSquaring gives large residuals a greater effect on RMSE.",
+    "source": "CONTENT/Regression-V.pdf"
+  },
+  {
+    "id": "ml-dbscan-diagram",
+    "split": "dev",
+    "course_id": "machine-learning",
+    "query": "Locate the DBSCAN slide that illustrates core, border and noise points. What settings label the drawing?",
+    "route": "search",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The diagram is on slide 9.",
+      "MinPts is 4 and epsilon is 1 unit."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Density-based clustering (4).pptx",
+        "kind": "slide",
+        "slide": 9
+      }
+    ],
+    "ideal_answer": "The diagram is on slide 9.\nMinPts is 4 and epsilon is 1 unit.",
+    "source": "CONTENT/Density-based clustering (4).pptx"
+  },
+  {
+    "id": "ml-cluster-taxonomy",
+    "split": "dev",
+    "course_id": "machine-learning",
+    "query": "In the Types of Machine Learning diagram, classify OPTICS and PAM by clustering family.",
+    "route": "practice",
+    "expected_status": "grounded",
+    "expected_points": [
+      "OPTICS is density-based.",
+      "PAM is partitioning-based."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/2_Types of Machine Learning - updated (7).pptx",
+        "kind": "slide",
+        "slide": 13
+      }
+    ],
+    "ideal_answer": "OPTICS is density-based.\nPAM is partitioning-based.",
+    "source": "CONTENT/2_Types of Machine Learning - updated (7).pptx"
+  },
+  {
+    "id": "ai-bfs",
+    "split": "dev",
+    "course_id": "artificial-intelligence",
+    "query": "For sliding-puzzle Problem I, distinguish the BFS traversal from the path returned to J.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "BFS explores all nodes at one depth before the next.",
+      "The listed traversal is A through J in alphabetical order.",
+      "The solution path is A, B, E, J."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/4 Uninformed Searching in AI.pdf",
+        "kind": "pdf",
+        "page": 16
+      },
+      {
+        "source": "CONTENT/4 Uninformed Searching in AI.pdf",
+        "kind": "pdf",
+        "page": 28
+      }
+    ],
+    "ideal_answer": "BFS explores all nodes at one depth before the next.\nThe listed traversal is A through J in alphabetical order.\nThe solution path is A, B, E, J.",
+    "source": "CONTENT/4 Uninformed Searching in AI.pdf"
+  },
+  {
+    "id": "ai-depth",
+    "split": "dev",
+    "course_id": "artificial-intelligence",
+    "query": "How does depth-limited search change ordinary DFS, and what could happen to a goal below the chosen limit?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Ordinary DFS follows a branch until a goal or leaf.",
+      "Depth-limited search adds a maximum path depth, so a deeper goal can be missed."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/4 Uninformed Searching in AI.pdf",
+        "kind": "pdf",
+        "page": 20
+      },
+      {
+        "source": "CONTENT/4 Uninformed Searching in AI.pdf",
+        "kind": "pdf",
+        "page": 35
+      }
+    ],
+    "ideal_answer": "Ordinary DFS follows a branch until a goal or leaf.\nDepth-limited search adds a maximum path depth, so a deeper goal can be missed.",
+    "source": "CONTENT/4 Uninformed Searching in AI.pdf"
+  },
+  {
+    "id": "ai-admissible",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "In the informed-search example, h1(A)=80 and h1(B)=70. Use the provided true costs to check admissibility and contrast h2.",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The true remaining costs at A and B are 40 and 50, so h1 overestimates both.",
+      "h2 uses 30 and 20 and does not overestimate these or the start cost; it is admissible in this example."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/6 Informed Searching 2.pdf",
+        "kind": "pdf",
+        "page": 8
+      }
+    ],
+    "ideal_answer": "The true remaining costs at A and B are 40 and 50, so h1 overestimates both.\nh2 uses 30 and 20 and does not overestimate these or the start cost; it is admissible in this example.",
+    "source": "CONTENT/6 Informed Searching 2.pdf"
+  },
+  {
+    "id": "ai-genetic",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "For the roulette wheel example, individual P1 has fitness 50 and the population total is 186. What is its selection probability and why?",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Fitness-proportionate selection uses individual fitness divided by total fitness.",
+      "50/186 is about 0.2688 or 26.88 percent."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/8 Stochastic Search Algorithms 2.pdf",
+        "kind": "pdf",
+        "page": 16
+      },
+      {
+        "source": "CONTENT/8 Stochastic Search Algorithms 2.pdf",
+        "kind": "pdf",
+        "page": 25
+      }
+    ],
+    "ideal_answer": "Fitness-proportionate selection uses individual fitness divided by total fitness.\n50/186 is about 0.2688 or 26.88 percent.",
+    "source": "CONTENT/8 Stochastic Search Algorithms 2.pdf"
+  },
+  {
+    "id": "ai-agents",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "Give the four pieces of information on which the agents lecture says a rational decision depends.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The performance measure and available actions.",
+      "The agent's prior knowledge of the environment and percept sequence so far."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/2 Intelligent agents.pdf",
+        "kind": "pdf",
+        "page": 12
+      }
+    ],
+    "ideal_answer": "The performance measure and available actions.\nThe agent's prior knowledge of the environment and percept sequence so far.",
+    "source": "CONTENT/2 Intelligent agents.pdf"
+  },
+  {
+    "id": "ai-peas",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "Fill the sensor and actuator fields of PEAS for the lecture's medical diagnosis system.",
+    "route": "practice",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The keyboard supplies symptoms, findings and answers as sensor inputs.",
+      "A screen communicates questions, tests, diagnoses, treatments or referrals as outputs."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/2 Intelligent agents.pdf",
+        "kind": "pdf",
+        "page": 16
+      }
+    ],
+    "ideal_answer": "The keyboard supplies symptoms, findings and answers as sensor inputs.\nA screen communicates questions, tests, diagnoses, treatments or referrals as outputs.",
+    "source": "CONTENT/2 Intelligent agents.pdf"
+  },
+  {
+    "id": "ai-seq",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "Why is a chess environment sequential according to the lecture? Use this to distinguish an episodic decision.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "A chess move affects later decisions and available moves.",
+      "An episodic decision can be evaluated without planning for effects on later episodes."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/2 Intelligent agents.pdf",
+        "kind": "pdf",
+        "page": 27
+      }
+    ],
+    "ideal_answer": "A chess move affects later decisions and available moves.\nAn episodic decision can be evaluated without planning for effects on later episodes.",
+    "source": "CONTENT/2 Intelligent agents.pdf"
+  },
+  {
+    "id": "dl-graph",
+    "split": "dev",
+    "course_id": "deep-learning",
+    "query": "Describe the connectivity of the small network in the backpropagation slide with a single x. How many input-to-hidden and hidden-to-output connections are drawn?",
+    "route": "search",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Input x connects to h1 and h2, giving two input-to-hidden edges.",
+      "Both hidden units connect to the single predicted output, giving two more edges."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/backpropagation-gradient (1) (3).pptx",
+        "kind": "slide",
+        "slide": 3
+      }
+    ],
+    "ideal_answer": "Input x connects to h1 and h2, giving two input-to-hidden edges.\nBoth hidden units connect to the single predicted output, giving two more edges.",
+    "source": "CONTENT/backpropagation-gradient (1) (3).pptx"
+  },
+  {
+    "id": "dl-output-grad",
+    "split": "dev",
+    "course_id": "deep-learning",
+    "query": "Using the backpropagation example's sign convention, find the output delta when prediction is 0.67 and target is 0.50.",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Use y(1-y)(target-y).",
+      "0.67 times 0.33 times -0.17 is about -0.0376."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/backpropagation-examp (1).pdf",
+        "kind": "pdf",
+        "page": 3
+      }
+    ],
+    "ideal_answer": "Use y(1-y)(target-y).\n0.67 times 0.33 times -0.17 is about -0.0376.",
+    "source": "CONTENT/backpropagation-examp (1).pdf"
+  },
+  {
+    "id": "dl-batches",
+    "split": "holdout",
+    "course_id": "deep-learning",
+    "query": "Given n training examples, distinguish the batch sizes for batch gradient descent, SGD and mini-batch gradient descent in the optimization lecture.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Batch uses n examples and SGD uses one.",
+      "Mini-batch uses a size strictly between one and n."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Deep Learning VI.pdf",
+        "kind": "pdf",
+        "page": 7
+      }
+    ],
+    "ideal_answer": "Batch uses n examples and SGD uses one.\nMini-batch uses a size strictly between one and n.",
+    "source": "CONTENT/Deep Learning VI.pdf"
+  },
+  {
+    "id": "dl-momentum",
+    "split": "holdout",
+    "course_id": "deep-learning",
+    "query": "What quantity does the momentum method smooth before taking a parameter step?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "It calculates an exponentially weighted average of gradients.",
+      "The update uses this running average rather than just the current gradient."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Deep Learning VI.pdf",
+        "kind": "pdf",
+        "page": 12
+      }
+    ],
+    "ideal_answer": "It calculates an exponentially weighted average of gradients.\nThe update uses this running average rather than just the current gradient.",
+    "source": "CONTENT/Deep Learning VI.pdf"
+  },
+  {
+    "id": "nl-apple",
+    "split": "holdout",
+    "course_id": "nlp",
+    "query": "In the self-attention fruitiness-versus-tech diagram, why are there two resulting vectors for apple, and what coordinates does the drawing label?",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The starting vector is (2,2), with weight 0.57 on apple and 0.43 on the context word.",
+      "Orange context gives (1.14,2.43), whereas phone context gives (2.86,1.14)."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Transformers-I-Introduction, Self-Attention.pdf",
+        "kind": "pdf",
+        "page": 15
+      }
+    ],
+    "ideal_answer": "The starting vector is (2,2), with weight 0.57 on apple and 0.43 on the context word.\nOrange context gives (1.14,2.43), whereas phone context gives (2.86,1.14).",
+    "source": "CONTENT/Transformers-I-Introduction, Self-Attention.pdf"
+  },
+  {
+    "id": "nl-encoder",
+    "split": "holdout",
+    "course_id": "nlp",
+    "query": "Explain how the original encoder supplies token position and whether the position-wise FFN needs independent weights for each token.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Sinusoidal positional encodings alternate sine and cosine with different frequencies.",
+      "The FFN applies the same weights to each position and preserves the model dimension."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Transformers-II-Encoders (1).pdf",
+        "kind": "pdf",
+        "page": 6
+      },
+      {
+        "source": "CONTENT/Transformers-II-Encoders (1).pdf",
+        "kind": "pdf",
+        "page": 17
+      }
+    ],
+    "ideal_answer": "Sinusoidal positional encodings alternate sine and cosine with different frequencies.\nThe FFN applies the same weights to each position and preserves the model dimension.",
+    "source": "CONTENT/Transformers-II-Encoders (1).pdf"
+  },
+  {
+    "id": "nl-gru",
+    "split": "holdout",
+    "course_id": "nlp",
+    "query": "Which two gates does the sequence-models lecture put in a GRU, and how are their values interpreted?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The update and reset gates have values between 0 and 1.",
+      "They regulate how previous memory is retained or used."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Sequence Models-III (1).pdf",
+        "kind": "pdf",
+        "page": 3
+      }
+    ],
+    "ideal_answer": "The update and reset gates have values between 0 and 1.\nThey regulate how previous memory is retained or used.",
+    "source": "CONTENT/Sequence Models-III (1).pdf"
+  },
+  {
+    "id": "ca-pad",
+    "split": "dev",
+    "course_id": "conversational-ai",
+    "query": "In the scratch joint model's padding function, what does it do to examples of unequal length and which mask value marks a real token?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Pad token and slot IDs with zeros to the longest example in the batch.",
+      "The mask uses 1 for valid positions and 0 for padding."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/JointIntentSlotScratch (1) (1).ipynb",
+        "kind": "cell",
+        "cell_id": "44c96350-0e3d-4c22-819f-2ed076e69d50"
+      }
+    ],
+    "ideal_answer": "Pad token and slot IDs with zeros to the longest example in the batch.\nThe mask uses 1 for valid positions and 0 for padding.",
+    "source": "CONTENT/JointIntentSlotScratch (1) (1).ipynb"
+  },
+  {
+    "id": "ca-hypers",
+    "split": "dev",
+    "course_id": "conversational-ai",
+    "query": "Find the scratch JointModel constructor call and report its embedding size, hidden size and device selection.",
+    "route": "search",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Embedding dimension 128 and hidden dimension 256.",
+      "The model chooses CUDA if available, otherwise CPU."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/JointIntentSlotScratch (1) (1).ipynb",
+        "kind": "cell",
+        "cell_id": "3c4691a6-638b-4860-9980-48f67602c7d5"
+      },
+      {
+        "source": "CONTENT/JointIntentSlotScratch (1) (1).ipynb",
+        "kind": "cell",
+        "cell_id": "b660fdd7-37bc-45c8-8cb4-b5e5399ae709"
+      }
+    ],
+    "ideal_answer": "Embedding dimension 128 and hidden dimension 256.\nThe model chooses CUDA if available, otherwise CPU.",
+    "source": "CONTENT/JointIntentSlotScratch (1) (1).ipynb"
+  },
+  {
+    "id": "ca-unknown",
+    "split": "dev",
+    "course_id": "conversational-ai",
+    "query": "What fallback indices does the scratch encode function use for unknown tokens, slots and intents?",
+    "route": "lab",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Unknown token maps to 1.",
+      "Unseen slot or intent labels default to 0."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/JointIntentSlotScratch (1) (1).ipynb",
+        "kind": "cell",
+        "cell_id": "6430e7a9-e047-4165-bed8-1fdba76322dd"
+      }
+    ],
+    "ideal_answer": "Unknown token maps to 1.\nUnseen slot or intent labels default to 0.",
+    "source": "CONTENT/JointIntentSlotScratch (1) (1).ipynb"
+  },
+  {
+    "id": "sp-length",
+    "split": "dev",
+    "course_id": "speech",
+    "query": "Show exactly what FastSpeech's length regulator outputs in the lecture example for durations [2,3,1]. How many frames are there?",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Repeat hA twice, hB three times and hC once: [hA,hA,hB,hB,hB,hC].",
+      "There are six frames."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Speech Synthesis (5).pdf",
+        "kind": "pdf",
+        "page": 46
+      }
+    ],
+    "ideal_answer": "Repeat hA twice, hB three times and hC once: [hA,hA,hB,hB,hB,hC].\nThere are six frames.",
+    "source": "CONTENT/Speech Synthesis (5).pdf"
+  },
+  {
+    "id": "sp-per",
+    "split": "dev",
+    "course_id": "speech",
+    "query": "Compute the G2P phoneme error rate if a prediction needs 1 insertion, 2 substitutions and 1 deletion against a 20-phoneme reference.",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Four edit operations divided by 20 reference phonemes.",
+      "PER = 0.20 or 20 percent."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Speech Synthesis (5).pdf",
+        "kind": "pdf",
+        "page": 27
+      }
+    ],
+    "ideal_answer": "Four edit operations divided by 20 reference phonemes.\nPER = 0.20 or 20 percent.",
+    "source": "CONTENT/Speech Synthesis (5).pdf"
+  },
+  {
+    "id": "sp-feature",
+    "split": "dev",
+    "course_id": "speech",
+    "query": "In the MFCC lecture, what problem motivates pre-emphasis and what is the role of the Mel filterbank after the DFT?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Natural speech has relatively low energy at high frequencies, so pre-emphasis boosts them.",
+      "The DFT moves to the frequency domain and the Mel filterbank aggregates energies on a perceptual scale."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Feature Extraction (1).pdf",
+        "kind": "pdf",
+        "page": 34
+      },
+      {
+        "source": "CONTENT/Feature Extraction (1).pdf",
+        "kind": "pdf",
+        "page": 39
+      }
+    ],
+    "ideal_answer": "Natural speech has relatively low energy at high frequencies, so pre-emphasis boosts them.\nThe DFT moves to the frequency domain and the Mel filterbank aggregates energies on a perceptual scale.",
+    "source": "CONTENT/Feature Extraction (1).pdf"
+  },
+  {
+    "id": "sp-forward",
+    "split": "dev",
+    "course_id": "speech",
+    "query": "How does the statistical speech slide define the forward alpha variable at time k?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "It is the joint probability of the observed sequence up to k and the hidden state at k.",
+      "It is calculated recursively."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Statistical Speech Processing.pptx",
+        "kind": "slide",
+        "slide": 40
+      }
+    ],
+    "ideal_answer": "It is the joint probability of the observed sequence up to k and the hidden state at k.\nIt is calculated recursively.",
+    "source": "CONTENT/Statistical Speech Processing.pptx"
+  },
+  {
+    "id": "sp-asr",
+    "split": "holdout",
+    "course_id": "speech",
+    "query": "How does the ASR lecture describe the input, feature encoder and masking in wav2vec pretraining?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The input is raw audio with no transcript or phoneme labels required.",
+      "A CNN converts the waveform into features and some features are randomly masked."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Automatic Speech Recognition (5).pdf",
+        "kind": "pdf",
+        "page": 56
+      }
+    ],
+    "ideal_answer": "The input is raw audio with no transcript or phoneme labels required.\nA CNN converts the waveform into features and some features are randomly masked.",
+    "source": "CONTENT/Automatic Speech Recognition (5).pdf"
+  },
+  {
+    "id": "ai-agent-definition",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "Define an agent using the lecture’s sensor and actuator framing.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "An agent perceives its environment through sensors and acts on it through actuators."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/2 Intelligent agents.pdf",
+        "kind": "pdf",
+        "page": 2
+      }
+    ],
+    "ideal_answer": "An agent perceives its environment through sensors and acts on it through actuators.",
+    "source": "CONTENT/2 Intelligent agents.pdf"
+  },
+  {
+    "id": "ai-agent-peas-medical",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "Give the PEAS components for the medical diagnosis system example.",
+    "route": "search",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Performance includes a healthy patient and minimizing costs and lawsuits.",
+      "The environment is the patient, hospital and staff.",
+      "The keyboard is a sensor; screen display is an actuator."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/2 Intelligent agents.pdf",
+        "kind": "pdf",
+        "page": 16
+      }
+    ],
+    "ideal_answer": "Performance includes a healthy patient and minimizing costs and lawsuits.\nThe environment is the patient, hospital and staff.\nThe keyboard is a sensor; screen display is an actuator.",
+    "source": "CONTENT/2 Intelligent agents.pdf"
+  },
+  {
+    "id": "ai-vacuum-reflex",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "In the vacuum world reflex agent, what does it do when its current square is clean?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "If clean at A it moves right; if clean at B it moves left."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/2 Intelligent agents.pdf",
+        "kind": "pdf",
+        "page": 8
+      }
+    ],
+    "ideal_answer": "If clean at A it moves right; if clean at B it moves left.",
+    "source": "CONTENT/2 Intelligent agents.pdf"
+  },
+  {
+    "id": "ai-discrete-environment",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "What makes an environment discrete, and what example does the lecture give?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "A discrete environment has a limited number of distinct states and clearly defined percepts and actions.",
+      "Chess is the example."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/2 Intelligent agents.pdf",
+        "kind": "pdf",
+        "page": 30
+      }
+    ],
+    "ideal_answer": "A discrete environment has a limited number of distinct states and clearly defined percepts and actions.\nChess is the example.",
+    "source": "CONTENT/2 Intelligent agents.pdf"
+  },
+  {
+    "id": "ai-problem-components",
+    "split": "dev",
+    "course_id": "artificial-intelligence",
+    "query": "What must be specified when defining an AI problem, according to the problem-solving lecture?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Specify the initial state and the situations that count as acceptable goal states."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/3 Problems Problem spaces and search.pdf",
+        "kind": "pdf",
+        "page": 2
+      }
+    ],
+    "ideal_answer": "Specify the initial state and the situations that count as acceptable goal states.",
+    "source": "CONTENT/3 Problems Problem spaces and search.pdf"
+  },
+  {
+    "id": "ai-search-basics",
+    "split": "dev",
+    "course_id": "artificial-intelligence",
+    "query": "Name the three main factors in a search problem.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Search space, start state and goal state."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/4 Uninformed Searching in AI.pdf",
+        "kind": "pdf",
+        "page": 3
+      }
+    ],
+    "ideal_answer": "Search space, start state and goal state.",
+    "source": "CONTENT/4 Uninformed Searching in AI.pdf"
+  },
+  {
+    "id": "ai-bfs-dfs-optimal",
+    "split": "dev",
+    "course_id": "artificial-intelligence",
+    "query": "Under what condition does the lecture say BFS is optimal, and is DFS necessarily optimal?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "BFS is optimal when path costs are constant.",
+      "DFS may not return an optimal solution."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/4 Uninformed Searching in AI.pdf",
+        "kind": "pdf",
+        "page": 30
+      }
+    ],
+    "ideal_answer": "BFS is optimal when path costs are constant.\nDFS may not return an optimal solution.",
+    "source": "CONTENT/4 Uninformed Searching in AI.pdf"
+  },
+  {
+    "id": "ai-heuristic-function",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "What does a heuristic function estimate in informed search?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "It estimates the cost or distance from a node to the goal."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/5 Informed Searching 1.pdf",
+        "kind": "pdf",
+        "page": 3
+      }
+    ],
+    "ideal_answer": "It estimates the cost or distance from a node to the goal.",
+    "source": "CONTENT/5 Informed Searching 1.pdf"
+  },
+  {
+    "id": "ai-open-list",
+    "split": "dev",
+    "course_id": "artificial-intelligence",
+    "query": "In the basic state-space-tree search algorithm, what is stored in OPEN?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Generated nodes that have not yet been expanded."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/4 Uninformed Searching in AI.pdf",
+        "kind": "pdf",
+        "page": 10
+      }
+    ],
+    "ideal_answer": "Generated nodes that have not yet been expanded.",
+    "source": "CONTENT/4 Uninformed Searching in AI.pdf"
+  },
+  {
+    "id": "ai-hill-step",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "In simple hill climbing, what happens to a next state that is better than the current state?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The better next state is added to OPEN and the current state is closed."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/5 Informed Searching 1.pdf",
+        "kind": "pdf",
+        "page": 20
+      }
+    ],
+    "ideal_answer": "The better next state is added to OPEN and the current state is closed.",
+    "source": "CONTENT/5 Informed Searching 1.pdf"
+  },
+  {
+    "id": "dl-momentum-source",
+    "split": "holdout",
+    "course_id": "deep-learning",
+    "query": "What is the basic idea of gradient descent with momentum?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Compute an exponentially weighted average of gradients.",
+      "Use that averaged gradient to update the weights."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Deep Learning VI.pdf",
+        "kind": "pdf",
+        "page": 12
+      }
+    ],
+    "ideal_answer": "Compute an exponentially weighted average of gradients.\nUse that averaged gradient to update the weights.",
+    "source": "CONTENT/Deep Learning VI.pdf"
+  },
+  {
+    "id": "genai-llm-definition",
+    "split": "dev",
+    "course_id": "generative-ai",
+    "query": "How does the introductory LLM lecture characterize large language models?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "LLMs are a type of generative AI designed to understand and generate human-like language."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/llm (1).pdf",
+        "kind": "pdf",
+        "page": 2
+      }
+    ],
+    "ideal_answer": "LLMs are a type of generative AI designed to understand and generate human-like language.",
+    "source": "CONTENT/llm (1).pdf"
+  },
+  {
+    "id": "genai-diffusion",
+    "split": "dev",
+    "course_id": "generative-ai",
+    "query": "Describe the generation process for a diffusion model as presented in the generative models lecture.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "It learns to reverse a gradual noising process.",
+      "Generation starts from noise and iteratively denoises it."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/llm (1).pdf",
+        "kind": "pdf",
+        "page": 20
+      }
+    ],
+    "ideal_answer": "It learns to reverse a gradual noising process.\nGeneration starts from noise and iteratively denoises it.",
+    "source": "CONTENT/llm (1).pdf"
+  },
+  {
+    "id": "llm-bert-mlm",
+    "split": "holdout",
+    "course_id": "generative-ai",
+    "query": "What training objective is given for BERT-family masked language models?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Predict words using surrounding words on both sides."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/LLMs (3).pptx",
+        "kind": "slide",
+        "slide": 10
+      }
+    ],
+    "ideal_answer": "Predict words using surrounding words on both sides.",
+    "source": "CONTENT/LLMs (3).pptx"
+  },
+  {
+    "id": "dl-optimizer-synthesis",
+    "split": "holdout",
+    "course_id": "deep-learning",
+    "query": "Compare batch, stochastic and mini-batch gradient descent by how many examples each update uses.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Batch gradient descent uses the entire training set.",
+      "SGD uses one training example per update.",
+      "Mini-batch uses a subset of the training data."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Deep Learning VI.pdf",
+        "kind": "pdf",
+        "page": 3
+      },
+      {
+        "source": "CONTENT/Deep Learning VI.pdf",
+        "kind": "pdf",
+        "page": 8
+      }
+    ],
+    "ideal_answer": "Batch gradient descent uses the entire training set.\nSGD uses one training example per update.\nMini-batch uses a subset of the training data.",
+    "source": "CONTENT/Deep Learning VI.pdf"
+  },
+  {
+    "id": "ai-partial-water-jug",
+    "split": "dev",
+    "course_id": "artificial-intelligence",
+    "query": "Using the water-jug problem description, give the exact shortest action sequence and prove no shorter sequence works.",
+    "route": "practice",
+    "expected_status": "partial",
+    "expected_points": [
+      "The lecture defines the two-jug problem and target quantity, but this prompt supplies no jug capacities or target.",
+      "Ask for capacities and target before deriving a sequence."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/3 Problems Problem spaces and search.pdf",
+        "kind": "pdf",
+        "page": 7
+      }
+    ],
+    "ideal_answer": "The lecture defines the two-jug problem and target quantity, but this prompt supplies no jug capacities or target.\nAsk for capacities and target before deriving a sequence.",
+    "source": "CONTENT/3 Problems Problem spaces and search.pdf"
+  },
+  {
+    "id": "ml-supplement-general",
+    "split": "dev",
+    "course_id": "machine-learning",
+    "query": "Explain the lecture definition of supervised learning, then give a general rule of thumb for choosing validation data and label that guidance as general.",
+    "route": "explain",
+    "expected_status": "partial",
+    "expected_points": [
+      "Supervised learning learns from examples paired with target responses.",
+      "Any validation advice must be labeled general and must not be presented as lecture content."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/2_Types of Machine Learning - updated (7).pptx",
+        "kind": "pptx",
+        "slide": 3
+      }
+    ],
+    "ideal_answer": "Supervised learning learns from examples paired with target responses.\nAny validation advice must be labeled general and must not be presented as lecture content.",
+    "source": "CONTENT/2_Types of Machine Learning - updated (7).pptx"
+  },
+  {
+    "id": "llm-supplement-general",
+    "split": "holdout",
+    "course_id": "generative-ai",
+    "query": "What capability does the opening lecture attribute to large language models? Then add one general caveat about evaluating that capability.",
+    "route": "explain",
+    "expected_status": "partial",
+    "expected_points": [
+      "The opening slide describes language models as computational agents that interact through natural language.",
+      "Label any advice about evaluating the capability as general guidance."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/LLMs (3).pptx",
+        "kind": "slide",
+        "slide": 2
+      }
+    ],
+    "ideal_answer": "The opening slide describes language models as computational agents that interact through natural language.\nLabel any advice about evaluating the capability as general guidance.",
+    "source": "CONTENT/LLMs (3).pptx"
+  },
+  {
+    "id": "ai-supplement-practice",
+    "split": "dev",
+    "course_id": "artificial-intelligence",
+    "query": "Explain OPEN from the search lecture and create one new practice question about it with its answer.",
+    "route": "practice",
+    "expected_status": "grounded",
+    "expected_points": [
+      "OPEN contains generated nodes not yet expanded.",
+      "Include a newly written practice question and a correct answer grounded in that definition."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/4 Uninformed Searching in AI.pdf",
+        "kind": "pdf",
+        "page": 10
+      }
+    ],
+    "ideal_answer": "OPEN contains generated nodes not yet expanded.\nInclude a newly written practice question and a correct answer grounded in that definition.",
+    "source": "CONTENT/4 Uninformed Searching in AI.pdf"
+  },
+  {
+    "id": "ai-anyof-heuristic",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "Where does the lecture define a heuristic as an estimate of remaining cost?",
+    "route": "search",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The heuristic definition appears in the informed-search lecture."
+    ],
+    "evidence": [
+      {
+        "any_of": [
+          {
+            "source": "CONTENT/5 Informed Searching 1.pdf",
+            "kind": "pdf",
+            "page": 2
+          },
+          {
+            "source": "CONTENT/5 Informed Searching 1.pdf",
+            "kind": "pdf",
+            "page": 3
+          }
+        ]
+      }
+    ],
+    "ideal_answer": "The heuristic definition appears in the informed-search lecture.",
+    "source": "CONTENT/5 Informed Searching 1.pdf"
+  },
+  {
+    "id": "dl-cross-source-summary",
+    "split": "holdout",
+    "course_id": "deep-learning",
+    "query": "Summarize how the optimization slides contrast batch, SGD and mini-batch, then explain what momentum changes.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Batch uses all training examples, SGD uses one and mini-batch uses a subset.",
+      "Momentum replaces the raw current gradient with an exponentially weighted gradient average."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Deep Learning VI.pdf",
+        "kind": "pdf",
+        "page": 3
+      },
+      {
+        "source": "CONTENT/Deep Learning VI.pdf",
+        "kind": "pdf",
+        "page": 8
+      },
+      {
+        "source": "CONTENT/Deep Learning VI.pdf",
+        "kind": "pdf",
+        "page": 12
+      }
+    ],
+    "ideal_answer": "Batch uses all training examples, SGD uses one and mini-batch uses a subset.\nMomentum replaces the raw current gradient with an exponentially weighted gradient average.",
+    "source": "CONTENT/Deep Learning VI.pdf"
+  },
+  {
+    "id": "mm-clustering-three-formats",
+    "split": "holdout",
+    "course_id": "machine-learning",
+    "query": "Use the DBSCAN Datapoints PPT diagram, the clustering evaluation handout, and Clustering Lecture 2 to explain the diagram's epsilon and MinPts, calculate the silhouette for a=2 and b=5, and locate the recording's partitioning explanation.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The diagram labels epsilon as 1 unit and MinPts as 4.",
+      "The silhouette is (5−2)/5 = 0.6.",
+      "The recording describes a predefined number of clusters around 1:23."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Density-based clustering (4).pptx",
+        "kind": "slide",
+        "slide": 9
+      },
+      {
+        "source": "CONTENT/Clustering (Introduction, Evaluation Metrics).pdf",
+        "kind": "pdf",
+        "page": 6
+      },
+      {
+        "source": "07_2 Clustering Lecture 2.vtt",
+        "kind": "transcript",
+        "start_seconds": 83.22,
+        "end_seconds": 127.3
+      }
+    ],
+    "ideal_answer": "The diagram labels epsilon as 1 unit and MinPts as 4.\nThe silhouette is (5−2)/5 = 0.6.\nThe recording describes a predefined number of clusters around 1:23.",
+    "source": "CONTENT/Density-based clustering (4).pptx"
+  },
+  {
+    "id": "mm-clustering-density-time",
+    "split": "dev",
+    "course_id": "machine-learning",
+    "query": "Where in Clustering Lecture 2 does the speaker introduce the density intuition for clustering?",
+    "route": "search",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The density explanation begins around 4:42.",
+      "It describes finding dense regions of the feature space."
+    ],
+    "evidence": [
+      {
+        "source": "07_2 Clustering Lecture 2.vtt",
+        "kind": "transcript",
+        "start_seconds": 282.1,
+        "end_seconds": 326.03
+      }
+    ],
+    "ideal_answer": "The density explanation begins around 4:42.\nIt describes finding dense regions of the feature space.",
+    "source": "07_2 Clustering Lecture 2.vtt"
+  },
+  {
+    "id": "mm-kmeans-recording",
+    "split": "dev",
+    "course_id": "machine-learning",
+    "query": "Show me where Clustering Lecture 2 describes choosing K initial centers and then alternating assignment with update.",
+    "route": "search",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The example starts around 11:38.",
+      "The recurring steps are assignment and update."
+    ],
+    "evidence": [
+      {
+        "source": "07_2 Clustering Lecture 2.vtt",
+        "kind": "transcript",
+        "start_seconds": 698.71,
+        "end_seconds": 742.57
+      }
+    ],
+    "ideal_answer": "The example starts around 11:38.\nThe recurring steps are assignment and update.",
+    "source": "07_2 Clustering Lecture 2.vtt"
+  },
+  {
+    "id": "mm-gru-forget-audio-pdf",
+    "split": "holdout",
+    "course_id": "nlp",
+    "query": "In the Sequence Models III handout, what does the GRU reset gate do? Find where the forward-propagation recording uses forgetting the samosa as an example.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The reset gate controls how much past information is forgotten when forming the new state candidate.",
+      "The recording's reset-near-zero example appears around 8:40."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Sequence Models-III (1).pdf",
+        "kind": "pdf",
+        "page": 7
+      },
+      {
+        "source": "GRU_Forward_propagation (1).vtt",
+        "kind": "transcript",
+        "start_seconds": 520.17,
+        "end_seconds": 558.2
+      }
+    ],
+    "ideal_answer": "The reset gate controls how much past information is forgotten when forming the new state candidate.\nThe recording's reset-near-zero example appears around 8:40.",
+    "source": "CONTENT/Sequence Models-III (1).pdf"
+  },
+  {
+    "id": "mm-gru-two-gates-recap",
+    "split": "holdout",
+    "course_id": "nlp",
+    "query": "Name the two GRU gates in the architecture PDF and point to the start of the backward-propagation recording where the lecturer recaps the prior forward pass.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The two gates are reset and update.",
+      "The recap begins within the first half minute of the backward-propagation recording."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Sequence Models-III (1).pdf",
+        "kind": "pdf",
+        "page": 3
+      },
+      {
+        "source": "15a_GRU_Backward_propagation (1).vtt",
+        "kind": "transcript",
+        "start_seconds": 2.42,
+        "end_seconds": 27.94
+      }
+    ],
+    "ideal_answer": "The two gates are reset and update.\nThe recap begins within the first half minute of the backward-propagation recording.",
+    "source": "CONTENT/Sequence Models-III (1).pdf"
+  },
+  {
+    "id": "playlist-cbow-window",
+    "split": "dev",
+    "course_id": "nlp",
+    "query": "Find where the CBOW and Skip Gram Architecture lecture describes using surrounding words to predict the center word.",
+    "route": "search",
+    "expected_status": "grounded",
+    "expected_points": [
+      "CBOW uses surrounding words as inputs and predicts the center word."
+    ],
+    "evidence": [
+      {
+        "source": "nlp/01_ilGRoifUsjM/ilGRoifUsjM.en.vtt",
+        "kind": "transcript",
+        "start_seconds": 26.64
+      }
+    ],
+    "ideal_answer": "CBOW uses surrounding words as inputs and predicts the center word.",
+    "source": "nlp/01_ilGRoifUsjM/ilGRoifUsjM.en.vtt"
+  },
+  {
+    "id": "playlist-skipgram-and-diagram",
+    "split": "dev",
+    "course_id": "nlp",
+    "query": "Using the Word Vectors-I diagram and the CBOW and Skip Gram Architecture recording, explain which word is supplied and which words are predicted in skip-gram.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The skip-gram input is the center word.",
+      "Skip-gram predicts context words."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Word Vectors-I.pdf",
+        "kind": "pdf",
+        "page": 13
+      },
+      {
+        "source": "nlp/01_ilGRoifUsjM/ilGRoifUsjM.en.vtt",
+        "kind": "transcript",
+        "start_seconds": 568.56
+      }
+    ],
+    "ideal_answer": "The skip-gram input is the center word.\nSkip-gram predicts context words.",
+    "source": "CONTENT/Word Vectors-I.pdf"
+  },
+  {
+    "id": "playlist-nlp-context",
+    "split": "holdout",
+    "course_id": "conversational-ai",
+    "query": "Where does the NLP Syntactic Processing CRF lecture use the Jaguar vehicle and animal example to illustrate contextual ambiguity?",
+    "route": "search",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The surrounding language distinguishes the vehicle and animal meanings."
+    ],
+    "evidence": [
+      {
+        "source": "nlp/03_0vvW4QStnmA/0vvW4QStnmA.en.vtt",
+        "kind": "transcript",
+        "start_seconds": 48.64
+      }
+    ],
+    "ideal_answer": "The surrounding language distinguishes the vehicle and animal meanings.",
+    "source": "nlp/03_0vvW4QStnmA/0vvW4QStnmA.en.vtt"
+  },
+  {
+    "id": "playlist-mnist-flatten",
+    "split": "holdout",
+    "course_id": "deep-learning",
+    "query": "In the MNIST Digit Multiperceptron Keras recording, why does the instructor flatten each image and how many outputs does the classification layer use?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Flatten converts an image to a one-dimensional vector and preserves the batch size.",
+      "The final layer has ten units, one for each digit class."
+    ],
+    "evidence": [
+      {
+        "source": "dl_lab/05_tvgr23Eh8CQ/tvgr23Eh8CQ.en.vtt",
+        "kind": "transcript",
+        "start_seconds": 228.0
+      },
+      {
+        "source": "dl_lab/05_tvgr23Eh8CQ/tvgr23Eh8CQ.en.vtt",
+        "kind": "transcript",
+        "start_seconds": 272.24
+      }
+    ],
+    "ideal_answer": "Flatten converts an image to a one-dimensional vector and preserves the batch size.\nThe final layer has ten units, one for each digit class.",
+    "source": "dl_lab/05_tvgr23Eh8CQ/tvgr23Eh8CQ.en.vtt"
+  },
+  {
+    "id": "playlist-kmeans-hindi-centroid",
+    "split": "holdout",
+    "course_id": "machine-learning",
+    "query": "In the K Means Clustering practical recording, from where does the instructor show assigning observations again using the updated cluster centers?",
+    "route": "search",
+    "expected_status": "partial",
+    "expected_points": [
+      "Finds a candidate original-language cue around 2:28 for the second assignment and reports that the exact moment needs confirmation."
+    ],
+    "evidence": [
+      {
+        "source": "ml_lab/19_lFvFDDI6lZY/lFvFDDI6lZY.hi.vtt",
+        "kind": "transcript",
+        "start_seconds": 148.0
+      }
+    ],
+    "ideal_answer": "Finds a candidate original-language cue around 2:28 for the second assignment and reports that the exact moment needs confirmation.",
+    "source": "ml_lab/19_lFvFDDI6lZY/lFvFDDI6lZY.hi.vtt"
+  }
+]

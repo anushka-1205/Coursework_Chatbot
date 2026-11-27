@@ -1,0 +1,929 @@
+WEBVTT
+
+00:00:02.130 --> 00:00:11.130
+So, in the morning lecture we discussed that one of the major limitations of the RN and
+
+00:00:11.130 --> 00:00:15.130
+the girls that there is branching to the union group.
+
+00:00:15.130 --> 00:00:26.620
+That is when you have long term dependencies in data which usually is the RN sequential data.
+
+00:00:26.620 --> 00:00:35.860
+then the sequences which are far behind the given time stamp, they do not contribute much
+
+00:00:35.860 --> 00:00:45.100
+or they are not remembered due to which the accuracy of such models decrease and one
+
+00:00:45.100 --> 00:00:52.540
+of the solution is that we may change the architecture from parallel to some gate gate architecture
+
+00:00:52.540 --> 00:01:00.540
+So we have videos like GRU, VATED, your current unit or LSTM, long-sharp term memory.
+
+00:01:00.540 --> 00:01:09.820
+So we discussed that both these architectures are basically designed to handle the problem of
+
+00:01:09.820 --> 00:01:10.820
+測試.
+
+00:01:10.820 --> 00:01:17.020
+And it is done by the Indian Federal State of a GRU or a SPM network by the distance of the
+
+00:01:17.020 --> 00:01:27.100
+set of gates. So directly in the current tempo time set as well as the previous activation
+
+00:01:27.100 --> 00:01:32.700
+you will work on to the next hidden scale. Rather you apply to more logic which are called
+
+00:01:32.700 --> 00:01:41.260
+as gates, right. So those are in case of GRU, those gates are update and reset gate and
+
+00:01:41.260 --> 00:01:50.300
+gate of LSTM, these gates are input output and forward forward gate. So, along with that
+
+00:01:50.300 --> 00:01:57.900
+in LSTM, you maintain two types of memory, whereas in GRU, there is only one hidden
+
+00:01:57.900 --> 00:02:05.420
+straight humane. So, we discussed that in GRU, there are two gates, update gate and reset gate.
+
+00:02:05.420 --> 00:02:14.220
+So, update gate basically decide that what input content needs to be updated into the memory or
+
+00:02:14.220 --> 00:02:15.220
+hidden state.
+
+00:02:15.220 --> 00:02:23.980
+So, whenever something new comes into the input state or at any time stamp whenever a new input
+
+00:02:23.980 --> 00:02:30.780
+comes, whether to add up to the exact content of the memory is that it puts state or not,
+
+00:02:30.780 --> 00:02:33.540
+is being decided by the appropriate gate.
+
+00:02:33.540 --> 00:02:36.300
+And whatever is to be forgotten or released
+
+00:02:36.300 --> 00:02:39.900
+or retained by the memory,
+
+00:02:39.900 --> 00:02:43.900
+that has to be decided by the reset gate.
+
+00:02:43.900 --> 00:02:46.620
+So reset gate decided whatever is to be retained
+
+00:02:46.620 --> 00:02:49.540
+or whatever is to be forgotten from the memory,
+
+00:02:49.540 --> 00:02:52.260
+whereas updated gate decide whatever is
+
+00:02:52.260 --> 00:02:54.460
+how the content would be updated,
+
+00:02:54.460 --> 00:02:57.500
+whatever is to be added new to the memory.
+
+00:02:57.500 --> 00:02:59.900
+So these two gates decided.
+
+00:02:59.900 --> 00:03:06.900
+So, we were going to disc.
+
+00:03:06.900 --> 00:03:07.000
+So we were going to discuss example for the same on the last class.
+
+00:03:07.000 --> 00:03:35.770
+You can see example we are going to discuss.
+
+00:03:35.770 --> 00:03:47.220
+So this is the same example I talked about in the morning.
+
+00:03:47.220 --> 00:03:59.100
+So let's say you have this example that the will gets each of us are almost every day.
+
+00:03:59.100 --> 00:04:03.100
+It shouldn't be hard to guess that his favorite key is in his work.
+
+00:04:03.100 --> 00:04:12.480
+Now in order to predict this thing that is the favorite cuisine in Indian right you have to predict remember this word Samusa then only you can
+
+00:04:13.820 --> 00:04:18.120
+Get to know that this is what is to be filled here right now
+
+00:04:18.580 --> 00:04:29.940
+What happens in a traditional RNN you input the level that goes into the memory and you input each that again goes to the memory and then comes a new word Samusa
+
+00:04:30.220 --> 00:04:31.220
+so
+
+00:04:31.220 --> 00:04:39.100
+Basically, after 345 words, you start forgetting whatever was there, you two vanishing
+
+00:04:39.100 --> 00:04:41.380
+gradient problem as we discussed in the morning.
+
+00:04:41.380 --> 00:04:48.060
+Because gradient start converging towards 0, and you do not keep that application in
+
+00:04:48.060 --> 00:04:51.860
+to account for updating the regions.
+
+00:04:51.860 --> 00:04:55.180
+So in GRU what will happen?
+
+00:04:55.180 --> 00:04:57.900
+Let's say the world comes up.
+
+00:04:57.900 --> 00:05:03.700
+Now when the well comes up, the data tells us that this is not an important word.
+
+00:05:03.700 --> 00:05:04.500
+Right.
+
+00:05:04.500 --> 00:05:06.300
+So you leave this.
+
+00:05:06.300 --> 00:05:09.500
+You are not going to update the content of the memory.
+
+00:05:09.500 --> 00:05:15.200
+So update the update gate, which is usually denoted by Z of t,
+
+00:05:15.200 --> 00:05:20.010
+at that time, stamp is nearly zero.
+
+00:05:20.010 --> 00:05:22.810
+So this content doesn't go into the memory.
+
+00:05:22.810 --> 00:05:24.410
+Then comes it's.
+
+00:05:24.410 --> 00:05:27.710
+So it's you know it's not important for this sentence.
+
+00:05:27.710 --> 00:05:35.710
+this also the re- the update gate is nearly zero right then comes the Mosa now
+
+00:05:35.710 --> 00:05:40.190
+the Mosa is a word that has to be retained or that has to be entered into the memory so
+
+00:05:40.190 --> 00:05:47.710
+that it helps you in predicting what is the next word so it is at this point the content of update
+
+00:05:47.710 --> 00:05:55.630
+gate is nearly set to one these are sigmoid values so exact one neoga but zero to one
+
+00:05:55.630 --> 00:06:01.030
+So whenever update gate is nearer to zero that's what it is.
+
+00:06:01.030 --> 00:06:07.000
+that for people that the mission is not updated or that particular inputs and it's not considered.
+
+00:06:07.000 --> 00:06:13.000
+Right, but whenever it is closer to one, then the contents are being stable.
+
+00:06:13.000 --> 00:06:17.000
+Now, other words come priced almost every day.
+
+00:06:17.000 --> 00:06:19.000
+So, none of the word is important.
+
+00:06:19.000 --> 00:06:25.000
+So, update gate is basically set to closer to zero only.
+
+00:06:25.000 --> 00:06:32.000
+And the old contents are being propagated until you predict Indian.
+
+00:06:32.000 --> 00:06:39.340
+So this is the sense of how memory contains our updated in it.
+
+00:06:39.340 --> 00:06:44.340
+So we have to train the weights of this parameter, which sees that okay,
+
+00:06:44.340 --> 00:06:48.340
+update has to be given this value, reset has to be given this value,
+
+00:06:48.340 --> 00:06:51.340
+then only the content is to be updated or it is.
+
+00:06:51.340 --> 00:06:55.340
+Now coming on to reset, let's say you have a sentence,
+
+00:06:55.340 --> 00:07:01.140
+But well, it's a musal, almost every day it shouldn't be hard to guess that it is favourite cuisine is dash.
+
+00:07:01.140 --> 00:07:05.040
+His brother Bhavan, however, is a lover of past and cheese.
+
+00:07:05.040 --> 00:07:08.040
+That means, Bhavism's favourite cuisine is this.
+
+00:07:09.040 --> 00:07:15.640
+Right? So, you see, up till here, the musis to be retained.
+
+00:07:16.640 --> 00:07:26.470
+Then only you can predict that okay, this is, this is Indian cuisine.
+
+00:07:26.470 --> 00:07:31.830
+but after that you may you should not keep someosa you should keep pastan cheese.
+
+00:07:32.550 --> 00:07:35.990
+Then only you can say that okay, favorite cuisine is Italian.
+
+00:07:36.950 --> 00:07:43.110
+Right, so what happens is here update is nearly zero, means you are not updating the content.
+
+00:07:43.110 --> 00:07:50.950
+Here it is nearly zero, you are not updating. Here it is one closer to one, so that this goes
+
+00:07:50.950 --> 00:07:54.830
+into the hidden state or cell state information and some
+
+00:07:54.830 --> 00:07:59.830
+osuas being fed right now rest of the things need not to be
+
+00:07:59.830 --> 00:08:06.670
+added until you predict this Indian right so the update is nearly zero
+
+00:08:06.670 --> 00:08:10.590
+nothing is being updated whatever was in the memory is being propagated
+
+00:08:10.590 --> 00:08:17.770
+so until the update is not closer to one memory is not going to be
+
+00:08:17.770 --> 00:08:23.210
+updated at any point. So whatever is the previous cell state will be propagated further.
+
+00:08:24.970 --> 00:08:32.330
+Right. Now let's say his brother who went is whatever is the sentence. So update is closer to
+
+00:08:32.330 --> 00:08:39.290
+zero so it will be retained as such. Right. Now when this comes up past the this word.
+
+00:08:40.170 --> 00:08:50.660
+So now update has to be closer to one. Right. Update has to be closer to one then only
+
+00:08:50.660 --> 00:09:02.460
+the new content would be added to memory, right? So, ah.
+
+00:09:02.460 --> 00:09:06.600
+So, at this point, the mosa has to be forgotten from this memory.
+
+00:09:06.600 --> 00:09:18.200
+So, reset gate has to be set to closer to 0.
+
+00:09:18.200 --> 00:09:26.330
+Right? So, at this point, your update is, update is actually zt.
+
+00:09:26.330 --> 00:09:30.130
+Is closer to 1 and reset is closer to 0.
+
+00:09:30.130 --> 00:09:37.130
+Then only you are going to forget whatever was in the memory and add anything.
+
+00:09:37.130 --> 00:09:42.130
+Now, and keep up maybe something else, I am going to store it.
+
+00:09:42.130 --> 00:09:45.130
+So update is closer to 0.
+
+00:09:45.130 --> 00:09:48.130
+Then, cheese comes into account.
+
+00:09:48.130 --> 00:09:51.130
+You need to store both pasta and cheese.
+
+00:09:51.130 --> 00:09:56.130
+So you need to update the content, so it should be closer to 1.
+
+00:09:56.130 --> 00:10:03.130
+right and reset also should be closer to 1.
+
+00:10:03.130 --> 00:10:12.970
+Then only new thing will be added and previous content will be retained.
+
+00:10:12.970 --> 00:10:16.950
+Are you getting my point?
+
+00:10:16.950 --> 00:10:21.950
+When reset update is closer to 1 then the new content will be added.
+
+00:10:21.950 --> 00:10:27.950
+Now previous is retained or not retained depend upon reset.
+
+00:10:27.950 --> 00:10:32.950
+So if it is also closer to 1, the previous will also be retained.
+
+00:10:32.950 --> 00:10:38.950
+But if it is closer to 0, reset, the previous will be lost only the new one would be added.
+
+00:10:38.950 --> 00:10:46.260
+Right? So this goes on until you predict Italian.
+
+00:10:46.260 --> 00:10:50.260
+Nothing rest of the cases update is closer to 0.
+
+00:10:50.260 --> 00:10:57.260
+So whenever update is closer to 0, the previous state is being passed from the gate.
+
+00:11:31.260 --> 00:11:35.460
+So, we need to get the rest of the data.
+
+00:11:35.460 --> 00:11:43.960
+So, we need to get the rest of the data.
+
+00:11:43.960 --> 00:11:49.980
+We need to get the rest of the data.
+
+00:11:49.980 --> 00:11:56.980
+right but it will be subtracted will be closer to 1.
+
+00:12:30.000 --> 00:12:51.520
+So you understand how proper valid propagation and backward propagation occurs then things
+
+00:12:51.520 --> 00:12:57.520
+So, this is just what is the intuition behind Update and Reset Gate.
+
+00:12:57.520 --> 00:13:06.520
+So, Update Gate is meant to update the content of the memory with new inputs.
+
+00:13:06.520 --> 00:13:13.520
+And weather prevails is to be retained or not retained, that depends upon reset gate.
+
+00:13:13.520 --> 00:13:20.520
+So, if it is also closer to one, the values are closer to one means the previous 10 10s would be retained along with the new inputs.
+
+00:13:20.520 --> 00:13:26.400
+But if it is closer to zero they will not be right.
+
+00:13:26.400 --> 00:13:35.120
+If update is only zero then whatever is the previous state of the cell state, that is to be
+
+00:13:35.120 --> 00:13:37.560
+written, that is to be propagated.
+
+00:13:37.560 --> 00:13:43.760
+Then reset is not checked, right in GRI, in LSTM it is something different.
+
+00:13:43.760 --> 00:13:46.800
+There are three gates in LSTM.
+
+00:13:46.800 --> 00:13:50.600
+So, we will get a reset to the wrong zero.
+
+00:13:50.600 --> 00:13:51.600
+So, sorry for that.
+
+00:13:51.600 --> 00:13:53.600
+We will get a reset for fixed lens.
+
+00:13:53.600 --> 00:13:54.600
+Time.
+
+00:13:54.600 --> 00:13:57.600
+Now, exact zero is not enough.
+
+00:13:57.600 --> 00:14:03.600
+2.1.2 SEO is a little bit more effect.
+
+00:14:03.600 --> 00:14:13.210
+So, now how these values are calculated?
+
+00:14:13.210 --> 00:14:22.420
+So, forward propagation is a SEO 30.
+
+00:14:22.420 --> 00:14:27.790
+So, at any instant at any time stamp,
+
+00:14:27.790 --> 00:14:29.790
+T.
+
+00:14:29.790 --> 00:14:31.790
+Again, there are problems.
+
+00:14:31.790 --> 00:14:34.790
+Type of problem remains same.
+
+00:14:34.790 --> 00:14:37.790
+It can be many 2 mani with TX equal to TY.
+
+00:14:37.790 --> 00:14:40.790
+I mean 2 mani with TX not equal to TY.
+
+00:14:40.790 --> 00:14:42.790
+One, two mani, I mean 2, one.
+
+00:14:42.790 --> 00:14:45.790
+This is the type of problems in the same.
+
+00:14:45.790 --> 00:14:48.790
+Right? What we have done in RNN.
+
+00:14:48.790 --> 00:14:51.790
+So, Ojo sequential behavior ever way.
+
+00:14:51.790 --> 00:14:52.790
+So, each one will go.
+
+00:14:52.790 --> 00:15:00.790
+ba spale ju arananke block me 1 neuron ote layer otee neon ki abus meki logic excel
+
+00:15:00.790 --> 00:15:17.600
+g k of cell g h s k. So, we are discussing many to many with T x equal to 2 T y right and
+
+00:15:17.600 --> 00:15:27.680
+problems like n r, u s tagging slot filling. So, any these kind of problems right. So,
+
+00:15:27.680 --> 00:15:38.320
+At any time, T you will compute the content of update, get and reset gate.
+
+00:15:38.320 --> 00:15:47.680
+For computation of both these you consider current state, current input at that time
+
+00:15:47.680 --> 00:15:58.170
+them which is usually x t right and you know what is the shape of this you know it is either
+
+00:15:58.170 --> 00:16:09.060
+v cross 1 or v cross 1 or v cross 1, 1 what vector or a betting vector of each word right.
+
+00:16:09.060 --> 00:16:16.000
+Then it is previous cell state I will be calling it cell state which means if it does
+
+00:16:16.000 --> 00:16:23.000
+state or activation. So, I am it is C t minus 1, but you can also denote it by 80 minus
+
+00:16:23.000 --> 00:16:31.000
+1 or h t minus 1. There is no difference between these three things in g r u. In L s t
+
+00:16:31.000 --> 00:16:39.320
+m c t minus 1 is different from 80 minus 1. But in g r u, both mean same. There is one state
+
+00:16:39.320 --> 00:16:45.120
+only you are maintaining it every time. And you know it is of the shape n cross 1 where
+
+00:16:45.120 --> 00:16:52.120
+another number of neurons you take in that red and red right in all time stem and remain
+
+00:16:52.120 --> 00:17:04.120
+same previous cell state and then bias which may be u or br for update or reset gate
+
+00:17:04.120 --> 00:17:05.120
+right.
+
+00:17:05.120 --> 00:17:18.930
+So, to the reset gate value which is denoted by r of t means reset content at time t or
+
+00:17:18.930 --> 00:17:20.930
+it is also denoted by this.
+
+00:17:20.930 --> 00:17:26.450
+So, this symbol of torque is used for gates, right.
+
+00:17:26.450 --> 00:17:33.690
+So, this is a void of compulsory, it has to be it is a void because you want the values between
+
+00:17:33.690 --> 00:17:46.390
+0 to 1 for the gates. So, it take x t as input the current time stamp input plus previous
+
+00:17:46.390 --> 00:17:54.630
+cell state or previous activation plus the bias for this. So, this you know is multiplied
+
+00:17:54.630 --> 00:18:03.000
+by W r x and this is multiplied by W r c.
+
+00:18:03.000 --> 00:18:13.000
+So the notation we are keeping same. In place of A, we usually call it C, say, C. But you can write A also there is no problem.
+
+00:18:13.000 --> 00:18:18.000
+My slides may see like how I have written a script. I will not write it.
+
+00:18:18.000 --> 00:18:19.580
+P tones, Okay?
+
+00:18:22.710 --> 00:18:25.550
+Putter previous to lit things and activitions
+
+00:18:25.570 --> 00:18:27.950
+per li public organisation of current activation
+
+00:18:27.950 --> 00:18:29.510
+Oto Ireland asaheah
+
+00:18:29.810 --> 00:19:02.970
+Oto litTE NE
+
+00:19:02.970 --> 00:19:07.450
+Nebhi diagram bhi benadunga.
+
+00:19:07.450 --> 00:19:09.450
+Right per, first is a much low.
+
+00:19:09.450 --> 00:19:11.930
+Update kese content calculator knapp.
+
+00:19:11.930 --> 00:19:26.090
+So, you know the blue RX is of the shape n cross v or n cross d.
+
+00:19:26.090 --> 00:19:31.340
+W r c of the shape n by n.
+
+00:19:31.340 --> 00:19:38.220
+And BR is of the shape n cross 1.
+
+00:19:38.220 --> 00:19:52.750
+AB Activation Air Reset or Appded Gate K content shape b Neurons k shape depend核
+
+00:19:52.750 --> 00:19:53.750
+tere.
+
+00:19:53.750 --> 00:19:55.790
+Asa activation, a cell state depend核 tere.
+
+00:19:55.790 --> 00:19:59.070
+So, R.A.U.K may be M.E.I.Gashet.
+
+00:19:59.070 --> 00:20:03.710
+So, whenever we multiply it, these all are n cross 1.
+
+00:20:03.710 --> 00:20:11.190
+So, reset gate k b shape n cross 1.U.K.R Neurons k 12.
+
+00:20:11.190 --> 00:20:23.950
+nd similarly, your uppinate gate which is denoted by z of t or torque q t.
+
+00:20:23.950 --> 00:20:35.210
+This is the sigmoid of WxXT plus Wcct-1 plus V of u.
+
+00:20:35.210 --> 00:20:44.040
+A H W U X K Shape A H W U C K A B U K A
+
+00:20:44.040 --> 00:20:49.210
+And y B n Cross 1 time
+
+00:20:49.250 --> 00:20:55.420
+Of L B A S
+
+00:20:55.420 --> 00:21:00.260
+Where are you coming?
+
+00:21:00.260 --> 00:21:02.880
+B U bias of update gate.
+
+00:21:02.880 --> 00:21:14.690
+So, this is also notation for update content.
+
+00:21:14.690 --> 00:21:16.770
+Tao symbol jota.
+
+00:21:16.770 --> 00:21:18.770
+That symbol.
+
+00:21:18.770 --> 00:21:21.970
+So, this is also used for update gate.
+
+00:21:21.970 --> 00:22:36.650
+So, basically, so now once you compute update and reset gate in the inside the G R U cell.
+
+00:22:36.650 --> 00:22:38.290
+So, this R U T.
+
+00:23:08.290 --> 00:23:12.210
+1. Laverizer is the content history of the day kit.
+
+00:23:12.210 --> 00:23:18.450
+The remedy. Then this is the candidate state that which is to be used to update that.
+
+00:23:18.450 --> 00:23:26.330
+Right. So, look at here, we are going to compute the sales state CT. Right or 18 or
+
+00:23:26.330 --> 00:23:36.710
+X-T, whatever you call. But rather you compute candidate update. It is also called as candidate
+
+00:23:36.710 --> 00:23:41.710
+All it is also called as Candidate Cell State.
+
+00:23:41.710 --> 00:23:57.620
+So, it is denoted by seed tilt of tea and it is always hypervolute tangent.
+
+00:23:57.620 --> 00:24:01.220
+So, vanilla G.R.U.
+
+00:24:01.220 --> 00:24:24.050
+So, Neela G R U may be activation Evelene. So, it is W C X X T plus W C C RT element wise multiplication
+
+00:24:24.050 --> 00:26:28.190
+with CT-1 plus BC. How to bring it in writing would not change.
+
+00:26:28.190 --> 00:26:29.190
+We can understand the body code.
+
+00:27:01.230 --> 00:27:19.170
+So, now once you have computed this candidate, content or update, use this to find the next state
+
+00:27:19.170 --> 00:27:23.170
+or what you call as hidden state or hidden activation.
+
+00:27:23.170 --> 00:27:30.170
+I am repeating again and again in g r u there is no difference between a of tc of t or h of t.
+
+00:27:30.170 --> 00:27:38.690
+all mean same right. So, this is what it is z to the into element wise multiplication of
+
+00:27:38.690 --> 00:27:54.930
+candidate update plus 1 minus of z to the element wise multiplication of c t minus 1.
+
+00:27:54.930 --> 00:28:00.420
+candidate update.
+
+00:28:00.420 --> 00:28:08.100
+ZT is same as update gate.
+
+00:28:08.100 --> 00:28:10.100
+Who's going to talk you?
+
+00:28:10.100 --> 00:28:12.100
+You are ZT demoxer.
+
+00:28:12.100 --> 00:28:14.100
+RT means reset.
+
+00:28:14.100 --> 00:28:21.600
+Yapar, tag, tag, tag, tag, tag, tag, tag, tag, tag.
+
+00:28:21.600 --> 00:28:23.600
+So they go, who's got that?
+
+00:28:23.600 --> 00:28:27.600
+Up to, agar to update gate, closer to one.
+
+00:28:27.600 --> 00:28:32.040
+At that time, stem.
+
+00:28:32.040 --> 00:28:37.840
+This is not one value, it is n by 1 and this is also n by 1.
+
+00:28:37.840 --> 00:28:40.800
+You must know the shape of these.
+
+00:28:40.800 --> 00:28:46.800
+This is n cross v or n cross d multiplied by v cross 1.
+
+00:28:46.800 --> 00:28:48.920
+So this is n cross 1.
+
+00:28:48.920 --> 00:28:52.920
+Then this is both n by 1 and n by 1.
+
+00:28:52.920 --> 00:28:55.480
+Elementewise multiplication is n by 1.
+
+00:28:55.480 --> 00:29:00.030
+Multiplied with n by n is n by 1.
+
+00:29:00.030 --> 00:29:01.670
+So this is also n by 1.
+
+00:29:01.670 --> 00:29:06.430
+This is also n by 1, this is also n by 1, this is also n by 1.
+
+00:29:06.430 --> 00:29:12.550
+So these values are closer to 1, what you are doing?
+
+00:29:12.550 --> 00:29:18.190
+You are updating with candidate update.
+
+00:29:18.190 --> 00:29:23.070
+That means this is closer to 0.
+
+00:29:23.070 --> 00:29:29.310
+So this previous state you would want to know, you even know that, you will use this to
+
+00:29:29.310 --> 00:29:45.120
+updated. So you are using zc of t, t and candidate update to update the content.
+
+00:29:45.120 --> 00:29:50.120
+Now, this is not important to ever add, we will consider.
+
+00:29:50.120 --> 00:29:56.120
+If zc closer to 1, then this factor will come to the effect.
+
+00:29:56.120 --> 00:29:58.120
+right?
+
+00:29:58.120 --> 00:30:00.120
+So, let's get it?
+
+00:30:00.880 --> 00:30:05.200
+You know this will contribute and you will put his added.
+
+00:30:05.200 --> 00:30:10.520
+Now if you want to add the previous sales state also, put it in.
+
+00:30:10.520 --> 00:30:13.000
+So that reset will decide.
+
+00:30:14.440 --> 00:30:17.000
+If it goes to 0,
+
+00:30:17.760 --> 00:30:22.120
+so this is the same as my team, this values are 0.
+
+00:30:22.120 --> 00:30:26.800
+So the previous content will not be done.
+
+00:30:26.800 --> 00:30:28.800
+Only then,
+
+00:30:28.800 --> 00:30:35.800
+Inkundu sansheta, if authentic is one, closer to one, but reset is slowly in the picture.
+
+00:30:35.800 --> 00:30:43.800
+But if authentic is closer to one, and reset is also closer to one.
+
+00:30:43.800 --> 00:30:53.980
+Right? Then you have to use all of the racket, it's so catch with all of the picture.
+
+00:31:32.300 --> 00:31:40.650
+So, I read this, if you will study from some book as a book,
+
+00:31:40.650 --> 00:31:52.830
+tomorrow tomorrow come my is a book which so some books also write this which is also
+
+00:31:52.830 --> 00:32:03.670
+okay. But the point is now update should be closer to 0 to a septan input and it should
+
+00:32:03.670 --> 00:32:08.670
+1 to retain the previous content and discard the input.
+
+00:32:08.670 --> 00:32:15.670
+So, here, Z-T-closer 0 should be input.
+
+00:32:15.670 --> 00:32:21.880
+And here, Z-T-closer 2 1.
+
+00:32:21.880 --> 00:32:26.880
+So, when we update something, closeer 2 1,
+
+00:32:26.880 --> 00:32:31.360
+Raktiya reset, if we are going to retain the closure to one.
+
+00:32:31.360 --> 00:32:35.840
+So same non-unclature Raktiya, I use this notation.
+
+00:32:35.840 --> 00:32:37.800
+In my slide also,
+
+00:32:37.800 --> 00:32:40.880
+So 2-0, 1 is update,
+
+00:32:40.880 --> 00:32:43.880
+reset 1 is addo,
+
+00:32:43.880 --> 00:32:45.880
+we are retainer.
+
+00:32:45.880 --> 00:32:48.880
+When 2-0 is 0, update is 0,
+
+00:32:48.880 --> 00:32:51.880
+then it means previous is 0,
+
+00:32:51.880 --> 00:32:53.880
+as it is.
+
+00:32:53.880 --> 00:33:00.880
+So, but books nae kai books nae even you take help of some gennai I tools they may also give you
+
+00:33:00.880 --> 00:33:07.600
+also give you this expression. So, this is also true but then you need to change up a date range.
+
+00:33:07.600 --> 00:33:17.140
+Right. So, again upon GRUka AXL, we have seen, which is in RN, in a hidden state,
+
+00:33:17.140 --> 00:33:20.160
+So, GRU may kao tae.
+
+00:33:20.160 --> 00:33:24.140
+See 3 minus 1 is our bus.
+
+00:33:24.140 --> 00:33:33.290
+We take the time stamp for the time stamp.
+
+00:33:33.290 --> 00:33:39.170
+We take the time stamp for the time stamp.
+
+00:33:39.170 --> 00:33:41.170
+I see add kartea.
+
+00:33:41.170 --> 00:33:45.170
+You get new of t.
+
+00:33:45.170 --> 00:33:48.170
+And same thing you get.
+
+00:33:48.170 --> 00:33:51.170
+Not you actually z of t.
+
+00:33:51.170 --> 00:33:52.170
+And r of t.
+
+00:33:52.170 --> 00:34:03.300
+So, you know here it is you see here it is you x and here you have b u.
+
+00:34:03.300 --> 00:34:08.780
+So, this is weighted sum with my inputs.
+
+00:34:08.780 --> 00:34:15.020
+So, added with bias and you get z n r t values.
+
+00:34:15.020 --> 00:34:17.360
+Right.
+
+00:34:17.360 --> 00:34:21.960
+Now, what you do is you take this r t.
+
+00:34:21.960 --> 00:34:38.120
+So, you take x of t multi flyet with W C x right. So, it is multiplication of these two
+
+00:34:38.120 --> 00:34:58.140
+factors and then you take r of t multi flyet with previous state. So, it is element wise
+
+00:34:58.140 --> 00:35:08.240
+So, this is dot product here and it is element wise multiplication and then with these
+
+00:35:08.240 --> 00:35:19.640
+two you add another bias B of C and you take hyperbolic tangent to find this candidate
+
+00:35:19.640 --> 00:35:41.270
+So now ZT is multiplied with candidate of it element Y is multiplication and 1 minus
+
+00:35:41.270 --> 00:35:56.620
+at ki, is multi-plired with CT-1 and then you take addition of this to find CT.
+
+00:35:56.620 --> 00:36:01.100
+So, this is the final state that was directly.
+
+00:36:01.100 --> 00:36:08.980
+Because directly produced as weighted sum of inputs in a RNN but this CT is produced like this in GR.
+
+00:36:08.980 --> 00:36:14.500
+Now I am going to put my car.
+
+00:36:14.500 --> 00:36:21.780
+So, if I need to make any problem, so her time stampic or KLE sales statement ne ne ne ne ne ne ne ne ne ne
+
+00:36:21.780 --> 00:36:35.640
+Predicted value meaning click which is either softmax or sigmoid of WICCT plus BY.
+
+00:36:36.600 --> 00:36:40.640
+Isko use k, iska weighted sum k, app.
+
+00:36:41.320 --> 00:36:45.460
+Software chess sigmoid le logo wo stimes term keep predicted value asingayu
+
+00:36:45.460 --> 00:36:46.420
+which we will cut.
+
+00:36:46.720 --> 00:36:47.320
+Abhi tak.
+
+00:36:51.470 --> 00:36:54.470
+So this is backward propagation of our propagation.
+
+00:36:54.470 --> 00:37:17.390
+Like, very pertuff at expression liquidu, z t is the void of W u x x t, w u c 3 t minus 1 plus p u r t.
+
+00:37:17.390 --> 00:37:23.670
+I know it should be u t, you update cover, literature say it is z, right.
+
+00:37:23.670 --> 00:38:28.120
+Shpes should be clear, so this is all weight matrix is there.
+
+00:38:28.120 --> 00:38:51.770
+And by a so either its Ke shape, I told you I will be using Cae for number of classes.
+
+00:38:51.770 --> 00:39:00.330
+So Cae cross n. End is new drawn.
+
+00:39:00.880 --> 00:39:04.880
+So, these are the same for the same age.
+
+00:39:04.880 --> 00:39:11.630
+Because this is an example for an end cross one.
+
+00:39:11.630 --> 00:39:14.630
+So, these are the cross one values.
+
+00:39:14.630 --> 00:39:18.630
+And the cross one is the sub-moid or sub-max layer.
+
+00:39:18.630 --> 00:39:21.630
+If you have binary, then this will be the same.
+
+00:39:21.630 --> 00:39:27.630
+If you have multi-class certain things, then this is the same.
+

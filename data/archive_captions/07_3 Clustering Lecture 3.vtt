@@ -1,0 +1,1049 @@
+WEBVTT
+
+00:00:08.500 --> 00:00:11.500
+So now we will be discussing her article plus 3.
+
+00:00:11.500 --> 00:00:15.500
+Her article plus 3 basically has the name suggests
+
+00:00:15.500 --> 00:00:21.320
+generates a plus 3 hierarchy.
+
+00:00:21.320 --> 00:00:31.430
+So it can rates a plus 3 hierarchy or treat like structure,
+
+00:00:31.430 --> 00:00:39.430
+which is also called as a 10-rogram in case of her article plus 3.
+
+00:00:39.430 --> 00:00:44.430
+Now it is better than partitioning based methods.
+
+00:00:44.430 --> 00:00:52.940
+Because we need not to specify k.
+
+00:00:52.940 --> 00:01:08.870
+If does not require any
+
+00:01:08.870 --> 00:01:11.870
+I pray every Feynman.
+
+00:01:11.870 --> 00:01:19.780
+So it would not
+
+00:01:19.780 --> 00:01:22.780
+I pray table a run for number of iterations
+
+00:01:22.780 --> 00:01:25.780
+So as to keep on improving the clusters.
+
+00:01:25.780 --> 00:01:30.780
+It is more deterministic in the sense that
+
+00:01:30.780 --> 00:01:35.780
+If returns global of the most of the cases
+
+00:01:35.780 --> 00:01:40.780
+provided your data as well contain outliers.
+
+00:01:40.780 --> 00:01:52.780
+We have ability to see the plus string results of the string performance at different
+
+00:01:52.780 --> 00:01:54.780
+value of thresholds.
+
+00:01:54.780 --> 00:02:01.460
+So we can just check the endogram that if we stop here, then what could happen how many clusters
+
+00:02:01.460 --> 00:02:06.100
+we would get and we hope with those clusters and we can check the performance like
+
+00:02:06.100 --> 00:02:11.220
+a new coefficient with those. So at any point we can stop and find the
+
+00:02:13.620 --> 00:02:18.340
+results. So we have major two categories of
+
+00:02:21.050 --> 00:02:33.610
+hierarchical clustering, one is for us, ageloreomerative, other is for the result.
+
+00:02:33.610 --> 00:02:42.400
+This is what we call agnes and this is also called diana.
+
+00:02:42.400 --> 00:02:50.400
+So agnes means aglovenative testing and the ana means there is self analysis.
+
+00:02:50.400 --> 00:02:58.130
+So I talk about aglovenative first. Let's consider each.
+
+00:02:58.130 --> 00:03:00.130
+It's starch with
+
+00:03:00.130 --> 00:03:07.440
+each single done cluster. That is each can cluster containing single objects. Let's say
+
+00:03:07.440 --> 00:03:18.080
+you are this ABCD E object in the 0th step. So what you do is you find two most similar among these
+
+00:03:18.080 --> 00:03:24.800
+two and you go for them together. Let's say NBR-2 similar modes. So you go to go to them together.
+
+00:03:24.800 --> 00:03:28.300
+Then again, it finds a next similar.
+
+00:03:28.300 --> 00:03:32.300
+Let's say you find T and E as the most similar.
+
+00:03:32.300 --> 00:03:40.700
+So you've grouped together in the next step you find AB and let's see this
+
+00:03:40.700 --> 00:03:49.700
+more similar to T and E. So you combine them and finally you combine these two clusters.
+
+00:03:49.700 --> 00:03:53.700
+So this is how a glomerative clustering would move.
+
+00:03:54.700 --> 00:04:00.700
+But if you move like this, you start with a single cluster, keep on moving to the.
+
+00:04:01.700 --> 00:04:10.700
+Next break down of the cluster until each of them is separated into a single cluster, then this version is called as the.
+
+00:04:10.700 --> 00:04:15.750
+Right, so these are two plus string.
+
+00:04:15.750 --> 00:04:22.750
+So, I will start with the agglomative clustering in detail.
+
+00:04:22.750 --> 00:04:26.750
+If you are any doubt up till now, it just starts.
+
+00:04:26.750 --> 00:04:41.530
+So, agglomative clustering basically, rather both, whether it's agglomative or divisive,
+
+00:04:41.530 --> 00:04:56.480
+Here, work on distance metrics, rather than original feature set, which is unlike
+
+00:04:57.280 --> 00:05:02.960
+as in case of partition-based method, which was working on the original feature set values.
+
+00:05:03.760 --> 00:05:11.200
+So let's say you have Mn2K feature, you would convert this feature metrics into Mn2 and
+
+00:05:11.200 --> 00:05:19.480
+distance matrix, right? Let's say afterwards, chart feature, they like pattern length,
+
+00:05:19.480 --> 00:05:24.080
+pattern width, several length, several width and talking about the EEC, that's it. And
+
+00:05:24.080 --> 00:05:29.080
+you have a number of example, let's say for example, so what you would do is you would
+
+00:05:29.080 --> 00:05:34.560
+convert this. This is all, let's say you have only these three features. So 4 and 2 3
+
+00:05:34.560 --> 00:05:41.920
+metrics are to 4 by 4 metrics. Where every entry would mean every IJ, the entry would mean
+
+00:05:41.920 --> 00:05:50.840
+distance between the IIT, training, example, and the J-th training example.
+
+00:05:50.840 --> 00:05:56.200
+So all these would be zero diagonal elements because distance of an example with itself would
+
+00:05:56.200 --> 00:05:57.200
+be zero.
+
+00:05:57.200 --> 00:06:00.960
+And this means distance between first example and second example.
+
+00:06:00.960 --> 00:06:04.720
+and check an example. So it would be a symmetric matrix because what server is one
+
+00:06:04.720 --> 00:06:10.560
+two same would be two one. Right. And this distance you can compute like you
+
+00:06:10.560 --> 00:06:16.000
+cleared your man at the, or any distance matrix which I discussed in came in
+
+00:06:16.000 --> 00:06:21.840
+lecture, came here as an e-mail editor. Sorry. I discussed what are the different
+
+00:06:21.840 --> 00:06:26.560
+distance matrix that you can use for categorical feature and non-gateclical features.
+
+00:06:26.560 --> 00:06:29.560
+like for a category you can have a card, a hand-made,
+
+00:06:29.560 --> 00:06:31.560
+a sign similar to your distance.
+
+00:06:31.560 --> 00:06:33.560
+Then you may have a dice,
+
+00:06:33.560 --> 00:06:35.560
+a coefficient, and many other
+
+00:06:35.560 --> 00:06:37.560
+commission, a coefficient, I discussed.
+
+00:06:37.560 --> 00:06:40.560
+So although any of those distance matrix can be used,
+
+00:06:40.560 --> 00:06:42.560
+to convert your features,
+
+00:06:42.560 --> 00:06:44.560
+face into distance metric.
+
+00:06:44.560 --> 00:06:46.560
+So the first step is that you can
+
+00:06:46.560 --> 00:06:48.560
+convert whether you are working on an
+
+00:06:48.560 --> 00:06:50.560
+agglomerated plus string or on a divisive
+
+00:06:50.560 --> 00:06:53.560
+plus string, you have to convert your metrics
+
+00:06:53.560 --> 00:06:55.560
+into a distance metric.
+
+00:06:55.560 --> 00:07:00.800
+right then if I write the algorithm for agromative
+
+00:07:00.800 --> 00:07:08.280
+question what you have to do is for distance matrix which is given or you have convert
+
+00:07:08.280 --> 00:07:22.050
+to your feature matrix and to you find pairs of objects with the least distance. So, you find
+
+00:07:22.050 --> 00:07:30.290
+pair of objects to the least distance. That is most similar because of the distance between
+
+00:07:30.290 --> 00:07:36.450
+the numbers, least then you would find you would merge them together and because they are
+
+00:07:36.450 --> 00:07:42.050
+most similar. So you find that the pair of objects will leave distance, that is most similar
+
+00:07:42.050 --> 00:07:51.300
+and merge them together. So once you merge, you need to update your distance matrix.
+
+00:07:51.300 --> 00:08:00.590
+Once you do it, you need to update the distance matrix.
+
+00:08:00.590 --> 00:08:09.590
+Why? Because you have to update distance of old cluster,
+
+00:08:09.590 --> 00:08:15.590
+it new cluster, old clusters with new cluster.
+
+00:08:15.590 --> 00:08:21.590
+Because you see a distance between the old clusters would remain same.
+
+00:08:21.590 --> 00:08:27.350
+Right. But when you have made let's say you are people out of the state are point and you're
+
+00:08:27.350 --> 00:08:32.790
+fine these two as most similar on the way of distance. Now it is simply this would remain
+
+00:08:32.790 --> 00:08:40.070
+same but so it was earlier. But since they it has been clapped together this distance of with all
+
+00:08:40.070 --> 00:08:47.270
+the old plus just would have would change. So you have to update this is still matrix and we make
+
+00:08:47.270 --> 00:08:54.390
+use of linkage rules here. I'm just coming on to this that what are linkage rules.
+
+00:08:55.670 --> 00:09:01.430
+So once you do this you have to repeat.
+
+00:09:02.700 --> 00:09:19.900
+step, going free until all distances in the distance metrics are less than a specified threshold.
+
+00:09:19.900 --> 00:09:26.060
+So you have to keep on repeating this.
+
+00:09:26.060 --> 00:09:31.260
+A bunch of updated the distance metrics, you would again pick the most similar that is
+
+00:09:31.260 --> 00:09:36.060
+least distance among that cluster, that cluster together.
+
+00:09:36.060 --> 00:09:40.060
+And again, you update the distance matrix with some linkage rule.
+
+00:09:40.060 --> 00:09:41.060
+Right?
+
+00:09:41.060 --> 00:09:48.060
+And then you keep on doing this until your all distance are below some threshold value.
+
+00:09:48.060 --> 00:09:57.060
+Whereas if you do not do so then ultimately all of the clusters would be grouped together into a single cluster, which is not our motive.
+
+00:09:57.060 --> 00:09:58.060
+Right?
+
+00:09:58.060 --> 00:10:05.740
+means fine groups which are similar not grouping all them together. Right. But one technique is
+
+00:10:05.740 --> 00:10:11.820
+this also you that you make entire this dendogram and then you see that what is the best threshold.
+
+00:10:11.820 --> 00:10:17.820
+I'll come to that what how you find the best threshold. So now I need to discuss two things.
+
+00:10:17.820 --> 00:10:24.620
+What are the different linkage rules? And second thing is how you decide the threshold.
+
+00:10:24.620 --> 00:10:28.900
+So, coming on to linkage rules.
+
+00:10:28.900 --> 00:10:41.140
+So, linkage rules as already I have told you that it is a method or a metric that
+
+00:10:41.140 --> 00:10:53.670
+decide how distance between you and old cluster would be updated.
+
+00:10:53.670 --> 00:11:03.280
+So, there are a number of linkage rules that have been proposed in literature.
+
+00:11:03.280 --> 00:11:09.280
+I'm going to discuss 4 or 5 which are most common and most effective.
+
+00:11:09.280 --> 00:11:19.340
+So I start with single linkage. Then we have complete linkage.
+
+00:11:19.340 --> 00:11:24.490
+Then we have average linkage.
+
+00:11:24.490 --> 00:11:33.030
+We have centroid linkage.
+
+00:11:33.030 --> 00:11:35.030
+We have hot linkage.
+
+00:11:35.030 --> 00:11:40.820
+So these are all most common use linkage rules.
+
+00:11:40.820 --> 00:11:52.310
+I repeat, link is rules tells you that how the systems patterns would be updated once you
+
+00:11:52.310 --> 00:11:59.310
+the club objects into the cluster. So single linkage, it is also called as nearest neighbor.
+
+00:12:02.860 --> 00:12:10.450
+or minimum linkage method as it implies friends of friends, the string method.
+
+00:12:11.490 --> 00:12:21.010
+So what I do is as the name suggests minimum linkage, the distance between two cluster is equal to
+
+00:12:21.010 --> 00:12:39.250
+least distance between n object in one cluster and object in another cluster. So, if there are two
+
+00:12:39.250 --> 00:12:48.130
+cluster x and y, then the distance between x and y is updated as minimum of distance between x
+
+00:12:48.130 --> 00:12:55.490
+small x and small y, it's small x belong to cluster x and small y belong to cluster y.
+
+00:12:56.450 --> 00:13:06.850
+Right? So what I mean to say here is that let's say this is one cluster you have made and you have
+
+00:13:06.850 --> 00:13:10.850
+all other clusters, let's say you have group these two objects together.
+
+00:13:10.850 --> 00:13:16.850
+So now you have to update the steps of this with all other.
+
+00:13:16.850 --> 00:13:24.850
+Now the steps are this and this cluster would be updated as minimum distance between
+
+00:13:24.850 --> 00:13:29.850
+this or this sphere and this sphere.
+
+00:13:29.850 --> 00:13:36.850
+So every sphere that is possible between the two clusters, it would find the minimum of that.
+
+00:13:36.850 --> 00:13:45.090
+For example, here are two clusters, but I have not let's say it was in the earlier cluster, but I have
+
+00:13:45.090 --> 00:13:46.850
+to understand the difference between the two.
+
+00:13:46.850 --> 00:13:51.810
+The difference between the two is the same.
+
+00:13:51.810 --> 00:13:54.770
+So that is single-licious constraint.
+
+00:13:54.770 --> 00:14:02.540
+Complete-linghitch constraint is for this neighbor,
+
+00:14:02.540 --> 00:14:09.360
+and we also call this maximum method.
+
+00:14:09.360 --> 00:14:23.360
+So here as the name suggests distance between two plus to the x and y is maximum of distance between any two pairs such that one pair belong to first cluster and second pair belong to second cluster.
+
+00:14:24.360 --> 00:14:31.360
+So this is a compute maximum distance between an object in one cluster.
+
+00:14:31.360 --> 00:14:46.910
+to an object in another cluster. So let's say you have two cluster, all these points, then
+
+00:14:46.910 --> 00:14:55.910
+single linkage will choose this distance to update and complete linkage will choose this distance.
+
+00:14:55.910 --> 00:14:59.910
+Now problem in these two are
+
+00:15:00.530 --> 00:15:07.530
+When the distances are very less, that is objects like very close to each other.
+
+00:15:07.530 --> 00:15:19.950
+Tens in the linkage make long elongated clusters, long elongated clusters.
+
+00:15:19.950 --> 00:15:26.190
+Right? Why? Because you see that the distance is quite less.
+
+00:15:26.190 --> 00:15:29.190
+So it takes minimum of that also.
+
+00:15:29.190 --> 00:15:36.470
+And hence, the more objects would be grouped together.
+
+00:15:36.470 --> 00:15:42.470
+So it should not be used when you have objects that are quite close to each other.
+
+00:15:42.470 --> 00:15:46.470
+And complete linkage may since it takes the farthest distance.
+
+00:15:46.470 --> 00:15:51.470
+So it may skip reaching the optimal value.
+
+00:15:51.470 --> 00:15:55.470
+It may make compact clusters.
+
+00:15:55.470 --> 00:16:00.470
+So in order to solve the problem of these two single-end complete linkage,
+
+00:16:00.470 --> 00:16:07.750
+gauge, we have an alternative which is called these different method which is with average
+
+00:16:07.750 --> 00:16:17.750
+base methods. So average linkage means distance between two cluster is computed as sum
+
+00:16:17.750 --> 00:16:27.060
+of distance between every pair of the two cluster where this x, small x belong to the first
+
+00:16:27.060 --> 00:16:41.060
+plastic small y belong to the second cluster. So, some of the still routine every pair divided by 1 by number of objects in plus cluster into number of objects in second cluster.
+
+00:16:42.060 --> 00:16:56.060
+So, it is weighted of both enhance it is better. But computationally expensive. Because you need to do a lot of.
+
+00:16:57.060 --> 00:17:04.060
+distance calculations and add them and then compute the average. So what it does is that
+
+00:17:04.060 --> 00:17:11.540
+say you have two here three here. X and these are a b c d e. So when distributed in these two
+
+00:17:11.540 --> 00:17:22.740
+cluster would be updated as distance between a c plus a d plus a e plus b c plus b d plus
+
+00:17:22.740 --> 00:17:32.260
+be divided by 2 in 3 into 2 6. So it is good method but do not use is not used when we have
+
+00:17:33.300 --> 00:17:40.420
+large number of data points that is you have it does not scale well on large data sets.
+
+00:17:41.380 --> 00:17:47.940
+So send to I can be used there because it is also an average method. It compute center of each
+
+00:17:47.940 --> 00:17:54.260
+cluster that is it could compute center of A and B let's say this is T of X it would compute
+
+00:17:54.260 --> 00:18:00.260
+center of CLE let's say it is C of Y and then it is compute just in between these centers.
+
+00:18:01.420 --> 00:18:15.830
+So that is how it update the circuiting cluster x and y. You can also use weighted centroid linkage, which is called as brood average agglomerative cluster.
+
+00:18:15.830 --> 00:18:26.830
+g a a c root average agglomerated plus string. So you can also use this, which is number
+
+00:18:26.830 --> 00:18:35.830
+of objects in x cluster into number of into centroid of x cluster that is mean plus number
+
+00:18:35.830 --> 00:18:45.330
+of objects in y into centroid of y over nx plus n by. So this is rated average root average
+
+00:18:45.330 --> 00:18:51.250
+agglomerative crustling. And lastly, we have water linkage, which is the most popular method
+
+00:18:52.130 --> 00:18:59.330
+and is used in most of the libraries as the default method. So in SQL, also,
+
+00:18:59.330 --> 00:19:04.130
+this is the default method of linkage, but you can change the method by giving
+
+00:19:04.130 --> 00:19:10.530
+sync as argument as sync linkages equal to single or complete or average. But this is that
+
+00:19:10.530 --> 00:19:26.780
+default and it tends to minimize the total within cluster variance. So, a is the distance
+
+00:19:26.780 --> 00:19:34.540
+of data, the total cluster variance decreases. And the distance is updated as number of objects
+
+00:19:34.540 --> 00:19:40.620
+in x cluster number of objects in y over some of these, into distance between their
+
+00:19:40.620 --> 00:19:46.940
+and thirds, centoids. So this is how you update and board clustering method. And these
+
+00:19:46.940 --> 00:19:53.580
+are the linking methods that are quite frequently used by performing agglomerative flows.
+
+00:19:54.620 --> 00:20:00.460
+So many of you can ask other times I discussed one numerical with you so that the things are
+
+00:20:00.460 --> 00:20:05.100
+more clear. So could you please exchange centoids just to one thing, GA is.
+
+00:20:05.100 --> 00:20:20.460
+So, in GAs, what we do is we basically compute center of this cluster center of this
+
+00:20:20.460 --> 00:20:24.940
+cluster and then we take we did average of the centers.
+
+00:20:24.940 --> 00:20:27.940
+That is number of objects in this cluster.
+
+00:20:27.940 --> 00:20:30.260
+Let us see that we are at 2 here.
+
+00:20:30.260 --> 00:20:37.260
+So 2 and 2 center of this cluster, plus 3 and 2 center of this cluster divided by 2 plus 3.
+
+00:20:39.060 --> 00:20:44.360
+There is 1, 2, 2, 2, 2, 3 over 2 plus 3 into 2,
+
+00:20:44.360 --> 00:20:45.860
+distance between this center.
+
+00:20:45.860 --> 00:20:47.860
+You can see the distance between the center.
+
+00:20:47.860 --> 00:20:58.660
+At that point, now I share an example with you.
+
+00:20:58.660 --> 00:21:01.660
+So this is a distance met.
+
+00:21:01.660 --> 00:21:08.000
+distance matrix, there are seven training examples. So we have converted into a distance
+
+00:21:08.000 --> 00:21:14.320
+matrix, 7 by 7 distance matrix and you see it is a symmetric matrix. So upper entries are
+
+00:21:14.320 --> 00:21:27.760
+not mentioned and these all values are 0. So we do not need to consider them. So let's say we have
+
+00:21:27.760 --> 00:21:36.960
+to apply average linkage here. We have to do a glomerative clustering and to all the first
+
+00:21:36.960 --> 00:21:47.840
+flows or all the objects are grouped into one object. So, can you tell me which two objects
+
+00:21:47.840 --> 00:22:08.500
+would be first two big groups together? Yes. First step is combine objects with least
+
+00:22:08.500 --> 00:22:14.710
+distance, so which can be grouped together?
+
+00:22:14.710 --> 00:22:16.710
+Yes.
+
+00:22:16.710 --> 00:22:18.710
+So, ENF right.
+
+00:22:18.710 --> 00:22:28.420
+So, we have a, b, c, d,
+
+00:22:28.420 --> 00:22:32.420
+eF grouped together and g.
+
+00:22:32.420 --> 00:22:40.150
+So again, a, b, c, t,
+
+00:22:40.150 --> 00:22:44.150
+eF together, one group, and g.
+
+00:22:44.150 --> 00:22:55.130
+g. So now we have to update this distance. Right. So you see this G is entry like distance of
+
+00:22:55.130 --> 00:23:05.930
+a, with a, zero. This is a, b is 0.25 and p with p is 0 distance of a, with c is 0.142
+
+00:23:05.930 --> 00:23:22.250
+and this is point 333 and see here this is 0 similarly this is 0.1428.333 and then we have
+
+00:23:22.250 --> 00:23:31.210
+0.25 distance between C and D and this is 0. Similarly with G distances 0.555.636
+
+00:23:31.210 --> 00:23:49.500
+0.4444 and so this would remain same right because they are the world clusters. Only
+
+00:23:49.500 --> 00:24:00.780
+distance with of A over the F, B over the F, C over the F, right? And F with the F is 0.
+
+00:24:00.780 --> 00:24:04.000
+0 and g will the EF would change.
+
+00:24:04.000 --> 00:24:09.000
+These five values would be computed now.
+
+00:24:09.000 --> 00:24:12.000
+So if we apply average linkage,
+
+00:24:12.000 --> 00:24:19.170
+the still between a and aF would be what?
+
+00:24:19.170 --> 00:24:21.170
+0.5, right?
+
+00:24:21.170 --> 00:24:24.170
+Because it is the stills of a with e,
+
+00:24:24.170 --> 00:24:26.170
+plus the stills of a with f,
+
+00:24:26.170 --> 00:24:30.170
+which is 0.5 plus 0.5 divided by 2 into 1.
+
+00:24:30.170 --> 00:24:39.290
+number of objects in A and this. So it is 0.5. And in this case, if we add
+
+00:24:39.290 --> 00:24:49.930
+done it with a, let's say single or complete also, we would have get same. Because
+
+00:24:49.930 --> 00:24:57.770
+minimum of these two is 0.5. minimum of this is 0.6. So we would have got same.
+
+00:24:57.770 --> 00:25:00.770
+Here we will get same values.
+
+00:25:00.770 --> 00:25:04.770
+But my point in this case, but not always.
+
+00:25:04.770 --> 00:25:11.770
+Now, coming on to distance of EF with G, this distance.
+
+00:25:11.770 --> 00:25:29.660
+So EF with G, this is of EF with G, this is 0.555 plus distance of F with G.
+
+00:25:29.660 --> 00:25:34.260
+which is 0.1428, right?
+
+00:25:35.260 --> 00:25:44.260
+If I did by 21, so it will be 0.1428 plus 0.1428.
+
+00:25:44.260 --> 00:25:46.260
+I'm going to write to write. Sorry, I have.
+
+00:25:47.460 --> 00:25:55.660
+So it is E is 0.E with G is 0.1428 plus 1.1428 divided by 2 into 1.
+
+00:25:55.660 --> 00:25:58.060
+Because you're finding the steps are here with G.
+
+00:25:58.060 --> 00:26:07.950
+So, here is G, F, F, G and 2 by 1. So, it would be 0.1428. Now, can you tell me that which two would
+
+00:26:07.950 --> 00:26:24.060
+be club together? E, F, F, F. So, 1 is E, F, F, G. But you see here also you have C and D.
+
+00:26:24.060 --> 00:26:43.140
+with same distance. This is you have A with C and D. C or D. Look you cannot
+
+00:26:43.140 --> 00:26:51.780
+club multiple objects one at a time. So either you would choose A with C or A with D.
+
+00:26:51.780 --> 00:26:57.380
+You see that the cell is the minimum distance. The cell is minimum distance.
+
+00:26:57.380 --> 00:27:04.380
+momentum on distance. So,
+
+00:27:04.380 --> 00:27:11.000
+So here you are clapping EF with G. That is fine. But here, the distance of both A and C A of C and B with same.
+
+00:27:12.000 --> 00:27:19.000
+So it cannot club all three together. It can make only two clusters grouped together.
+
+00:27:20.000 --> 00:27:24.000
+So A is individual cluster C is individual D is individual E.
+
+00:27:24.000 --> 00:27:27.000
+either it will pick a C or it will pick a.
+
+00:27:28.000 --> 00:27:30.000
+So let's say, if you can see.
+
+00:27:31.000 --> 00:27:34.000
+I will not solve the complete example now.
+
+00:27:34.000 --> 00:27:38.000
+I'll just share the screen for the already given at your sign.
+
+00:27:38.000 --> 00:27:39.000
+on your slides.
+
+00:27:39.000 --> 00:27:41.000
+So this is the first step you have worked.
+
+00:27:41.000 --> 00:27:44.630
+That you have.
+
+00:27:45.630 --> 00:27:51.630
+Combined EF together and this is the distance you have updated right now.
+
+00:27:51.630 --> 00:27:57.870
+Now in the next step you would update F and G together and see together.
+
+00:27:58.830 --> 00:28:07.790
+Right. So your table is merged. Now this all distance like be with the
+
+00:28:10.430 --> 00:28:22.910
+rhythm in same. Right. So all these attribute remain same as it was earlier. But now you have to
+
+00:28:22.910 --> 00:28:35.070
+update distance between EFG and AC, EFG and B, EFG and B, right? So, when it would
+
+00:28:35.070 --> 00:28:48.350
+update distance between EFG and EFC, what did we do? EFG and AC, what did we do? distance between
+
+00:28:48.350 --> 00:29:14.870
+E and A 0.5 E and C 0.148 plus Fn A 0.5 plus Fn C, which is Fn C is 0.375 G and C.
+
+00:29:14.870 --> 00:29:27.830
+So this point 4, 4, 4 and G and A. So this is 0.555. If I did well 6, 3 and 2, 2.
+
+00:29:28.630 --> 00:29:33.830
+So what's the level you will get the value that would be the distance that would have been
+
+00:29:33.830 --> 00:29:40.950
+this. Similarly you would find the 7, EF, G and B, which is the 7, which means EF, EF,
+
+00:29:40.950 --> 00:29:52.700
+bbfbgb divided by t similarly this. So now you will choose a c and d right because d
+
+00:29:52.700 --> 00:30:00.300
+as the least distance with a c. So now a cd is grouped together. So you will compute
+
+00:30:00.300 --> 00:30:04.640
+the order distance of ACDV is all clusters.
+
+00:30:04.640 --> 00:30:07.560
+So these two value would change.
+
+00:30:07.560 --> 00:30:09.560
+Right.
+
+00:30:09.560 --> 00:30:11.120
+And this would remain same.
+
+00:30:11.120 --> 00:30:13.360
+Whatever was the distance with possibility.
+
+00:30:13.360 --> 00:30:16.520
+So this showed up did as the Sunri D&APCB
+
+00:30:16.520 --> 00:30:18.720
+and the 3 divided by 3.
+
+00:30:18.720 --> 00:30:26.040
+The Sunri D&AEF AG, CECF CG, DEDF DG divided by 9.
+
+00:30:26.040 --> 00:30:32.440
+So this you would do, then you would combine, you would choose this, you would combine a CDB
+
+00:30:33.440 --> 00:30:38.440
+and this would be your matrix and ultimately all of them would be grouped together.
+
+00:30:39.840 --> 00:30:46.820
+So this is how a heranical flasking would be done.
+
+00:30:47.520 --> 00:31:01.820
+Any doubt you can please ask, you see that what we have done, we have basically
+
+00:31:01.820 --> 00:31:14.550
+make a hierarchical structure. I share with you what we have created. So we have created this
+
+00:31:14.550 --> 00:31:21.430
+Jendograph. So this is not correct here. So AC and V were grouped together and then we
+
+00:31:21.430 --> 00:31:27.870
+grew up to be well corrected. But you see what this we have done. Right. We grew up to
+
+00:31:27.870 --> 00:31:31.430
+ELF first took off all because it was having zero distance.
+
+00:31:32.430 --> 00:31:37.630
+Then we grew up AC and EF with G at the same level.
+
+00:31:38.990 --> 00:31:44.550
+Then we grew up this cluster with V and finally we grew together.
+
+00:31:44.830 --> 00:31:49.110
+So such kind of a figure you call and pass a dendogram.
+
+00:31:49.590 --> 00:31:51.150
+And you see that this
+
+00:31:51.150 --> 00:31:58.670
+10-Dogram can be helpful in the side things that where you should stop agglomerative
+
+00:31:58.670 --> 00:31:59.670
+clustering.
+
+00:31:59.670 --> 00:32:04.780
+Where you should stop agglomerative clustering.
+
+00:32:04.780 --> 00:32:10.420
+So can you tell me that how you can decide that where we should stop this agglomerative
+
+00:32:10.420 --> 00:32:11.420
+clustering?
+
+00:32:11.420 --> 00:32:17.020
+So you are right that we have to make all possible horizontal lines without touching the
+
+00:32:17.020 --> 00:32:18.020
+cluster.
+
+00:32:18.020 --> 00:32:25.580
+like this is one result about line and this is another horizontal line right this is another
+
+00:32:25.580 --> 00:32:29.100
+like between this and these are at same level.
+
+00:32:29.100 --> 00:32:32.420
+So between this we have another horizontal line.
+
+00:32:32.420 --> 00:32:48.530
+So which one we should pick one with maximum width maximum distance.
+
+00:32:48.530 --> 00:32:56.900
+You should pick that and how many clusters would we form today?
+
+00:32:56.900 --> 00:33:01.140
+The number of...
+
+00:33:01.140 --> 00:33:07.210
+vertical lines you have between any two horizontal lines that do not touch the cluster of
+
+00:33:07.210 --> 00:33:17.050
+maximum width. So this is the idea behind choosing the threshold. That is, you should choose
+
+00:33:17.930 --> 00:33:26.330
+maximum width of horizontal line between any two consecutive cluster without touching them and
+
+00:33:26.330 --> 00:33:34.330
+And the number of vertical lines between those maximal width would be the ideal number of clusters you would need from that.
+
+00:33:34.330 --> 00:33:36.330
+What my point?
+
+00:33:36.330 --> 00:33:40.570
+So can you please repeat.
+
+00:33:40.570 --> 00:33:55.570
+You see that let's say you have this as one. Then this is another cluster. Then you have good disk together. Then you have another object. You have good together.
+
+00:33:55.570 --> 00:34:08.570
+right with it, 10 you broke to, so this is how you did. Let's see. Now you see that this is one cluster, this is another.
+
+00:34:08.570 --> 00:34:17.570
+So without touching them, what is the distance between this? Then what is the distance between this? And what is the distance between this?
+
+00:34:17.570 --> 00:34:23.570
+So pick one will maximum margin.
+
+00:34:23.570 --> 00:34:27.570
+So this is a threshold of distance you should decide.
+
+00:34:27.570 --> 00:34:32.570
+That your algorithm should stop merging after this threshold.
+
+00:34:32.570 --> 00:34:40.570
+And the number of clusters you would make would be number of horizontal lines in between that.
+
+00:34:40.570 --> 00:34:46.570
+So number of vertical lines in between those horizontal lines.
+
+00:34:47.570 --> 00:34:51.570
+So you would make two cluster one would be this cluster.
+
+00:34:51.570 --> 00:34:54.570
+Where one, two, three, four are together.
+
+00:34:54.570 --> 00:34:56.570
+Another would be this cluster.
+
+00:34:56.570 --> 00:34:58.570
+Where only five is there.
+
+00:34:58.570 --> 00:35:01.570
+What am I going to?
+
+00:35:01.570 --> 00:35:02.570
+Yes.
+
+00:35:02.570 --> 00:35:07.570
+Because you see that these, this is here.
+
+00:35:07.570 --> 00:35:13.570
+This is the point where you start getting maximum separation.
+
+00:35:13.570 --> 00:35:22.910
+maximum in track listed distance, right, between the points, between the clusters.
+
+00:35:22.910 --> 00:35:30.310
+So, this is all about agglomerators, plus strings, can be doubted you can ask.
+
+00:35:30.310 --> 00:35:44.740
+I quickly in two three minutes, this first divisive plus string, because it is not used in large plus string methods, large data sets.
+
+00:35:44.740 --> 00:36:00.150
+So you know the basic concept, you start breaking a large cluster into smaller clusters and keep on doing so until you reach a threshold or
+
+00:36:01.680 --> 00:36:04.680
+each of them is separated individually.
+
+00:36:05.680 --> 00:36:09.680
+Now there are two points, how to decide which cluster to split.
+
+00:36:15.060 --> 00:36:27.710
+Second is how to split the cluster.
+
+00:36:29.710 --> 00:36:31.710
+Can you answer these two questions?
+
+00:36:42.410 --> 00:36:45.410
+Shuro me to the Ego cluster 8S predictor 9S.
+
+00:36:46.410 --> 00:36:48.410
+But let's say the E-cluster is the E-cluster.
+
+00:36:48.410 --> 00:37:06.540
+is for Alice, how you decided one which has more variance or variance or
+
+00:37:06.540 --> 00:37:16.020
+max which maximizes some square error that is you compute the mean of this compute
+
+00:37:16.020 --> 00:37:20.820
+variance or deviation from some of spade deviation of each point from this and
+
+00:37:20.820 --> 00:37:23.700
+you see which of them has larger variance.
+
+00:37:23.700 --> 00:37:28.060
+So you choose that as the cluster that you need to split.
+
+00:37:28.060 --> 00:37:30.900
+Another thing is, if you have decided
+
+00:37:30.900 --> 00:37:32.420
+or let's say you have started here,
+
+00:37:32.420 --> 00:37:41.950
+how you know that this is to be split into this sentence?
+
+00:37:41.950 --> 00:37:48.900
+Yes.
+
+00:37:48.900 --> 00:37:53.900
+Make all possible random, all possible subsets.
+
+00:37:58.370 --> 00:38:03.830
+Let's say it's the patch of JXF.
+
+00:38:03.830 --> 00:38:05.830
+So, how many subsets are they?
+
+00:38:05.830 --> 00:38:12.100
+But, it's a new one which is null subset.
+
+00:38:12.100 --> 00:38:14.100
+But, it's a null subset.
+
+00:38:14.100 --> 00:38:16.100
+But, it's a null subset.
+
+00:38:16.100 --> 00:38:22.100
+So, let's say you would consider a BAC at the kind of all sorts of set.
+
+00:38:22.100 --> 00:38:30.100
+Now, what you do is, if you take a B as a prey-tendrest, all separate CTE.
+
+00:38:30.100 --> 00:38:34.100
+Similarly, a C-sepred rest, all separate.
+
+00:38:34.100 --> 00:38:44.290
+You compute some square error with every possible split.
+
+00:38:44.290 --> 00:38:51.240
+You would choose that which would work.
+
+00:38:51.240 --> 00:38:59.920
+minimize or maximize the sum square error.
+
+00:38:59.920 --> 00:39:01.920
+Maximize.
+
+00:39:01.920 --> 00:39:04.390
+Understand!
+
+00:39:36.690 --> 00:39:39.550
+To split you will choose maximum samsper error
+
+00:39:40.050 --> 00:39:43.430
+To decide what should be the split in each cluster
+
+00:39:43.670 --> 00:39:45.650
+You should decide minimum samsper error
+
+00:39:45.930 --> 00:39:48.090
+And this process should keep on going on
+
+00:39:49.170 --> 00:39:51.370
+Until you reach a threshold
+
+00:39:51.890 --> 00:39:54.890
+Or your all objects are clusters are pretty
+
+00:39:55.810 --> 00:39:57.130
+And you see
+
+00:39:57.730 --> 00:40:00.630
+The 3rd Java object is 3 algorithm key
+
+00:40:00.930 --> 00:40:02.250
+Complexity Java
+
+00:40:02.890 --> 00:40:05.270
+So it has the odd row and square complexity
+
+00:40:05.270 --> 00:40:10.310
+So, that is why divisive is less use as compared to aglomerator.
+
+00:40:10.310 --> 00:40:17.630
+But in smaller data set, divisive is more efficient as compared to aglomerator.
+

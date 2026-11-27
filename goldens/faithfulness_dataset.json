@@ -1,0 +1,233 @@
+[
+  {
+    "id": "generation-ai-est-box",
+    "split": "holdout",
+    "course_id": "artificial-intelligence",
+    "query": "In the sports-camp EST problem, is 175 cm an upper outlier for basketball, swimming, or both? Show the cutoffs.",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Basketball upper fence is 160 + 1.5 times 20 = 190 cm.",
+      "Swimming upper fence is 150 + 1.5 times 15 = 172.5 cm.",
+      "175 exceeds only the swimming fence."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/UCS411_EST_Solution.pdf",
+        "kind": "pdf",
+        "page": 3
+      }
+    ],
+    "source_case_id": "ai-est-box",
+    "ideal_context": [
+      "To determine outliers, use the 1.5 × IQR rule:  (0.5)\n\nStep 1: Calculate Upper Bound for Outliers\n·  Basketball: 160 + 1.5 × 20 = 160 + 30 = 190 cm  (0.5)\n·  Swimming: 150 + 1.5 × 15 = 150 + 22.5 = 172.5 cm  (0.5)\nStep 2: Compare the new student’s height (175 cm)\n175 cm is not an outlier in Basketball (below 190)\n175 cm is greater than 172.5, so it is an outlier in Swimming.\n\nThe student is more likely to be an outlier in the Swimming group.",
+      "Q2  Ravi, a young professional, lives a busy life managing both work and personal  (10  4  5\ncommitments. One evening, Ravi found himself in a typical situation where he  )\nhad to decide whether to cook dinner at home or order food from a restaurant. The\ndecision wasn’t easy, as there were multiple factors involved. On some days, Ravi\nhad enough time and energy to cook, while on other days, he was too tired and\npreferred ordering food. Over the past 5 days, Ravi made decisions based on\nvarious  factors such as the Time of Day,  his Hunger Level, the Money\nAvailable in his wallet, and his Mood at the time. In order to help Ravi and others\nin similar situations, you are tasked with designing an automated system using\nC4.5 Decision Tree Algorithm that can predict whether Ravi will cook or order\nfood in the future, based on similar factors.\n\nHere’s the data of Ravi’s decisions over the last 5 days:\n\n\n\n\n\na) Consider \"Money Available (INR)\" as a continuous attribute. Calculate the\nthreshold for \"Money Available (INR)\" using the C4.5 algorithm. Show all steps\ninvolved in the calculation. (6 marks)\n\nb) Considering \"Money Available (INR)\" as the root node of the decision tree (using\nthe threshold found in part I), find the next most significant attribute using C4.5\nalgorithm. Show the steps and calculations leading to the selection of the next\nattribute. (4 marks)\n\nSolution\n\nC4.5 Threshold Calculation for \"Money Available\"\n\nThresholds to evaluate: 100, 150, 180, 250\n\n1.5 Marks for steps involved in the calculation of gain ratio required for each"
+    ],
+    "source_sessions": [
+      "CONTENT/UCS411_EST_Solution.pdf"
+    ]
+  },
+  {
+    "id": "generation-ml-mst-pca",
+    "split": "holdout",
+    "course_id": "machine-learning",
+    "query": "Derive the first PCA direction starting from the centered matrix X as in the UCS551 MST. Include the constraint.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Projected coordinates are Xu and variance is u^T S u, with S = X^T X/n.",
+      "Constrain u^T u = 1, then differentiate the Lagrangian to get Su = lambda u.",
+      "The maximum is attained by an eigenvector with the largest eigenvalue."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/MST_Solutions (2).pdf",
+        "kind": "pdf",
+        "page": 3
+      },
+      {
+        "source": "CONTENT/MST_Solutions (2).pdf",
+        "kind": "pdf",
+        "page": 4
+      }
+    ],
+    "source_case_id": "ml-mst-pca",
+    "ideal_context": [
+      "Let X be a feature matrix centered around mean of size n  k, where n denote\nnumber of examples and k denote number of features.\n\nLet F1 be the direction along which there is maximum variance of data and 𝑢ሬ⃗ be a\nunit vector in the direction of F1 (for simplicity, two dimensional data is shown in\nfigure).\n\nLet xi be any data point from X.\n\nProjection of xi on 𝑢ሬ⃗ = |𝑥పሬሬሬ⃗ |cos ሬሬሬ⃗௫ഢ . ௨ሬ⃗ =  𝑥పሬሬሬ⃗ .  𝑢ሬ⃗  |௨ሬ⃗|\n\nWe have to find 𝑢ሬ⃗, such that Variance (projected 𝑢ሬ⃗ xi) is maximum for all xi\n\n\n\n\n\nTotal variance of all data points xi\n\n= ଵ  ௡௜ୀଵ (𝑥పሬሬሬ⃗ . 𝑢ሬ⃗−𝑥̅ 𝑢ሬ⃗)ଶ ௡∑\n\nSince the feature vector is centered around mean, therefore, 𝑥̅ =0 (sum of deviations\nfrom mean is zero)\n\nTherefore, total variance = V = = ଵ  ௡௜ୀଵ(𝑥పሬሬሬ⃗ . 𝑢ሬ⃗)ଶ  ௡∑\n\nThis approach is called variance maximization approach\n\nour optimization problem is,\n\nଵ  ௡  ௜ୀଵ(𝑥పሬሬሬ⃗ . 𝑢ሬ⃗)ଶ𝑚𝑎𝑥௨ ௡∑",
+      "Writing out all the summations grows tedious, so let’s do our algebra in matrix form.\nIf we stack our n data vectors into an n × k matrix, X, then the projections are given\nby Xu, which is an n ×1 matrix.\n\nଵ  ଵ  ଵ  ௑೅௑\nTotal variance = ௡|𝑋𝑢|ଶ= ௡ (𝑋𝑢)் (𝑋𝑢) = ௡𝑢்𝑋்𝑋𝑢= 𝑢் ௡𝑢= 𝑢்𝑆𝑢\n\n௑೅௑\nWhere S is the covariance matrix, given by  where X is centered around mean\n௡\n\n𝐿(𝜆, 𝑢) = 𝑢்𝑆𝑢−𝜆(𝑢்𝑢−1)\n\nడ௅(ఒ,௨)\n= −(𝑢்𝑢−1)\nడఒ\n\nడ௅(ఒ,௨)\n= 2𝑆𝑢−2𝜆𝑢= 2(𝑆𝑢−𝜆𝑢)\nడ௨\nFor L to be maximum or minimum substitute డ௅(ఒ,௨) = 0 and డ௅(ఒ,௨) = 0\nడఒ  డ௨\n\nTherefore, 𝑢்𝑢= 1 𝑎𝑛𝑑 𝑆𝑢= 𝜆𝑢\n\nThus, u is eigen vectors corresponding to the eigen values of covariance matrix S.\n\nSince, S is of k X k , hence there will k eigen vectors.\n\n𝐿𝑒𝑡 𝜆ଵ> 𝜆ଶ> ⋯… … … … … 𝜆௞ 𝑏𝑒 𝑘 𝑒𝑖𝑔𝑒𝑛 𝑣𝑎𝑙𝑢𝑒𝑠 𝑜𝑓 𝑆\n\nడଶ௅(ఒ,௨)\n= 2(𝑆−𝜆𝐼)\nడ௨ଶ\n\nడଶ௅(ఒ,௨)\n= 2(𝑆−𝜆ଵ𝐼)\nడ௨ଶ  ఒభ\nEigen values of 2(𝑆−𝜆ଵ𝐼) will be 𝜆௜−𝜆ଵ where 1 ≤𝑖≤𝑘\n\n(because If λ1, λ2…….λn are the eigen values of A, then λ1-k, λ2-k…….λn-k are eigen\nvalues of A-kI)\n\nHence all eigen values of 2(𝑆−𝜆ଵ𝐼) will be negative or zero.\nThere L is maximum when 𝜆= 𝜆ଵ\n\nThus, the principal components that captures maximum variance of input data\npoints are the eigen vectors of the covariance matrix of the input feature matrix\ncorresponding to largest eigen values.\n\nPrincipal components are the eigne vectors of a covariance matrix (which is a\nsymmetric matrix). Let v1 and v2 are eigen vectors corresponding to two different\neigen values λ1 and λ2 for a symmetric matrix A (i.e., Av1 = λ1v1 and Av2= λ2v2)\nNow, λ1 v1. v2 = (λ1 v1)T v2\n= (A v1)T v2\n= v1T AT v2"
+    ],
+    "source_sessions": [
+      "CONTENT/MST_Solutions (2).pdf"
+    ]
+  },
+  {
+    "id": "generation-sp-bw-objective",
+    "split": "holdout",
+    "course_id": "speech",
+    "query": "Why does the Baum-Welch derivation introduce an expected complete-data log likelihood for an HMM?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Hidden state paths are unobserved, requiring a sum over possible paths for observed likelihood.",
+      "The E-step takes the expectation of log the complete-data joint probability under the posterior computed with old parameters."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/baum_welch_slides derivation.pdf",
+        "kind": "pdf",
+        "page": 2
+      },
+      {
+        "source": "CONTENT/baum_welch_slides derivation.pdf",
+        "kind": "pdf",
+        "page": 3
+      }
+    ],
+    "source_case_id": "sp-bw-objective",
+    "ideal_context": [
+      "Hidden Markov Model (HMM) parameters:\n\nω =(ε, A, B)\n\nObserved sequence:\nX =(x1, x2,..., xT )\nHidden state sequence:\n\nZ =(z1, z2,..., zT )\n\nGoal: Estimate ω that maximizes\n\nlog P(X|ω)\n\n\n\n\n\nDerivation of Baum–Welch Algorithm Using Lagrange Optimization 2 / 13",
+      "EM Reformulation\n\n\n\n\n\nDirect maximization is intractable since:\nQ-function:\n!P(X|ω)=\nZ  P(Z, X|ω)\nInstead, maximize the\n\n\n\nQ(ω, ωold )= EZ|X,ωold [log P(Z, X|ω)]"
+    ],
+    "source_sessions": [
+      "CONTENT/baum_welch_slides derivation.pdf"
+    ]
+  },
+  {
+    "id": "generation-ge-peft",
+    "split": "dev",
+    "course_id": "generative-ai",
+    "query": "Name three parameter-efficient approaches shown in the preprocessing deck and explain the contrast with full fine-tuning.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Examples include LoRA, adapters and prefix tuning.",
+      "Full fine-tuning updates all model parameters and has higher computational requirements."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/ldp (1).pdf",
+        "kind": "pdf",
+        "page": 23
+      }
+    ],
+    "source_case_id": "ge-peft",
+    "ideal_context": [
+      "Fine-tuning Approaches\n\n• Full Fine-tuning\n• Update all model parameters\n• Requires significant computational resources\n• Best for substantial domain shifts or new tasks\n• Parameter-Efficient Fine-tuning (PEFT)\n• LoRA (Low-Rank Adaptation)\n• Adapters\n• Prefix Tuning\n• P-Tuning v2"
+    ],
+    "source_sessions": [
+      "CONTENT/ldp (1).pdf"
+    ]
+  },
+  {
+    "id": "generation-nl-bert-head",
+    "split": "dev",
+    "course_id": "nlp",
+    "query": "Contrast the representations passed to a BERT sequence classifier and a BERT token classifier. Cite both designs.",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The sequence classification head reads the contextual [CLS] representation.",
+      "Token classification applies the head to each contextual token representation."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/NLP Applications-I.pdf",
+        "kind": "pdf",
+        "page": 4
+      },
+      {
+        "source": "CONTENT/NLP Applications-I.pdf",
+        "kind": "pdf",
+        "page": 8
+      }
+    ],
+    "source_case_id": "nl-bert-head",
+    "ideal_context": [
+      "BERT for Sequence Classification (Contd)\n\n2.  Model Architecture for Classification: BERT’s architecture is reused, except for a classification\nhead added on top:\n\nPre-trained BERT model (like bert-base-uncased)\n\nA linear (dense) layer on top of the BERT output, applied to the [CLS] token’s representation.\n\n3.  Fine-Tuning Objective:\n\nThe output logits are passed through a softmax (for multi-class) or sigmoid (for multi-label)\nfunction.\n\nThe model is trained using cross-entropy loss (for single-label classification).\n\nThe entire model, including BERT’s parameters, is fine-tuned on the target dataset using\nbackpropagation.",
+      "BERT for Token Classification (Contd…)\n\n2.  Model Architecture for Classification: BERT’s architecture  is reused, which provides\ncontextualized token representations. Each  token's embedding depends on  the  entire\nsentence. To adapt BERT for token classification:\n\nA linear layer (classifier head) is added on top of BERT.\n\nThis head takes the hidden state of each token (not just [CLS]) and predicts a label for each.\n\n3.  Fine-Tuning Objective: During training,\n\nFor each token, BERT generates a contextual representation.\n\nThese go through the linear classification head to predict logits (one for each possible label).\n\nA cross-entropy loss is computed across tokens — but only for the ones that aren't ignored (e.g., non-subword\ntokens)."
+    ],
+    "source_sessions": [
+      "CONTENT/NLP Applications-I.pdf"
+    ]
+  },
+  {
+    "id": "generation-ca-joint-acc",
+    "split": "holdout",
+    "course_id": "conversational-ai",
+    "query": "In combined_accuracy for the joint intent-slot lab, 18 of 20 valid slots and 3 of 5 intents are correct. What score is returned?",
+    "route": "numerical",
+    "expected_status": "grounded",
+    "expected_points": [
+      "Slot accuracy is 0.9 and intent accuracy is 0.6.",
+      "The unweighted mean is 0.75."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Joint_IntentSlot_BiLSTM_InBuilt (2).ipynb",
+        "kind": "cell",
+        "cell_id": "f58e3f61-3b84-4567-b840-d69b02e64ecd"
+      }
+    ],
+    "source_case_id": "ca-joint-acc",
+    "ideal_context": [
+      "def combined_accuracy(slot_logits, slot_labels, intent_logits, intent_labels, mask):\n\n    # Slot accuracy\n    slot_preds = torch.argmax(slot_logits, dim=2)   # [B, T]\n    slot_correct = ((slot_preds == slot_labels).float() * mask).sum()\n    slot_total = mask.sum()\n\n    slot_acc = slot_correct / slot_total\n\n    # Intent accuracy\n    intent_preds = torch.argmax(intent_logits, dim=1)  # [B]\n    intent_acc = (intent_preds == intent_labels).float().mean()\n\n    # Combined\n    return (slot_acc + intent_acc) / 2"
+    ],
+    "source_sessions": [
+      "CONTENT/Joint_IntentSlot_BiLSTM_InBuilt (2).ipynb"
+    ]
+  },
+  {
+    "id": "generation-ev-gpqa",
+    "split": "holdout",
+    "course_id": "llm-evaluations",
+    "query": "In the lecture comparing benchmarks, what change in knowledge testing motivated introducing GPQA and what subjects illustrate it?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "The speaker contrasts breadth across subjects with depth of scientific knowledge.",
+      "The examples are biology, physics and chemistry."
+    ],
+    "evidence": [
+      {
+        "source": "YT Sandbox   LLM Evals Session 5.vtt",
+        "kind": "transcript",
+        "timestamp": "00:28:37.780",
+        "start_seconds": 1717.78,
+        "end_seconds": 1747.78
+      }
+    ],
+    "source_case_id": "ev-gpqa",
+    "ideal_context": [
+      "asking depth of knowledge means that in MMLU you get to see very basic level questions so that means there are many subjects in 57 subjects you have to answer basic questions now what people did was they thought rather than testing breadth of knowledge let's go towards the depth of knowledge so what they did was they made a new benchmark called GPQA GPQA's full form is Google Proof Q&A basically they made some researchers sit and made a data set of science questions consisting of biology, physics and chemistry basically they made a data set of science questions"
+    ],
+    "source_sessions": [
+      "YT Sandbox   LLM Evals Session 5.vtt"
+    ]
+  },
+  {
+    "id": "generation-dl-momentum",
+    "split": "holdout",
+    "course_id": "deep-learning",
+    "query": "What quantity does the momentum method smooth before taking a parameter step?",
+    "route": "explain",
+    "expected_status": "grounded",
+    "expected_points": [
+      "It calculates an exponentially weighted average of gradients.",
+      "The update uses this running average rather than just the current gradient."
+    ],
+    "evidence": [
+      {
+        "source": "CONTENT/Deep Learning VI.pdf",
+        "kind": "pdf",
+        "page": 12
+      }
+    ],
+    "source_case_id": "dl-momentum",
+    "ideal_context": [
+      "Gradient Descent with Momentum\n\nGradient descent with momentum algorithm is generally faster than traditional gradient\n\ndescent algorithm.\n\nThe basic idea is to compute an exponentially weighted average  of the gradients, and\n\nthen use that gradient to update the weights instead."
+    ],
+    "source_sessions": [
+      "CONTENT/Deep Learning VI.pdf"
+    ]
+  }
+]
